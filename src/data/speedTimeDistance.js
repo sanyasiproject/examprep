@@ -526,6 +526,814 @@ But we aren't given R! The answer is: the ball is picked up **60R minutes worth 
 ];
 
 
+export const easyMcqQuestions = [
+  {
+    id: 1,
+    difficulty: "Easy",
+    question: "A car travels 180 km in 3 hours. What is its speed?",
+    options: ["60 km/hr", "45 km/hr", "90 km/hr", "54 km/hr"],
+    correct: 0,
+    explanation: `Speed = Distance / Time = 180 / 3 = 60 km/hr.`
+  },
+  {
+    id: 2,
+    difficulty: "Easy",
+    question: "A bus moves at 50 km/hr. How far does it travel in 4 hours?",
+    options: ["200 km", "150 km", "250 km", "180 km"],
+    correct: 0,
+    explanation: `Distance = Speed x Time = 50 x 4 = 200 km.`
+  },
+  {
+    id: 3,
+    difficulty: "Easy",
+    question: "How long does it take to cover 240 km at a speed of 80 km/hr?",
+    options: ["3 hours", "2.5 hours", "4 hours", "3.5 hours"],
+    correct: 0,
+    explanation: `Time = Distance / Speed = 240 / 80 = 3 hours.`
+  },
+  {
+    id: 4,
+    difficulty: "Easy",
+    question: "Convert 72 km/hr into m/s.",
+    options: ["20 m/s", "15 m/s", "25 m/s", "18 m/s"],
+    correct: 0,
+    explanation: `Multiply by 5/18: 72 x 5/18 = 20 m/s.`
+  },
+  {
+    id: 5,
+    difficulty: "Easy",
+    question: "Convert 15 m/s into km/hr.",
+    options: ["54 km/hr", "45 km/hr", "60 km/hr", "36 km/hr"],
+    correct: 0,
+    explanation: `Multiply by 18/5: 15 x 18/5 = 54 km/hr.`
+  },
+  {
+    id: 6,
+    difficulty: "Easy",
+    question: "A train 200 m long passes a pole in 10 seconds. What is its speed?",
+    options: ["20 m/s", "25 m/s", "15 m/s", "10 m/s"],
+    correct: 0,
+    explanation: `Speed = Length of train / Time = 200 / 10 = 20 m/s.`
+  },
+  {
+    id: 7,
+    difficulty: "Easy",
+    question: "A cyclist covers 36 km in 2 hours. What is his speed in m/s?",
+    options: ["5 m/s", "10 m/s", "8 m/s", "6 m/s"],
+    correct: 0,
+    explanation: `Speed = 36/2 = 18 km/hr. Convert: 18 x 5/18 = 5 m/s.`
+  },
+  {
+    id: 8,
+    difficulty: "Easy",
+    question: "A person walks at 5 km/hr. How long will it take to cover 15 km?",
+    options: ["3 hours", "2 hours", "4 hours", "2.5 hours"],
+    correct: 0,
+    explanation: `Time = Distance / Speed = 15 / 5 = 3 hours.`
+  },
+  {
+    id: 9,
+    difficulty: "Easy",
+    question: "A train travels at 90 km/hr. What is its speed in m/s?",
+    options: ["25 m/s", "20 m/s", "30 m/s", "15 m/s"],
+    correct: 0,
+    explanation: `90 x 5/18 = 25 m/s.`
+  },
+  {
+    id: 10,
+    difficulty: "Easy",
+    question: "A runner covers 400 m in 50 seconds. What is his speed in km/hr?",
+    options: ["28.8 km/hr", "24 km/hr", "32 km/hr", "30 km/hr"],
+    correct: 0,
+    explanation: `Speed = 400/50 = 8 m/s. Convert: 8 x 18/5 = 28.8 km/hr.`
+  },
+
+  {
+    id: 11,
+    difficulty: "Medium",
+    question: "A man covers half a journey at 40 km/hr and the other half at 60 km/hr. What is his average speed for the entire journey?",
+    options: ["48 km/hr", "50 km/hr", "45 km/hr", "52 km/hr"],
+    correct: 0,
+    explanation: `Average speed for equal distances = 2ab/(a+b) = 2x40x60/100 = 4800/100 = 48 km/hr.`
+  },
+  {
+    id: 12,
+    difficulty: "Medium",
+    question: "If a person walks at 4 km/hr he reaches 10 minutes late. If he walks at 5 km/hr he reaches 10 minutes early. What is the distance?",
+    options: ["20/3 km", "10 km", "8 km", "15 km"],
+    correct: 0,
+    explanation: `D/4 - D/5 = 20/60 = 1/3. D/20 = 1/3. D = 20/3 km.`
+  },
+  {
+    id: 13,
+    difficulty: "Medium",
+    question: "Two trains are moving in opposite directions at 50 km/hr and 40 km/hr. What is their relative speed?",
+    options: ["90 km/hr", "10 km/hr", "45 km/hr", "80 km/hr"],
+    correct: 0,
+    explanation: `Opposite directions: relative speed = 50 + 40 = 90 km/hr.`
+  },
+  {
+    id: 14,
+    difficulty: "Medium",
+    question: "A boat goes 24 km upstream in 6 hours and 24 km downstream in 4 hours. What is the speed of the boat in still water?",
+    options: ["5 km/hr", "4 km/hr", "6 km/hr", "7 km/hr"],
+    correct: 0,
+    explanation: `Upstream speed = 24/6 = 4. Downstream speed = 24/4 = 6. Boat speed = (4+6)/2 = 5 km/hr.`
+  },
+  {
+    id: 15,
+    difficulty: "Medium",
+    question: "Two trains are moving in the same direction at 70 km/hr and 50 km/hr. What is their relative speed?",
+    options: ["20 km/hr", "60 km/hr", "120 km/hr", "35 km/hr"],
+    correct: 0,
+    explanation: `Same direction: relative speed = 70 - 50 = 20 km/hr.`
+  },
+  {
+    id: 16,
+    difficulty: "Medium",
+    question: "A train 150 m long crosses a platform 250 m long in 20 seconds. What is the speed of the train in m/s?",
+    options: ["20 m/s", "15 m/s", "25 m/s", "12.5 m/s"],
+    correct: 0,
+    explanation: `Total distance = 150 + 250 = 400 m. Speed = 400/20 = 20 m/s.`
+  },
+  {
+    id: 17,
+    difficulty: "Medium",
+    question: "If a man walks at 6 km/hr instead of 4 km/hr, he would have walked 10 km more in the same time. How long did he walk?",
+    options: ["5 hours", "4 hours", "6 hours", "3 hours"],
+    correct: 0,
+    explanation: `Let time = t. 6t - 4t = 10. 2t = 10. t = 5 hours.`
+  },
+  {
+    id: 18,
+    difficulty: "Medium",
+    question: "A boat travels 30 km downstream in 3 hours. If the speed of the stream is 2 km/hr, what is the speed of the boat in still water?",
+    options: ["8 km/hr", "10 km/hr", "12 km/hr", "6 km/hr"],
+    correct: 0,
+    explanation: `Downstream speed = 30/3 = 10 km/hr. Boat speed = 10 - 2 = 8 km/hr.`
+  },
+  {
+    id: 19,
+    difficulty: "Medium",
+    question: "A person covers a distance in 40 minutes running at 9 km/hr. At what speed should he walk to cover the same distance in 1 hour?",
+    options: ["6 km/hr", "4 km/hr", "5 km/hr", "7.5 km/hr"],
+    correct: 0,
+    explanation: `Distance = 9 x (40/60) = 6 km. Speed = 6/1 = 6 km/hr.`
+  },
+  {
+    id: 20,
+    difficulty: "Medium",
+    question: "In a 100 m race, A beats B by 10 m. What is the ratio of speeds of A and B?",
+    options: ["10:9", "9:10", "11:10", "100:90"],
+    correct: 0,
+    explanation: `When A finishes 100 m, B covers 90 m in the same time. Speed ratio = 100:90 = 10:9.`
+  },
+  {
+    id: 21,
+    difficulty: "Medium",
+    question: "A car covers a distance in 8 hours at 45 km/hr. How long would it take at 60 km/hr?",
+    options: ["6 hours", "5 hours", "7 hours", "5.5 hours"],
+    correct: 0,
+    explanation: `Distance = 45 x 8 = 360 km. Time = 360/60 = 6 hours.`
+  },
+  {
+    id: 22,
+    difficulty: "Medium",
+    question: "A man rows upstream at 6 km/hr and downstream at 10 km/hr. What is the speed of the current?",
+    options: ["2 km/hr", "3 km/hr", "4 km/hr", "8 km/hr"],
+    correct: 0,
+    explanation: `Speed of current = (downstream - upstream)/2 = (10 - 6)/2 = 2 km/hr.`
+  },
+  {
+    id: 23,
+    difficulty: "Medium",
+    question: "A train 120 m long passes a man standing on a platform in 6 seconds. What is the speed of the train in km/hr?",
+    options: ["72 km/hr", "60 km/hr", "80 km/hr", "54 km/hr"],
+    correct: 0,
+    explanation: `Speed = 120/6 = 20 m/s. Convert: 20 x 18/5 = 72 km/hr.`
+  },
+  {
+    id: 24,
+    difficulty: "Medium",
+    question: "A and B start from the same point. A walks at 5 km/hr and B at 3.5 km/hr in the same direction. How far apart are they after 4 hours?",
+    options: ["6 km", "4 km", "8 km", "10 km"],
+    correct: 0,
+    explanation: `Relative speed = 5 - 3.5 = 1.5 km/hr. Distance = 1.5 x 4 = 6 km.`
+  },
+  {
+    id: 25,
+    difficulty: "Medium",
+    question: "If the speed of a train is increased by 20%, by what percentage does the time to cover a fixed distance decrease?",
+    options: ["16.67%", "20%", "15%", "25%"],
+    correct: 0,
+    explanation: `New speed = 6/5 of original, so new time = 5/6 of original. Decrease = 1 - 5/6 = 1/6 = 16.67%.`
+  },
+
+  {
+    id: 26,
+    difficulty: "Medium",
+    question: "A train 300 m long crosses a bridge 200 m long in 25 seconds. What is the speed of the train in km/hr?",
+    options: ["72 km/hr", "54 km/hr", "80 km/hr", "90 km/hr"],
+    correct: 0,
+    explanation: `Total distance = 300 + 200 = 500 m. Speed = 500/25 = 20 m/s = 20 x 18/5 = 72 km/hr.`
+  },
+  {
+    id: 27,
+    difficulty: "Medium",
+    question: "A boat can travel 16 km upstream and 24 km downstream in 6 hours. It can also travel 12 km upstream and 36 km downstream in 6 hours. Find the speed of the boat in still water.",
+    options: ["8 km/hr", "6 km/hr", "10 km/hr", "12 km/hr"],
+    correct: 0,
+    explanation: `Let upstream speed = u, downstream = d. 16/u + 24/d = 6 and 12/u + 36/d = 6. Multiply eq1 by 3/2: 24/u + 36/d = 9. Subtract eq2: 12/u = 3, u = 4. Then 24/d = 6 - 4 = 2, d = 12. Boat = (4+12)/2 = 8 km/hr.`
+  },
+  {
+    id: 28,
+    difficulty: "Medium",
+    question: "Two trains 150 m and 250 m long run in opposite directions at 40 km/hr and 50 km/hr. How long will they take to cross each other?",
+    options: ["16 seconds", "12 seconds", "20 seconds", "18 seconds"],
+    correct: 0,
+    explanation: `Total distance = 400 m. Relative speed = 90 km/hr = 25 m/s. Time = 400/25 = 16 seconds.`
+  },
+  {
+    id: 29,
+    difficulty: "Medium",
+    question: "A man walks half the distance at 4 km/hr and runs the other half at 8 km/hr. If the total time is 3 hours, what is the total distance?",
+    options: ["16 km", "12 km", "20 km", "24 km"],
+    correct: 0,
+    explanation: `Let half distance = d. d/4 + d/8 = 3. 3d/8 = 3. d = 8. Total distance = 16 km.`
+  },
+  {
+    id: 30,
+    difficulty: "Medium",
+    question: "A train passes a 60 m platform in 12 seconds and a man on the platform in 8 seconds. What is the length of the train?",
+    options: ["120 m", "100 m", "80 m", "150 m"],
+    correct: 0,
+    explanation: `Speed = L/8. Also (L+60)/12 = L/8. Cross multiply: 8L + 480 = 12L. L = 120 m.`
+  },
+  {
+    id: 31,
+    difficulty: "Medium",
+    question: "A boat rows at 8 km/hr in still water. If the stream speed is 2 km/hr, how long does a round trip of 15 km each way take?",
+    options: ["4 hours", "3.5 hours", "5 hours", "4.5 hours"],
+    correct: 0,
+    explanation: `Upstream speed = 6, downstream = 10. Time = 15/6 + 15/10 = 5/2 + 3/2 = 4 hours.`
+  },
+  {
+    id: 32,
+    difficulty: "Medium",
+    question: "In a 200 m race, A beats B by 20 m and B beats C by 25 m. By how many metres does A beat C in the same race?",
+    options: ["42.5 m", "40 m", "45 m", "50 m"],
+    correct: 0,
+    explanation: `A:B = 200:180 = 10:9. B:C = 200:175 = 8:7. When A finishes 200, B is at 180. When B is at 180, C is at 180 x 7/8 = 157.5. A beats C by 42.5 m.`
+  },
+  {
+    id: 33,
+    difficulty: "Medium",
+    question: "Two persons walk towards each other from 45 km apart at 5 km/hr and 4 km/hr. After how long do they meet?",
+    options: ["5 hours", "4 hours", "6 hours", "4.5 hours"],
+    correct: 0,
+    explanation: `Relative speed = 5 + 4 = 9 km/hr. Time = 45/9 = 5 hours.`
+  },
+  {
+    id: 34,
+    difficulty: "Medium",
+    question: "A train 180 m long at 54 km/hr crosses another train 120 m long running in the same direction in 30 seconds. What is the second train's speed?",
+    options: ["18 km/hr", "36 km/hr", "24 km/hr", "30 km/hr"],
+    correct: 0,
+    explanation: `Total distance = 300 m. Relative speed = 300/30 = 10 m/s = 36 km/hr. Second train = 54 - 36 = 18 km/hr.`
+  },
+  {
+    id: 35,
+    difficulty: "Medium",
+    question: "A boat goes 20 km upstream in 4 hours and 36 km downstream in 4 hours. What is the speed of the stream?",
+    options: ["2 km/hr", "3 km/hr", "4 km/hr", "1 km/hr"],
+    correct: 0,
+    explanation: `Upstream speed = 5 km/hr. Downstream speed = 9 km/hr. Stream = (9-5)/2 = 2 km/hr.`
+  },
+  {
+    id: 36,
+    difficulty: "Medium",
+    question: "A man travels first 160 km at 64 km/hr and the next 160 km at 80 km/hr. What is his average speed for the total journey?",
+    options: ["71.11 km/hr", "72 km/hr", "70 km/hr", "68 km/hr"],
+    correct: 0,
+    explanation: `Total = 320 km. Time = 160/64 + 160/80 = 2.5 + 2 = 4.5 hr. Average = 320/4.5 = 71.11 km/hr.`
+  },
+  {
+    id: 37,
+    difficulty: "Medium",
+    question: "A and B start from places 56 km apart and walk towards each other. A walks 2 km/hr faster than B. They meet after 4 hours. Find A's speed.",
+    options: ["8 km/hr", "6 km/hr", "7 km/hr", "9 km/hr"],
+    correct: 0,
+    explanation: `4(x + x+2) = 56. 8x + 8 = 56. x = 6. A's speed = x+2 = 8 km/hr.`
+  },
+  {
+    id: 38,
+    difficulty: "Medium",
+    question: "A train takes 15 seconds to pass a 150 m bridge and 10 seconds to pass a pole. Find the length of the train.",
+    options: ["300 m", "200 m", "250 m", "350 m"],
+    correct: 0,
+    explanation: `Speed = L/10. Also (L+150)/15 = L/10. 10(L+150) = 15L. 5L = 1500. L = 300 m.`
+  },
+  {
+    id: 39,
+    difficulty: "Medium",
+    question: "If a person increases his speed by 25%, he reaches 15 minutes early. What is his usual travel time?",
+    options: ["75 minutes", "60 minutes", "90 minutes", "80 minutes"],
+    correct: 0,
+    explanation: `New speed = 5/4 original, new time = 4/5 original. T - 4T/5 = 15. T/5 = 15. T = 75 min.`
+  },
+  {
+    id: 40,
+    difficulty: "Medium",
+    question: "Two trains 120 m and 180 m long run in the same direction at 65 km/hr and 47 km/hr. How long does the faster train take to pass the slower?",
+    options: ["60 seconds", "45 seconds", "50 seconds", "72 seconds"],
+    correct: 0,
+    explanation: `Total distance = 300 m. Relative speed = 18 km/hr = 5 m/s. Time = 300/5 = 60 seconds.`
+  },
+  {
+    id: 41,
+    difficulty: "Medium",
+    question: "A boat rows 12 km upstream and 24 km downstream in 6 hours. It also rows 20 km upstream and 16 km downstream in 7 hours. Find the speed of the boat in still water.",
+    options: ["6 km/hr", "5 km/hr", "8 km/hr", "7 km/hr"],
+    correct: 0,
+    explanation: `12/u + 24/d = 6 and 20/u + 16/d = 7. Multiply eq1 by 2: 24/u + 48/d = 12. Multiply eq2 by 3: 60/u + 48/d = 21. Subtract: 36/u = 9, u = 4. From eq1: 3 + 24/d = 6, d = 8. Boat = (4+8)/2 = 6 km/hr.`
+  },
+  {
+    id: 42,
+    difficulty: "Medium",
+    question: "A walks around a circular track in 40 minutes. B walks in the opposite direction and they meet every 15 minutes. How long does B take to complete one round?",
+    options: ["24 minutes", "20 minutes", "30 minutes", "25 minutes"],
+    correct: 0,
+    explanation: `Opposite direction meeting rate = 1/15 per min. A's rate = 1/40. B's rate = 1/15 - 1/40 = (8-3)/120 = 1/24. B takes 24 minutes.`
+  },
+  {
+    id: 43,
+    difficulty: "Medium",
+    question: "A man covers 12 km at 4 km/hr, 8 km at 8 km/hr, and 20 km at 5 km/hr. What is his average speed?",
+    options: ["5 km/hr", "4.5 km/hr", "6 km/hr", "5.5 km/hr"],
+    correct: 0,
+    explanation: `Total distance = 40 km. Total time = 3 + 1 + 4 = 8 hr. Average speed = 40/8 = 5 km/hr.`
+  },
+  {
+    id: 44,
+    difficulty: "Medium",
+    question: "In a 100 m race, A beats B by 10 m and B beats C by 10 m. By how many metres does A beat C in a 100 m race?",
+    options: ["19 m", "20 m", "18 m", "15 m"],
+    correct: 0,
+    explanation: `A:B = 100:90, B:C = 100:90, so A:C = 10000:8100 = 100:81. When A runs 100, C runs 81 m. A beats C by 19 m.`
+  },
+  {
+    id: 45,
+    difficulty: "Medium",
+    question: "A person walks at 5 km/hr for the first half of the time and at 4 km/hr for the second half. What is the average speed?",
+    options: ["4.5 km/hr", "4.44 km/hr", "4 km/hr", "5 km/hr"],
+    correct: 0,
+    explanation: `For equal time intervals, average speed = arithmetic mean = (5+4)/2 = 4.5 km/hr.`
+  },
+
+  {
+    id: 46,
+    difficulty: "Medium",
+    question: "A man walking at 5 km/hr reaches 12 minutes late. Walking at 6 km/hr, he reaches 12 minutes early. Find the distance.",
+    options: ["12 km", "10 km", "15 km", "8 km"],
+    correct: 0,
+    explanation: `D/5 - D/6 = 24/60 = 2/5. D/30 = 2/5. D = 12 km.`
+  },
+  {
+    id: 47,
+    difficulty: "Medium",
+    question: "Two trains start from A and B towards each other at 40 km/hr and 60 km/hr. If they are 200 km apart, how far from A do they meet?",
+    options: ["80 km", "100 km", "120 km", "90 km"],
+    correct: 0,
+    explanation: `Time to meet = 200/100 = 2 hours. Distance from A = 40 x 2 = 80 km.`
+  },
+  {
+    id: 48,
+    difficulty: "Medium",
+    question: "A boat takes 3 hours to go 45 km downstream and 5 hours for the return upstream. What is the speed of the boat in still water?",
+    options: ["12 km/hr", "10 km/hr", "15 km/hr", "9 km/hr"],
+    correct: 0,
+    explanation: `Downstream speed = 45/3 = 15. Upstream speed = 45/5 = 9. Boat speed = (15+9)/2 = 12 km/hr.`
+  },
+  {
+    id: 49,
+    difficulty: "Medium",
+    question: "A 270 m long train running at 108 km/hr crosses a platform in 25 seconds. What is the length of the platform?",
+    options: ["480 m", "500 m", "400 m", "450 m"],
+    correct: 0,
+    explanation: `Speed = 108 x 5/18 = 30 m/s. Distance in 25s = 750 m. Platform = 750 - 270 = 480 m.`
+  },
+  {
+    id: 50,
+    difficulty: "Medium",
+    question: "A person covers 300 km partly by bus at 60 km/hr and partly by train at 100 km/hr. If total time is 4 hours, find the distance by bus.",
+    options: ["150 km", "100 km", "120 km", "200 km"],
+    correct: 0,
+    explanation: `x/60 + (300-x)/100 = 4. 5x + 3(300-x) = 1200. 2x = 300. x = 150 km.`
+  },
+  {
+    id: 51,
+    difficulty: "Medium",
+    question: "Two trains of lengths 100 m and 200 m run in the same direction at 54 km/hr and 36 km/hr. How long does the faster train take to cross the slower?",
+    options: ["60 seconds", "45 seconds", "50 seconds", "72 seconds"],
+    correct: 0,
+    explanation: `Relative speed = 18 km/hr = 5 m/s. Total distance = 300 m. Time = 300/5 = 60 seconds.`
+  },
+  {
+    id: 52,
+    difficulty: "Medium",
+    question: "A thief is 100 m ahead of a policeman. The thief runs at 8 km/hr and the policeman at 10 km/hr. How far does the policeman run to catch the thief?",
+    options: ["500 m", "400 m", "600 m", "300 m"],
+    correct: 0,
+    explanation: `Relative speed = 2 km/hr. Time = 0.1/2 = 0.05 hr. Distance by policeman = 10 x 0.05 = 0.5 km = 500 m.`
+  },
+  {
+    id: 53,
+    difficulty: "Medium",
+    question: "In a 1000 m race, A beats B by 100 m and B beats C by 150 m. By how many metres does A beat C?",
+    options: ["235 m", "250 m", "200 m", "225 m"],
+    correct: 0,
+    explanation: `A:B = 1000:900. B:C = 1000:850. When A finishes 1000, B is at 900. When B is at 900, C is at 900 x 850/1000 = 765. A beats C by 235 m.`
+  },
+  {
+    id: 54,
+    difficulty: "Medium",
+    question: "A man rows 40 km upstream and 55 km downstream in 13 hours. He rows 30 km upstream and 44 km downstream in 10 hours. Find his speed in still water.",
+    options: ["8 km/hr", "6 km/hr", "10 km/hr", "7 km/hr"],
+    correct: 0,
+    explanation: `40/u + 55/d = 13, 30/u + 44/d = 10. Multiply eq1 by 4, eq2 by 5: 160/u+220/d=52, 150/u+220/d=50. Subtract: 10/u = 2, u = 5. From eq2: 6+44/d=10, d=11. Boat = (5+11)/2 = 8 km/hr.`
+  },
+  {
+    id: 55,
+    difficulty: "Medium",
+    question: "A train leaves station A at 7 AM at 40 km/hr. Another leaves the same station at 8 AM at 60 km/hr in the same direction. At what time does the second catch the first?",
+    options: ["10 AM", "9 AM", "11 AM", "9:30 AM"],
+    correct: 0,
+    explanation: `By 8 AM, first train is 40 km ahead. Relative speed = 20 km/hr. Time = 40/20 = 2 hours after 8 AM = 10 AM.`
+  },
+  {
+    id: 56,
+    difficulty: "Medium",
+    question: "A walks at 4 km/hr. 4 hours later, B cycles after him at 12 km/hr. How far from the start does B catch A?",
+    options: ["24 km", "20 km", "30 km", "16 km"],
+    correct: 0,
+    explanation: `A's head start = 4 x 4 = 16 km. Relative speed = 12 - 4 = 8 km/hr. Time for B = 16/8 = 2 hr. Distance by B = 12 x 2 = 24 km.`
+  },
+  {
+    id: 57,
+    difficulty: "Medium",
+    question: "A boat can row 6 km/hr in still water. It takes 1.5 hours to row to a place and back if the stream speed is 2 km/hr. How far is the place?",
+    options: ["4 km", "3 km", "5 km", "6 km"],
+    correct: 0,
+    explanation: `Upstream = 4 km/hr, downstream = 8 km/hr. D/4 + D/8 = 1.5. 3D/8 = 1.5. D = 4 km.`
+  },
+  {
+    id: 58,
+    difficulty: "Medium",
+    question: "Two persons A and B are 420 m apart and walk towards each other at 4 m/s and 3 m/s. After how many seconds do they meet?",
+    options: ["60 seconds", "45 seconds", "70 seconds", "50 seconds"],
+    correct: 0,
+    explanation: `Relative speed = 4 + 3 = 7 m/s. Time = 420/7 = 60 seconds.`
+  },
+  {
+    id: 59,
+    difficulty: "Medium",
+    question: "A car travels 120 km at 60 km/hr, 180 km at 90 km/hr, and 60 km at 30 km/hr. What is the average speed?",
+    options: ["60 km/hr", "55 km/hr", "65 km/hr", "72 km/hr"],
+    correct: 0,
+    explanation: `Total = 360 km. Time = 2 + 2 + 2 = 6 hr. Average = 360/6 = 60 km/hr.`
+  },
+  {
+    id: 60,
+    difficulty: "Medium",
+    question: "A 250 m train crosses a man running at 5 km/hr in the same direction in 30 seconds. What is the train's speed?",
+    options: ["35 km/hr", "30 km/hr", "40 km/hr", "25 km/hr"],
+    correct: 0,
+    explanation: `Relative speed = 250/30 = 25/3 m/s = (25/3) x 18/5 = 30 km/hr. Train speed = 30 + 5 = 35 km/hr.`
+  },
+  {
+    id: 61,
+    difficulty: "Medium",
+    question: "A train is twice as fast as a bus. They start simultaneously from stations 240 km apart towards each other. How far from the bus's station do they meet?",
+    options: ["80 km", "100 km", "120 km", "60 km"],
+    correct: 0,
+    explanation: `Speed ratio = 2:1. Distance ratio = 2:1. Train covers 160 km, bus covers 80 km. They meet 80 km from bus's station.`
+  },
+  {
+    id: 62,
+    difficulty: "Medium",
+    question: "Two men walk from P to Q, a distance of 42 km. A walks at 5 km/hr and B at 7 km/hr. B reaches Q, turns back, and meets A. How far from P do they meet?",
+    options: ["35 km", "30 km", "36 km", "28 km"],
+    correct: 0,
+    explanation: `When they meet, combined distance = 2 x 42 = 84 km. Time = 84/(5+7) = 7 hr. A covers = 5 x 7 = 35 km from P.`
+  },
+  {
+    id: 63,
+    difficulty: "Medium",
+    question: "A man driving at 3/4 of his usual speed is 20 minutes late. What is his usual travel time?",
+    options: ["60 minutes", "45 minutes", "80 minutes", "75 minutes"],
+    correct: 0,
+    explanation: `At 3/4 speed, time = 4/3 of usual. 4T/3 - T = 20. T/3 = 20. T = 60 minutes.`
+  },
+  {
+    id: 64,
+    difficulty: "Medium",
+    question: "A train 360 m long runs at 72 km/hr. How long does it take to cross a 140 m tunnel?",
+    options: ["25 seconds", "20 seconds", "30 seconds", "18 seconds"],
+    correct: 0,
+    explanation: `Speed = 72 x 5/18 = 20 m/s. Distance = 360 + 140 = 500 m. Time = 500/20 = 25 seconds.`
+  },
+  {
+    id: 65,
+    difficulty: "Medium",
+    question: "A person covers a journey of 240 km partly by bus at 40 km/hr and partly by train at 80 km/hr. If total time is 4.5 hours, find the distance by train.",
+    options: ["120 km", "100 km", "150 km", "80 km"],
+    correct: 0,
+    explanation: `Let bus = x. x/40 + (240-x)/80 = 4.5. 2x + 240-x = 360. x = 120 km by bus. Train = 120 km.`
+  },
+
+  {
+    id: 66,
+    difficulty: "Medium",
+    question: "A boat covers 24 km upstream and 36 km downstream in 6 hours, and 36 km upstream and 24 km downstream in 6.5 hours. Find the speed of the current.",
+    options: ["2 km/hr", "3 km/hr", "4 km/hr", "1.5 km/hr"],
+    correct: 0,
+    explanation: `24/u + 36/d = 6 and 36/u + 24/d = 6.5. Add: 60/u + 60/d = 12.5. Subtract: 12/d - 12/u = -0.5 i.e. 12/u - 12/d = 0.5. So 1/u - 1/d = 1/24 and 1/u + 1/d = 5/24. Solving: 1/u = 3/24 = 1/8, 1/d = 2/24 = 1/12. u=8, d=12. Current = (12-8)/2 = 2 km/hr.`
+  },
+  {
+    id: 67,
+    difficulty: "Medium",
+    question: "Two runners start from the same point on a 600 m circular track. A runs at 6 m/s and B at 4 m/s in the same direction. When do they first meet again at the starting point?",
+    options: ["300 seconds", "150 seconds", "100 seconds", "200 seconds"],
+    correct: 0,
+    explanation: `A laps in 100 s, B laps in 150 s. They meet at start = LCM(100, 150) = 300 seconds.`
+  },
+  {
+    id: 68,
+    difficulty: "Medium",
+    question: "In a race, A beats B by 30 m or 6 seconds. What is B's speed?",
+    options: ["5 m/s", "6 m/s", "4 m/s", "3 m/s"],
+    correct: 0,
+    explanation: `B covers the 30 m gap in 6 seconds. B's speed = 30/6 = 5 m/s.`
+  },
+  {
+    id: 69,
+    difficulty: "Medium",
+    question: "In a 200 m race, A beats B by 35 m or 7 seconds. What is A's time for the race?",
+    options: ["33 seconds", "35 seconds", "40 seconds", "28 seconds"],
+    correct: 0,
+    explanation: `B's speed = 35/7 = 5 m/s. B's time for 200 m = 40 s. A's time = 40 - 7 = 33 seconds.`
+  },
+  {
+    id: 70,
+    difficulty: "Medium",
+    question: "If a train runs at 40 km/hr it arrives 11 minutes late. At 50 km/hr it arrives 5 minutes early. Find the distance.",
+    options: ["160/3 km", "40 km", "60 km", "50 km"],
+    correct: 0,
+    explanation: `D/40 - D/50 = 16/60 = 4/15. D x 10/2000 = 4/15. D/200 = 4/15. D = 800/15 = 160/3 km.`
+  },
+  {
+    id: 71,
+    difficulty: "Medium",
+    question: "Two trains start simultaneously 300 km apart heading towards each other at 70 km/hr and 80 km/hr. How far from the slower train's station do they meet?",
+    options: ["140 km", "160 km", "150 km", "120 km"],
+    correct: 0,
+    explanation: `Time = 300/150 = 2 hours. Distance from slower train's station = 70 x 2 = 140 km.`
+  },
+  {
+    id: 72,
+    difficulty: "Medium",
+    question: "A man rows 6 km/hr in still water. If stream is 2 km/hr, he rows to a place and back in 1.5 hours. How far is the place?",
+    options: ["4 km", "3 km", "5 km", "6 km"],
+    correct: 0,
+    explanation: `D/4 + D/8 = 1.5. 3D/8 = 1.5. D = 4 km.`
+  },
+  {
+    id: 73,
+    difficulty: "Medium",
+    question: "A, B, and C run a 100 m race. A beats B by 10 m and C by 13 m. By how much does B beat C (in a 100 m race)?",
+    options: ["10/3 m", "3 m", "4 m", "5 m"],
+    correct: 0,
+    explanation: `When A runs 100, B runs 90, C runs 87. B:C = 90:87 = 30:29. When B runs 100, C runs 100 x 29/30 = 290/3. B beats C by 10/3 m.`
+  },
+  {
+    id: 74,
+    difficulty: "Medium",
+    question: "A car does a journey in 10 hours, the first half at 21 km/hr and the second half at 24 km/hr. Find the distance.",
+    options: ["224 km", "200 km", "210 km", "240 km"],
+    correct: 0,
+    explanation: `D/21 + D/24 = 10. (8D+7D)/168 = 10. 15D = 1680. D = 112. Total = 224 km.`
+  },
+  {
+    id: 75,
+    difficulty: "Medium",
+    question: "Two people on a 400 m circular track start at the same point walking in opposite directions at 3 m/s and 5 m/s. When do they first meet?",
+    options: ["50 seconds", "40 seconds", "80 seconds", "100 seconds"],
+    correct: 0,
+    explanation: `Relative speed = 8 m/s. Time = 400/8 = 50 seconds.`
+  },
+  {
+    id: 76,
+    difficulty: "Medium",
+    question: "A man travels 360 km. Had he traveled 4 km/hr faster, he would have taken 3 hours less. What is his original speed?",
+    options: ["20 km/hr", "24 km/hr", "16 km/hr", "18 km/hr"],
+    correct: 0,
+    explanation: `360/v - 360/(v+4) = 3. 360 x 4 / [v(v+4)] = 3. v^2 + 4v = 480. v^2 + 4v - 480 = 0. (v+24)(v-20) = 0. v = 20 km/hr.`
+  },
+  {
+    id: 77,
+    difficulty: "Medium",
+    question: "Two trains leave simultaneously. After crossing, A takes 4 hours and B takes 9 hours to reach their destinations. What is the ratio of A's speed to B's?",
+    options: ["3:2", "2:3", "4:9", "9:4"],
+    correct: 0,
+    explanation: `Speed ratio = sqrt(time of other) / sqrt(time of self) = sqrt(9)/sqrt(4) = 3/2. A:B = 3:2.`
+  },
+  {
+    id: 78,
+    difficulty: "Medium",
+    question: "A 200 m train crosses a 150 m train coming from opposite direction in 7 seconds. If the first train's speed is 72 km/hr, find the second train's speed.",
+    options: ["108 km/hr", "90 km/hr", "80 km/hr", "96 km/hr"],
+    correct: 0,
+    explanation: `Total = 350 m. Combined speed = 350/7 = 50 m/s. First = 20 m/s. Second = 30 m/s = 108 km/hr.`
+  },
+  {
+    id: 79,
+    difficulty: "Medium",
+    question: "A boat goes 15 km upstream in the same time it takes to go 25 km downstream. If stream speed is 3 km/hr, find boat speed in still water.",
+    options: ["12 km/hr", "10 km/hr", "15 km/hr", "9 km/hr"],
+    correct: 0,
+    explanation: `15/(b-3) = 25/(b+3). 15b+45 = 25b-75. 10b = 120. b = 12 km/hr.`
+  },
+  {
+    id: 80,
+    difficulty: "Medium",
+    question: "A car travels from P to Q at 40 km/hr and returns at 60 km/hr. If total time is 5 hours, what is PQ?",
+    options: ["120 km", "100 km", "150 km", "90 km"],
+    correct: 0,
+    explanation: `D/40 + D/60 = 5. (3D+2D)/120 = 5. 5D = 600. D = 120 km.`
+  },
+  {
+    id: 81,
+    difficulty: "Medium",
+    question: "Two runners on a 300 m circular track run in the same direction at 5 m/s and 3 m/s. After how many seconds does the faster one lap the slower?",
+    options: ["150 seconds", "100 seconds", "200 seconds", "300 seconds"],
+    correct: 0,
+    explanation: `Relative speed = 2 m/s. To gain one full lap = 300 m. Time = 300/2 = 150 seconds.`
+  },
+  {
+    id: 82,
+    difficulty: "Medium",
+    question: "A man covers a distance at 72 km/hr and returns at 48 km/hr. What is his average speed for the round trip?",
+    options: ["57.6 km/hr", "60 km/hr", "55 km/hr", "62 km/hr"],
+    correct: 0,
+    explanation: `Average speed = 2 x 72 x 48 / (72+48) = 6912/120 = 57.6 km/hr.`
+  },
+  {
+    id: 83,
+    difficulty: "Medium",
+    question: "A train at 54 km/hr crosses a pole in 16 seconds. How long to cross a 360 m platform?",
+    options: ["40 seconds", "36 seconds", "45 seconds", "32 seconds"],
+    correct: 0,
+    explanation: `Speed = 15 m/s. Train length = 15 x 16 = 240 m. Total = 240+360 = 600 m. Time = 600/15 = 40 s.`
+  },
+  {
+    id: 84,
+    difficulty: "Medium",
+    question: "A man rows 15 km upstream in 3 hours and 21 km downstream in 3 hours. What is the speed of the current?",
+    options: ["1 km/hr", "2 km/hr", "3 km/hr", "1.5 km/hr"],
+    correct: 0,
+    explanation: `Upstream speed = 5 km/hr. Downstream speed = 7 km/hr. Current = (7-5)/2 = 1 km/hr.`
+  },
+  {
+    id: 85,
+    difficulty: "Medium",
+    question: "A train at 36 km/hr takes 10 seconds more than a train at 54 km/hr to cross the same platform. Both trains are 120 m long. Find the platform length.",
+    options: ["180 m", "150 m", "200 m", "160 m"],
+    correct: 0,
+    explanation: `36 km/hr = 10 m/s, 54 km/hr = 15 m/s. (120+P)/10 - (120+P)/15 = 10. (120+P)/30 = 10. 120+P = 300. P = 180 m.`
+  },
+
+  {
+    id: 86,
+    difficulty: "Medium",
+    question: "A car covers 4 successive 3 km stretches at 10, 20, 30, and 60 km/hr respectively. What is the average speed?",
+    options: ["20 km/hr", "25 km/hr", "30 km/hr", "15 km/hr"],
+    correct: 0,
+    explanation: `Total = 12 km. Time = 3/10 + 3/20 + 3/30 + 3/60 = 0.3+0.15+0.1+0.05 = 0.6 hr. Avg = 12/0.6 = 20 km/hr.`
+  },
+  {
+    id: 87,
+    difficulty: "Medium",
+    question: "Three runners A, B, C on a 600 m circular track at 10 m/s, 6 m/s, and 4 m/s in the same direction start together. When do all three first meet again?",
+    options: ["300 seconds", "600 seconds", "150 seconds", "450 seconds"],
+    correct: 0,
+    explanation: `A laps B every 600/(10-6) = 150 s. A laps C every 600/(10-4) = 100 s. B laps C every 600/(6-4) = 300 s. All meet at LCM(150,100,300) = 300 seconds.`
+  },
+  {
+    id: 88,
+    difficulty: "Medium",
+    question: "Train A leaves P at 7 AM at 50 km/hr towards Q. Train B leaves Q at 8 AM at 70 km/hr towards P. If PQ = 350 km, when do they meet?",
+    options: ["10:30 AM", "10 AM", "11 AM", "9:30 AM"],
+    correct: 0,
+    explanation: `By 8 AM, A has covered 50 km. Gap = 300 km. Relative speed = 120 km/hr. Time = 300/120 = 2.5 hr after 8 AM = 10:30 AM.`
+  },
+  {
+    id: 89,
+    difficulty: "Medium",
+    question: "A boat covers 56 km downstream in 7 hours and returns upstream in 8 hours. What is the speed of the boat in still water?",
+    options: ["7.5 km/hr", "8 km/hr", "6 km/hr", "7 km/hr"],
+    correct: 0,
+    explanation: `Downstream = 56/7 = 8 km/hr. Upstream = 56/8 = 7 km/hr. Boat = (8+7)/2 = 7.5 km/hr.`
+  },
+  {
+    id: 90,
+    difficulty: "Medium",
+    question: "In a 200 m race, A beats B by 20 m. In a 250 m race, B beats C by 25 m. By how much does A beat C in a 100 m race?",
+    options: ["19 m", "15 m", "20 m", "18 m"],
+    correct: 0,
+    explanation: `A:B = 200:180 = 10:9. B:C = 250:225 = 10:9. A:C = 100:81. In 100 m, C covers 81 m. A beats C by 19 m.`
+  },
+  {
+    id: 91,
+    difficulty: "Medium",
+    question: "A person travels 600 km partly by train at 80 km/hr and partly by car at 60 km/hr. If total time is 9 hours, find the distance by car.",
+    options: ["360 km", "300 km", "240 km", "400 km"],
+    correct: 0,
+    explanation: `Let train = x. x/80 + (600-x)/60 = 9. 3x + 4(600-x) = 2160. 2400-x = 2160. x = 240 by train. Car = 600-240 = 360 km.`
+  },
+  {
+    id: 92,
+    difficulty: "Medium",
+    question: "Two trains 150 m and 200 m long approach each other at 54 km/hr and 36 km/hr. How long to cross each other?",
+    options: ["14 seconds", "12 seconds", "16 seconds", "10 seconds"],
+    correct: 0,
+    explanation: `Total = 350 m. Relative speed = 90 km/hr = 25 m/s. Time = 350/25 = 14 seconds.`
+  },
+  {
+    id: 93,
+    difficulty: "Medium",
+    question: "A man rows 9 km/hr in still water. It takes him twice as long to row upstream as downstream. Find the stream speed.",
+    options: ["3 km/hr", "4 km/hr", "2 km/hr", "5 km/hr"],
+    correct: 0,
+    explanation: `Upstream time = 2 x downstream time means downstream speed = 2 x upstream speed. (9+c) = 2(9-c). 9+c = 18-2c. 3c = 9. c = 3 km/hr.`
+  },
+  {
+    id: 94,
+    difficulty: "Medium",
+    question: "A and B start from the same point on a 500 m circular track at 10 m/s and 8 m/s in the same direction. Where on the track do they first meet?",
+    options: ["At the starting point", "250 m from start", "100 m from start", "400 m from start"],
+    correct: 0,
+    explanation: `Relative speed = 2 m/s. First meeting after 500/2 = 250 s. A's position = 10 x 250 = 2500 m = 5 full laps = start point.`
+  },
+  {
+    id: 95,
+    difficulty: "Medium",
+    question: "A man covers 240 km. If he increases speed by 10 km/hr, he takes 2 hours less. What is his original speed?",
+    options: ["30 km/hr", "20 km/hr", "40 km/hr", "24 km/hr"],
+    correct: 0,
+    explanation: `240/v - 240/(v+10) = 2. 2400/[v(v+10)] = 2. v^2+10v = 1200. v^2+10v-1200 = 0. (v+40)(v-30) = 0. v = 30 km/hr.`
+  },
+  {
+    id: 96,
+    difficulty: "Medium",
+    question: "Three persons walk around a 1200 m circular track at 4, 3, and 2 m/s in the same direction from the same point. When do all three first meet?",
+    options: ["1200 seconds", "600 seconds", "400 seconds", "2400 seconds"],
+    correct: 0,
+    explanation: `A laps B every 1200/1 = 1200 s. A laps C every 1200/2 = 600 s. B laps C every 1200/1 = 1200 s. LCM(1200, 600, 1200) = 1200 seconds.`
+  },
+  {
+    id: 97,
+    difficulty: "Medium",
+    question: "A train leaves A at 5 AM reaching B at 9 AM. Another leaves B at 7 AM reaching A at 10:30 AM. At what time do they cross?",
+    options: ["7:56 AM", "8 AM", "8:30 AM", "7:30 AM"],
+    correct: 0,
+    explanation: `Let AB = D. Speed1 = D/4, Speed2 = 2D/7. By 7 AM, Train1 covered D/2. Remaining gap = D/2. Relative speed = D/4 + 2D/7 = 15D/28. Time = (D/2)/(15D/28) = 14/15 hr = 56 min. Meet at 7:56 AM.`
+  },
+  {
+    id: 98,
+    difficulty: "Medium",
+    question: "In a 800 m race, A beats B by 40 m. In a 600 m race, B beats C by 30 m. By how much does A beat C in a 400 m race?",
+    options: ["39 m", "40 m", "35 m", "42 m"],
+    correct: 0,
+    explanation: `A:B = 800:760 = 20:19. B:C = 600:570 = 20:19. A:C = 400:361. When A runs 400, C runs 361 m. A beats C by 39 m.`
+  },
+  {
+    id: 99,
+    difficulty: "Medium",
+    question: "A boat takes 2 hours more to travel 45 km upstream than downstream. If stream speed is 3 km/hr, find the boat's speed in still water.",
+    options: ["12 km/hr", "10 km/hr", "15 km/hr", "9 km/hr"],
+    correct: 0,
+    explanation: `45/(b-3) - 45/(b+3) = 2. 45 x 6/[(b-3)(b+3)] = 2. 270/(b^2-9) = 2. b^2 - 9 = 135. b^2 = 144. b = 12 km/hr.`
+  },
+  {
+    id: 100,
+    difficulty: "Medium",
+    question: "A person covers 900 km in three equal segments at 60, 45, and 90 km/hr. What is the average speed?",
+    options: ["60 km/hr", "55 km/hr", "65 km/hr", "58 km/hr"],
+    correct: 0,
+    explanation: `Each = 300 km. Time = 300/60 + 300/45 + 300/90 = 5 + 20/3 + 10/3 = 5 + 10 = 15 hr. Average = 900/15 = 60 km/hr.`
+  },
+];
+
 export const mcqQuestions = [
   {
     id: 1,

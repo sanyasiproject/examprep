@@ -1,13 +1,14 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { theory, formulas, sampleQuestions, mcqQuestions } from '../data/speedTimeDistance';
+import { theory, formulas, sampleQuestions, easyMcqQuestions, mcqQuestions } from '../data/speedTimeDistance';
 import './TopicPage.css';
 
 const TABS = [
   { id: 'theory', label: 'Theory', icon: '📖' },
   { id: 'formulas', label: 'Formulas', icon: '📝' },
   { id: 'examples', label: 'Solved Examples', icon: '💡' },
-  { id: 'mcq', label: 'Practice MCQs', icon: '🎯' },
+  { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
+  { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
 ];
 
 function TopicPage() {
@@ -16,47 +17,64 @@ function TopicPage() {
   const [expandedExample, setExpandedExample] = useState(null);
   const [mcqState, setMcqState] = useState({});
   const [showResults, setShowResults] = useState(false);
+  const [easyMcqState, setEasyMcqState] = useState({});
+  const [showEasyResults, setShowEasyResults] = useState(false);
 
-  const handleMcqSelect = (qId, optIndex) => {
-    if (mcqState[qId]?.locked) return;
-    setMcqState(prev => ({ ...prev, [qId]: { selected: optIndex, locked: false } }));
+  const handleMcqSelect = (qId, optIndex, isEasy) => {
+    const setter = isEasy ? setEasyMcqState : setMcqState;
+    const state = isEasy ? easyMcqState : mcqState;
+    if (state[qId]?.locked) return;
+    setter(prev => ({ ...prev, [qId]: { selected: optIndex, locked: false } }));
   };
 
-  const handleMcqSubmit = (qId, correctIndex) => {
-    setMcqState(prev => ({
+  const handleMcqSubmit = (qId, correctIndex, isEasy) => {
+    const setter = isEasy ? setEasyMcqState : setMcqState;
+    setter(prev => ({
       ...prev,
       [qId]: { ...prev[qId], locked: true, isCorrect: prev[qId]?.selected === correctIndex }
     }));
   };
 
-  const handleSubmitAll = () => {
+  const handleSubmitAll = (isEasy) => {
+    const questions = isEasy ? easyMcqQuestions : mcqQuestions;
+    const state = isEasy ? easyMcqState : mcqState;
+    const setter = isEasy ? setEasyMcqState : setMcqState;
+    const setResults = isEasy ? setShowEasyResults : setShowResults;
     const newState = {};
-    mcqQuestions.forEach(q => {
-      if (mcqState[q.id]?.selected !== undefined) {
+    questions.forEach(q => {
+      if (state[q.id]?.selected !== undefined) {
         newState[q.id] = {
-          ...mcqState[q.id],
+          ...state[q.id],
           locked: true,
-          isCorrect: mcqState[q.id].selected === q.correct
+          isCorrect: state[q.id].selected === q.correct
         };
       }
     });
-    setMcqState(prev => ({ ...prev, ...newState }));
-    setShowResults(true);
+    setter(prev => ({ ...prev, ...newState }));
+    setResults(true);
   };
 
-  const handleReset = () => {
-    setMcqState({});
-    setShowResults(false);
+  const handleReset = (isEasy) => {
+    if (isEasy) {
+      setEasyMcqState({});
+      setShowEasyResults(false);
+    } else {
+      setMcqState({});
+      setShowResults(false);
+    }
   };
 
-  const getScore = () => {
-    const answered = Object.values(mcqState).filter(v => v.locked);
+  const getScore = (isEasy) => {
+    const state = isEasy ? easyMcqState : mcqState;
+    const questions = isEasy ? easyMcqQuestions : mcqQuestions;
+    const answered = Object.values(state).filter(v => v.locked);
     const correct = answered.filter(v => v.isCorrect);
-    return { answered: answered.length, correct: correct.length, total: mcqQuestions.length };
+    return { answered: answered.length, correct: correct.length, total: questions.length };
   };
 
   const getDifficultyColor = (d) => {
     switch(d) {
+      case 'Easy': return '#22c55e';
       case 'Medium': return '#f59e0b';
       case 'Hard': return '#f97316';
       case 'Very Hard': return '#ef4444';
@@ -173,101 +191,109 @@ function TopicPage() {
           </div>
         )}
 
-        {activeTab === 'mcq' && (
-          <div className="mcq-section">
-            {showResults && (
-              <div className="mcq-results">
-                <div className="results-header">
-                  <h3>Results</h3>
-                  <button className="btn-reset" onClick={handleReset}>Reset Quiz</button>
+        {(activeTab === 'easy-mcq' || activeTab === 'mcq') && (() => {
+          const isEasy = activeTab === 'easy-mcq';
+          const questions = isEasy ? easyMcqQuestions : mcqQuestions;
+          const state = isEasy ? easyMcqState : mcqState;
+          const resultsVisible = isEasy ? showEasyResults : showResults;
+          const score = getScore(isEasy);
+
+          return (
+            <div className="mcq-section">
+              {resultsVisible && (
+                <div className="mcq-results">
+                  <div className="results-header">
+                    <h3>Results</h3>
+                    <button className="btn-reset" onClick={() => handleReset(isEasy)}>Reset Quiz</button>
+                  </div>
+                  <div className="results-stats">
+                    <div className="result-stat">
+                      <span className="rs-value">{score.correct}</span>
+                      <span className="rs-label">Correct</span>
+                    </div>
+                    <div className="result-stat">
+                      <span className="rs-value">{score.answered - score.correct}</span>
+                      <span className="rs-label">Incorrect</span>
+                    </div>
+                    <div className="result-stat">
+                      <span className="rs-value">{score.total - score.answered}</span>
+                      <span className="rs-label">Unanswered</span>
+                    </div>
+                    <div className="result-stat">
+                      <span className="rs-value">
+                        {score.answered > 0 ? Math.round((score.correct / score.answered) * 100) : 0}%
+                      </span>
+                      <span className="rs-label">Accuracy</span>
+                    </div>
+                  </div>
                 </div>
-                <div className="results-stats">
-                  <div className="result-stat">
-                    <span className="rs-value">{getScore().correct}</span>
-                    <span className="rs-label">Correct</span>
-                  </div>
-                  <div className="result-stat">
-                    <span className="rs-value">{getScore().answered - getScore().correct}</span>
-                    <span className="rs-label">Incorrect</span>
-                  </div>
-                  <div className="result-stat">
-                    <span className="rs-value">{getScore().total - getScore().answered}</span>
-                    <span className="rs-label">Unanswered</span>
-                  </div>
-                  <div className="result-stat">
-                    <span className="rs-value">
-                      {getScore().answered > 0 ? Math.round((getScore().correct / getScore().answered) * 100) : 0}%
+              )}
+
+              {questions.map((q, idx) => (
+                <div key={q.id} className={`mcq-card ${state[q.id]?.locked ? (state[q.id].isCorrect ? 'correct' : 'incorrect') : ''}`}>
+                  <div className="mcq-header">
+                    <span className="mcq-num">Q{idx + 1}</span>
+                    <span
+                      className="difficulty-badge"
+                      style={{ background: getDifficultyColor(q.difficulty) + '20', color: getDifficultyColor(q.difficulty) }}
+                    >
+                      {q.difficulty}
                     </span>
-                    <span className="rs-label">Accuracy</span>
                   </div>
-                </div>
-              </div>
-            )}
+                  <p className="mcq-question">{q.question}</p>
+                  <div className="mcq-options">
+                    {q.options.map((opt, optIdx) => {
+                      const qState = state[q.id];
+                      let optClass = 'mcq-option';
+                      if (qState?.selected === optIdx) optClass += ' selected';
+                      if (qState?.locked) {
+                        if (optIdx === q.correct) optClass += ' correct-answer';
+                        else if (qState.selected === optIdx) optClass += ' wrong-answer';
+                      }
 
-            {mcqQuestions.map((q, idx) => (
-              <div key={q.id} className={`mcq-card ${mcqState[q.id]?.locked ? (mcqState[q.id].isCorrect ? 'correct' : 'incorrect') : ''}`}>
-                <div className="mcq-header">
-                  <span className="mcq-num">Q{idx + 1}</span>
-                  <span
-                    className="difficulty-badge"
-                    style={{ background: getDifficultyColor(q.difficulty) + '20', color: getDifficultyColor(q.difficulty) }}
-                  >
-                    {q.difficulty}
-                  </span>
-                </div>
-                <p className="mcq-question">{q.question}</p>
-                <div className="mcq-options">
-                  {q.options.map((opt, optIdx) => {
-                    const state = mcqState[q.id];
-                    let optClass = 'mcq-option';
-                    if (state?.selected === optIdx) optClass += ' selected';
-                    if (state?.locked) {
-                      if (optIdx === q.correct) optClass += ' correct-answer';
-                      else if (state.selected === optIdx) optClass += ' wrong-answer';
-                    }
-
-                    return (
-                      <button
-                        key={optIdx}
-                        className={optClass}
-                        onClick={() => handleMcqSelect(q.id, optIdx)}
-                        disabled={state?.locked}
-                      >
-                        <span className="opt-letter">{String.fromCharCode(65 + optIdx)}</span>
-                        <span className="opt-text">{opt}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-                {!mcqState[q.id]?.locked && mcqState[q.id]?.selected !== undefined && (
-                  <button
-                    className="btn-check"
-                    onClick={() => handleMcqSubmit(q.id, q.correct)}
-                  >
-                    Check Answer
-                  </button>
-                )}
-                {mcqState[q.id]?.locked && (
-                  <div className={`mcq-explanation ${mcqState[q.id].isCorrect ? 'correct' : 'incorrect'}`}>
-                    <div className="explanation-header">
-                      {mcqState[q.id].isCorrect ? '✅ Correct!' : '❌ Incorrect'}
-                    </div>
-                    <div className="explanation-body">
-                      {renderContent(q.explanation)}
-                    </div>
+                      return (
+                        <button
+                          key={optIdx}
+                          className={optClass}
+                          onClick={() => handleMcqSelect(q.id, optIdx, isEasy)}
+                          disabled={qState?.locked}
+                        >
+                          <span className="opt-letter">{String.fromCharCode(65 + optIdx)}</span>
+                          <span className="opt-text">{opt}</span>
+                        </button>
+                      );
+                    })}
                   </div>
-                )}
-              </div>
-            ))}
+                  {!state[q.id]?.locked && state[q.id]?.selected !== undefined && (
+                    <button
+                      className="btn-check"
+                      onClick={() => handleMcqSubmit(q.id, q.correct, isEasy)}
+                    >
+                      Check Answer
+                    </button>
+                  )}
+                  {state[q.id]?.locked && (
+                    <div className={`mcq-explanation ${state[q.id].isCorrect ? 'correct' : 'incorrect'}`}>
+                      <div className="explanation-header">
+                        {state[q.id].isCorrect ? '✅ Correct!' : '❌ Incorrect'}
+                      </div>
+                      <div className="explanation-body">
+                        {renderContent(q.explanation)}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              ))}
 
-            {!showResults && (
-              <div className="mcq-actions">
-                <button className="btn btn-primary" onClick={handleSubmitAll}>Submit All</button>
-                <button className="btn btn-secondary" onClick={handleReset}>Reset</button>
-              </div>
-            )}
-          </div>
-        )}
+              {!resultsVisible && (
+                <div className="mcq-actions">
+                  <button className="btn btn-primary" onClick={() => handleSubmitAll(isEasy)}>Submit All</button>
+                  <button className="btn btn-secondary" onClick={() => handleReset(isEasy)}>Reset</button>
+                </div>
+              )}
+            </div>
+          );
+        })()}
       </div>
     </div>
   );
