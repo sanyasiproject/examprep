@@ -1,7 +1,14 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { theory, formulas, sampleQuestions, easyMcqQuestions, mcqQuestions } from '../data/speedTimeDistance';
+import { Link, useParams } from 'react-router-dom';
+import * as speedTimeDistanceData from '../data/speedTimeDistance';
+import * as seriesReasoningData from '../data/seriesReasoning';
+import { subjects } from '../data/subjects';
 import './TopicPage.css';
+
+const topicDataMap = {
+  'speed-time-distance': speedTimeDistanceData,
+  'series': seriesReasoningData,
+};
 
 const TABS = [
   { id: 'theory', label: 'Theory', icon: '📖' },
@@ -12,6 +19,13 @@ const TABS = [
 ];
 
 function TopicPage() {
+  const { topicId } = useParams();
+  const data = topicDataMap[topicId] || {};
+  const { theory = [], formulas = [], sampleQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
+
+  const allTopics = subjects.flatMap(s => s.topics.map(t => ({ ...t, subjectId: s.id, subjectName: s.name })));
+  const topicMeta = allTopics.find(t => t.id === topicId);
+
   const [activeTab, setActiveTab] = useState('theory');
   const [expandedTheory, setExpandedTheory] = useState(0);
   const [expandedExample, setExpandedExample] = useState(null);
@@ -97,8 +111,8 @@ function TopicPage() {
   return (
     <div className="topic-page">
       <div className="tp-header">
-        <Link to="/subjects/mathematics" className="back-link">← Mathematics</Link>
-        <h1>🚂 Speed, Time & Distance</h1>
+        <Link to={`/subjects/${topicMeta?.subjectId || 'mathematics'}`} className="back-link">← {topicMeta?.subjectName || 'Back'}</Link>
+        <h1>{topicMeta?.icon || '📚'} {topicMeta?.name || 'Topic'}</h1>
         <p className="tp-subtitle">Complete coverage from basics to Mains-level problems</p>
       </div>
 

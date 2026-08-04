@@ -45,7 +45,6 @@ export const subjects = [
     icon: "🧠",
     color: "#f59e0b",
     description: "Analytical & Logical Reasoning",
-    comingSoon: true,
     topics: [
       { id: "blood-relations", name: "Blood Relations", available: false, icon: "👨‍👩‍👧‍👦" },
       { id: "coding-decoding", name: "Coding-Decoding", available: false, icon: "🔐" },
@@ -54,7 +53,7 @@ export const subjects = [
       { id: "syllogism", name: "Syllogism", available: false, icon: "🔗" },
       { id: "puzzles", name: "Puzzles", available: false, icon: "🧩" },
       { id: "inequality", name: "Inequality", available: false, icon: "↕️" },
-      { id: "series", name: "Number & Letter Series", available: false, icon: "🔢" },
+      { id: "series", name: "Number & Letter Series", available: true, icon: "🔢" },
     ]
   },
   {
