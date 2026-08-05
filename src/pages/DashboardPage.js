@@ -97,7 +97,6 @@ function DashboardPage() {
   const totalTests = history.length;
   const totalQ = history.reduce((s, h) => s + h.totalQ, 0);
   const totalCorrect = history.reduce((s, h) => s + h.correct, 0);
-  const totalWrong = history.reduce((s, h) => s + h.wrong, 0);
   const avgAccuracy = totalTests > 0 ? Math.round(history.reduce((s, h) => s + h.accuracy, 0) / totalTests) : 0;
   const avgTime = totalTests > 0 ? Math.round(history.reduce((s, h) => s + h.timeTaken, 0) / totalTests) : 0;
 
