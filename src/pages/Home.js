@@ -4,10 +4,12 @@ import { subjects } from '../data/subjects';
 import './Home.css';
 
 function Home() {
+  const availableTopics = subjects.reduce((sum, s) => sum + s.topics.filter(t => t.available).length, 0);
+  const totalMcqs = availableTopics * 200;
   const stats = [
-    { label: "Subjects", value: "4", icon: "📚" },
-    { label: "Topics", value: "35+", icon: "📋" },
-    { label: "MCQs", value: "500+", icon: "✅" },
+    { label: "Subjects", value: String(subjects.length), icon: "📚" },
+    { label: "Topics", value: String(availableTopics), icon: "📋" },
+    { label: "MCQs", value: totalMcqs.toLocaleString() + "+", icon: "✅" },
     { label: "Difficulty", value: "Hard", icon: "🔥" },
   ];
 
@@ -26,7 +28,7 @@ function Home() {
           </p>
           <div className="hero-actions">
             <Link to="/subjects" className="btn btn-primary">Start Learning</Link>
-            <Link to="/topic/speed-time-distance" className="btn btn-secondary">Try Speed, Time & Distance</Link>
+            <Link to="/subjects" className="btn btn-secondary">Browse All Topics</Link>
           </div>
         </div>
         <div className="hero-stats">

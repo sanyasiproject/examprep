@@ -1,30 +1,74 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import * as speedTimeDistanceData from '../data/speedTimeDistance';
 import * as seriesReasoningData from '../data/seriesReasoning';
+import * as bloodRelationsData from '../data/bloodRelations';
+import * as codingDecodingData from '../data/codingDecoding';
+import * as syllogismData from '../data/syllogism';
+import * as inequalityData from '../data/inequality';
+import * as directionSenseData from '../data/directionSense';
+import * as puzzlesData from '../data/puzzles';
+import * as seatingArrangementData from '../data/seatingArrangement';
+import * as vocabularyData from '../data/vocabulary';
+import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
+import * as percentageData from '../data/percentage';
+import * as profitLossData from '../data/profitLoss';
+import * as timeWorkData from '../data/timeWork';
 import { subjects } from '../data/subjects';
 import './TopicPage.css';
 
 const topicDataMap = {
   'speed-time-distance': speedTimeDistanceData,
   'series': seriesReasoningData,
+  'blood-relations': bloodRelationsData,
+  'coding-decoding': codingDecodingData,
+  'syllogism': syllogismData,
+  'inequality': inequalityData,
+  'direction-sense': directionSenseData,
+  'puzzles': puzzlesData,
+  'seating-arrangement': seatingArrangementData,
+  'vocabulary': vocabularyData,
+  'simple-compound-interest': simpleCompoundInterestData,
+  'percentage': percentageData,
+  'profit-loss': profitLossData,
+  'time-work': timeWorkData,
 };
 
-const TABS = [
-  { id: 'theory', label: 'Theory', icon: '📖' },
-  { id: 'formulas', label: 'Formulas', icon: '📝' },
-  { id: 'examples', label: 'Solved Examples', icon: '💡' },
-  { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
-  { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
-];
+const FAVORITES_KEY = 'examprep_favorites';
+
+function getFavorites() {
+  try {
+    return JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]');
+  } catch { return []; }
+}
+
+function saveFavorites(favs) {
+  if (favs.length === 0) {
+    localStorage.removeItem(FAVORITES_KEY);
+  } else {
+    localStorage.setItem(FAVORITES_KEY, JSON.stringify(favs));
+  }
+}
 
 function TopicPage() {
   const { topicId } = useParams();
   const data = topicDataMap[topicId] || {};
-  const { theory = [], formulas = [], sampleQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
+  const { theory = [], formulas = [], wordList = [], sampleQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
+
+  const isVocab = topicId === 'vocabulary';
 
   const allTopics = subjects.flatMap(s => s.topics.map(t => ({ ...t, subjectId: s.id, subjectName: s.name })));
   const topicMeta = allTopics.find(t => t.id === topicId);
+
+  const tabs = [
+    { id: 'theory', label: 'Theory', icon: '📖' },
+    isVocab
+      ? { id: 'wordlist', label: 'Word List', icon: '📖' }
+      : { id: 'formulas', label: 'Formulas', icon: '📝' },
+    { id: 'examples', label: 'Solved Examples', icon: '💡' },
+    { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
+    { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
+  ];
 
   const [activeTab, setActiveTab] = useState('theory');
   const [expandedTheory, setExpandedTheory] = useState(0);
@@ -33,6 +77,31 @@ function TopicPage() {
   const [showResults, setShowResults] = useState(false);
   const [easyMcqState, setEasyMcqState] = useState({});
   const [showEasyResults, setShowEasyResults] = useState(false);
+  const [favorites, setFavorites] = useState(getFavorites);
+  const [wordSearch, setWordSearch] = useState('');
+  const [wordDiffFilter, setWordDiffFilter] = useState('all');
+
+  useEffect(() => {
+    setActiveTab('theory');
+    setMcqState({});
+    setEasyMcqState({});
+    setShowResults(false);
+    setShowEasyResults(false);
+  }, [topicId]);
+
+  const toggleFavorite = useCallback((qId, section) => {
+    const key = `${topicId}_${section}_${qId}`;
+    setFavorites(prev => {
+      const idx = prev.indexOf(key);
+      const updated = idx >= 0 ? prev.filter(k => k !== key) : [...prev, key];
+      saveFavorites(updated);
+      return updated;
+    });
+  }, [topicId]);
+
+  const isFavorited = (qId, section) => {
+    return favorites.includes(`${topicId}_${section}_${qId}`);
+  };
 
   const handleMcqSelect = (qId, optIndex, isEasy) => {
     const setter = isEasy ? setEasyMcqState : setMcqState;
@@ -91,7 +160,7 @@ function TopicPage() {
       case 'Easy': return '#22c55e';
       case 'Medium': return '#f59e0b';
       case 'Hard': return '#f97316';
-      case 'Very Hard': return '#ef4444';
+      case 'Very Hard': case 'Advanced': return '#ef4444';
       default: return '#94a3b8';
     }
   };
@@ -108,6 +177,12 @@ function TopicPage() {
     });
   };
 
+  const filteredWords = wordList.filter(w => {
+    const matchSearch = !wordSearch || w.word.toLowerCase().includes(wordSearch.toLowerCase()) || w.meaning.toLowerCase().includes(wordSearch.toLowerCase());
+    const matchDiff = wordDiffFilter === 'all' || w.difficulty === wordDiffFilter;
+    return matchSearch && matchDiff;
+  });
+
   return (
     <div className="topic-page">
       <div className="tp-header">
@@ -117,7 +192,7 @@ function TopicPage() {
       </div>
 
       <div className="tp-tabs">
-        {TABS.map(tab => (
+        {tabs.map(tab => (
           <button
             key={tab.id}
             className={`tp-tab ${activeTab === tab.id ? 'active' : ''}`}
@@ -169,6 +244,49 @@ function TopicPage() {
           </div>
         )}
 
+        {activeTab === 'wordlist' && (
+          <div className="wordlist-section">
+            <div className="wordlist-toolbar">
+              <input
+                type="text"
+                className="wordlist-search"
+                placeholder="Search words..."
+                value={wordSearch}
+                onChange={e => setWordSearch(e.target.value)}
+              />
+              <div className="wordlist-filters">
+                {['all', 'Easy', 'Medium', 'Hard', 'Advanced'].map(d => (
+                  <button
+                    key={d}
+                    className={`fav-filter-btn ${wordDiffFilter === d ? 'active' : ''}`}
+                    onClick={() => setWordDiffFilter(d)}
+                  >
+                    {d === 'all' ? `All (${wordList.length})` : d}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <p className="wordlist-count">Showing {filteredWords.length} of {wordList.length} words</p>
+            <div className="wordlist-grid">
+              {filteredWords.map((w, idx) => (
+                <div key={idx} className="word-card">
+                  <div className="word-header">
+                    <span className="word-title">{w.word}</span>
+                    <span
+                      className="difficulty-badge"
+                      style={{ background: getDifficultyColor(w.difficulty) + '20', color: getDifficultyColor(w.difficulty) }}
+                    >
+                      {w.difficulty}
+                    </span>
+                  </div>
+                  <div className="word-meaning">{w.meaning}</div>
+                  {w.example && <div className="word-example">"{w.example}"</div>}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         {activeTab === 'examples' && (
           <div className="examples-section">
             {sampleQuestions.map((q, idx) => (
@@ -207,6 +325,7 @@ function TopicPage() {
 
         {(activeTab === 'easy-mcq' || activeTab === 'mcq') && (() => {
           const isEasy = activeTab === 'easy-mcq';
+          const section = isEasy ? 'easy' : 'hard';
           const questions = isEasy ? easyMcqQuestions : mcqQuestions;
           const state = isEasy ? easyMcqState : mcqState;
           const resultsVisible = isEasy ? showEasyResults : showResults;
@@ -214,6 +333,35 @@ function TopicPage() {
 
           return (
             <div className="mcq-section">
+              <div className="mcq-live-score">
+                <div className="live-score-stats">
+                  <div className="live-stat">
+                    <span className="live-stat-value correct-text">{score.correct}</span>
+                    <span className="live-stat-label">Correct</span>
+                  </div>
+                  <div className="live-stat">
+                    <span className="live-stat-value incorrect-text">{score.answered - score.correct}</span>
+                    <span className="live-stat-label">Wrong</span>
+                  </div>
+                  <div className="live-stat">
+                    <span className="live-stat-value">{score.total - score.answered}</span>
+                    <span className="live-stat-label">Remaining</span>
+                  </div>
+                  {score.answered > 0 && (
+                    <div className="live-stat">
+                      <span className="live-stat-value">{Math.round((score.correct / score.answered) * 100)}%</span>
+                      <span className="live-stat-label">Accuracy</span>
+                    </div>
+                  )}
+                </div>
+                {score.answered > 0 && (
+                  <div className="live-progress-bar">
+                    <div className="live-progress-correct" style={{ width: `${(score.correct / score.total) * 100}%` }} />
+                    <div className="live-progress-wrong" style={{ width: `${((score.answered - score.correct) / score.total) * 100}%` }} />
+                  </div>
+                )}
+              </div>
+
               {resultsVisible && (
                 <div className="mcq-results">
                   <div className="results-header">
@@ -253,6 +401,13 @@ function TopicPage() {
                     >
                       {q.difficulty}
                     </span>
+                    <button
+                      className={`fav-btn ${isFavorited(q.id, section) ? 'active' : ''}`}
+                      onClick={() => toggleFavorite(q.id, section)}
+                      title={isFavorited(q.id, section) ? 'Remove from favorites' : 'Add to favorites'}
+                    >
+                      {isFavorited(q.id, section) ? '♥' : '♡'}
+                    </button>
                   </div>
                   <p className="mcq-question">{q.question}</p>
                   <div className="mcq-options">

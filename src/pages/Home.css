@@ -231,5 +231,8 @@
 @media (max-width: 768px) {
   .hero-title { font-size: 2.2rem; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }
-  .hero { padding: 40px 24px 40px; }
+  .hero { padding: 40px 16px 40px; }
+  .subjects-preview { padding: 40px 16px; }
+  .subject-card { padding: 20px; }
+  .section-title { font-size: 1.3rem; }
 }

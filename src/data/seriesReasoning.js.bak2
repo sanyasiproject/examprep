@@ -1,0 +1,2009 @@
+export const theory = [
+  {
+    title: "Arithmetic (AP) Series",
+    content: `An Arithmetic series is one where the **difference between consecutive terms is constant**. This constant is called the common difference (d).
+
+**Example:** 2, 5, 8, 11, 14, ... (d = 3)
+**Example (descending):** 50, 44, 38, 32, ... (d = -6)
+
+**nth term:** Tₙ = a + (n-1)d, where a = first term.
+**Sum of n terms:** Sₙ = n/2 × [2a + (n-1)d]
+
+**How to spot it:** Subtract each term from the next. If the result is the same value every time, it is an AP.
+2, 5, 8, 11, 14 → differences: 3, 3, 3, 3 ✓ Confirmed AP.
+
+**Exam tip:** AP series are the most common "easy" reasoning series — always check simple addition/subtraction first before trying anything complex.`
+  },
+  {
+    title: "Geometric (GP) Series",
+    content: `A Geometric series is one where **each term is obtained by multiplying (or dividing) the previous term by a fixed number**, called the common ratio (r).
+
+**Example (multiply):** 3, 6, 12, 24, 48 (r = 2)
+**Example (divide):** 640, 320, 160, 80 (r = 1/2)
+
+**nth term:** Tₙ = a × r^(n-1)
+**Sum of n terms:** Sₙ = a(rⁿ-1)/(r-1), for r ≠ 1
+
+**How to spot it:** Divide each term by the previous one. If the ratio is constant, it is a GP.
+3, 6, 12, 24 → ratios: 2, 2, 2 ✓ Confirmed GP.
+
+**Exam tip:** Watch for GP series where the ratio itself is a fraction (e.g., x1.5) — these are often mistaken for "irregular" series.`
+  },
+  {
+    title: "Square Series",
+    content: `A Square series consists of **perfect squares** of consecutive (or skip-pattern) integers, sometimes with a constant added or subtracted.
+
+**Pure squares:** 1, 4, 9, 16, 25, 36 → 1², 2², 3², 4², 5², 6²
+**Squares + constant:** 2, 5, 10, 17, 26 → n² + 1 for n = 1,2,3,4,5
+**Squares - constant:** 0, 3, 8, 15, 24 → n² - 1
+
+**How to spot it:** Take the square root of each term (approximately). If they come out as consecutive integers (or very close to it after adjusting a constant), it's a square series.
+
+**Quick check table of squares (memorize up to 30):**
+1,4,9,16,25,36,49,64,81,100,121,144,169,196,225,256,289,324,361,400,441,484,529,576,625,676,729,784,841,900
+
+**Exam tip:** If terms grow moderately fast and are close to a square value ±1, ±2, ±3, suspect a squares-based series immediately.`
+  },
+  {
+    title: "Cube Series",
+    content: `A Cube series consists of **perfect cubes** of consecutive integers, often with a constant offset.
+
+**Pure cubes:** 1, 8, 27, 64, 125 → 1³, 2³, 3³, 4³, 5³
+**Cubes + constant:** 2, 9, 28, 65, 126 → n³ + 1
+**Cubes - constant:** 0, 7, 26, 63, 124 → n³ - 1
+
+**Quick check table of cubes (memorize up to 15):**
+1,8,27,64,125,216,343,512,729,1000,1331,1728,2197,2744,3375
+
+**How to spot it:** Terms grow very fast (much faster than squares). Try cube-rooting mentally — if it lands near a whole number, it's a cube series.
+
+**Exam tip:** Cube series terms roughly triple/quadruple in size between consecutive terms for small n — this rapid growth is a giveaway.`
+  },
+  {
+    title: "Fibonacci-type Series",
+    content: `In a Fibonacci-type series, **each term (from the third onward) is the sum of the two preceding terms**.
+
+**Classic Fibonacci:** 1, 1, 2, 3, 5, 8, 13, 21, ...
+**Generalized (Lucas-type) with different seeds:** 2, 5, 7, 12, 19, 31, ... (2+5=7, 5+7=12, 7+12=19...)
+
+**How to spot it:** Check if Term(n) = Term(n-1) + Term(n-2) for the last two or three terms shown. This is the single most reliable check.
+
+**Exam tip:** Fibonacci-type series can start with ANY two numbers — don't assume it must start with 1,1. Always verify by adding the last two given terms and checking if it matches the next given term.`
+  },
+  {
+    title: "Prime Number Series",
+    content: `A Prime series lists **prime numbers** in order, or applies a simple operation to consecutive primes.
+
+**Pure primes:** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47...
+**Primes + constant:** 3, 4, 6, 8, 12, 14 → prime + 1
+
+**How to spot it:** Check each term for divisibility by small numbers (2, 3, 5, 7). If none divide it (other than 1 and itself), it's prime.
+
+**Exam tip:** Memorize primes up to 100 — this saves crucial seconds:
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97`
+  },
+  {
+    title: "Alternating (Interleaved) Series",
+    content: `An Alternating series is actually **two (or more) independent series merged together**, occupying alternate positions.
+
+**Example:** 1, 10, 3, 30, 5, 50, 7, 70
+Odd positions (1st, 3rd, 5th, 7th): 1, 3, 5, 7 → AP with d = 2
+Even positions (2nd, 4th, 6th, 8th): 10, 30, 50, 70 → AP with d = 20
+
+**How to spot it:** If a series looks irregular when read straight through, split it into odd-position terms and even-position terms and analyze each separately.
+
+**Exam tip:** This is one of the most commonly missed patterns. Whenever a series looks "random" at first glance but has an even number of terms, ALWAYS try splitting into two sub-series before giving up.`
+  },
+  {
+    title: "Mixed / Combined Operations Series",
+    content: `In this type, the series is built by **applying a repeating (or evolving) sequence of arithmetic operations** — addition, subtraction, multiplication, division — one after another.
+
+**Example (repeating operation cycle):** Start at 5: +2, ×3, +2, ×3... → 5, 7, 21, 23, 69
+**Example (evolving operations):** Start at 2: +3, ×2, +4, ×2, +5... → 2, 5, 10, 14, 28
+
+**How to spot it:** Compute the operation needed to go from each term to the next (subtract to check addition, divide to check multiplication). Look for a repeating pattern of operations, or one where the added/multiplied value itself increases predictably.
+
+**Exam tip:** Write the operation below each gap between terms. This visual mapping instantly reveals repeating or evolving operation cycles.`
+  },
+  {
+    title: "Difference of Differences (Second-Order Patterns)",
+    content: `Sometimes the **first differences** between terms are not constant, but the **differences of those differences (2nd order differences)** form a clear pattern (constant, AP, or GP).
+
+**Example (2nd difference constant → quadratic series):** 2, 3, 6, 11, 18, 27
+1st differences: 1, 3, 5, 7, 9 (these form an AP with d=2)
+2nd differences: 2, 2, 2, 2 (constant) → confirms a quadratic (n²-type) series
+
+**Example (2nd difference is GP):** 1, 2, 4, 9, 20, 43
+1st differences: 1, 2, 5, 11, 23
+Check ratios/differences of these: not obviously constant — such series usually hint at n×2ⁿ or similar exponential-linear combos.
+
+**How to spot it:** If subtracting consecutive terms once doesn't give a clean pattern, subtract AGAIN (differences of differences). Most "hard" number series in exams are solved this way.`
+  },
+  {
+    title: "Product Series",
+    content: `A Product series is formed by **multiplying two related numbers together** for each term — commonly consecutive integers.
+
+**Example:** 2, 6, 12, 20, 30, 42 → 1×2, 2×3, 3×4, 4×5, 5×6, 6×7
+**Example (skip pattern):** 3, 15, 35, 63 → 1×3, 3×5, 5×7, 7×9 (odd numbers multiplied in pairs)
+
+**How to spot it:** Try factorizing each term into two close integers. If n×(n+1) or similar consistently works, it's a product series.
+
+**Exam tip:** n×(n+1) series values are: 2, 6, 12, 20, 30, 42, 56, 72, 90, 110 — memorizing this list speeds up recognition dramatically.`
+  },
+  {
+    title: "Power Series",
+    content: `A Power series involves terms of the form **n², n³, 2ⁿ, 3ⁿ**, etc., possibly combined with a coefficient or constant.
+
+**Example (n² × constant):** 3, 12, 27, 48, 75 → 3×1², 3×2², 3×3², 3×4², 3×5²
+**Example (2ⁿ based):** 2, 4, 8, 16, 32, 64 → 2¹, 2², 2³, 2⁴, 2⁵, 2⁶
+**Example (n² + n³ combined):** 2, 12, 36, 80 → n² + n³ for n=1,2,3,4
+
+**How to spot it:** Check the growth rate. If terms roughly double each time, suspect 2ⁿ. If they grow quadratically (differences increase linearly), suspect n². If they grow very fast, suspect n³ or higher powers.`
+  },
+  {
+    title: "Two-Step Operation Series",
+    content: `A Two-Step series applies **two operations in sequence** to get from one term to the next — typically "multiply then add" or "add then multiply."
+
+**Example (×2 +1):** 1, 3, 7, 15, 31, 63 → each term = previous×2 + 1
+**Example (×3 +2, constant rule):** 1, 5, 17, 53 → previous×3 + 2
+**Example (evolving rule):** 2, 5, 16, 51 → ×2+1, ×3+1, ×3+3... (multiplier changes)
+
+**How to spot it:** Try Tₙ₊₁ = Tₙ × k + c for small integer values of k (2 or 3) and solve for c using the first two terms, then verify with the third.
+
+**Exam tip:** These are extremely common in Mains-level series questions. Always test ×2, ×3 first since most setters use small integer multipliers.`
+  },
+  {
+    title: "Triangular Number Series",
+    content: `Triangular numbers represent the sum of the first n natural numbers: **Tₙ = n(n+1)/2**.
+
+**Series:** 1, 3, 6, 10, 15, 21, 28, 36, 45, 55...
+
+**Key property:** The difference between consecutive triangular numbers increases by 1 each time:
+1→3 (diff 2), 3→6 (diff 3), 6→10 (diff 4), 10→15 (diff 5)...
+
+**How to spot it:** If the first differences themselves form a simple AP with common difference 1 (i.e., 2,3,4,5,6...), it is very likely a triangular number series.
+
+**Exam tip:** Triangular numbers up to T₁₅: 1,3,6,10,15,21,28,36,45,55,66,78,91,105,120 — memorize the first 10.`
+  },
+  {
+    title: "Factorial-based Series",
+    content: `A Factorial series uses **n! (n factorial) = n × (n-1) × (n-2) × ... × 1**.
+
+**Series:** 1, 2, 6, 24, 120, 720, 5040
+(1!, 2!, 3!, 4!, 5!, 6!, 7!)
+
+**Key values to memorize:**
+1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120, 6! = 720, 7! = 5040, 8! = 40320
+
+**How to spot it:** Factorial series grow EXTREMELY fast — much faster than cubes or exponentials. If the ratio between consecutive terms itself increases (2, 3, 4, 5...) rather than staying constant, it's factorial-based.
+
+**Exam tip:** Check ratio of consecutive terms: 2/1=2, 6/2=3, 24/6=4, 120/24=5 — the ratio increasing by exactly 1 each time confirms factorials.`
+  },
+  {
+    title: "Wrong Number / Odd One Out Series",
+    content: `In "Find the wrong number" questions, a series is given where **one term has been deliberately altered** to break an otherwise clear pattern. Your job is to identify which term doesn't fit.
+
+**Approach:**
+1. First identify the type of series from the majority of terms that DO follow a pattern (AP, GP, squares, cubes, etc.)
+2. Compute what each term "should be" based on that pattern.
+3. Compare to find the term that deviates.
+
+**Example:** 3, 8, 15, 24, 34, 48
+Check as n²-1 pattern (n=2,3,4,5,6,7): 3, 8, 15, 24, 35, 48
+The 5th term should be 35, but is given as 34 → **34 is wrong**.
+
+**Exam tip:** Never assume the FIRST term is wrong — start pattern-checking from the terms that clearly agree with each other, then work outward to spot the outlier.`
+  },
+  {
+    title: "Letter Series / Alpha-Numeric Series",
+    content: `Letter series apply numeric patterns to the alphabet, where **A=1, B=2, C=3, ... Z=26** (position values).
+
+**Example:** B, D, F, H, J → 2, 4, 6, 8, 10 (AP with d=2, i.e., skip one letter each time)
+**Example (reverse):** Z, X, V, T → 26, 24, 22, 20 (AP with d=-2)
+
+**How to spot it:** Convert each letter to its numeric position, then treat it exactly like a number series (check AP, GP, squares, etc.). Convert the final numeric answer back to a letter.
+
+**Wrap-around rule:** If a computed value exceeds 26, subtract 26 to wrap around (e.g., position 29 = letter C, since 29-26=3).
+
+**Exam tip:** Always write the numeric equivalents below the letters first — solving letter series mentally without conversion causes most errors.`
+  },
+  {
+    title: "Combination Series (Multiple Operations Per Step)",
+    content: `The most advanced series type combines **several techniques within a single series** — for example, alternating between two different sub-series types, or applying a second-order difference pattern to what looks like a simple series.
+
+**Example (square + prime combo):** 3, 7, 14, 23, 36 → n² + nth prime
+n=1: 1+2=3, n=2: 4+3=7, n=3: 9+5=14, n=4: 16+7=23, n=5: 25+11=36
+
+**Example (three-way interleave):** 1, 10, 100, 3, 12, 102, 5, 14, 104...
+Series A (positions 1,4,7): 1,3,5 (+2)
+Series B (positions 2,5,8): 10,12,14 (+2)
+Series C (positions 3,6,9): 100,102,104 (+2)
+
+**Exam tip:** For "Very Hard" series questions, always try: (a) splitting into 2 or 3 interleaved series, (b) checking 2nd order differences, (c) checking combinations of squares/cubes/primes — in that order, since these cover 90% of tricky patterns.`
+  }
+];
+
+export const formulas = [
+  { name: "AP nth term", formula: "Tₙ = a + (n-1)d", note: "a = first term, d = common difference" },
+  { name: "AP sum of n terms", formula: "Sₙ = n/2 × [2a + (n-1)d]", note: "Useful for series-sum based questions" },
+  { name: "GP nth term", formula: "Tₙ = a × r^(n-1)", note: "r = common ratio" },
+  { name: "GP sum of n terms", formula: "Sₙ = a(rⁿ-1)/(r-1)", note: "For r ≠ 1" },
+  { name: "First difference method", formula: "d₁ = T₂-T₁, d₂ = T₃-T₂, ...", note: "If d₁=d₂=d₃..., series is AP" },
+  { name: "Second difference method", formula: "D₁ = d₂-d₁, D₂ = d₃-d₂, ...", note: "If D₁=D₂=..., series is quadratic (n²-type)" },
+  { name: "Ratio method", formula: "r = T₂/T₁ = T₃/T₂ = ...", note: "Constant ratio confirms GP" },
+  { name: "Perfect square check", formula: "√n is a whole number", note: "Check by estimating nearest square root" },
+  { name: "Perfect cube check", formula: "∛n is a whole number", note: "Cubes grow much faster than squares" },
+  { name: "Squares table", formula: "1,4,9,16,25,36,49,64,81,100...", note: "Memorize up to 30² = 900" },
+  { name: "Cubes table", formula: "1,8,27,64,125,216,343,512,729,1000", note: "Memorize up to 10³" },
+  { name: "Fibonacci rule", formula: "Tₙ = Tₙ₋₁ + Tₙ₋₂", note: "Each term = sum of previous two" },
+  { name: "Triangular number", formula: "Tₙ = n(n+1)/2", note: "1,3,6,10,15,21,28... differences increase by 1" },
+  { name: "Factorial", formula: "n! = n×(n-1)×...×1", note: "1,2,6,24,120,720,5040 — ratio increases by 1 each step" },
+  { name: "Product of consecutive integers", formula: "Tₙ = n(n+1)", note: "2,6,12,20,30,42... (also = 2× triangular number)" },
+  { name: "Prime check", formula: "No divisor other than 1 and itself", note: "Test divisibility by 2,3,5,7 first" },
+  { name: "Alternating series split", formula: "Odd positions & Even positions analyzed separately", note: "Use whenever a series looks irregular but has even term count" },
+  { name: "Letter-to-number conversion", formula: "A=1, B=2, ..., Z=26", note: "Convert letters to numbers before pattern-checking" },
+  { name: "Wrap-around rule (letters)", formula: "If value > 26, subtract 26", note: "position 29 → 29-26 = 3 → C" },
+  { name: "Two-step series rule", formula: "Tₙ₊₁ = Tₙ × k + c", note: "Try k=2 or k=3 first, solve for c" },
+  { name: "n² × constant series", formula: "Tₙ = c × n²", note: "Growth pattern: c, 4c, 9c, 16c, 25c..." },
+  { name: "n³ ± constant series", formula: "Tₙ = n³ ± c", note: "Very fast growth confirms cube-based series" },
+  { name: "Power of 2 series", formula: "Tₙ = a × 2ⁿ", note: "Each term exactly doubles the previous" },
+  { name: "Wrong number detection", formula: "Compute expected Tₙ from majority pattern, compare", note: "The term that deviates from the fitted formula is 'wrong'" },
+  { name: "Combined operation tracking", formula: "Write operation (+,-,×,÷) below each gap", note: "Reveals repeating or evolving operation cycles instantly" },
+  { name: "Square + Prime combo", formula: "Tₙ = n² + Pₙ (Pₙ = nth prime)", note: "Common in Very Hard combination series" },
+  { name: "Three-way interleave check", formula: "Split into positions (1,4,7...), (2,5,8...), (3,6,9...)", note: "Use when series has multiples of 3 terms and looks irregular" },
+  { name: "Quadratic nth term (general)", formula: "Tₙ = An² + Bn + C", note: "Fit using 3 known terms if 2nd differences are constant" }
+];
+
+export const sampleQuestions = [
+  {
+    id: 1,
+    difficulty: "Easy",
+    question: "Find the next term: 7, 12, 17, 22, 27, ?",
+    solution: `Check differences: 12-7=5, 17-12=5, 22-17=5, 27-22=5.
+Constant difference of **5** confirms this is an Arithmetic series.
+
+Next term = 27 + 5 = **32**
+
+**Answer: 32**`,
+    answer: "32"
+  },
+  {
+    id: 2,
+    difficulty: "Easy",
+    question: "Find the next term: 4, 12, 36, 108, ?",
+    solution: `Check ratios: 12/4=3, 36/12=3, 108/36=3.
+Constant ratio of **3** confirms this is a Geometric series.
+
+Next term = 108 × 3 = **324**
+
+**Answer: 324**`,
+    answer: "324"
+  },
+  {
+    id: 3,
+    difficulty: "Medium",
+    question: "Find the next term: 2, 5, 10, 17, 26, ?",
+    solution: `Check first differences: 5-2=3, 10-5=5, 17-10=7, 26-17=9.
+These differences (3,5,7,9) form an AP with common difference 2 — this is a quadratic (n²-type) series.
+
+Recognize the pattern: n² + 1 for n = 1,2,3,4,5:
+1²+1=2, 2²+1=5, 3²+1=10, 4²+1=17, 5²+1=26 ✓ Confirmed.
+
+Next term (n=6): 6² + 1 = 36 + 1 = **37**
+
+**Answer: 37**`,
+    answer: "37"
+  },
+  {
+    id: 4,
+    difficulty: "Medium",
+    question: "Find the next term: 1, 1, 2, 3, 5, 8, 13, ?",
+    solution: `Check Fibonacci rule: Tₙ = Tₙ₋₁ + Tₙ₋₂
+1+1=2 ✓, 1+2=3 ✓, 2+3=5 ✓, 3+5=8 ✓, 5+8=13 ✓
+
+Next term = 8 + 13 = **21**
+
+**Answer: 21**`,
+    answer: "21"
+  },
+  {
+    id: 5,
+    difficulty: "Medium",
+    question: "Find the next term: 1, 10, 3, 30, 5, 50, 7, ?",
+    solution: `This series looks irregular at first — split into odd and even positioned terms.
+
+Odd positions (1st,3rd,5th,7th): 1, 3, 5, 7 → AP with common difference 2.
+Even positions (2nd,4th,6th): 10, 30, 50 → AP with common difference 20.
+
+The 8th term (an even position) continues the second series: 10, 30, 50, ?
+Next value = 50 + 20 = **70**
+
+**Answer: 70**`,
+    answer: "70"
+  },
+  {
+    id: 6,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 5, 26, 63, 122, 214, 342",
+    solution: `Try fitting to n³ + 1 for n = 2,3,4,5,6,7:
+2³+1=9 — doesn't match 5. Try n starting from 1: 1³+... let's check differences instead.
+
+Differences: 26-5=21, 63-26=37, 122-63=59, 214-122=92, 342-214=128
+Second differences: 37-21=16, 59-37=22, 92-59=33, 128-92=36 — not clean.
+
+Try n³+4 for n=1,2,3,4,5,6: 5, 12, 31, 68, 129, 220 — doesn't match either.
+
+Try n³-1 for n=2,3,4,5,6,7: 7, 26, 63, 124, 215, 342
+Compare to given: 5, 26, 63, 122, 214, 342
+Position 1: should be 7, given 5 — but let's check other positions too since only ONE should be wrong.
+Position 4: should be 124, given 122 (differs by 2)
+Position 5: should be 215, given 214 (differs by 1)
+
+Since positions 2,3,6 match exactly (26, 63, 342), the pattern n³-1 (n=2..7) is confirmed as: 7,26,63,124,215,342.
+The given first term is 5 instead of 7 — **5 is the wrong number** (should be 7).
+
+**Answer: 5 (should be 7)**`,
+    answer: "5 (should be 7)"
+  },
+  {
+    id: 7,
+    difficulty: "Hard",
+    question: "Find the next term: 2, 3, 6, 11, 18, 27, ?",
+    solution: `Check first differences: 3-2=1, 6-3=3, 11-6=5, 18-11=7, 27-18=9
+These differences (1,3,5,7,9) form an AP with common difference 2 — confirming a quadratic series with constant 2nd difference.
+
+Next difference = 9 + 2 = 11
+Next term = 27 + 11 = **38**
+
+Verification via formula: Tₙ = n² - 2n + 3
+n=1: 1-2+3=2 ✓, n=2: 4-4+3=3 ✓, n=3: 9-6+3=6 ✓, n=4: 16-8+3=11 ✓, n=5: 25-10+3=18 ✓, n=6: 36-12+3=27 ✓
+n=7: 49-14+3=38 ✓ Matches the difference-method prediction.
+
+**Answer: 38**`,
+    answer: "38"
+  },
+  {
+    id: 8,
+    difficulty: "Very Hard",
+    question: "Find the next term: 3, 7, 14, 23, 36, ?",
+    solution: `Try the combination pattern Tₙ = n² + (nth prime):
+n=1: 1² + 2 (1st prime) = 1+2 = 3 ✓
+n=2: 2² + 3 (2nd prime) = 4+3 = 7 ✓
+n=3: 3² + 5 (3rd prime) = 9+5 = 14 ✓
+n=4: 4² + 7 (4th prime) = 16+7 = 23 ✓
+n=5: 5² + 11 (5th prime) = 25+11 = 36 ✓
+
+All terms match — pattern confirmed as n² + nth prime.
+
+Next term (n=6): 6² + 13 (6th prime) = 36 + 13 = **49**
+
+**Answer: 49**`,
+    answer: "49"
+  },
+  {
+    id: 9,
+    difficulty: "Very Hard",
+    question: "Find the next term: 1, 10, 100, 3, 12, 102, 5, 14, ?",
+    solution: `This series looks irregular when read straight through, but it has 9 terms shown — a multiple of 3. This is a strong hint to split it into THREE interleaved sub-series (every 3rd term belongs together).
+
+**Series A (positions 1, 4, 7):** 1, 3, 5 → AP with common difference 2
+**Series B (positions 2, 5, 8):** 10, 12, 14 → AP with common difference 2
+**Series C (positions 3, 6, 9):** 100, 102, ? → AP with common difference 2
+
+The 9th term belongs to Series C: 100, 102, ?
+Next term = 102 + 2 = **104**
+
+**Verification:** Each of the three sub-series independently increases by exactly 2 — a clean, consistent pattern confirming the split was correct.
+
+**Answer: 104**
+
+**Note:** Whenever a series looks "random" but has a term count divisible by 2 or 3, always test for interleaved sub-series before assuming it's unsolvable.`,
+    answer: "104"
+  }
+];
+
+export const easyMcqQuestions = [
+  {
+    id: 1,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 3, 5, 7, 11, ?",
+    options: ["17", "13", "9", "21"],
+    correct: 1,
+    explanation: "Consecutive prime numbers starting from 2. Answer: 13."
+  },
+  {
+    id: 2,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 77, 70, 63, 56, 49, ?",
+    options: ["49", "35", "42", "56"],
+    correct: 2,
+    explanation: "Arithmetic progression (AP) descending with common difference d = -7. Answer: 42."
+  },
+  {
+    id: 3,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1024, 256, 64, 16, 4, ?",
+    options: ["13", "-11", "1", "25"],
+    correct: 2,
+    explanation: "Geometric progression (GP) - each term is divided by 4. Answer: 1."
+  },
+  {
+    id: 4,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 5, 17, 53, 161, ?",
+    options: ["485", "593", "377", "701"],
+    correct: 0,
+    explanation: "Two-step rule: multiply by 3 then add 2 (x3 + 2). Answer: 485."
+  },
+  {
+    id: 5,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 3, 7, 25, 121, ?",
+    options: ["721", "817", "625", "913"],
+    correct: 0,
+    explanation: "n! + 1 series for n = 1,2,3... Answer: 721."
+  },
+  {
+    id: 6,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 9, 28, 65, 126, ?",
+    options: ["278", "156", "217", "339"],
+    correct: 2,
+    explanation: "n^3 + 1 series for n = 1,2,3... Answer: 217."
+  },
+  {
+    id: 7,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 9, 18, 27, 36, 45, ?",
+    options: ["63", "54", "45", "72"],
+    correct: 1,
+    explanation: "Multiples of 9. Answer: 54."
+  },
+  {
+    id: 8,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 5, 14, 30, 55, ?",
+    options: ["116", "66", "141", "91"],
+    correct: 3,
+    explanation: "Cumulative sum of squares (1^2, 1^2+2^2, 1^2+2^2+3^2 ...). Answer: 91."
+  },
+  {
+    id: 9,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 4, 7, 11, 18, ?",
+    options: ["36", "22", "29", "43"],
+    correct: 2,
+    explanation: "Generalized Fibonacci with seed values 3 and 4 (each term = sum of previous two). Answer: 29."
+  },
+  {
+    id: 10,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 3, 4, 7, 11, ?",
+    options: ["22", "14", "26", "18"],
+    correct: 3,
+    explanation: "Generalized Fibonacci with seed values 1 and 3 (each term = sum of previous two). Answer: 18."
+  },
+  {
+    id: 11,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 11, 13, 17, 19, 23, ?",
+    options: ["33", "25", "29", "37"],
+    correct: 2,
+    explanation: "Consecutive prime numbers starting from 11. Answer: 29."
+  },
+  {
+    id: 12,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 5, 11, 17, 23, 29, ?",
+    options: ["35", "41", "29", "47"],
+    correct: 0,
+    explanation: "Arithmetic progression (AP) ascending with common difference d = 6. Answer: 35."
+  },
+  {
+    id: 13,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 10, 15, 21, 28, 36, ?",
+    options: ["53", "45", "37", "61"],
+    correct: 1,
+    explanation: "Triangular numbers from the middle of the sequence (T4, T5, T6 ...). Answer: 45."
+  },
+  {
+    id: 14,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 5, 11, 23, 47, ?",
+    options: ["119", "95", "71", "143"],
+    correct: 1,
+    explanation: "Two-step rule: multiply by 2 then add 1 (x2 + 1). Answer: 95."
+  },
+  {
+    id: 15,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 3, 7, 13, 21, ?",
+    options: ["39", "23", "47", "31"],
+    correct: 3,
+    explanation: "Differences between terms increase by 2 each time (2,4,6,8,10...). Answer: 31."
+  },
+  {
+    id: 16,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 3, 6, 10, 15, ?",
+    options: ["21", "26", "16", "31"],
+    correct: 0,
+    explanation: "Triangular numbers from the start (T1, T2, T3 ...). Answer: 21."
+  },
+  {
+    id: 17,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 4, 7, 12, 19, 28, ?",
+    options: ["39", "48", "30", "57"],
+    correct: 0,
+    explanation: "n^2 + 3 series for n = 1,2,3... Answer: 39."
+  },
+  {
+    id: 18,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 256, 128, 64, 32, 16, ?",
+    options: ["8", "24", "-8", "40"],
+    correct: 0,
+    explanation: "Geometric progression (GP) - each term is divided by 2. Answer: 8."
+  },
+  {
+    id: 19,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 90, 81, 72, 63, 54, ?",
+    options: ["54", "36", "45", "63"],
+    correct: 2,
+    explanation: "Arithmetic progression (AP) descending with common difference d = -9. Answer: 45."
+  },
+  {
+    id: 20,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 5, 6, 8, 9, 11, 12, ?",
+    options: ["14", "15", "13", "16"],
+    correct: 0,
+    explanation: "Repeating increment cycle: alternately add 1 then add 2. Answer: 14."
+  },
+  {
+    id: 21,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 12, 20, 30, 42, 56, ?",
+    options: ["86", "58", "72", "100"],
+    correct: 2,
+    explanation: "Product of consecutive integers, n(n+1), for n = 3,4,5... Answer: 72."
+  },
+  {
+    id: 22,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 3, 4, 6, 9, 11, 16, ?",
+    options: ["23", "18", "13", "28"],
+    correct: 1,
+    explanation: "Square-add alternating pattern: n^2 followed by n^2 + 2, repeating (1,3 / 4,6 / 9,11 / 16,18). Answer: 18."
+  },
+  {
+    id: 23,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 23, 29, 31, 37, 41, ?",
+    options: ["47", "39", "51", "43"],
+    correct: 3,
+    explanation: "Consecutive prime numbers starting from 23. Answer: 43."
+  },
+  {
+    id: 24,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 7, 14, 21, 28, 35, ?",
+    options: ["49", "42", "35", "56"],
+    correct: 1,
+    explanation: "Multiples of 7. Answer: 42."
+  },
+  {
+    id: 25,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 729, 243, 81, 27, 9, ?",
+    options: ["21", "3", "-15", "39"],
+    correct: 1,
+    explanation: "Geometric progression (GP) - each term is divided by 3. Answer: 3."
+  },
+  {
+    id: 26,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 5, 11, 20, 32, ?",
+    options: ["47", "59", "35", "71"],
+    correct: 0,
+    explanation: "Differences between terms increase by 3 each time (3,6,9,12,15...). Answer: 47."
+  },
+  {
+    id: 27,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 2, 10, 50, 250, 1250, ?",
+    options: ["7250", "5250", "8250", "6250"],
+    correct: 3,
+    explanation: "Geometric progression (GP) - each term is multiplied by 5. Answer: 6250."
+  },
+  {
+    id: 28,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 27, 64, 125, 216, 343, ?",
+    options: ["639", "385", "512", "766"],
+    correct: 2,
+    explanation: "Perfect cubes of consecutive numbers starting from 3 (3^3, 4^3, 5^3 ...). Answer: 512."
+  },
+  {
+    id: 29,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 8, 26, 80, 242, ?",
+    options: ["728", "890", "566", "1052"],
+    correct: 0,
+    explanation: "3^n - 1 series for n = 1,2,3... Answer: 728."
+  },
+  {
+    id: 30,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 5, 9, 17, 33, ?",
+    options: ["81", "65", "49", "97"],
+    correct: 1,
+    explanation: "Two-step rule: multiply by 2 then subtract 1 (x2 - 1). Answer: 65."
+  },
+  {
+    id: 31,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 8, 15, 24, 35, ?",
+    options: ["59", "37", "70", "48"],
+    correct: 3,
+    explanation: "Product series n(n+2) for n = 1,2,3... Answer: 48."
+  },
+  {
+    id: 32,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 0, 7, 26, 63, 124, ?",
+    options: ["276", "154", "337", "215"],
+    correct: 3,
+    explanation: "n^3 - 1 series for n = 1,2,3... Answer: 215."
+  },
+  {
+    id: 33,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 512, 343, 216, 125, 64, ?",
+    options: ["88", "-34", "149", "27"],
+    correct: 3,
+    explanation: "Descending perfect cubes (8^3, 7^3, 6^3 ...). Answer: 27."
+  },
+  {
+    id: 34,
+    difficulty: "Medium",
+    question: "Find the next letter in the series: A, C, E, G, I, ?",
+    options: ["L", "K", "J", "M"],
+    correct: 1,
+    explanation: "Letter series with a common gap of +2 (skip one letter each time). Answer: K."
+  },
+  {
+    id: 35,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 4, 16, 36, 64, 100, ?",
+    options: ["180", "108", "144", "216"],
+    correct: 2,
+    explanation: "Squares of consecutive even numbers (2^2, 4^2, 6^2 ...). Answer: 144."
+  },
+  {
+    id: 36,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 20, 3, 17, 5, 14, ?",
+    options: ["9", "5", "11", "7"],
+    correct: 3,
+    explanation: "Two interleaved arithmetic progressions: odd positions ascending d=2 (1,3,5,7...), even positions descending d=-3 (20,17,14...). Answer: 7."
+  },
+  {
+    id: 37,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 4, 9, 16, 25, ?",
+    options: ["45", "27", "54", "36"],
+    correct: 3,
+    explanation: "Perfect squares of consecutive natural numbers starting from 1 (1^2, 2^2, 3^2 ...). Answer: 36."
+  },
+  {
+    id: 38,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 6, 15, 28, 45, ?",
+    options: ["83", "49", "100", "66"],
+    correct: 3,
+    explanation: "Hexagonal numbers, n(2n-1), for n = 1,2,3... - a triangular-style formula expressed differently. Answer: 66."
+  },
+  {
+    id: 39,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 0, 3, 8, 15, 24, ?",
+    options: ["44", "26", "35", "53"],
+    correct: 2,
+    explanation: "n^2 - 1 series for n = 1,2,3... Answer: 35."
+  },
+  {
+    id: 40,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 3, 7, 15, 31, ?",
+    options: ["79", "47", "95", "63"],
+    correct: 3,
+    explanation: "2^n - 1 series for n = 1,2,3... Answer: 63."
+  },
+  {
+    id: 41,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 9, 7, 9, 12, 9, ?",
+    options: ["17", "22", "12", "27"],
+    correct: 0,
+    explanation: "Two interleaved series: one arithmetic progression d=5 (2,7,12,17...) and one constant series (9,9,9...). Answer: 17."
+  },
+  {
+    id: 42,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 3, 6, 12, 24, 48, ?",
+    options: ["96", "120", "72", "144"],
+    correct: 0,
+    explanation: "Geometric progression (GP) - each term is multiplied by 2. Answer: 96."
+  },
+  {
+    id: 43,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 6, 36, 216, 1296, ?",
+    options: ["8856", "6696", "9936", "7776"],
+    correct: 3,
+    explanation: "Geometric progression (GP) - each term is multiplied by 6. Answer: 7776."
+  },
+  {
+    id: 44,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 1, 2, 3, 5, 8, ?",
+    options: ["13", "16", "10", "19"],
+    correct: 0,
+    explanation: "Classic Fibonacci series - each term is the sum of the two preceding terms. Answer: 13."
+  },
+  {
+    id: 45,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 8, 18, 32, 50, ?",
+    options: ["90", "72", "54", "108"],
+    correct: 1,
+    explanation: "2n^2 series for n = 1,2,3... Answer: 72."
+  },
+  {
+    id: 46,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 50, 45, 40, 35, 30, ?",
+    options: ["30", "25", "20", "35"],
+    correct: 1,
+    explanation: "Arithmetic progression (AP) descending with common difference d = -5. Answer: 25."
+  },
+  {
+    id: 47,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 9, 36, 100, 225, ?",
+    options: ["566", "441", "316", "691"],
+    correct: 1,
+    explanation: "Sum of first n cubes, (n(n+1)/2)^2, for n = 1,2,3... Answer: 441."
+  },
+  {
+    id: 48,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 0, 2, 6, 12, 20, ?",
+    options: ["38", "30", "22", "46"],
+    correct: 1,
+    explanation: "n^2 - n series for n = 1,2,3... Answer: 30."
+  },
+  {
+    id: 49,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 3, 18, 33, 48, 63, ?",
+    options: ["78", "93", "63", "108"],
+    correct: 0,
+    explanation: "Arithmetic progression (AP) ascending with common difference d = 15. Answer: 78."
+  },
+  {
+    id: 50,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 2, 6, 24, 120, ?",
+    options: ["816", "624", "912", "720"],
+    correct: 3,
+    explanation: "Factorial series: n! for n = 1,2,3... Answer: 720."
+  },
+  {
+    id: 51,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 3, 5, 8, 12, ?",
+    options: ["21", "13", "17", "25"],
+    correct: 2,
+    explanation: "Differences between terms increase by 1 each time (1,2,3,4,5...). Answer: 17."
+  },
+  {
+    id: 52,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 2, 5, 12, 27, ?",
+    options: ["73", "43", "88", "58"],
+    correct: 3,
+    explanation: "2^n - n series for n = 1,2,3... Answer: 58."
+  },
+  {
+    id: 53,
+    difficulty: "Medium",
+    question: "Find the next letter in the series: Z, W, T, Q, N, ?",
+    options: ["L", "J", "K", "M"],
+    correct: 2,
+    explanation: "Descending letter series with a common gap of -3. Answer: K."
+  },
+  {
+    id: 54,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 40, 37, 34, 31, 28, ?",
+    options: ["28", "25", "22", "31"],
+    correct: 1,
+    explanation: "Arithmetic progression (AP) descending with common difference d = -3. Answer: 25."
+  },
+  {
+    id: 55,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 2, 13, 24, 35, 46, ?",
+    options: ["68", "46", "79", "57"],
+    correct: 3,
+    explanation: "Arithmetic progression (AP) ascending with common difference d = 11. Answer: 57."
+  },
+  {
+    id: 56,
+    difficulty: "Medium",
+    question: "Find the next letter in the series: A, D, G, J, M, ?",
+    options: ["Q", "O", "P", "R"],
+    correct: 2,
+    explanation: "Letter series with a common gap of +3 (skip two letters each time). Answer: P."
+  },
+  {
+    id: 57,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 4, 6, 10, 18, ?",
+    options: ["42", "26", "34", "50"],
+    correct: 2,
+    explanation: "Differences between terms double each time (1,2,4,8,16...) - geometric differences. Answer: 34."
+  },
+  {
+    id: 58,
+    difficulty: "Medium",
+    question: "Find the next letter in the series: Z, X, V, T, R, ?",
+    options: ["Q", "P", "O", "R"],
+    correct: 1,
+    explanation: "Descending letter series with a common gap of -2. Answer: P."
+  },
+  {
+    id: 59,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 19, 28, 37, 46, 55, ?",
+    options: ["64", "73", "55", "82"],
+    correct: 0,
+    explanation: "Sum of digits pattern - every term's digits add up to 10, forming an AP with d = 9. Answer: 64."
+  },
+  {
+    id: 60,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 2, 4, 6, 8, 10, ?",
+    options: ["14", "10", "16", "12"],
+    correct: 3,
+    explanation: "Consecutive even numbers. Answer: 12."
+  },
+  {
+    id: 61,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 2, 4, 8, 16, 32, ?",
+    options: ["80", "64", "48", "96"],
+    correct: 1,
+    explanation: "Powers of 2 (2^1, 2^2, 2^3 ...). Answer: 64."
+  },
+  {
+    id: 62,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 19, 17, 15, 13, 11, ?",
+    options: ["11", "7", "13", "9"],
+    correct: 3,
+    explanation: "Consecutive descending odd numbers. Answer: 9."
+  },
+  {
+    id: 63,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 5, 12, 22, 35, ?",
+    options: ["64", "38", "51", "77"],
+    correct: 2,
+    explanation: "Pentagonal numbers, n(3n-1)/2, for n = 1,2,3... Answer: 51."
+  },
+  {
+    id: 64,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 4, 12, 24, 72, ?",
+    options: ["144", "192", "96", "240"],
+    correct: 0,
+    explanation: "Alternating multiply by 2 then by 3 pattern. Answer: 144."
+  },
+  {
+    id: 65,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 4, 21, 56, 115, 204, ?",
+    options: ["418", "240", "507", "329"],
+    correct: 3,
+    explanation: "n^3 - 2n series for n = 2,3,4... Answer: 329."
+  },
+  {
+    id: 66,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 2, 5, 4, 9, 8, ?",
+    options: ["17", "13", "9", "21"],
+    correct: 1,
+    explanation: "Two interleaved series: one arithmetic progression d=4 (1,5,9,13...) and one geometric progression ratio 2 (2,4,8,16...). Answer: 13."
+  },
+  {
+    id: 67,
+    difficulty: "Medium",
+    question: "Find the next letter in the series: A, E, I, M, Q, ?",
+    options: ["V", "T", "W", "U"],
+    correct: 3,
+    explanation: "Letter series with a common gap of +4 (skip three letters each time). Answer: U."
+  },
+  {
+    id: 68,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 4, 11, 18, 25, 32, ?",
+    options: ["46", "32", "39", "53"],
+    correct: 2,
+    explanation: "Arithmetic progression (AP) ascending with common difference d = 7. Answer: 39."
+  },
+  {
+    id: 69,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 2, 6, 16, 44, ?",
+    options: ["120", "148", "92", "176"],
+    correct: 0,
+    explanation: "Scaled Fibonacci recurrence: each term = 2 x (sum of previous two terms). Answer: 120."
+  },
+  {
+    id: 70,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 8, 27, 64, 125, ?",
+    options: ["277", "216", "155", "338"],
+    correct: 1,
+    explanation: "Perfect cubes of consecutive natural numbers starting from 1 (1^3, 2^3, 3^3 ...). Answer: 216."
+  },
+  {
+    id: 71,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 3125, 625, 125, 25, 5, ?",
+    options: ["1", "21", "-19", "41"],
+    correct: 0,
+    explanation: "Geometric progression (GP) - each term is divided by 5. Answer: 1."
+  },
+  {
+    id: 72,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 5, 10, 12, 24, 26, ?",
+    options: ["54", "52", "50", "56"],
+    correct: 1,
+    explanation: "Mixed operation series: add 2, then multiply by 2, repeating. Answer: 52."
+  },
+  {
+    id: 73,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 12, 24, 36, 48, 60, ?",
+    options: ["84", "60", "72", "96"],
+    correct: 2,
+    explanation: "Multiples of 12. Answer: 72."
+  },
+  {
+    id: 74,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 15, 35, 63, 99, ?",
+    options: ["143", "179", "107", "215"],
+    correct: 0,
+    explanation: "Product of consecutive odd numbers (2n-1)(2n+1) for n = 1,2,3... Answer: 143."
+  },
+  {
+    id: 75,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 0, 6, 24, 60, 120, ?",
+    options: ["270", "150", "210", "330"],
+    correct: 2,
+    explanation: "n^3 - n series for n = 1,2,3... Answer: 210."
+  },
+  {
+    id: 76,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 5, 10, 17, 26, ?",
+    options: ["46", "37", "28", "55"],
+    correct: 1,
+    explanation: "n^2 + 1 series for n = 1,2,3... Answer: 37."
+  },
+  {
+    id: 77,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 100, 86, 72, 58, 44, ?",
+    options: ["44", "16", "58", "30"],
+    correct: 3,
+    explanation: "Arithmetic progression (AP) descending with common difference d = -14. Answer: 30."
+  },
+  {
+    id: 78,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 10, 3, 13, 5, ?",
+    options: ["19", "13", "16", "22"],
+    correct: 2,
+    explanation: "Two interleaved arithmetic progressions: odd positions AP d=2 (1,3,5...), even positions AP d=3 (10,13,16...). Answer: 16."
+  },
+  {
+    id: 79,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 4, 13, 40, 121, ?",
+    options: ["445", "283", "526", "364"],
+    correct: 3,
+    explanation: "Two-step rule: multiply by 3 then add 1 (x3 + 1). Answer: 364."
+  },
+  {
+    id: 80,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+    options: ["52", "32", "62", "42"],
+    correct: 3,
+    explanation: "n^2 + n series for n = 1,2,3... Answer: 42."
+  },
+  {
+    id: 81,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 5, 13, 29, 61, ?",
+    options: ["157", "93", "125", "189"],
+    correct: 2,
+    explanation: "Two-step rule: multiply by 2 then add 3 (x2 + 3). Answer: 125."
+  },
+  {
+    id: 82,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 2, 6, 18, 54, 162, ?",
+    options: ["594", "486", "378", "702"],
+    correct: 1,
+    explanation: "Geometric progression (GP) - each term is multiplied by 3. Answer: 486."
+  },
+  {
+    id: 83,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 6, 10, 14, 18, 22, ?",
+    options: ["30", "22", "34", "26"],
+    correct: 3,
+    explanation: "Arithmetic progression (AP) ascending with common difference d = 4. Answer: 26."
+  },
+  {
+    id: 84,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 49, 64, 81, 100, 121, ?",
+    options: ["144", "165", "123", "186"],
+    correct: 0,
+    explanation: "Perfect squares of consecutive numbers starting from 7 (7^2, 8^2, 9^2 ...). Answer: 144."
+  },
+  {
+    id: 85,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 9, 19, 33, 51, ?",
+    options: ["91", "55", "73", "109"],
+    correct: 2,
+    explanation: "2n^2 + 1 series for n = 1,2,3... Answer: 73."
+  },
+  {
+    id: 86,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 3, 9, 27, 81, ?",
+    options: ["297", "189", "243", "351"],
+    correct: 2,
+    explanation: "Powers of 3 (3^0, 3^1, 3^2 ...). Answer: 243."
+  },
+  {
+    id: 87,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 20, 18, 16, 14, 12, ?",
+    options: ["10", "12", "8", "14"],
+    correct: 0,
+    explanation: "Consecutive descending even numbers. Answer: 10."
+  },
+  {
+    id: 88,
+    difficulty: "Medium",
+    question: "Find the next letter in the series: A, F, K, P, U, ?",
+    options: ["Z", "A", "Y", "B"],
+    correct: 0,
+    explanation: "Letter series with a common gap of +5 (skip four letters each time). Answer: Z."
+  },
+  {
+    id: 89,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 7, 13, 21, 31, ?",
+    options: ["53", "33", "43", "63"],
+    correct: 2,
+    explanation: "n^2 + n + 1 series for n = 1,2,3... Answer: 43."
+  },
+  {
+    id: 90,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 4, 16, 64, 256, ?",
+    options: ["1216", "832", "1024", "1408"],
+    correct: 2,
+    explanation: "Geometric progression (GP) - each term is multiplied by 4. Answer: 1024."
+  },
+  {
+    id: 91,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 3, 5, 7, 9, ?",
+    options: ["11", "13", "9", "15"],
+    correct: 0,
+    explanation: "Consecutive odd numbers. Answer: 11."
+  },
+  {
+    id: 92,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 2, 5, 7, 12, 19, ?",
+    options: ["38", "31", "24", "45"],
+    correct: 1,
+    explanation: "Generalized Fibonacci with seed values 2 and 5 (each term = sum of previous two). Answer: 31."
+  },
+  {
+    id: 93,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 3, 10, 29, 66, 127, ?",
+    options: ["218", "279", "157", "340"],
+    correct: 0,
+    explanation: "n^3 + 2 series for n = 1,2,3... Answer: 218."
+  },
+  {
+    id: 94,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 6, 9, 14, 21, 30, ?",
+    options: ["41", "50", "32", "59"],
+    correct: 0,
+    explanation: "n^2 + 5 series for n = 1,2,3... Answer: 41."
+  },
+  {
+    id: 95,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 100, 81, 64, 49, 36, ?",
+    options: ["38", "12", "51", "25"],
+    correct: 3,
+    explanation: "Descending perfect squares (10^2, 9^2, 8^2 ...). Answer: 25."
+  },
+  {
+    id: 96,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, 9, 25, 49, 81, ?",
+    options: ["153", "121", "89", "185"],
+    correct: 1,
+    explanation: "Squares of consecutive odd numbers (1^2, 3^2, 5^2 ...). Answer: 121."
+  },
+  {
+    id: 97,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 1, -1, 1, -1, 1, ?",
+    options: ["1", "-3", "-1", "3"],
+    correct: 2,
+    explanation: "Alternating +1 / -1 pattern. Answer: -1."
+  },
+  {
+    id: 98,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 1, 5, 13, 25, 41, ?",
+    options: ["77", "61", "45", "93"],
+    correct: 1,
+    explanation: "Differences between terms increase by 4 each time (4,8,12,16,20...). Answer: 61."
+  },
+  {
+    id: 99,
+    difficulty: "Medium",
+    question: "Find the next number in the series: 4, 2, 6, 8, 14, ?",
+    options: ["22", "28", "16", "34"],
+    correct: 0,
+    explanation: "Generalized Fibonacci with seed values 4 and 2 (each term = sum of previous two). Answer: 22."
+  },
+  {
+    id: 100,
+    difficulty: "Easy",
+    question: "Find the next number in the series: 5, 8, 11, 14, 17, ?",
+    options: ["23", "20", "17", "26"],
+    correct: 1,
+    explanation: "Arithmetic progression (AP) ascending with common difference d = 3. Answer: 20."
+  }
+];
+
+export const mcqQuestions = [
+  {
+    id: 1,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 2, 1, 4, 3, 1, 9, 5, 2, ?",
+    options: ["13", "14", "15", "16"],
+    correct: 3,
+    explanation: "Three interleaved sub-series: squares 1,4,9,16 (positions 1,4,7,10); primes 2,3,5 (positions 2,5,8); Fibonacci 1,1,2 (positions 3,6,9). The missing term is the 4th square: 16."
+  },
+  {
+    id: 2,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 5, 9, 17, 33, 65, ?",
+    options: ["125", "127", "129", "131"],
+    correct: 2,
+    explanation: "Differences double each time: 2, 4, 8, 16, 32, next diff 64. So next term = 65+64 = 129."
+  },
+  {
+    id: 3,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 2, 4, 7, 14, 17, 34, 37, ?",
+    options: ["70", "72", "74", "76"],
+    correct: 2,
+    explanation: "Alternating operations ×2, +3: 2×2=4, 4+3=7, 7×2=14, 14+3=17, 17×2=34, 34+3=37, 37×2=74."
+  },
+  {
+    id: 4,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 3, 7, 15, 32, 63, 127",
+    options: ["15", "32", "63", "127"],
+    correct: 1,
+    explanation: "This is the two-step series ×2+1: 3, 7, 15, 31, 63, 127. The term 32 should be 31, so 32 is wrong."
+  },
+  {
+    id: 5,
+    difficulty: "Very Hard",
+    question: "Find the next term in the series: 1, 11, 21, 1211, 111221, 312211, ?",
+    options: ["13112221", "13122111", "31121121", "21112221"],
+    correct: 0,
+    explanation: "This is the look-and-say sequence: each term describes the count and digit of consecutive digits in the previous term. Describing 312211 (one 3, one 1, one 2, two 2's — actually one3,one1,two2,two1) gives 13112221."
+  },
+  {
+    id: 6,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 7, 19, 55, 163, 487, ?",
+    options: ["1455", "1457", "1459", "1461"],
+    correct: 2,
+    explanation: "Alternating operations ×3, −2: 3×3-2=7, 7×3-2=19, 19×3-2=55, 55×3-2=163, 163×3-2=487, 487×3-2=1459."
+  },
+  {
+    id: 7,
+    difficulty: "Hard",
+    question: "Find the next letter in the series: A, C, B, D, C, E, D, ?",
+    options: ["E", "F", "G", "D"],
+    correct: 1,
+    explanation: "Alternating gaps +2, −1: A(1)+2=C(3)-1=B(2)+2=D(4)-1=C(3)+2=E(5)-1=D(4)+2=F(6)."
+  },
+  {
+    id: 8,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 3, 6, 18, 108, ?",
+    options: ["1840", "1944", "2016", "2160"],
+    correct: 1,
+    explanation: "Each term = product of the previous two terms: 2×3=6, 3×6=18, 6×18=108, 18×108=1944."
+  },
+  {
+    id: 9,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 12, 15, 21, 24, 30, ?",
+    options: ["31", "32", "33", "34"],
+    correct: 2,
+    explanation: "Each term is formed by adding the sum of its own digits to itself: 12+1+2=15, 15+1+5=21, 21+2+1=24, 24+2+4=30, 30+3+0=33."
+  },
+  {
+    id: 10,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 3, 5, 1, 6, 9, 6, 9, 13, 11, ?",
+    options: ["11", "12", "13", "14"],
+    correct: 1,
+    explanation: "Three interleaved sub-series (positions 1,4,7,10 / 2,5,8,11 / 3,6,9): AP 3,6,9,12 (d=3); AP 5,9,13 (d=4); AP 1,6,11 (d=5). The missing 10th term is the 4th term of the first sub-series: 12."
+  },
+  {
+    id: 11,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 14, 23, 36, 49, 66, ?",
+    options: ["79", "81", "83", "85"],
+    correct: 2,
+    explanation: "Each term = n² + nth prime, starting from n=3: 9+5=14, 16+7=23, 25+11=36, 36+13=49, 49+17=66, 64+19=83."
+  },
+  {
+    id: 12,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 2, 5, 12, 27, 58, ?",
+    options: ["117", "119", "121", "123"],
+    correct: 2,
+    explanation: "Two-step rule with evolving addend: ×2+1, ×2+2, ×2+3...: 2×2+1=5, 5×2+2=12, 12×2+3=27, 27×2+4=58, 58×2+5=121."
+  },
+  {
+    id: 13,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 3, 7, 16, 33, 61, ?",
+    options: ["99", "101", "103", "105"],
+    correct: 2,
+    explanation: "1st differences are 2,4,9,17,28,42 and their 2nd differences form an AP (2,5,8,11,14 with d=3). Extending gives next 2nd difference 17, next 1st difference 42+17=... following the pattern the next term is 61+42=103."
+  },
+  {
+    id: 14,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 11, 20, 101, 110, 200, ?",
+    options: ["1000", "1001", "1010", "1100"],
+    correct: 1,
+    explanation: "These are numbers, in increasing order, whose digits sum to exactly 2. After 200, the next such number is 1001 (1+0+0+1=2)."
+  },
+  {
+    id: 15,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 10, 20, 30, 40, 50, ?",
+    options: ["55", "60", "65", "70"],
+    correct: 1,
+    explanation: "The digital roots of the terms follow 1,2,3,4,5 in sequence. Continuing the +10 pattern that produces digital root 6 gives 60."
+  },
+  {
+    id: 16,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 3, 11, 47, ?",
+    options: ["235", "237", "239", "241"],
+    correct: 2,
+    explanation: "Evolving multiplier and constant: ×2+1, ×3+2, ×4+3...: 1×2+1=3, 3×3+2=11, 11×4+3=47, 47×5+4=239."
+  },
+  {
+    id: 17,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 20, 17, 34, 31, 62, 59, ?",
+    options: ["114", "116", "118", "120"],
+    correct: 2,
+    explanation: "Alternating operations −3, ×2: 20-3=17, 17×2=34, 34-3=31, 31×2=62, 62-3=59, 59×2=118."
+  },
+  {
+    id: 18,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 1, 2, 6, 20, 120, 720",
+    options: ["6", "20", "120", "720"],
+    correct: 1,
+    explanation: "This is the factorial series 1!, 2!, 3!, 4!, 5!, 6!: 1, 2, 6, 24, 120, 720. The term 20 should be 24, so 20 is wrong."
+  },
+  {
+    id: 19,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 1, 4, 9, 17, 25, 36",
+    options: ["9", "17", "25", "36"],
+    correct: 1,
+    explanation: "This is the perfect squares series: 1, 4, 9, 16, 25, 36. The term 17 should be 16, so 17 is wrong."
+  },
+  {
+    id: 20,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 5, 12, 22, 35, 51, ?",
+    options: ["66", "68", "70", "72"],
+    correct: 2,
+    explanation: "Pentagonal numbers n(3n-1)/2: for n=7, 7×20/2 = 70."
+  },
+  {
+    id: 21,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 16, 81, 256, 625, 1296, ?",
+    options: ["2295", "2401", "2409", "2500"],
+    correct: 1,
+    explanation: "This is the series n⁴: 1, 16, 81, 256, 625, 1296, 2401 (7⁴=2401)."
+  },
+  {
+    id: 22,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 5, 7, 11, 19, 34, 67",
+    options: ["11", "19", "34", "67"],
+    correct: 2,
+    explanation: "Differences should double each time (2,4,8,16,32): 5, 7, 11, 19, 35, 67. The term 34 should be 35, so 34 is wrong."
+  },
+  {
+    id: 23,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 7, 30, 153, ?",
+    options: ["918", "920", "922", "924"],
+    correct: 2,
+    explanation: "Evolving multiplier and constant: ×3+1, ×4+2, ×5+3...: 2×3+1=7, 7×4+2=30, 30×5+3=153, 153×6+4=922."
+  },
+  {
+    id: 24,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 8, 27, 64, 125, 216, ?",
+    options: ["330", "336", "343", "350"],
+    correct: 2,
+    explanation: "Each term is n³ (perfect cube), disguised without obvious cube spacing hints: 1³...7³ gives 343 as the next term."
+  },
+  {
+    id: 25,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 8, 16, 21, 42, 47, 94, ?",
+    options: ["96", "99", "102", "94"],
+    correct: 1,
+    explanation: "Alternating operations +5, ×2: 3+5=8, 8×2=16, 16+5=21, 21×2=42, 42+5=47, 47×2=94, 94+5=99."
+  },
+  {
+    id: 26,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 25, 13, 6, 9, 12, ?",
+    options: ["3", "4", "5", "6"],
+    correct: 2,
+    explanation: "Each term = (product of digits of previous term) + 3: digits of 25→2×5=10+3=13; digits of 13→1×3=3+3=6; digit of 6→6+3=9; digits of 9→9+3=12; digits of 12→1×2=2+3=5."
+  },
+  {
+    id: 27,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 1, 3, 6, 10, 16, 21",
+    options: ["6", "10", "16", "21"],
+    correct: 2,
+    explanation: "This is the triangular number series: 1, 3, 6, 10, 15, 21. The term 16 should be 15, so 16 is wrong."
+  },
+  {
+    id: 28,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 4, 16, 36, 64, 100, 144, ?",
+    options: ["188", "192", "196", "200"],
+    correct: 2,
+    explanation: "This is the series 4n² for n=1,2,3...: 4, 16, 36, 64, 100, 144, 196 (n=7: 4×49=196)."
+  },
+  {
+    id: 29,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 8, 24, 64, ?",
+    options: ["140", "150", "160", "170"],
+    correct: 2,
+    explanation: "Each term = (AP term)×(GP term), where AP is 2,4,6,8,10 (d=2) and GP is 1,2,4,8,16 (r=2): 2×1=2, 4×2=8, 6×4=24, 8×8=64, 10×16=160."
+  },
+  {
+    id: 30,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 2, 5, 10, 13, 27, 29",
+    options: ["10", "13", "27", "29"],
+    correct: 2,
+    explanation: "Alternating operations +3, ×2: 2, 5, 10, 13, 26, 29. The term 27 should be 26, so 27 is wrong."
+  },
+  {
+    id: 31,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 8, 54, 384, ?",
+    options: ["2900", "2950", "3000", "3050"],
+    correct: 2,
+    explanation: "Each term = n²×n!: 1×1=1, 4×2=8, 9×6=54, 16×24=384, 25×120=3000."
+  },
+  {
+    id: 32,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 3, 5, 9, 17, 33, 66",
+    options: ["9", "17", "33", "66"],
+    correct: 3,
+    explanation: "Each term = 2×previous−1: 3, 5, 9, 17, 33, 65. The term 66 should be 65, so 66 is wrong."
+  },
+  {
+    id: 33,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 9, 36, 100, 225, 441, ?",
+    options: ["676", "729", "784", "841"],
+    correct: 2,
+    explanation: "Sum of first n cubes = (n(n+1)/2)²: for n=7, (28)² = 784."
+  },
+  {
+    id: 34,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 4, 3, 16, 5, 36, ?",
+    options: ["6", "7", "8", "49"],
+    correct: 1,
+    explanation: "Term at position n equals n if n is odd, and n² if n is even: 1, 4, 3, 16, 5, 36, 7 (position 7 is odd, so term = 7)."
+  },
+  {
+    id: 35,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 5, 11, 17, 24, 29, 35",
+    options: ["17", "24", "29", "35"],
+    correct: 1,
+    explanation: "This is an AP with common difference 6: 5, 11, 17, 23, 29, 35. The term 24 should be 23, so 24 is wrong."
+  },
+  {
+    id: 36,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 9, 28, 65, 126, 217, ?",
+    options: ["338", "341", "344", "347"],
+    correct: 2,
+    explanation: "Each term = n³ + 1, whose 3rd differences are constant (=6): 1+1=2, 8+1=9, 27+1=28, 64+1=65, 125+1=126, 216+1=217, 343+1=344."
+  },
+  {
+    id: 37,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 3, 9, 13, 15, 45, 49, ?",
+    options: ["49", "51", "53", "55"],
+    correct: 1,
+    explanation: "Cyclic operations +2, ×3, +4 repeating: 1+2=3, 3×3=9, 9+4=13, 13+2=15, 15×3=45, 45+4=49, 49+2=51."
+  },
+  {
+    id: 38,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+    options: ["38", "40", "42", "44"],
+    correct: 2,
+    explanation: "Each term follows the falling factorial n!/(n-2)! = n(n-1): 2, 6, 12, 20, 30, 42 (for n=2..7)."
+  },
+  {
+    id: 39,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 2, 1, 3, 4, 7, 12, 18",
+    options: ["7", "12", "18", "4"],
+    correct: 1,
+    explanation: "This is the Lucas series (each term = sum of previous two): 2, 1, 3, 4, 7, 11, 18. The term 12 should be 11, so 12 is wrong."
+  },
+  {
+    id: 40,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 2, 6, 12, 25, 48, ?",
+    options: ["85", "88", "91", "94"],
+    correct: 2,
+    explanation: "Each term = (Fibonacci number) × (its position index): 1×1=1, 1×2=2, 2×3=6, 3×4=12, 5×5=25, 8×6=48, 13×7=91."
+  },
+  {
+    id: 41,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 3, 14, 39, 84, 155, ?",
+    options: ["254", "256", "258", "260"],
+    correct: 2,
+    explanation: "Each term = n³+n²+n: n=1:1+1+1=3; n=2:8+4+2=14; n=3:27+9+3=39; n=4:64+16+4=84; n=5:125+25+5=155; n=6:216+36+6=258."
+  },
+  {
+    id: 42,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 2, 3, 5, 9, 11, 13",
+    options: ["5", "9", "11", "13"],
+    correct: 1,
+    explanation: "This is the prime number series: 2, 3, 5, 7, 11, 13. The term 9 should be 7, so 9 is wrong."
+  },
+  {
+    id: 43,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 2, 4, 10, 28, 82, 244, ?",
+    options: ["726", "728", "730", "732"],
+    correct: 2,
+    explanation: "Differences triple each time: 2, 6, 18, 54, 162, next diff 486. So next term = 244+486 = 730."
+  },
+  {
+    id: 44,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 7, 14, 23, 36, ?",
+    options: ["45", "47", "49", "51"],
+    correct: 2,
+    explanation: "Each term = n² + nth prime: 1+2=3, 4+3=7, 9+5=14, 16+7=23, 25+11=36, 36+13=49."
+  },
+  {
+    id: 45,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 3, 7, 13, 21, 31, 44",
+    options: ["13", "21", "31", "44"],
+    correct: 3,
+    explanation: "This is the series n²+n+1 for n=1..6: 3, 7, 13, 21, 31, 43. The term 44 should be 43, so 44 is wrong."
+  },
+  {
+    id: 46,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 2, 6, 18, 50, 162, 486",
+    options: ["18", "50", "162", "486"],
+    correct: 1,
+    explanation: "This is a GP with ratio 3: 2, 6, 18, 54, 162, 486. The term 50 should be 54, so 50 is wrong."
+  },
+  {
+    id: 47,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 9, 64, 625, ?",
+    options: ["6666", "7776", "7256", "8000"],
+    correct: 1,
+    explanation: "Each term = (n+1)^n: 2¹=2, 3²=9, 4³=64, 5⁴=625, 6⁵=7776."
+  },
+  {
+    id: 48,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 1, 1, 2, 5, 14, 40, 132",
+    options: ["5", "14", "40", "132"],
+    correct: 2,
+    explanation: "This is the Catalan number series: 1, 1, 2, 5, 14, 42, 132. The term 40 should be 42, so 40 is wrong."
+  },
+  {
+    id: 49,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 3, 6, 12, 20, 48, 96",
+    options: ["12", "20", "48", "96"],
+    correct: 1,
+    explanation: "This is a GP with ratio 2: 3, 6, 12, 24, 48, 96. The term 20 should be 24, so 20 is wrong."
+  },
+  {
+    id: 50,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 1, 2, 5, 14, 42, ?",
+    options: ["120", "126", "132", "138"],
+    correct: 2,
+    explanation: "This is the Catalan number series: 1, 1, 2, 5, 14, 42, 132."
+  },
+  {
+    id: 51,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 3, 7, 14, 24, 36",
+    options: ["14", "24", "36", "7"],
+    correct: 1,
+    explanation: "Each term should equal n²+nth prime: 3, 7, 14, 23, 36. The term 24 should be 23, so 24 is wrong."
+  },
+  {
+    id: 52,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 1, 1, 2, 5, 16, 52, 203",
+    options: ["5", "16", "52", "203"],
+    correct: 1,
+    explanation: "This is the Bell number series: 1, 1, 2, 5, 15, 52, 203. The term 16 should be 15, so 16 is wrong."
+  },
+  {
+    id: 53,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 3, 6, 12, 24, ?",
+    options: ["44", "46", "48", "50"],
+    correct: 2,
+    explanation: "Each term = (sum of all previous terms) + 2: e.g. t4 = (1+3+6)+2 = 12; t5 = (1+3+6+12)+2 = 24; t6 = (1+3+6+12+24)+2 = 48."
+  },
+  {
+    id: 54,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 3, 10, 41, 206, ?",
+    options: ["1233", "1235", "1237", "1239"],
+    correct: 2,
+    explanation: "Two-step rule with evolving multiplier: ×2+1, ×3+1, ×4+1...: 1×2+1=3, 3×3+1=10, 10×4+1=41, 41×5+1=206, 206×6+1=1237."
+  },
+  {
+    id: 55,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 4, 15, 26, 38, 48, 59",
+    options: ["26", "38", "48", "59"],
+    correct: 1,
+    explanation: "This is an AP with common difference 11: 4, 15, 26, 37, 48, 59. The term 38 should be 37, so 38 is wrong."
+  },
+  {
+    id: 56,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 6, 15, 28, 45, 66, ?",
+    options: ["85", "88", "91", "94"],
+    correct: 2,
+    explanation: "Each term follows an² + bn + c with a=2, b=3, c=1: n=1:6, n=2:15, n=3:28, n=4:45, n=5:66, n=6: 2(36)+18+1=91."
+  },
+  {
+    id: 57,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 1, 4, 8, 9, 27, 16, 64, ?",
+    options: ["20", "23", "25", "28"],
+    correct: 2,
+    explanation: "The series alternates squares (1,4,9,16,25...) at odd positions and cubes (1,8,27,64...) at even positions. The next odd-position term is the 5th square: 25."
+  },
+  {
+    id: 58,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 4, 12, 48, 240, ?",
+    options: ["1400", "1440", "1480", "1520"],
+    correct: 1,
+    explanation: "The ratio between consecutive terms increases linearly (×2, ×3, ×4, ×5, ×6): 2×2=4, 4×3=12, 12×4=48, 48×5=240, 240×6=1440."
+  },
+  {
+    id: 59,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 2, 6, 12, 20, 32, 42",
+    options: ["12", "20", "32", "42"],
+    correct: 2,
+    explanation: "This is the n(n+1) series: 2, 6, 12, 20, 30, 42. The term 32 should be 30, so 32 is wrong."
+  },
+  {
+    id: 60,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 4, 5, 9, 27, 123, 723, ?",
+    options: ["5041", "5042", "5043", "5044"],
+    correct: 2,
+    explanation: "Each term = n! + 3: 1+3=4, 2+3=5, 6+3=9, 24+3=27, 120+3=123, 720+3=723, 5040+3=5043."
+  },
+  {
+    id: 61,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 2, 6, 12, 22, 30, 42",
+    options: ["12", "22", "30", "42"],
+    correct: 1,
+    explanation: "This is the product series n(n+1): 2, 6, 12, 20, 30, 42. The term 22 should be 20, so 22 is wrong."
+  },
+  {
+    id: 62,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 7, 16, 25, 35, 43, 52",
+    options: ["25", "35", "43", "52"],
+    correct: 1,
+    explanation: "This is an AP with common difference 9: 7, 16, 25, 34, 43, 52. The term 35 should be 34, so 35 is wrong."
+  },
+  {
+    id: 63,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 4, 16, 37, 58, ?",
+    options: ["85", "87", "89", "91"],
+    correct: 2,
+    explanation: "Each term = sum of squares of the digits of the previous term: 2²=4; 4²=16; 1²+6²=37; 3²+7²=58; 5²+8²=89."
+  },
+  {
+    id: 64,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 2, 9, 12, 25, 30, ?",
+    options: ["42", "45", "47", "49"],
+    correct: 3,
+    explanation: "Term at position n = n² if n is odd, n²−n if n is even: 1,2,9,12,25,30,49 (n=7, odd, so 7²=49)."
+  },
+  {
+    id: 65,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 2, 4, 7, 11, ?",
+    options: ["14", "15", "16", "17"],
+    correct: 2,
+    explanation: "This follows the linear recurrence tₙ = 2tₙ₋₁ − tₙ₋₂ + 1: 2(2)-1+1=4, 2(4)-2+1=7, 2(7)-4+1=11, 2(11)-7+1=16."
+  },
+  {
+    id: 66,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 14, 51, 124, 245, ?",
+    options: ["420", "423", "426", "429"],
+    correct: 2,
+    explanation: "Each term = 2n³−n: n=1:2-1=1; n=2:16-2=14; n=3:54-3=51; n=4:128-4=124; n=5:250-5=245; n=6:432-6=426."
+  },
+  {
+    id: 67,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 4, 12, 26, 46, 72, ?",
+    options: ["98", "101", "104", "107"],
+    correct: 2,
+    explanation: "Each term follows an² + bn + c with a=3, b=−1, c=2: n=6: 3(36)-6+2 = 104."
+  },
+  {
+    id: 68,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 5, 13, 21, 30, 37, 45",
+    options: ["21", "30", "37", "45"],
+    correct: 1,
+    explanation: "This is an AP with common difference 8: 5, 13, 21, 29, 37, 45. The term 30 should be 29, so 30 is wrong."
+  },
+  {
+    id: 69,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 2, 6, 14, 20, 30, 42",
+    options: ["14", "20", "30", "42"],
+    correct: 0,
+    explanation: "This is the n(n-1) series for n=2..7: 2, 6, 12, 20, 30, 42. The term 14 should be 12, so 14 is wrong."
+  },
+  {
+    id: 70,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 12, 27, 48, 75, 108, ?",
+    options: ["141", "144", "147", "150"],
+    correct: 2,
+    explanation: "This is the series 3n² for n=1,2,3...: 3, 12, 27, 48, 75, 108, 147 (n=7: 3×49=147)."
+  },
+  {
+    id: 71,
+    difficulty: "Hard",
+    question: "Find the next letter in the series: Z, X, U, Q, L, ?",
+    options: ["G", "F", "E", "H"],
+    correct: 1,
+    explanation: "Reverse letter series with increasing gaps of 2,3,4,5,6: Z(26)-2=X(24)-3=U(21)-4=Q(17)-5=L(12)-6=F(6)."
+  },
+  {
+    id: 72,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 4, 14, 36, 76, 140, ?",
+    options: ["224", "229", "234", "239"],
+    correct: 2,
+    explanation: "Each term = n³ + 3n: n=1:4, n=2:14, n=3:36, n=4:76, n=5:140, n=6: 216+18=234."
+  },
+  {
+    id: 73,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 4, 10, 20, 35, 56, ?",
+    options: ["78", "80", "82", "84"],
+    correct: 3,
+    explanation: "Tetrahedral numbers n(n+1)(n+2)/6: for n=7, 7×8×9/6 = 84."
+  },
+  {
+    id: 74,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 6, 15, 28, 55, ?",
+    options: ["74", "76", "78", "80"],
+    correct: 2,
+    explanation: "Each term = nth prime × n: 2×1=2, 3×2=6, 5×3=15, 7×4=28, 11×5=55, 13×6=78."
+  },
+  {
+    id: 75,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 4, 27, 256, ?",
+    options: ["2500", "3025", "3125", "3225"],
+    correct: 2,
+    explanation: "This is the nⁿ series: 1¹=1, 2²=4, 3³=27, 4⁴=256, 5⁵=3125."
+  },
+  {
+    id: 76,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 4, 16, 36, 68, 100, 144",
+    options: ["36", "68", "100", "144"],
+    correct: 1,
+    explanation: "This is the series (2n)²: 4, 16, 36, 64, 100, 144. The term 68 should be 64, so 68 is wrong."
+  },
+  {
+    id: 77,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 1, 8, 26, 64, 125, 216",
+    options: ["8", "26", "64", "125"],
+    correct: 1,
+    explanation: "This is the perfect cubes series: 1, 8, 27, 64, 125, 216. The term 26 should be 27, so 26 is wrong."
+  },
+  {
+    id: 78,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 2, 5, 9, 15, 25, 43, ?",
+    options: ["73", "75", "77", "79"],
+    correct: 2,
+    explanation: "1st differences are 3,4,6,10,18,34 and their 2nd differences form a GP (1,2,4,8,16 with r=2). The next 1st difference is 34+16=... giving next 1st difference 34, so next term = 43+34 = 77."
+  },
+  {
+    id: 79,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 3, 7, 16, 35, 74, ?",
+    options: ["149", "151", "153", "155"],
+    correct: 2,
+    explanation: "Multiplier stays ×2 but the added value increases by 1 each time: 3×2+1=7, 7×2+2=16, 16×2+3=35, 35×2+4=74, 74×2+5=153."
+  },
+  {
+    id: 80,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 3, 8, 15, 25, 35, 48",
+    options: ["15", "25", "35", "48"],
+    correct: 1,
+    explanation: "This is the series n²−1 for n=2..7: 3, 8, 15, 24, 35, 48. The term 25 should be 24, so 25 is wrong."
+  },
+  {
+    id: 81,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 3, 8, 17, 32, 57, ?",
+    options: ["96", "98", "100", "102"],
+    correct: 2,
+    explanation: "Each term = n² + 2ⁿ: 1+2=3, 4+4=8, 9+8=17, 16+16=32, 25+32=57, 36+64=100."
+  },
+  {
+    id: 82,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 1, 1, 2, 3, 6, 8, 13",
+    options: ["3", "6", "8", "13"],
+    correct: 1,
+    explanation: "This is a Fibonacci-type series (each term = sum of previous two): 1, 1, 2, 3, 5, 8, 13. The term 6 should be 5, so 6 is wrong."
+  },
+  {
+    id: 83,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 4, 13, 36, 97, 268, ?",
+    options: ["761", "763", "765", "767"],
+    correct: 2,
+    explanation: "Each term = 3ⁿ + n²: 3+1=4, 9+4=13, 27+9=36, 81+16=97, 243+25=268, 729+36=765."
+  },
+  {
+    id: 84,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 2, 8, 18, 32, 50, 72, ?",
+    options: ["90", "94", "98", "102"],
+    correct: 2,
+    explanation: "This is the series 2n² for n=1,2,3...: 2, 8, 18, 32, 50, 72, 98 (n=7: 2×49=98)."
+  },
+  {
+    id: 85,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 12, 24, 45, 57, 78, ?",
+    options: ["87", "90", "93", "96"],
+    correct: 1,
+    explanation: "Each term = reverse(previous term) + 3: reverse(12)=21+3=24; reverse(24)=42+3=45; reverse(45)=54+3=57; reverse(57)=75+3=78; reverse(78)=87+3=90."
+  },
+  {
+    id: 86,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 4, 8, 26, 122, 722, ?",
+    options: ["5040", "5041", "5042", "5043"],
+    correct: 2,
+    explanation: "Each term = n! + 2: 1+2=3, 2+2=4, 6+2=8, 24+2=26, 120+2=122, 720+2=722, 5040+2=5042."
+  },
+  {
+    id: 87,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 2, 8, 32, 130, 512, 2048",
+    options: ["32", "130", "512", "2048"],
+    correct: 1,
+    explanation: "This is a GP with ratio 4: 2, 8, 32, 128, 512, 2048. The term 130 should be 128, so 130 is wrong."
+  },
+  {
+    id: 88,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 4, 7, 14, 25, 40, ?",
+    options: ["53", "56", "59", "62"],
+    correct: 2,
+    explanation: "Each term follows an² + bn + c with a=2, b=−3, c=5: n=6: 2(36)-18+5 = 59."
+  },
+  {
+    id: 89,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 1, 4, 27, 260, 3125",
+    options: ["4", "27", "260", "3125"],
+    correct: 2,
+    explanation: "This is the nⁿ series: 1, 4, 27, 256, 3125. The term 260 should be 256, so 260 is wrong."
+  },
+  {
+    id: 90,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 2, 5, 10, 18, 26, 37",
+    options: ["10", "18", "26", "37"],
+    correct: 1,
+    explanation: "This is an n²+1 series (n=1..6): 2, 5, 10, 17, 26, 37. The term 18 should be 17, so 18 is wrong."
+  },
+  {
+    id: 91,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 0, 1, 5, 23, 119, 719, ?",
+    options: ["5037", "5038", "5039", "5040"],
+    correct: 2,
+    explanation: "Each term = n! − 1: 1-1=0, 2-1=1, 6-1=5, 24-1=23, 120-1=119, 720-1=719, 5040-1=5039."
+  },
+  {
+    id: 92,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 3, 8, 15, 24, 35, 49",
+    options: ["15", "24", "35", "49"],
+    correct: 3,
+    explanation: "This is the series n(n+2) for n=1..6: 3, 8, 15, 24, 35, 48. The term 49 should be 48, so 49 is wrong."
+  },
+  {
+    id: 93,
+    difficulty: "Hard",
+    question: "Find the next letter in the series: A, E, I, M, Q, ?",
+    options: ["S", "T", "U", "V"],
+    correct: 2,
+    explanation: "Letters at positions 1,5,9,13,17,21 (gap of 4 each time): the next letter at position 21 is U."
+  },
+  {
+    id: 94,
+    difficulty: "Very Hard",
+    question: "Find the wrong number in the series: 1, 16, 81, 250, 625",
+    options: ["16", "81", "250", "625"],
+    correct: 2,
+    explanation: "This is the n⁴ series: 1, 16, 81, 256, 625. The term 250 should be 256, so 250 is wrong."
+  },
+  {
+    id: 95,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 5, 20, 45, 80, 125, 180, ?",
+    options: ["235", "240", "245", "250"],
+    correct: 2,
+    explanation: "This is the series 5n² for n=1,2,3...: 5, 20, 45, 80, 125, 180, 245 (n=7: 5×49=245)."
+  },
+  {
+    id: 96,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 1, 6, 15, 28, 45, 66, ?",
+    options: ["87", "89", "91", "93"],
+    correct: 2,
+    explanation: "Hexagonal numbers n(2n-1): for n=7, 7×13 = 91."
+  },
+  {
+    id: 97,
+    difficulty: "Hard",
+    question: "Find the next number in the series: 3, 6, 11, 20, 37, 70, ?",
+    options: ["131", "133", "135", "137"],
+    correct: 2,
+    explanation: "Each term = 2ⁿ + n: 2+1=3, 4+2=6, 8+3=11, 16+4=20, 32+5=37, 64+6=70, 128+7=135."
+  },
+  {
+    id: 98,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 9, 15, 21, 27, 33, ?",
+    options: ["37", "38", "39", "40"],
+    correct: 2,
+    explanation: "Each term = ((n×2)+1)×3 for n=1,2,3...: ((1×2)+1)×3=9, ((2×2)+1)×3=15, ((3×2)+1)×3=21, ((4×2)+1)×3=27, ((5×2)+1)×3=33, ((6×2)+1)×3=39."
+  },
+  {
+    id: 99,
+    difficulty: "Very Hard",
+    question: "Find the next number in the series: 1, 2, 10, 3, 4, 11, 5, 8, 12, ?",
+    options: ["6", "7", "8", "9"],
+    correct: 1,
+    explanation: "Three interleaved sub-series: AP 1,3,5,7 (d=2) at positions 1,4,7,10; GP 2,4,8,16 (r=2) at positions 2,5,8,11; AP 10,11,12 (d=1) at positions 3,6,9. The missing term is the 4th term of the AP: 7."
+  },
+  {
+    id: 100,
+    difficulty: "Hard",
+    question: "Find the wrong number in the series: 3, 8, 13, 18, 24, 28",
+    options: ["18", "24", "28", "13"],
+    correct: 1,
+    explanation: "This is an AP with common difference 5: 3, 8, 13, 18, 23, 28. The term 24 should be 23, so 24 is wrong."
+  }
+];
