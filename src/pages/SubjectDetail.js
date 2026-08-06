@@ -33,19 +33,10 @@ function SubjectDetail() {
 
       <div className="topics-grid">
         {subject.topics.map(topic => (
-          topic.available ? (
-            <Link key={topic.id} to={`/topic/${topic.id}`} className="topic-card available">
-              <span className="topic-icon">{topic.icon}</span>
-              <span className="topic-name">{topic.name}</span>
-              <span className="topic-status available-badge">Available</span>
-            </Link>
-          ) : (
-            <div key={topic.id} className="topic-card locked">
-              <span className="topic-icon">{topic.icon}</span>
-              <span className="topic-name">{topic.name}</span>
-              <span className="topic-status locked-badge">Coming Soon</span>
-            </div>
-          )
+          <Link key={topic.id} to={`/topic/${topic.id}`} className="topic-card available">
+            <span className="topic-icon">{topic.icon}</span>
+            <span className="topic-name">{topic.name}</span>
+          </Link>
         ))}
       </div>
     </div>

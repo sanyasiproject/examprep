@@ -15,6 +15,27 @@ import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
 import * as percentageData from '../data/percentage';
 import * as profitLossData from '../data/profitLoss';
 import * as timeWorkData from '../data/timeWork';
+import * as readingComprehensionData from '../data/readingComprehension';
+import * as grammarData from '../data/grammar';
+import * as sentenceCorrectionData from '../data/sentenceCorrection';
+import * as paraJumblesData from '../data/paraJumbles';
+import * as clozeTestData from '../data/clozeTest';
+import * as currentAffairsData from '../data/currentAffairs';
+import * as indianHistoryData from '../data/indianHistory';
+import * as geographyData from '../data/geography';
+import * as indianPolityData from '../data/indianPolity';
+import * as economyData from '../data/economy';
+import * as scienceData from '../data/science';
+import * as ratioAndProportionData from '../data/ratioAndProportion';
+import * as mixturesAlligationsData from '../data/mixturesAlligations';
+import * as probabilityData from '../data/probability';
+import * as permutationCombinationData from '../data/permutationCombination';
+import * as pipesCisternsData from '../data/pipesCisterns';
+import * as numberSystemData from '../data/numberSystem';
+import * as dataInterpretationData from '../data/dataInterpretation';
+import * as trigonometryData from '../data/trigonometry';
+import * as algebraData from '../data/algebra';
+import * as geometryData from '../data/geometry';
 import './MockTestPage.css';
 
 const topicDataMap = {
@@ -32,6 +53,27 @@ const topicDataMap = {
   'percentage': percentageData,
   'profit-loss': profitLossData,
   'time-work': timeWorkData,
+  'reading-comprehension': readingComprehensionData,
+  'grammar': grammarData,
+  'sentence-correction': sentenceCorrectionData,
+  'para-jumbles': paraJumblesData,
+  'cloze-test': clozeTestData,
+  'current-affairs': currentAffairsData,
+  'indian-history': indianHistoryData,
+  'geography': geographyData,
+  'indian-polity': indianPolityData,
+  'economy': economyData,
+  'science': scienceData,
+  'ratio-proportion': ratioAndProportionData,
+  'mixtures-alligations': mixturesAlligationsData,
+  'probability': probabilityData,
+  'permutation-combination': permutationCombinationData,
+  'pipes-cisterns': pipesCisternsData,
+  'number-system': numberSystemData,
+  'data-interpretation': dataInterpretationData,
+  'trigonometry': trigonometryData,
+  'algebra': algebraData,
+  'geometry': geometryData,
 };
 
 const availableTopics = subjects
@@ -233,16 +275,40 @@ function MockTestPage() {
               {selectedTopics.length === availableTopics.length ? 'Deselect All' : 'Select All'}
             </button>
           </div>
-          <div className="mt-topic-grid">
-            {availableTopics.map(topic => (
-              <button
-                key={topic.id}
-                className={`mt-topic-chip ${selectedTopics.includes(topic.id) ? 'selected' : ''}`}
-                onClick={() => toggleTopic(topic.id)}
-              >
-                <span className="mt-topic-icon">{topic.icon}</span>
-                <span>{topic.name}</span>
-              </button>
+          <div className="mt-topic-groups">
+            {subjects.filter(s => s.topics.some(t => t.available && topicDataMap[t.id])).map(subject => (
+              <div key={subject.id} className="mt-subject-group">
+                <div className="mt-subject-header">
+                  <span className="mt-subject-icon" style={{ background: subject.color + '20', color: subject.color }}>{subject.icon}</span>
+                  <span className="mt-subject-name">{subject.name}</span>
+                  <button
+                    className="mt-subject-toggle"
+                    onClick={() => {
+                      const ids = subject.topics.filter(t => t.available && topicDataMap[t.id]).map(t => t.id);
+                      const allSelected = ids.every(id => selectedTopics.includes(id));
+                      if (allSelected) {
+                        setSelectedTopics(prev => prev.filter(id => !ids.includes(id)));
+                      } else {
+                        setSelectedTopics(prev => [...new Set([...prev, ...ids])]);
+                      }
+                    }}
+                  >
+                    {subject.topics.filter(t => t.available && topicDataMap[t.id]).every(t => selectedTopics.includes(t.id)) ? 'Deselect' : 'Select All'}
+                  </button>
+                </div>
+                <div className="mt-topic-grid">
+                  {subject.topics.filter(t => t.available && topicDataMap[t.id]).map(topic => (
+                    <button
+                      key={topic.id}
+                      className={`mt-topic-chip ${selectedTopics.includes(topic.id) ? 'selected' : ''}`}
+                      onClick={() => toggleTopic(topic.id)}
+                    >
+                      <span className="mt-topic-icon">{topic.icon}</span>
+                      <span>{topic.name}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
             ))}
           </div>
           {selectedTopics.length > 0 && (

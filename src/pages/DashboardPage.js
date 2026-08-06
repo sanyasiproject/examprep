@@ -11,6 +11,27 @@ import * as directionSenseData from '../data/directionSense';
 import * as puzzlesData from '../data/puzzles';
 import * as seatingArrangementData from '../data/seatingArrangement';
 import * as vocabularyData from '../data/vocabulary';
+import * as readingComprehensionData from '../data/readingComprehension';
+import * as grammarData from '../data/grammar';
+import * as sentenceCorrectionData from '../data/sentenceCorrection';
+import * as paraJumblesData from '../data/paraJumbles';
+import * as clozeTestData from '../data/clozeTest';
+import * as currentAffairsData from '../data/currentAffairs';
+import * as indianHistoryData from '../data/indianHistory';
+import * as geographyData from '../data/geography';
+import * as indianPolityData from '../data/indianPolity';
+import * as economyData from '../data/economy';
+import * as scienceData from '../data/science';
+import * as ratioAndProportionData from '../data/ratioAndProportion';
+import * as mixturesAlligationsData from '../data/mixturesAlligations';
+import * as probabilityData from '../data/probability';
+import * as permutationCombinationData from '../data/permutationCombination';
+import * as pipesCisternsData from '../data/pipesCisterns';
+import * as numberSystemData from '../data/numberSystem';
+import * as dataInterpretationData from '../data/dataInterpretation';
+import * as trigonometryData from '../data/trigonometry';
+import * as algebraData from '../data/algebra';
+import * as geometryData from '../data/geometry';
 import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
 import * as percentageData from '../data/percentage';
 import * as profitLossData from '../data/profitLoss';
@@ -28,6 +49,27 @@ const topicDataMap = {
   'puzzles': puzzlesData,
   'seating-arrangement': seatingArrangementData,
   'vocabulary': vocabularyData,
+  'reading-comprehension': readingComprehensionData,
+  'grammar': grammarData,
+  'sentence-correction': sentenceCorrectionData,
+  'para-jumbles': paraJumblesData,
+  'cloze-test': clozeTestData,
+  'current-affairs': currentAffairsData,
+  'indian-history': indianHistoryData,
+  'geography': geographyData,
+  'indian-polity': indianPolityData,
+  'economy': economyData,
+  'science': scienceData,
+  'ratio-proportion': ratioAndProportionData,
+  'mixtures-alligations': mixturesAlligationsData,
+  'probability': probabilityData,
+  'permutation-combination': permutationCombinationData,
+  'pipes-cisterns': pipesCisternsData,
+  'number-system': numberSystemData,
+  'data-interpretation': dataInterpretationData,
+  'trigonometry': trigonometryData,
+  'algebra': algebraData,
+  'geometry': geometryData,
   'simple-compound-interest': simpleCompoundInterestData,
   'percentage': percentageData,
   'profit-loss': profitLossData,

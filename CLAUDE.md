@@ -29,7 +29,7 @@ React exam prep app for competitive exams (SSC, Bank PO, IBPS, CAT). Dark/light 
 | `src/data/subjects.js` | Master list of subjects & topics. Set `available: true` to enable a topic |
 | `src/pages/TopicPage.js` | Renders ANY topic — imports all data files via `topicDataMap` |
 | `src/pages/TopicPage.css` | All topic page styles (theory, formulas, MCQs, favorites, score tracker) |
-| `src/pages/MockTestPage.js` | Mock test setup → test → results → PDF export |
+| `src/pages/MockTestPage.js` | Mock test setup → test → results → PDF export. Topics grouped by subject |
 | `src/pages/MockTestPage.css` | Mock test styles + `@media print` for PDF |
 | `src/pages/DashboardPage.js` | Performance overview, test history, wrong answers review |
 | `src/pages/DashboardPage.css` | Dashboard styles |
@@ -49,11 +49,23 @@ export const easyMcqQuestions = [{id, question, options, correct, explanation, d
 export const mcqQuestions = [{id, question, options, correct, explanation, difficulty}, ...];     // 100 MCQs
 ```
 
-Current data files:
+All data files:
+
+**Mathematics (15 files)**
 - `speedTimeDistance.js`, `percentage.js`, `profitLoss.js`, `simpleCompoundInterest.js`, `timeWork.js`
+- `ratioAndProportion.js`, `pipesCisterns.js`, `mixturesAlligations.js`, `numberSystem.js`
+- `algebra.js`, `geometry.js`, `permutationCombination.js`, `probability.js`, `trigonometry.js`, `dataInterpretation.js`
+
+**English (6 files)**
+- `readingComprehension.js`, `grammar.js`, `sentenceCorrection.js`, `paraJumbles.js`, `clozeTest.js`
+- `vocabulary.js` (special: exports `wordList` instead of `formulas`, has 500 words with {word, meaning, example, difficulty})
+
+**Logical Reasoning (8 files)**
 - `seriesReasoning.js`, `bloodRelations.js`, `codingDecoding.js`, `directionSense.js`
 - `seatingArrangement.js`, `syllogism.js`, `puzzles.js`, `inequality.js`
-- `vocabulary.js` (special: exports `wordList` instead of `formulas`, has 500 words with {word, meaning, example, difficulty})
+
+**General Awareness (6 files)**
+- `currentAffairs.js`, `indianHistory.js`, `geography.js`, `indianPolity.js`, `economy.js`, `science.js`
 
 ---
 
@@ -87,6 +99,7 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 ## How to Add a New Subject Section
 1. Add new subject object in `src/data/subjects.js` with id, name, icon, color, description, topics array
 2. Topics within it follow the same "How to Add a New Topic" flow above
+3. MockTestPage automatically groups topics by subject — no extra wiring needed
 
 ---
 
@@ -109,6 +122,8 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 ```js
 { id: 1, question: "...", options: ["A","B","C","D"], correct: 0-3, explanation: "...", difficulty: "Easy"|"Medium"|"Hard"|"Very Hard" }
 ```
+
+### Important: explanation strings MUST be single-line (no newlines inside the string). Use regular double-quoted strings, NOT template literals.
 
 ### Theory Format
 ```js
@@ -141,7 +156,8 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 - Vocabulary topic has "Word List" tab instead of Formulas (500 words, search + difficulty filter)
 
 ### Mock Test (MockTestPage.js)
-- Select topics (multi-select with Select All)
+- Select topics grouped by subject (Mathematics, English, Logical Reasoning, General Awareness)
+- Per-subject "Select All" button + global "Select All"
 - Choose question count (10/20/30/50/75/100 + custom input)
 - Set timer (5-120 min presets + custom input)
 - Test: timer, question nav grid, no topic tags during test
@@ -178,24 +194,19 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 
 ---
 
-## Current Status (14 topics, 2800+ MCQs)
+## Current Status: COMPLETE (35 topics, 7,000 MCQs)
 
-### Mathematics (5/15 available)
-- Speed, Time & Distance ✅
-- Percentage ✅
-- Profit & Loss ✅
-- Simple & Compound Interest ✅
-- Time & Work ✅
-- Ratio & Proportion, Pipes & Cisterns, Mixtures, Number System, Algebra, Geometry, P&C, Probability, Trigonometry, DI — not yet
+### Mathematics (15/15) ✅
+Speed Time & Distance, Percentage, Profit & Loss, Simple & Compound Interest, Time & Work, Ratio & Proportion, Pipes & Cisterns, Mixtures & Alligations, Number System, Algebra, Geometry & Mensuration, Permutation & Combination, Probability, Trigonometry, Data Interpretation
 
-### English (1/6 available)
-- Vocabulary ✅ (500 words + MCQs)
-- RC, Grammar, Sentence Correction, Para Jumbles, Cloze Test — not yet
+### English (6/6) ✅
+Reading Comprehension, Grammar & Usage, Vocabulary (500 words + MCQs), Sentence Correction, Para Jumbles, Cloze Test
 
-### Logical Reasoning (8/8 available) ✅ Complete
-- Blood Relations, Coding-Decoding, Direction Sense, Seating Arrangement, Syllogism, Puzzles, Inequality, Number & Letter Series
+### Logical Reasoning (8/8) ✅
+Blood Relations, Coding-Decoding, Direction Sense, Seating Arrangement, Syllogism, Puzzles, Inequality, Number & Letter Series
 
-### General Awareness (0/6) — comingSoon: true
+### General Awareness (6/6) ✅
+Current Affairs, Indian History, Geography, Indian Polity, Economy & Banking, General Science
 
 ---
 
