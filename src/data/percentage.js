@@ -509,1608 +509,3009 @@ export const sampleQuestions = [
   }
 ];
 
-export const easyMcqQuestions = [
-  {
-    id: 1,
-    difficulty: "Medium",
-    question: "What is 35% of 640?",
-    options: ["224", "214", "204", "234"],
-    correct: 0,
-    explanation: "35% of 640 = (35/100) × 640 = 224. Shortcut: 30% = 192, 5% = 32, total = 224."
-  },
-  {
-    id: 2,
-    difficulty: "Medium",
-    question: "Express 7/20 as a percentage.",
-    options: ["30%", "35%", "40%", "45%"],
-    correct: 1,
-    explanation: "7/20 = (7/20) × 100 = 35%. Alternatively, 7/20 = 35/100 = 35%."
-  },
-  {
-    id: 3,
-    difficulty: "Medium",
-    question: "If the price of an item increases from Rs 450 to Rs 540, what is the percentage increase?",
-    options: ["20%", "18%", "15%", "22%"],
-    correct: 0,
-    explanation: "Increase = 540 − 450 = 90. % Increase = (90/450) × 100 = 20%. Shortcut: 90/450 = 1/5 = 20%."
-  },
-  {
-    id: 4,
-    difficulty: "Medium",
-    question: "45 is what percentage of 180?",
-    options: ["20%", "25%", "30%", "35%"],
-    correct: 1,
-    explanation: "45/180 = 1/4 = 25%."
-  },
-  {
-    id: 5,
-    difficulty: "Medium",
-    question: "A shirt originally priced at Rs 800 is sold at a 15% discount. What is the selling price?",
-    options: ["Rs 680", "Rs 670", "Rs 660", "Rs 690"],
-    correct: 0,
-    explanation: "Discount = 15% of 800 = 120. SP = 800 − 120 = 680."
-  },
-  {
-    id: 6,
-    difficulty: "Medium",
-    question: "What percentage of 250 is 37.5?",
-    options: ["12%", "13%", "14%", "15%"],
-    correct: 3,
-    explanation: "37.5/250 = 375/2500 = 15/100 = 15%."
-  },
-  {
-    id: 7,
-    difficulty: "Medium",
-    question: "The population of a village increases by 5% annually. If the current population is 20,000, what will it be after 1 year?",
-    options: ["20, 500", "20, 800", "21, 000", "21, 500"],
-    correct: 0,
-    explanation: "After 1 year = 20000 × 1.05 = 21000."
-  },
-  {
-    id: 8,
-    difficulty: "Medium",
-    question: "A machine bought for Rs 1,00,000 depreciates at 10% per year. What is its value after 1 year?",
-    options: ["Rs 89, 000", "Rs 88, 000", "Rs 90, 000", "Rs 91, 000"],
-    correct: 0,
-    explanation: "Depreciation = 10% of 100000 = 10000. Value = 100000 − 10000 = 90000."
-  },
-  {
-    id: 9,
-    difficulty: "Medium",
-    question: "Convert 62.5% to a fraction in lowest terms.",
-    options: ["3/5", "5/8", "7/10", "2/3"],
-    correct: 1,
-    explanation: "62.5% = 62.5/100 = 625/1000 = 5/8."
-  },
-  {
-    id: 10,
-    difficulty: "Medium",
-    question: "If A's income is Rs 15,000 and he saves 20% of it, what is his expenditure?",
-    options: ["Rs 11, 000", "Rs 11, 500", "Rs 12, 000", "Rs 12, 500"],
-    correct: 0,
-    explanation: "Savings = 20% of 15000 = 3000. Expenditure = 15000 − 3000 = 12000."
-  },
-  {
-    id: 11,
-    difficulty: "Medium",
-    question: "A number is increased by 10% and then the resulting number is decreased by 10%. The net change is:",
-    options: ["0%", "−1%", "1%", "−2%"],
-    correct: 1,
-    explanation: "Net change = −x²/100 = −100/100 = −1%. So there is a 1% decrease."
-  },
-  {
-    id: 12,
-    difficulty: "Medium",
-    question: "What is 12.5% of 480?",
-    options: ["60", "56", "48", "64"],
-    correct: 0,
-    explanation: "12.5% = 1/8. So 480/8 = 60."
-  },
-  {
-    id: 13,
-    difficulty: "Medium",
-    question: "If the salary of a worker increases from Rs 8,000 to Rs 10,000, the percentage increase is:",
-    options: ["20%", "25%", "30%", "15%"],
-    correct: 1,
-    explanation: "Increase = 2000. % Increase = (2000/8000) × 100 = 25%."
-  },
-  {
-    id: 14,
-    difficulty: "Medium",
-    question: "An article is sold for Rs 540 at a profit of 8%. What was the cost price?",
-    options: ["Rs 500", "Rs 495", "Rs 490", "Rs 510"],
-    correct: 0,
-    explanation: "CP = SP × 100/(100 + Profit%) = 540 × 100/108 = 500."
-  },
-  {
-    id: 15,
-    difficulty: "Medium",
-    question: "Express 0.045 as a percentage.",
-    options: ["0.45%", "4.5%", "45%", "0.045%"],
-    correct: 1,
-    explanation: "0.045 × 100 = 4.5%."
-  },
-  {
-    id: 16,
-    difficulty: "Medium",
-    question: "In a class of 80 students, 60% are boys. How many girls are there?",
-    options: ["32", "30", "28", "34"],
-    correct: 0,
-    explanation: "Boys = 60% of 80 = 48. Girls = 80 − 48 = 32."
-  },
-  {
-    id: 17,
-    difficulty: "Medium",
-    question: "Two numbers are respectively 20% and 50% more than a third number. What percentage is the first number of the second?",
-    options: ["80%", "75%", "70%", "85%"],
-    correct: 0,
-    explanation: "Let the third number = 100. First = 120, Second = 150. First as % of second = (120/150) × 100 = 80%."
-  },
-  {
-    id: 18,
-    difficulty: "Medium",
-    question: "If 20% of a number is 70, what is the number?",
-    options: ["300", "350", "400", "280"],
-    correct: 1,
-    explanation: "20% of x = 70 → x = 70 × 100/20 = 350."
-  },
-  {
-    id: 19,
-    difficulty: "Medium",
-    question: "A shopkeeper marks up his goods by 40% and then offers a 10% discount. His profit percentage is:",
-    options: ["24%", "26%", "28%", "30%"],
-    correct: 1,
-    explanation: "Net effect = 40 − 10 − (40×10)/100 = 30 − 4 = 26%. Profit is 26%."
-  },
-  {
-    id: 20,
-    difficulty: "Medium",
-    question: "What is 150% of 80?",
-    options: ["120", "110", "100", "130"],
-    correct: 0,
-    explanation: "150% of 80 = (150/100) × 80 = 1.5 × 80 = 120."
-  },
-  {
-    id: 21,
-    difficulty: "Medium",
-    question: "The price of rice increases by 30%. By what percentage must consumption be reduced to keep expenditure unchanged?",
-    options: ["23.08%", "21.5%", "20%", "25%"],
-    correct: 0,
-    explanation: "Required reduction = [increase/(100 + increase)] × 100 = (30/130) × 100 = 23.08%."
-  },
-  {
-    id: 22,
-    difficulty: "Medium",
-    question: "A value increases by 20% and then by 25%. The total percentage increase is:",
-    options: ["50%", "47.5%", "45%", "52.5%"],
-    correct: 0,
-    explanation: "Net = 20 + 25 + (20×25)/100 = 45 + 5 = 50%."
-  },
-  {
-    id: 23,
-    difficulty: "Medium",
-    question: "If 30% of a class of 150 students failed in English and 25% failed in Hindi, and 10% failed in both, what percentage passed in both?",
-    options: ["55%", "50%", "45%", "60%"],
-    correct: 0,
-    explanation: "Failed in at least one = 30 + 25 − 10 = 45%. Passed in both = 100 − 45 = 55%."
-  },
-  {
-    id: 24,
-    difficulty: "Medium",
-    question: "What fraction is 16.67%?",
-    options: ["1/5", "1/6", "1/7", "1/8"],
-    correct: 1,
-    explanation: "16.67% = 16.67/100 = 1/6. This is a standard fraction-percentage equivalent."
-  },
-  {
-    id: 25,
-    difficulty: "Medium",
-    question: "A earns 25% more than B. B earns what percent less than A?",
-    options: ["15%", "20%", "22%", "25%"],
-    correct: 1,
-    explanation: "If A is x% more than B, then B is [x/(100+x)] × 100 % less than A. = (25/125) × 100 = 20%."
-  },
-  {
-    id: 26,
-    difficulty: "Medium",
-    question: "In an election between two candidates, 75% of the voters cast their votes. The winning candidate got 60% of the votes cast and won by 1500 votes. Find the total number of registered voters.",
-    options: ["10000", "9000", "8000", "12000"],
-    correct: 0,
-    explanation: "Winner got 60%, loser got 40% of votes cast. Difference = 20% of votes cast = 1500. Votes cast = 7500. Votes cast = 75% of registered. Registered = 7500/0.75 = 10000."
-  },
-  {
-    id: 27,
-    difficulty: "Medium",
-    question: "A man spends 75% of his income. If his income increases by 20% and expenditure increases by 10%, what is the percentage increase in his savings?",
-    options: ["40%", "50%", "55%", "60%"],
-    correct: 1,
-    explanation: "Let income = 100, expenditure = 75, savings = 25. New income = 120, new expenditure = 75 × 1.1 = 82.5. New savings = 120 − 82.5 = 37.5. % increase = (12.5/25) × 100 = 50%."
-  },
-  {
-    id: 28,
-    difficulty: "Easy",
-    question: "Express 3/8 as a percentage.",
-    options: ["37.5%", "35%", "33.5%", "38.5%"],
-    correct: 0,
-    explanation: "3/8 = (3/8) × 100 = 37.5%."
-  },
-  {
-    id: 29,
-    difficulty: "Medium",
-    question: "The ratio of A to B is 3:5. A is what percentage of B?",
-    options: ["60%", "55%", "50%", "65%"],
-    correct: 0,
-    explanation: "A/B = 3/5 = 0.6 = 60%. So A is 60% of B."
-  },
-  {
-    id: 30,
-    difficulty: "Medium",
-    question: "A student gets 80 marks out of 120. What percentage above or below 50% marks does the student score?",
-    options: ["14.67% above", "16.67% above", "18.67% above", "12.67% above"],
-    correct: 1,
-    explanation: "Percentage scored = (80/120) × 100 = 66.67%. Difference from 50% = 16.67 percentage points above."
-  },
-  {
-    id: 31,
-    difficulty: "Medium",
-    question: "If a number x is 20% less than another number y, then y is what percent more than x?",
-    options: ["25%", "22.5%", "20%", "30%"],
-    correct: 0,
-    explanation: "If x is 20% less than y: x = 0.8y, so y = x/0.8 = 1.25x. y is 25% more than x. Formula: [20/(100−20)] × 100 = 25%."
-  },
-  {
-    id: 32,
-    difficulty: "Easy",
-    question: "What is 8.33% of 360?",
-    options: ["28", "30", "32", "36"],
-    correct: 1,
-    explanation: "8.33% = 1/12. So 360/12 = 30."
-  },
-  {
-    id: 33,
-    difficulty: "Medium",
-    question: "A mixture has 40 litres of milk and 10 litres of water. What percentage of the mixture is water?",
-    options: ["20%", "18%", "15%", "25%"],
-    correct: 0,
-    explanation: "Total mixture = 40 + 10 = 50 litres. Water percentage = (10/50) × 100 = 20%."
-  },
-  {
-    id: 34,
-    difficulty: "Medium",
-    question: "A sum of Rs 5000 amounts to Rs 5800 in 2 years at simple interest. The rate of interest is:",
-    options: ["8%", "7%", "6%", "9%"],
-    correct: 0,
-    explanation: "SI = 5800 − 5000 = 800. R = (SI × 100)/(P × T) = (800 × 100)/(5000 × 2) = 8%."
-  },
-  {
-    id: 35,
-    difficulty: "Medium",
-    question: "A reduction of 20% in the price of apples enables a buyer to get 5 more apples for Rs 400. Find the reduced price per apple.",
-    options: ["Rs 16", "Rs 15", "Rs 14", "Rs 18"],
-    correct: 0,
-    explanation: "Let original price = P per apple. Original count = 400/P. New price = 0.8P. New count = 400/0.8P = 500/P. Extra apples = 500/P − 400/P = 100/P = 5. So P = 20. Reduced price = 0.8 × 20 = 16."
-  },
-  {
-    id: 36,
-    difficulty: "Easy",
-    question: "What is 75% of 320?",
-    options: ["240", "230", "220", "250"],
-    correct: 0,
-    explanation: "75% = 3/4. So 320 × 3/4 = 240."
-  },
-  {
-    id: 37,
-    difficulty: "Medium",
-    question: "A fruit seller had some oranges. He sells 40% oranges and still has 420 oranges. How many oranges did he originally have?",
-    options: ["700", "650", "600", "750"],
-    correct: 0,
-    explanation: "He sold 40%, so 60% remain. 60% of original = 420. Original = 420 × 100/60 = 700."
-  },
-  {
-    id: 38,
-    difficulty: "Medium",
-    question: "After two successive discounts of 10% and 20%, an article is sold for Rs 576. What was the original price?",
-    options: ["Rs 800", "Rs 780", "Rs 750", "Rs 820"],
-    correct: 0,
-    explanation: "After 10% discount: price = 0.9 × Original. After 20%: 0.8 × 0.9 × Original = 0.72 × Original = 576. Original = 576/0.72 = 800."
-  },
-  {
-    id: 39,
-    difficulty: "Easy",
-    question: "6 is what percent of 24?",
-    options: ["20%", "25%", "30%", "15%"],
-    correct: 1,
-    explanation: "6/24 = 1/4 = 25%."
-  },
-  {
-    id: 40,
-    difficulty: "Medium",
-    question: "If the side of a square is increased by 25%, by what percent does the area increase?",
-    options: ["50%", "50.25%", "62.5%", "56.25%"],
-    correct: 3,
-    explanation: "% change in area = 2 × 25 + 25²/100 = 50 + 6.25 = 56.25%."
-  },
-  {
-    id: 41,
-    difficulty: "Medium",
-    question: "A man saves 10% of his income. If his income increases by 20% and he still saves the same percentage, by what percentage does his savings increase?",
-    options: ["10%", "15%", "25%", "20%"],
-    correct: 3,
-    explanation: "Let income = 100, savings = 10. New income = 120, new savings = 10% of 120 = 12. % increase in savings = (2/10) × 100 = 20%."
-  },
-  {
-    id: 42,
-    difficulty: "Medium",
-    question: "A trader marks his goods 50% above cost price and gives a 20% discount. His profit percent is:",
-    options: ["18%", "20%", "22%", "24%"],
-    correct: 1,
-    explanation: "Net = 50 − 20 − (50×20)/100 = 30 − 10 = 20%. Profit = 20%."
-  },
-  {
-    id: 43,
-    difficulty: "Easy",
-    question: "What is 200% of 45?",
-    options: ["80", "85", "95", "90"],
-    correct: 3,
-    explanation: "200% of 45 = 2 × 45 = 90."
-  },
-  {
-    id: 44,
-    difficulty: "Medium",
-    question: "A person spends 40% on food, 25% on rent, 15% on transport, and saves the rest. If the monthly income is Rs 50,000, what are the savings?",
-    options: ["Rs 8,000", "Rs 9,000", "Rs 11,000", "Rs 10,000"],
-    correct: 3,
-    explanation: "Total expenditure % = 40 + 25 + 15 = 80%. Savings = 20% of 50000 = 10000."
-  },
-  {
-    id: 45,
-    difficulty: "Medium",
-    question: "The population of a town decreases by 10% per year. If the current population is 81,000, what was it 2 years ago?",
-    options: ["96,000", "98,000", "102,000", "100,000"],
-    correct: 3,
-    explanation: "Let original = P. P × (0.9)² = 81000. P × 0.81 = 81000. P = 100000."
-  },
-  {
-    id: 46,
-    difficulty: "Easy",
-    question: "Convert 33.33% to a fraction.",
-    options: ["1/4", "1/3", "2/5", "3/10"],
-    correct: 1,
-    explanation: "33.33% = 33.33/100 = 1/3."
-  },
-  {
-    id: 47,
-    difficulty: "Medium",
-    question: "An item costs Rs 1200 after a 25% increase. What was the original price?",
-    options: ["Rs 900", "Rs 940", "Rs 980", "Rs 960"],
-    correct: 3,
-    explanation: "Original × 1.25 = 1200. Original = 1200/1.25 = 960. Shortcut: 25% increase means multiplier is 5/4, so original = 1200 × 4/5 = 960."
-  },
-  {
-    id: 48,
-    difficulty: "Medium",
-    question: "10% of 10% of 10% of 10000 equals:",
-    options: ["1", "10", "100", "1000"],
-    correct: 1,
-    explanation: "10% of 10000 = 1000. 10% of 1000 = 100. 10% of 100 = 10."
-  },
-  {
-    id: 49,
-    difficulty: "Easy",
-    question: "If a number is decreased by 50%, the result is 60. What is the original number?",
-    options: ["100", "110", "130", "120"],
-    correct: 3,
-    explanation: "50% of original = 60. Original = 60 × 100/50 = 120."
-  },
-  {
-    id: 50,
-    difficulty: "Medium",
-    question: "A company's revenue increased from Rs 2.5 lakhs to Rs 3 lakhs. The percentage increase is:",
-    options: ["15%", "18%", "22%", "20%"],
-    correct: 3,
-    explanation: "Increase = 50000. % Increase = (50000/250000) × 100 = 20%."
-  },
-  {
-    id: 51,
-    difficulty: "Medium",
-    question: "The salary of a person was decreased by 30% and subsequently increased by 30%. How much percent does he lose?",
-    options: ["6%", "7%", "8%", "9%"],
-    correct: 3,
-    explanation: "Net change = −x²/100 = −(30)²/100 = −9%. The person loses 9%."
-  },
-  {
-    id: 52,
-    difficulty: "Medium",
-    question: "In a basket, the ratio of red to green apples is 2:3. What percentage of apples are red?",
-    options: ["30%", "35%", "45%", "40%"],
-    correct: 3,
-    explanation: "Red = 2 parts, Total = 2 + 3 = 5 parts. Red % = (2/5) × 100 = 40%."
-  },
-  {
-    id: 53,
-    difficulty: "Medium",
-    question: "A vendor bought toffees at 6 for a rupee and sold them at 5 for a rupee. His profit percent is:",
-    options: ["16.67%", "18%", "25%", "20%"],
-    correct: 3,
-    explanation: "CP of 1 toffee = 1/6. SP of 1 toffee = 1/5. Profit = 1/5 − 1/6 = 1/30. Profit% = (1/30)/(1/6) × 100 = (1/30 × 6) × 100 = 20%."
-  },
-  {
-    id: 54,
-    difficulty: "Easy",
-    question: "Express 5/6 as a percentage (approx).",
-    options: ["80.33%", "82.33%", "85.33%", "83.33%"],
-    correct: 3,
-    explanation: "5/6 × 100 = 500/6 = 83.33%."
-  },
-  {
-    id: 55,
-    difficulty: "Medium",
-    question: "A person's income increases by 15% but the tax rate on income increases from 10% to 13%. The net increase in the amount of tax paid is:",
-    options: ["46%", "49.5%", "52%", "42%"],
-    correct: 1,
-    explanation: "Let income = 100. Old tax = 10% of 100 = 10. New income = 115. New tax = 13% of 115 = 14.95. % increase in tax = (4.95/10) × 100 = 49.5%."
-  },
-  {
-    id: 56,
-    difficulty: "Medium",
-    question: "If 120% of a number is 360, then 80% of the same number is:",
-    options: ["220", "230", "250", "240"],
-    correct: 3,
-    explanation: "120% of N = 360 → N = 300. 80% of 300 = 240."
-  },
-  {
-    id: 57,
-    difficulty: "Medium",
-    question: "A student must score 40% to pass. She gets 178 and fails by 22 marks. What are the maximum marks?",
-    options: ["450", "475", "550", "500"],
-    correct: 3,
-    explanation: "Passing marks = 178 + 22 = 200. 40% of max = 200. Max = 200/0.4 = 500."
-  },
-  {
-    id: 58,
-    difficulty: "Easy",
-    question: "25% of 25% of a number is 25. What is the number?",
-    options: ["200", "300", "500", "400"],
-    correct: 3,
-    explanation: "25% of 25% of x = 25. (1/4)(1/4)x = 25. x/16 = 25. x = 400."
-  },
-  {
-    id: 59,
-    difficulty: "Medium",
-    question: "A book is sold for Rs 460 at a loss of 8%. What is the cost price?",
-    options: ["Rs 490", "Rs 495", "Rs 510", "Rs 500"],
-    correct: 3,
-    explanation: "CP = SP × 100/(100 − Loss%) = 460 × 100/92 = 500."
-  },
-  {
-    id: 60,
-    difficulty: "Medium",
-    question: "The length of a rectangle is increased by 40% and width decreased by 20%. What is the change in area?",
-    options: ["8% increase", "10% increase", "14% increase", "12% increase"],
-    correct: 3,
-    explanation: "Net change in area = 40 − 20 − (40 × 20)/100 = 20 − 8 = 12%. Area increases by 12%."
-  },
-  {
-    id: 61,
-    difficulty: "Medium",
-    question: "A person's monthly income is Rs 30,000. He pays 5% of it as professional tax. After paying the tax, he spends 20% on rent. What amount does he spend on rent?",
-    options: ["Rs 5,500", "Rs 5,600", "Rs 5,800", "Rs 5,700"],
-    correct: 3,
-    explanation: "After tax: 30000 × 0.95 = 28500. Rent = 20% of 28500 = 5700."
-  },
-  {
-    id: 62,
-    difficulty: "Easy",
-    question: "Express 11.11% as a fraction in lowest terms.",
-    options: ["1/8", "1/9", "1/10", "1/11"],
-    correct: 1,
-    explanation: "11.11% = 11.11/100 = 1/9. Standard fraction-percentage equivalent."
-  },
-  {
-    id: 63,
-    difficulty: "Medium",
-    question: "A certain factory employed 600 men, 200 women, and 200 children. The average daily wage for a man is Rs 25, for a woman Rs 20, and for a child Rs 8. The average daily wage of the entire factory per person is:",
-    options: ["Rs 19.80", "Rs 20.20", "Rs 21.00", "Rs 20.60"],
-    correct: 3,
-    explanation: "Total wages = 600×25 + 200×20 + 200×8 = 15000 + 4000 + 1600 = 20600. Total persons = 1000. Average = 20600/1000 = Rs 20.60."
-  },
-  {
-    id: 64,
-    difficulty: "Medium",
-    question: "The price of sugar rose by 20%. By how much percent must a household reduce its consumption to maintain the same expenditure?",
-    options: ["12.5%", "15%", "18%", "16.67%"],
-    correct: 3,
-    explanation: "Reduction = [20/(100+20)] × 100 = 20/120 × 100 = 16.67%."
-  },
-  {
-    id: 65,
-    difficulty: "Easy",
-    question: "What is 66.67% of 150?",
-    options: ["90", "95", "100", "105"],
-    correct: 2,
-    explanation: "66.67% = 2/3. So 2/3 of 150 = 100."
-  },
-  {
-    id: 66,
-    difficulty: "Medium",
-    question: "A number is 20% more than the first number and 30% less than the third number. The first number is what percentage of the third number?",
-    options: ["52.5%", "56%", "58.33%", "60%"],
-    correct: 2,
-    explanation: "Let second = S. First = S/1.2 = 5S/6. Third: S = 0.7 × Third → Third = S/0.7 = 10S/7. First/Third = (5S/6)/(10S/7) = (5/6)×(7/10) = 35/60 = 7/12 = 58.33%."
-  },
-  {
-    id: 67,
-    difficulty: "Medium",
-    question: "If the numerator of a fraction is increased by 20% and the denominator is decreased by 10%, the new fraction is 20/27. What is the original fraction?",
-    options: ["1/2", "3/5", "2/3", "5/9"],
-    correct: 3,
-    explanation: "Let original = a/b. New fraction = 1.2a / 0.9b = 20/27. So a/b = (20/27) × (0.9/1.2) = (20 × 0.9)/(27 × 1.2) = 18/32.4 = 5/9."
-  },
-  {
-    id: 68,
-    difficulty: "Easy",
-    question: "If the profit on selling an article for Rs 700 is 40%, what is the cost price?",
-    options: ["Rs 480", "Rs 490", "Rs 500", "Rs 510"],
-    correct: 2,
-    explanation: "CP = SP × 100/(100 + 40) = 700 × 100/140 = 500."
-  },
-  {
-    id: 69,
-    difficulty: "Medium",
-    question: "The value of a car depreciates by 20% each year. If the car is worth Rs 3,20,000 after 2 years, what was its original price?",
-    options: ["Rs 4,50,000", "Rs 4,80,000", "Rs 5,00,000", "Rs 5,20,000"],
-    correct: 2,
-    explanation: "Original × (0.8)² = 320000. Original × 0.64 = 320000. Original = 320000/0.64 = 500000."
-  },
-  {
-    id: 70,
-    difficulty: "Medium",
-    question: "Three successive increases of 10%, 20%, and 25% are equivalent to a single increase of:",
-    options: ["55%", "60%", "65%", "62.5%"],
-    correct: 2,
-    explanation: "Multiplier = 1.1 × 1.2 × 1.25 = 1.65. Net increase = 65%."
-  },
-  {
-    id: 71,
-    difficulty: "Medium",
-    question: "A man invests Rs 10,000 at 10% per annum compound interest. The difference between CI for the 3rd year and the 2nd year is:",
-    options: ["Rs 100", "Rs 110", "Rs 121", "Rs 130"],
-    correct: 1,
-    explanation: "CI for 2nd year = 10000×(1.1)² − 10000×1.1 = 12100 − 11000 = 1100. CI for 3rd year = 10000×(1.1)³ − 10000×(1.1)² = 13310 − 12100 = 1210. Difference = 1210 − 1100 = 110."
-  },
-  {
-    id: 72,
-    difficulty: "Easy",
-    question: "40% of a number is added to 120 to get the number. The number is:",
-    options: ["180", "190", "200", "210"],
-    correct: 2,
-    explanation: "0.4N + 120 = N → 120 = 0.6N → N = 200."
-  },
-  {
-    id: 73,
-    difficulty: "Medium",
-    question: "In a school, 40% of the students play cricket, 50% play football, and 10% play both. What percentage play neither?",
-    options: ["15%", "18%", "20%", "25%"],
-    correct: 2,
-    explanation: "At least one sport = 40 + 50 − 10 = 80%. Neither = 100 − 80 = 20%."
-  },
-  {
-    id: 74,
-    difficulty: "Medium",
-    question: "If the length and breadth of a rectangle are each increased by 10%, the percentage increase in the perimeter is:",
-    options: ["5%", "8%", "10%", "20%"],
-    correct: 2,
-    explanation: "Perimeter = 2(l + b). If both increase by 10%, new perimeter = 2(1.1l + 1.1b) = 1.1 × 2(l+b). % Increase = 10%."
-  },
-  {
-    id: 75,
-    difficulty: "Easy",
-    question: "Find 14.28% of 490.",
-    options: ["60", "65", "70", "75"],
-    correct: 2,
-    explanation: "14.28% = 1/7. So 490/7 = 70."
-  },
-  {
-    id: 76,
-    difficulty: "Medium",
-    question: "If 40% of (A − B) = 30% of (A + B), then what percentage of A is B?",
-    options: ["12.5%", "14.29%", "16.67%", "18%"],
-    correct: 1,
-    explanation: "0.4(A − B) = 0.3(A + B). 0.4A − 0.4B = 0.3A + 0.3B. 0.1A = 0.7B. B/A = 0.1/0.7 = 1/7 = 14.29%."
-  },
-  {
-    id: 77,
-    difficulty: "Medium",
-    question: "The population of a town increases by 10% in the first year and decreases by 10% in the second year. If the present population is 99,000, what was the population 2 years ago?",
-    options: ["96,000", "98,000", "100,000", "102,000"],
-    correct: 2,
-    explanation: "Let original = P. P × 1.1 × 0.9 = 99000. P × 0.99 = 99000. P = 100000."
-  },
-  {
-    id: 78,
-    difficulty: "Easy",
-    question: "What is 87.5% of 64?",
-    options: ["50", "52", "54", "56"],
-    correct: 3,
-    explanation: "87.5% = 7/8. So 64 × 7/8 = 56."
-  },
-  {
-    id: 79,
-    difficulty: "Medium",
-    question: "A man sells two articles each at Rs 1200. On one he gains 20% and on the other he loses 20%. What is the overall gain or loss percent?",
-    options: ["4% loss", "2% loss", "No gain no loss", "4% gain"],
-    correct: 0,
-    explanation: "When SP is same and profit% = loss% = x%, there is always a loss of x²/100 %. Loss = 20²/100 = 4%. Total CP = 1200×100/120 + 1200×100/80 = 1000 + 1500 = 2500. Total SP = 2400. Loss = 100. Loss% = 100/2500 × 100 = 4%."
-  },
-  {
-    id: 80,
-    difficulty: "Medium",
-    question: "If the diameter of a sphere is decreased by 25%, by how much percent does its surface area decrease?",
-    options: ["36.25%", "40%", "43.75%", "50%"],
-    correct: 2,
-    explanation: "Surface area is proportional to diameter². % change = −2(25) + 25²/100 = −50 + 6.25 = −43.75%. So surface area decreases by 43.75%."
-  },
-  {
-    id: 81,
-    difficulty: "Medium",
-    question: "A man saves Rs 200 which is 8% of his monthly income. His monthly expenditure is:",
-    options: ["Rs 2,100", "Rs 2,200", "Rs 2,300", "Rs 2,500"],
-    correct: 2,
-    explanation: "Income = 200 × 100/8 = 2500. Expenditure = 2500 − 200 = 2300."
-  },
-  {
-    id: 82,
-    difficulty: "Easy",
-    question: "Convert 0.125 to a percentage.",
-    options: ["1.25%", "12.5%", "125%", "0.125%"],
-    correct: 1,
-    explanation: "0.125 × 100 = 12.5%."
-  },
-  {
-    id: 83,
-    difficulty: "Medium",
-    question: "Three candidates A, B, and C contested an election. A received 40% of total votes, B received 35%, and C received the remaining. If A won by 1500 votes over B, what is the total number of votes?",
-    options: ["25,000", "28,000", "30,000", "32,000"],
-    correct: 2,
-    explanation: "A − B = 40% − 35% = 5% of total = 1500. Total = 1500/0.05 = 30000."
-  },
-  {
-    id: 84,
-    difficulty: "Medium",
-    question: "A number when increased by 25% becomes 750. If it is decreased by 15%, the result is:",
-    options: ["480", "500", "510", "520"],
-    correct: 2,
-    explanation: "Original = 750 × 100/125 = 600. Decreased by 15%: 600 × 0.85 = 510."
-  },
-  {
-    id: 85,
-    difficulty: "Easy",
-    question: "What percentage is equivalent to 1/11?",
-    options: ["8.09%", "9.09%", "10.09%", "11.09%"],
-    correct: 1,
-    explanation: "1/11 = (1/11) × 100 = 9.09%."
-  },
-  {
-    id: 86,
-    difficulty: "Medium",
-    question: "A man bought goods for Rs 6000 and sold half at 20% profit and the other half at 10% loss. His overall profit percentage is:",
-    options: ["3%", "4%", "5%", "6%"],
-    correct: 2,
-    explanation: "Profit from half at 20%: 3000 × 0.20 = 600. Loss from other half at 10%: 3000 × 0.10 = 300. Net profit = 600 − 300 = 300. Profit% = (300/6000) × 100 = 5%."
-  },
-  {
-    id: 87,
-    difficulty: "Medium",
-    question: "In a mixture of 60 litres, the ratio of milk to water is 2:1. How much water must be added so that the ratio of milk to water becomes 1:1?",
-    options: ["15 litres", "18 litres", "20 litres", "25 litres"],
-    correct: 2,
-    explanation: "Milk = 2/3 × 60 = 40 litres. Water = 20 litres. For 1:1 ratio, water = milk = 40. Water to add = 40 − 20 = 20 litres."
-  },
-  {
-    id: 88,
-    difficulty: "Medium",
-    question: "The price of an article was first increased by 10% and then again by 20%. If the final price is Rs 528, the original price was:",
-    options: ["Rs 380", "Rs 400", "Rs 420", "Rs 440"],
-    correct: 1,
-    explanation: "Original × 1.1 × 1.2 = 528. Original × 1.32 = 528. Original = 528/1.32 = 400."
-  },
-  {
-    id: 89,
-    difficulty: "Easy",
-    question: "What is 6.25% of 800?",
-    options: ["40", "45", "50", "55"],
-    correct: 2,
-    explanation: "6.25% = 1/16. So 800/16 = 50."
-  },
-  {
-    id: 90,
-    difficulty: "Medium",
-    question: "A train of passengers has 50% men, 30% women, and the rest children. If 10% of men, 20% of women, and 30% of children hold reserved tickets, what percentage of passengers hold reserved tickets?",
-    options: ["15%", "16%", "17%", "18%"],
-    correct: 2,
-    explanation: "Children = 100 − 50 − 30 = 20%. Reserved = 10% of 50 + 20% of 30 + 30% of 20 = 5 + 6 + 6 = 17%."
-  },
-  {
-    id: 91,
-    difficulty: "Medium",
-    question: "A person scores 72% in an exam. If the passing mark is 60% and the person scored 48 marks above the passing mark, what are the maximum marks?",
-    options: ["350", "380", "400", "420"],
-    correct: 2,
-    explanation: "72% − 60% = 12% of max = 48 marks. Max = 48/0.12 = 400."
-  },
-  {
-    id: 92,
-    difficulty: "Easy",
-    question: "What is 37.5% of 720?",
-    options: ["250", "260", "270", "280"],
-    correct: 2,
-    explanation: "37.5% = 3/8. So 720 × 3/8 = 270."
-  },
-  {
-    id: 93,
-    difficulty: "Medium",
-    question: "The consumption of petrol per km when speed is increased by 40% is given by the relation: new consumption = (7/5) of old consumption. If the price of petrol increases by 25%, what should be the percentage change in budget to travel the same distance?",
-    options: ["60%", "65%", "70%", "75%"],
-    correct: 3,
-    explanation: "New consumption = 7/5 old. New price = 5/4 old. New cost = (7/5)(5/4) = 7/4 = 175% of old. Budget increase = 75%."
-  },
-  {
-    id: 94,
-    difficulty: "Medium",
-    question: "A is 150% of B. B is what percent of A?",
-    options: ["55.56%", "60%", "66.67%", "75%"],
-    correct: 2,
-    explanation: "A = 1.5B. B = A/1.5 = 2A/3 = 66.67% of A."
-  },
-  {
-    id: 95,
-    difficulty: "Medium",
-    question: "If a sphere's radius is overestimated by 3%, the approximate percentage error in the calculated volume is:",
-    options: ["3%", "6%", "9%", "12%"],
-    correct: 2,
-    explanation: "Volume ∝ r³. For small errors, % error in volume ≈ 3 × (% error in r) = 3 × 3 = 9%."
-  },
-  {
-    id: 96,
-    difficulty: "Medium",
-    question: "60% of the employees in a company are men. 40% of the men and 50% of the women are engineers. What percentage of employees are engineers?",
-    options: ["42%", "44%", "46%", "48%"],
-    correct: 1,
-    explanation: "Men = 60%, Women = 40%. Engineers = 40% of 60 + 50% of 40 = 24 + 20 = 44%."
-  },
-  {
-    id: 97,
-    difficulty: "Easy",
-    question: "20% of a number is 80. What is 45% of the same number?",
-    options: ["160", "170", "180", "190"],
-    correct: 2,
-    explanation: "20% = 80 → number = 400. 45% of 400 = 180."
-  },
-  {
-    id: 98,
-    difficulty: "Medium",
-    question: "After spending 35% on food, 20% on rent, and 10% on miscellaneous items, a person saves Rs 7000. His total income is:",
-    options: ["Rs 18,000", "Rs 19,000", "Rs 20,000", "Rs 22,000"],
-    correct: 2,
-    explanation: "Expenditure = 35 + 20 + 10 = 65%. Savings = 35% of income = 7000. Income = 7000/0.35 = 20000."
-  },
-  {
-    id: 99,
-    difficulty: "Medium",
-    question: "The population of a city increases at the rate of 5% per annum. If the present population is 1,85,220, what was it 3 years ago?",
-    options: ["1,50,000", "1,55,000", "1,60,000", "1,65,000"],
-    correct: 2,
-    explanation: "P × (1.05)³ = 185220. (1.05)³ = 1.157625. P = 185220/1.157625 = 160000."
-  },
-  {
-    id: 100,
-    difficulty: "Medium",
-    question: "The sides of a triangle are in the ratio 3:4:5. If the perimeter increases by 20%, the percentage increase in the area is:",
-    options: ["20%", "36%", "40%", "44%"],
-    correct: 3,
-    explanation: "When all sides increase by 20%, each side is multiplied by 1.2. Area ∝ (side)². New area = (1.2)² × old area = 1.44 × old area. Increase = 44%."
+export const practiceQuestions = [
+  {
+    "id": 1,
+    "question": "The ratio of expenditure to savings of Richa is 2 : 1. If her income and expenditure increase by 20% and 15%, respectively, then find the percentage increase in her savings.",
+    "options": [
+      "35%",
+      "30%",
+      "20%",
+      "25%"
+    ],
+    "correct": 1,
+    "answer": "30%",
+    "solution": "Expenditure : savings = 2 : 1, so take expenditure = 2x, savings = x, income = 3x.\nNew income = 1.2 × 3x = 3.6x\nNew expenditure = 1.15 × 2x = 2.3x\nNew savings = 3.6x − 2.3x = 1.3x\nIncrease in savings = (1.3x − x)/x × 100 = 30%",
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 2,
+    "question": "In an election, a candidate who gets 90% votes is elected by a margin of 800 votes. What is the total number of votes polled? Note: Only two candidates are contesting the election and assume all the votes were valid.",
+    "options": [
+      "1050",
+      "950",
+      "1000",
+      "900"
+    ],
+    "correct": 2,
+    "answer": "1000",
+    "solution": "Winner gets 90% of the votes, so the loser gets 10%.\nMargin = 90% − 10% = 80% of total votes = 800\nTotal votes = 800 × 100/80 = 1000",
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "In an election between two candidates, one got 65% of the total valid votes. 20% of the votes were invalid. If the total number of votes was 7,500, the number of valid votes that the other candidate got was:",
+    "options": [
+      "1,900",
+      "1,700",
+      "2,100",
+      "4,300"
+    ],
+    "correct": 2,
+    "answer": "2,100",
+    "solution": "Invalid votes = 20% of 7500 = 1500\nValid votes = 7500 − 1500 = 6000\nOne candidate gets 65% of valid votes, so the others get 35%.\nVotes for the other candidate(s) = 35% of 6000 = 2100",
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 4,
+    "question": "A man spends 35% of his monthly income on food and four-thirteenths of the remaining income on transport. He incurs some other expenses but also saves Rs.6,300 per month, the latter being equal to 20% of the balance remaining just after spending on food and transport. What is his monthly income (in Rs.)?",
+    "options": [
+      "63000",
+      "72000",
+      "70000",
+      "67500"
+    ],
+    "correct": 2,
+    "answer": "70000",
+    "solution": "Let monthly income = X.\nFood = 35% of X, leaving 65% of X = 13X/20.\nTransport = 4/13 of 13X/20 = X/5 = 20% of X\nBalance after food and transport = X − 0.35X − 0.20X = 0.45X\nSavings = 20% of 0.45X = 0.09X = 6300\nX = 6300/0.09 = 70000",
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 5,
+    "question": "If Arun's salary was decreased by 50% and subsequently increased by 50%, then how much percent did he lose?",
+    "options": [
+      "25%",
+      "40%",
+      "10%",
+      "36%"
+    ],
+    "correct": 0,
+    "answer": "25%",
+    "solution": "Let Arun's salary = 100.\nAfter a 50% cut: 50\nAfter a 50% raise: 50 × 1.5 = 75\nNet loss = (100 − 75)/100 × 100 = 25%",
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "A man spent 60% of his salary on household expenses, 20% of his salary on rent, and out of the remaining salary, he donated 80% to a trust. If he is left with Rs 20,000, then what is his salary?",
+    "options": [
+      "Rs. 4,00,000",
+      "Rs. 5,00,000",
+      "Rs. 5,50,000",
+      "Rs. 50,000"
+    ],
+    "correct": 1,
+    "answer": "Rs. 5,00,000",
+    "solution": "Let salary = S.\nHousehold 60% + rent 20% = 0.80S spent, leaving 0.20S.\nDonation = 80% of 0.20S = 0.16S\nLeft = 0.20S − 0.16S = 0.04S = 20,000\nS = 20,000/0.04 = Rs. 5,00,000",
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 7,
+    "question": "Mohan gets a 12% increase in his sale amount in the first year and a 15% increase in the second year, with that his present sale is Rs 1,28,800. What was his sale two years ago?",
+    "options": [
+      "Rs 1,25,000",
+      "Rs 1,50,000",
+      "Rs 1,75,000",
+      "Rs 1,00,000"
+    ],
+    "correct": 3,
+    "answer": "Rs 1,00,000",
+    "solution": "Let the sale 2 years ago = S.\nAfter +12% then +15%: S × 1.12 × 1.15 = 1.288S\n1.288S = 1,28,800\nS = 1,28,800/1.288 = Rs 1,00,000",
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 8,
+    "question": "The price of an electric bike was Rs 1,25,000 last year. This year, its price decreased by 30%. What is the price (in Rs) of the electric bike year?",
+    "options": [
+      "86,000",
+      "87,500",
+      "86,500",
+      "87,000"
+    ],
+    "correct": 1,
+    "answer": "87,500",
+    "solution": "Last year's price = Rs. 1,25,000\nThis year it is 30% lower, i.e. 70% of last year's price.\nPrice = 1,25,000 × 70/100 = Rs. 87,500",
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 9,
+    "question": "If out of 75 toys 18 are for boys and the rest are for girls, then what is the percentage of toys for girls?",
+    "options": [
+      "18%",
+      "57%",
+      "67%",
+      "76%"
+    ],
+    "correct": 3,
+    "answer": "76%",
+    "solution": "Toys for girls = 75 − 18 = 57\nPercentage for girls = 57/75 × 100 = 76%",
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "Three candidates in an election received 1136, 7636, and 11628 votes, respectively. What was the winning candidate's percentage of the total votes?",
+    "options": [
+      "52%",
+      "61%",
+      "59%",
+      "57%"
+    ],
+    "correct": 3,
+    "answer": "57%",
+    "solution": "Total votes = 1136 + 7636 + 11628 = 20400\nWinner's votes = 11628\nWinner's share = 11628/20400 × 100 = 57%",
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 11,
+    "question": "In an election between two candidates A and B, A got 33% of total votes cast and still lost by 55,522 votes. Find the total number of votes got by B.",
+    "options": [
+      "1,09,114",
+      "1,09,141",
+      "1,04,911",
+      "1,09,411"
+    ],
+    "correct": 3,
+    "answer": "1,09,411",
+    "solution": "Let total votes = T; A gets 0.33T and B gets the rest, 0.67T.\nB − A = 0.67T − 0.33T = 0.34T = 55,522\nT = 55,522/0.34 = 1,63,300\nB's votes = 0.67 × 1,63,300 = 1,09,411",
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 12,
+    "question": "If the price of an article is raised by 35%, by how much percent must a householder reduce his consumption of that article, so as not to increase his expenditure?",
+    "options": [
+      "25 22/27 %",
+      "25 23/27 %",
+      "25 25/27 %",
+      "25 24/27 %"
+    ],
+    "correct": 2,
+    "answer": "25 25/27 %",
+    "solution": "New price = 1.35 × old price.\nTo keep expenditure fixed, consumption must become 1/1.35 of the old.\nReduction = (1 − 1/1.35) × 100 = 0.35/1.35 × 100\n= 35/135 × 100 = 700/27 = 25 25/27%",
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "The population of the city was 5000000 in 2020. The population grows by 7.5% annually. The population in 2022 is ______.",
+    "options": [
+      "5778125",
+      "5875215",
+      "5558875",
+      "5887125"
+    ],
+    "correct": 0,
+    "answer": "5778125",
+    "solution": "Two years of 7.5% growth: net change = 7.5 + 7.5 + (7.5 × 7.5)/100 = 15.5625%\nIncrease = 15.5625% of 5000000 = 778125\nPopulation in 2022 = 5000000 + 778125 = 5778125",
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 14,
+    "question": "In an election, a candidate secured 41% of the votes polled and lost the election by 97,632. What is the number of votes obtained by the winning candidate?",
+    "options": [
+      "320016",
+      "542400",
+      "222384",
+      "360072"
+    ],
+    "correct": 0,
+    "answer": "320016",
+    "solution": "Let total votes = x; loser 41%, winner 59%.\nMargin = 59% − 41% = 18% of x = 97632\nx = 97632/0.18 = 542400\nWinner's votes = 59% of 542400 = 320016",
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 15,
+    "question": "Sumit's income in 2020 was Rs 21,000. He gets an increment of 10% every year. What was his income in 2022?",
+    "options": [
+      "Rs 23,100",
+      "Rs 25,410",
+      "Rs 29,100",
+      "Rs 26,530"
+    ],
+    "correct": 1,
+    "answer": "Rs 25,410",
+    "solution": "Two successive 10% increases: net = 10 + 10 + (10 × 10)/100 = 21%\nIncrease = 21% of 21000 = 4410\nIncome in 2022 = 21000 + 4410 = Rs 25,410",
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "question": "In an election, the winner was supported by 46% of all the voters in the list, and he got 410 votes more than his only rival. 10% of the voters on the voters' list did not cast their votes, and 60 voters cast their ballot papers blank. How many voters were on the list?",
+    "options": [
+      "17500",
+      "15750",
+      "16550",
+      "17445"
+    ],
+    "correct": 0,
+    "answer": "17500",
+    "solution": "Let total voters = 100%; 10% did not vote, so 90% voted.\nWinner gets 46% of total; valid votes = 90% − 60 (blank ballots).\nLoser = (90% − 60) − 46% = 44% − 60\nMargin: 46% − (44% − 60) = 2% + 60 = 410\n2% = 350, so 1% = 175\nTotal voters = 175 × 100 = 17500",
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 17,
+    "question": "In a class, the number of boys and girls are in the ratio of 3 : 5. What is the percentage of boys in the class?",
+    "options": [
+      "60%",
+      "12.5%",
+      "42.5%",
+      "37.5%"
+    ],
+    "correct": 3,
+    "answer": "37.5%",
+    "solution": "Boys : girls = 3 : 5, so boys are 3 parts out of 8.\nPercentage of boys = 3/8 × 100 = 37.5%",
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 18,
+    "question": "The strength of a school increases and decreases by 15% every other year. If the increase started in 2012, what was the strength (correct to two decimal places, in %) of the school at the beginning of 2015 as compared to 2012?",
+    "options": [
+      "Decreased by 13.85 %",
+      "Increased by 12.41 %",
+      "Decreased by 12.41 %",
+      "Increased by 13.85 %"
+    ],
+    "correct": 1,
+    "answer": "Increased by 12.41 %",
+    "solution": "Let strength in 2012 = 100.\n2013 (+15%): 115\n2014 (−15%): 115 × 0.85 = 97.75\n2015 (+15%): 97.75 × 1.15 = 112.41 (approx.)\nChange vs 2012 = 112.41 − 100 = 12.41% increase",
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 19,
+    "question": "On account of coronavirus, 5% of the population of a village died. Out of the remaining population, 20% fled due to panic. If the present population is 4655, then what was the population of the village before the coronavirus attack?",
+    "options": [
+      "6000",
+      "6125",
+      "5995",
+      "5985"
+    ],
+    "correct": 1,
+    "answer": "6125",
+    "solution": "Let the original population = P.\nAfter 5% died: 0.95P\nAfter 20% of the rest fled: 0.95P × 0.80 = 0.76P\n0.76P = 4655\nP = 4655/0.76 = 6125",
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 20,
+    "question": "57% of Ranita's weekly income is equal to 76% of Bhaskar's weekly income. If Ranita's weekly income was reduced by Rs 400, while Bhaskar's weekly income did not change, the ratio of the weekly incomes of Ranita and Bhaskar, respectively, would have been 6 : 5. What is Bhaskar's weekly income (in Rs)?",
+    "options": [
+      "3000",
+      "4000",
+      "2800",
+      "3200"
+    ],
+    "correct": 0,
+    "answer": "3000",
+    "solution": "Let Ranita's income = x, Bhaskar's = y.\n57% of x = 76% of y → 57x = 76y → x = 4y/3\nGiven (x − 400)/y = 6/5 → 5x − 2000 = 6y\n5(4y/3) − 2000 = 6y → 20y/3 − 6y = 2000\n2y/3 = 2000 → y = Rs. 3000",
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 21,
+    "question": "Ramnarayan's salary was reduced by 3 1/8 %, and then, the reduced salary was increased by 7 2/5 %. By what percentage (rounded off to two decimal places) is his new salary more/less as compared to his original salary?",
+    "options": [
+      "4.04% less",
+      "4.04% more",
+      "3.03% less",
+      "3.03% more"
+    ],
+    "correct": 1,
+    "answer": "4.04% more",
+    "solution": "Let the original salary = 1.\nReduced by 3 1/8% = 3.125%: 0.96875\nThen increased by 7 2/5% = 7.4%: 0.96875 × 1.074 = 1.0404375\nNet change = 1.0404375 − 1 = 0.0404375, i.e. about 4.04% more",
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "question": "What should be added to 95 percent of 480 so that the obtained number becomes equal to 70 percent of 810?",
+    "options": [
+      "113",
+      "111",
+      "117",
+      "108"
+    ],
+    "correct": 1,
+    "answer": "111",
+    "solution": "Let the number to add = x.\n95% of 480 + x = 70% of 810\n456 + x = 567\nx = 111",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 23,
+    "question": "The price of a mobile phone is increased by 15%, and the new price is Rs. 11,500. What was the original price?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 10,000",
+      "Rs. 10,700",
+      "Rs. 11,300"
+    ],
+    "correct": 1,
+    "answer": "Rs. 10,000",
+    "solution": "Let the original price = P.\nAfter a 15% rise: 1.15P = 11500\nP = 11500/1.15 = Rs. 10,000",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 24,
+    "question": "In a group of 60 students, 50% are interested in history, and the rest are interested in geography. If the average score in history is 85, and the average score in geography is 75, what is the average score for the entire group?",
+    "options": [
+      "77",
+      "64",
+      "89",
+      "80"
+    ],
+    "correct": 3,
+    "answer": "80",
+    "solution": "50% of 60 students = 30 take history; the other 30 take geography.\nHistory total = 30 × 85 = 2550\nGeography total = 30 × 75 = 2250\nOverall average = (2550 + 2250)/60 = 4800/60 = 80",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 25,
+    "question": "P1, P2 and P3 are three students. P1 got 62.5 percent less marks than P2 and 70 percent more marks than P3. If P2 got 8160 marks, then what are the marks got by P3?",
+    "options": [
+      "1780",
+      "1700",
+      "1800",
+      "1880"
+    ],
+    "correct": 2,
+    "answer": "1800",
+    "solution": "P1 got 62.5% less than P2, so P1 = 37.5% of P2.\nP1 = 0.375 × 8160 = 3060\nP1 got 70% more than P3, so P1 = 1.7 × P3\nP3 = 3060/1.7 = 1800",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "question": "If X = 50 and Y = 25, then X is how much percentage more than Y?",
+    "options": [
+      "90 percent",
+      "105 percent",
+      "100 percent",
+      "110 percent"
+    ],
+    "correct": 2,
+    "answer": "100 percent",
+    "solution": "From the given data, X = 50 and Y = 25.\nRequired percentage = (X − Y)/Y × 100\n= (50 − 25)/25 × 100 = 100%",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 27,
+    "question": "If 63 percent of v = 36 percent of 238, then what is the value of v?",
+    "options": [
+      "116",
+      "146",
+      "136",
+      "126"
+    ],
+    "correct": 2,
+    "answer": "136",
+    "solution": "63% of v = 36% of 238\n63v = 36 × 238\nv = 8568/63 = 136",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 28,
+    "question": "When 32 percent of a number is added to 476, then the result is that number only. What is the value of the number?",
+    "options": [
+      "500",
+      "700",
+      "800",
+      "750"
+    ],
+    "correct": 1,
+    "answer": "700",
+    "solution": "Let the number = x.\n32% of x + 476 = x\n476 = x − 0.32x = 0.68x\nx = 476/0.68 = 700",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 29,
+    "question": "What is the value of 64 percent of 512 + 46 percent of 215?",
+    "options": [
+      "426.58",
+      "428.58",
+      "427.58",
+      "424.58"
+    ],
+    "correct": 0,
+    "answer": "426.58",
+    "solution": "64% of 512 = 0.64 × 512 = 327.68\n46% of 215 = 0.46 × 215 = 98.9\nSum = 327.68 + 98.9 = 426.58",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 30,
+    "question": "Ramesh's salary is 20 percent more than Raman's salary. If Ramesh saves Rs. 33750 which is 75 percent of his salary, then what is Raman's salary?",
+    "options": [
+      "Rs. 37500",
+      "Rs. 30750",
+      "Rs. 35500",
+      "Rs. 35700"
+    ],
+    "correct": 0,
+    "answer": "Rs. 37500",
+    "solution": "Let Raman's salary = x; Ramesh earns 20% more = 1.2x.\nRamesh saves 75% of his salary: 0.75 × 1.2x = 0.9x\n0.9x = 33750\nx = 33750/0.9 = Rs. 37500",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "Hari, Kamal and Lalit contested an election in which 6050 votes were polled and none of the votes were invalid. Kamal got 42% more votes than the total votes obtained by Hari and Lalit together. If Lalit obtained only 8% of the total polled votes, find the number of votes obtained by Hari.",
+    "options": [
+      "2016",
+      "1668",
+      "1912",
+      "1556"
+    ],
+    "correct": 0,
+    "answer": "2016",
+    "solution": "Lalit's votes = 8% of 6050 = 484\nLet Hari's votes = H; Kamal = 1.42(H + 484)\nTotal: 484 + H + 1.42(H + 484) = 6050\n484 + H + 1.42H + 687.28 = 6050\n2.42H = 6050 − 1171.28 = 4878.72\nH = 4878.72/2.42 = 2016",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 32,
+    "question": "The seats for Mathematics, English, and Chemistry in a school are in the ratio of 6 : 4 : 7. If these seats are increased by 20%, 40% and 60%, respectively, the ratio of the increased seats is:",
+    "options": [
+      "9 : 7 : 8",
+      "9 : 7 : 14",
+      "1 : 2 : 3",
+      "7 : 9 : 14"
+    ],
+    "correct": 1,
+    "answer": "9 : 7 : 14",
+    "solution": "Take Maths, English, Chemistry seats as 600, 400, 700.\nAfter +20%, +40%, +60%: 600 × 1.2 = 720, 400 × 1.4 = 560, 700 × 1.6 = 1120\nRatio = 720 : 560 : 1120\nDivide by 80: 9 : 7 : 14",
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 33,
+    "question": "Two successive increments of 30% each is by what percentage more than two successive decrements of 30% each? (Correct to two decimal places)",
+    "options": [
+      "32.54%",
+      "28.15%",
+      "25.25%",
+      "35.29%"
+    ],
+    "correct": 3,
+    "answer": "35.29%",
+    "solution": "Two successive 30% increases: 30 + 30 + (30 × 30)/100 = 69% net increase.\nTwo successive 30% decreases: 30 + 30 − (30 × 30)/100 = 51% net decrease.\nCompare the two net changes: (69 − 51)/51 × 100\n= 18/51 × 100 = 35.29%",
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 34,
+    "question": "If A is 95% of B, then what per cent of A is B?",
+    "options": [
+      "110 3/19",
+      "104 7/19",
+      "108 17/19",
+      "105 5/19"
+    ],
+    "correct": 3,
+    "answer": "105 5/19",
+    "solution": "A = 95% of B, so A/B = 95/100 = 19/20.\nB as a percentage of A = 20/19 × 100\n= 2000/19 = 105 5/19%",
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 35,
+    "question": "If x% of 280 is equal to the 15% of 240 + 20% of 310, then the value of x is:",
+    "options": [
+      "38",
+      "35",
+      "30",
+      "40"
+    ],
+    "correct": 1,
+    "answer": "35",
+    "solution": "x% of 280 = 15% of 240 + 20% of 310\n2.8x = 36 + 62 = 98\nx = 98/2.8 = 35",
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 36,
+    "question": "In an election between three candidates, Arjun, Bhaskar and Saral contested for a post. Arjun got 50% votes more than Saral, and Saral got 2% votes less than Bhaskar. The difference between the votes of Bhaskar and Saral is 1296. What is the half of the difference between the votes of Arjun and Bhaskar?",
+    "options": [
+      "3888",
+      "13988",
+      "7766",
+      "15228"
+    ],
+    "correct": 3,
+    "answer": "15228",
+    "solution": "Let Bhaskar's votes = 100x; Saral got 2% fewer = 98x.\nArjun got 50% more than Saral = 1.5 × 98x = 147x\nBhaskar − Saral = 2x = 1296 → x = 648\nArjun − Bhaskar = 47x = 47 × 648 = 30456\nHalf of the difference = 30456/2 = 15228",
+    "exam": "CGL - 14 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "question": "If the side of an equilateral triangle is increased by 34%, then by what percentage will its area increase?",
+    "options": [
+      "70.65%",
+      "79.56%",
+      "68.25%",
+      "75.15%"
+    ],
+    "correct": 1,
+    "answer": "79.56%",
+    "solution": "Area of an equilateral triangle = √3a²/4, so area varies as a².\nSide up 34% means area changes by two successive 34% increases.\nIncrease = 34 + 34 + (34 × 34)/100 = 68 + 11.56 = 79.56%",
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 38,
+    "question": "Suhani pays tax at the rate of 30% on her entire income of Rs 90,000, and Ritika pays tax at the rate of 40% on her entire income of Rs y. If the overall tax rate on their combined income comes to 37%, then what is the value of y?",
+    "options": [
+      "Rs. 2,04,000",
+      "Rs. 2,16,000",
+      "Rs. 22,13,000",
+      "Rs. 2,10,000"
+    ],
+    "correct": 3,
+    "answer": "Rs. 2,10,000",
+    "solution": "Suhani's tax = 30% of 90000 = 27000\nLet Ritika's income = y; her tax = 0.4y.\nCombined tax at 37%: 27000 + 0.4y = 0.37(90000 + y) = 33300 + 0.37y\n0.03y = 6300\ny = Rs 2,10,000",
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "question": "The successive discounts of 12%, 20% and 25% are equivalent to a single discount of:",
+    "options": [
+      "52.2%",
+      "49.5%",
+      "47.2%",
+      "57.0%"
+    ],
+    "correct": 2,
+    "answer": "47.2%",
+    "solution": "Combine 12% and 20%: 12 + 20 − (12 × 20)/100 = 32 − 2.4 = 29.6%\nCombine 29.6% and 25%: 29.6 + 25 − (29.6 × 25)/100 = 54.6 − 7.4 = 47.2%\nSingle equivalent discount = 47.2%",
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "question": "In an election, 2% of the people enrolled in the voter list did not participate, and 500 votes were invalid. Two candidates, A and B, fought the election, and A defeated B by 200 votes. If 43% of the people enrolled in the voter list casted their votes in favor of A, then what is the total number of casted votes?",
+    "options": [
+      "2450",
+      "2800",
+      "3000",
+      "3250"
+    ],
+    "correct": 0,
+    "answer": "2450",
+    "solution": "Let the people on the voter list = x; 98% voted, so votes cast = 0.98x.\nValid votes = 0.98x − 500\nWinner gets 0.43x; loser gets 0.43x − 200.\n0.43x + 0.43x − 200 = 0.98x − 500\n0.12x = 300 → x = 2500\nVotes cast = 98% of 2500 = 2450",
+    "exam": "CGL - 14 July 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 41,
+    "question": "The ratio between the monthly income and the expenditure of Vaidic is 8 : 5. If his income increases by 20% and his expenditure increases by 30%, then find the percentage increase or decrease in his monthly savings.",
+    "options": [
+      "5 2/3 % increase",
+      "5 2/3 % decrease",
+      "3 1/3 % increase",
+      "3 1/3 % decrease"
+    ],
+    "correct": 2,
+    "answer": "3 1/3 % increase",
+    "solution": "Income : expenditure = 8 : 5; take 8x and 5x, so savings = 3x.\nNew income = 8x × 1.2 = 9.6x\nNew expenditure = 5x × 1.3 = 6.5x\nNew savings = 9.6x − 6.5x = 3.1x\nIncrease = 0.1x/3x × 100 = 10/3 = 3 1/3%",
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 42,
+    "question": "Three successive discounts of 15%, 20% and 25% are given. What will be the net discount in percentage?",
+    "options": [
+      "52%",
+      "49%",
+      "46%",
+      "40%"
+    ],
+    "correct": 1,
+    "answer": "49%",
+    "solution": "Combine 15% and 20%: 15 + 20 − (15 × 20)/100 = 32%\nCombine 32% and 25%: 32 + 25 − (32 × 25)/100 = 57 − 8 = 49%\nSingle equivalent discount = 49%",
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 43,
+    "question": "Raj's income is Rs 45,000 and his expenditure is Rs 33,000. If his income is increased by 20% and expenditure by 12%, then what will be the percentage increase in saving?",
+    "options": [
+      "48%",
+      "56%",
+      "36%",
+      "42%"
+    ],
+    "correct": 3,
+    "answer": "42%",
+    "solution": "Old savings = 45000 − 33000 = 12000\nNew income = 45000 × 1.2 = 54000\nNew expenditure = 33000 × 1.12 = 36960\nNew savings = 54000 − 36960 = 17040\nIncrease = (17040 − 12000)/12000 × 100 = 5040/12000 × 100 = 42%",
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 44,
+    "question": "The difference (in Rs) between a discount of 35% on Rs 3,600 and two successive discounts of 30% and 5% on the same amount is:",
+    "options": [
+      "54",
+      "78",
+      "82",
+      "52"
+    ],
+    "correct": 0,
+    "answer": "54",
+    "solution": "Successive 30% and 5%: 30 + 5 − (30 × 5)/100 = 33.5%\nSingle discount = 35%\nGap = 35% − 33.5% = 1.5%\nDifference = 1.5% of 3600 = Rs 54",
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 45,
+    "question": "In a constituency, 85% of the total number of people on the electoral roll cast their votes during an election. 10% of the votes cast were declared invalid. If there were 3,00,000 people on the electoral roll, and Dharam secured 1,37,700 valid votes, what percentage of the total number of valid votes did Dharam secure?",
+    "options": [
+      "50.5%",
+      "70.2%",
+      "45.9%",
+      "60%"
+    ],
+    "correct": 3,
+    "answer": "60%",
+    "solution": "People on the electoral roll = 300000\nVotes cast = 85% of 300000 = 255000\nValid votes = 90% of 255000 = 229500\nDharam's votes = 137700\nRequired % = 137700/229500 × 100 = 60%",
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 46,
+    "question": "In a constituency, 90% of the total number of people on the electoral roll cast their votes during an election. 15% of the votes cast were declared invalid. Jeeta secured 60% of the valid votes. If Jeeta secured 91,800 valid votes, what was the total number of people on the electoral roll?",
+    "options": [
+      "2,16,000",
+      "2,25,000",
+      "1,80,000",
+      "2,00,000"
+    ],
+    "correct": 3,
+    "answer": "2,00,000",
+    "solution": "Let the electoral roll be 100x.\nVotes cast = 90% of 100x = 90x\nValid votes = 85% of 90x = 76.5x\nWinner's votes = 60% of 76.5x = 45.9x = 91800\nx = 2000, so roll = 100 × 2000 = 200000",
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 47,
+    "question": "In a certain year, the population of a city was 18000. If in the next year, the population of males increased by 5% and that of females increased by 7%, and the total population increased to 19200, then what was the ratio of the populations of males and females in that given year?",
+    "options": [
+      "2 : 5",
+      "1 : 5",
+      "4 : 3",
+      "3 : 5"
+    ],
+    "correct": 1,
+    "answer": "1 : 5",
+    "solution": "M + F = 18000 and 1.05M + 1.07F = 19200\n1.05(M + F) = 18900\nSubtract: 0.02F = 19200 - 18900 = 300 → F = 15000\nM = 18000 - 15000 = 3000\nM : F = 3000 : 15000 = 1 : 5",
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 48,
+    "question": "Two numbers are respectively 17% and 50% more than a third number. The ratio of the two number is:",
+    "options": [
+      "27 : 25",
+      "39 : 50",
+      "19 : 11",
+      "29 : 25"
+    ],
+    "correct": 1,
+    "answer": "39 : 50",
+    "solution": "Let the third number be 100.\nFirst number = 117, second number = 150\nRatio = 117 : 150\nDivide by 3: 39 : 50",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 49,
+    "question": "If the price of petrol increased by 7%, then by what percentage should the consumption be decreased by the consumer, if the expenditure on petrol remains unchanged?",
+    "options": [
+      "6 58/107 %",
+      "5 11/107 %",
+      "3 49/107 %",
+      "4 99/107 %"
+    ],
+    "correct": 0,
+    "answer": "6 58/107 %",
+    "solution": "Expenditure = price × consumption is fixed.\nPrice rises from 100 to 107, so consumption falls from 107 to 100.\nDecrease = 7 on 107\n% decrease = 7/107 × 100 = 700/107 = 6 58/107%",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 50,
+    "question": "A shopkeeper allows a discount of 10% on the printed price of his goods and thus gains 20%. What is the ratio between the cost price and the printed price of the item?",
+    "options": [
+      "3 : 4",
+      "2 : 3",
+      "4 : 5",
+      "1 : 2"
+    ],
+    "correct": 0,
+    "answer": "3 : 4",
+    "solution": "Let the printed price be Rs. 100.\nSP after 10% discount = Rs. 90\nGain 20%, so CP = 90 × 100/120 = Rs. 75\nCP : printed price = 75 : 100 = 3 : 4",
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 51,
+    "question": "The monthly income of a person was Rs. 80,000 and his monthly expenditure was Rs. 45,000. Next year, his income increased by 16% and his expenditure increased by 8%. Find the percentage increase in his savings (correct to 2 decimal places).",
+    "options": [
+      "26.28%",
+      "25.35%",
+      "44.36%",
+      "30.25%"
+    ],
+    "correct": 0,
+    "answer": "26.28%",
+    "solution": "Old saving = 80000 - 45000 = 35000\nNew income = 80000 × 1.16 = 92800\nNew expenditure = 45000 × 1.08 = 48600\nNew saving = 92800 - 48600 = 44200\nIncrease = 9200 → 9200/35000 × 100 = 26.285...%\nTo 2 decimal places (as per the options) = 26.28%",
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 52,
+    "question": "The price of an article is increased by r%. The new price was decreased by r% later. Now the latest price is Rs.1. What was the original price of the article?",
+    "options": [
+      "10000/(10000 - r²)",
+      "(10000 - r²)/10000",
+      "100/(100 - r²)",
+      "100/(1 - r²)"
+    ],
+    "correct": 0,
+    "answer": "10000/(10000 - r²)",
+    "solution": "Let the original price be P; the final price is Rs. 1.\nP × (100 + r)/100 × (100 - r)/100 = 1\nP × (10000 - r²)/10000 = 1\nP = 10000/(10000 - r²)",
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 53,
+    "question": "The pass percentage of an examination is 35%. If a student who got 210 marks, failed by 14 marks, then what are the maximum marks of the examination?",
+    "options": [
+      "600",
+      "660",
+      "620",
+      "640"
+    ],
+    "correct": 3,
+    "answer": "640",
+    "solution": "Pass mark = 35% of maximum marks.\nStudent got 210 and failed by 14, so pass mark = 224\n0.35 × M = 224\nM = 224/0.35 = 640",
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 54,
+    "question": "If 65% of 350 - ?% of 250 + 40% of 120 = 158, then find the value of '?'.",
+    "options": [
+      "57",
+      "63",
+      "47",
+      "54"
+    ],
+    "correct": 2,
+    "answer": "47",
+    "solution": "65% of 350 = 227.5 and 40% of 120 = 48\nx% of 250 = 2.5x\n227.5 - 2.5x + 48 = 158\n2.5x = 275.5 - 158 = 117.5\nx = 47",
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 55,
+    "question": "The monthly income of a person was Rs 12,000 and his monthly expenditure was Rs 8,000. Next year, his income increased by 10% and his expenditure by 8%. Find the percentage increase in his savings.",
+    "options": [
+      "10%",
+      "14%",
+      "12%",
+      "15%"
+    ],
+    "correct": 1,
+    "answer": "14%",
+    "solution": "Old saving = 12000 - 8000 = 4000\nNew income = 12000 × 1.10 = 13200\nNew expenditure = 8000 × 1.08 = 8640\nNew saving = 13200 - 8640 = 4560\n% increase = 560/4000 × 100 = 14%",
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 56,
+    "question": "If successive discounts of 5%, 10%, and p% are equivalent to a single discount of 31.6%, then the value of p is:",
+    "options": [
+      "15",
+      "25",
+      "20",
+      "30"
+    ],
+    "correct": 2,
+    "answer": "20",
+    "solution": "Two successive discounts a%, b% equal a + b - ab/100.\n5% and 10% → 5 + 10 - 0.5 = 14.5%\n14.5% and p% → 14.5 + p - 0.145p = 14.5 + 0.855p\n14.5 + 0.855p = 31.6 → 0.855p = 17.1\np = 20",
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 57,
+    "question": "The annual growth rate of a city is 2%. If its population in the year 2020 was 1,50,000, then what will its population be in 2023?",
+    "options": [
+      "1,59,181",
+      "1,58,765",
+      "1,58,413",
+      "1,59,000"
+    ],
+    "correct": 0,
+    "answer": "1,59,181",
+    "solution": "Population after 3 years = 150000 × (1 + 2/100)³\n= 150000 × (51/50)³\n= 150000 × 1.061208\n≈ 159181",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 58,
+    "question": "In an election between two candidates. 20% of the registered voters did not cast their vote and 40 votes were declared invalid. The winner got 42% of the registered votes and was declared the winner by 112 votes. The number of registered voters was:",
+    "options": [
+      "1500",
+      "1200",
+      "1800",
+      "3800"
+    ],
+    "correct": 2,
+    "answer": "1800",
+    "solution": "Let total voters = 100x; 20x did not vote and 40 votes were invalid.\nWinner's votes = 42x\nLoser's votes = 80x - 40 - 42x = 38x - 40\n42x - (38x - 40) = 112 → 4x + 40 = 112\nx = 18, total voters = 1800",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 59,
+    "question": "The population of the city was 1,75,000 two years ago. If it had increased by 4% and 5% in the last two years, find the present population of the city.",
+    "options": [
+      "189200",
+      "191100",
+      "192100",
+      "193200"
+    ],
+    "correct": 1,
+    "answer": "191100",
+    "solution": "Population two years ago = 175000\nAfter 4% rise: 175000 × 1.04 = 182000\nAfter 5% rise: 182000 × 1.05 = 191100",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 60,
+    "question": "A number is increased by 25% and then decreased by 16%, the final percentage increase in the number:",
+    "options": [
+      "Decreases by 5%",
+      "Increases by 5%",
+      "Decreases by 13%",
+      "Does not change"
+    ],
+    "correct": 1,
+    "answer": "Increases by 5%",
+    "solution": "Let the number be 100.\nAfter 25% increase = 125\nAfter 16% decrease = 125 × 0.84 = 105\nNet change = +5, i.e. increases by 5%",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 61,
+    "question": "In an election between two candidates, 64% of the voters cast their votes, out of which 4% of the votes were declared invalid. A candidate got 12,288 votes which were 64% of the total valid votes. Find the total number of votes enrolled in that election.",
+    "options": [
+      "31,250",
+      "30,250",
+      "32,152",
+      "20,152"
+    ],
+    "correct": 0,
+    "answer": "31,250",
+    "solution": "Let total votes = T.\nVotes cast = 0.64T; valid = 96% of that = 0.6144T\nWinner gets 64% of valid = 0.64 × 0.6144T = 0.393216T\n0.393216T = 12288\nT = 31250",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 62,
+    "question": "The diameter of a sphere is increased by 30%. What is the percentage increase in its volume?",
+    "options": [
+      "41.7%",
+      "119.7%",
+      "69%",
+      "90.5%"
+    ],
+    "correct": 1,
+    "answer": "119.7%",
+    "solution": "Volume ∝ d³.\nNew diameter = 1.3d\nNew volume = 1.3³ V = 2.197V\nIncrease = 1.197V → 119.7%",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 63,
+    "question": "For an electric bill for Rs 50,000, what is the difference between a discount of 30% and two successive discounts of 26% and 5%?",
+    "options": [
+      "Rs 120",
+      "Rs 150",
+      "Rs 130",
+      "Rs 140"
+    ],
+    "correct": 1,
+    "answer": "Rs 150",
+    "solution": "Successive 26% and 5% = 26 + 5 - (26 × 5)/100 = 29.7%\nSingle discount = 30%\nDifference = 30 - 29.7 = 0.3%\n0.3% of 50000 = Rs 150",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 64,
+    "question": "If the price of a movie ticket increased by 12 1/2 % and the sale of tickets also increased by 8 1/2 %, the find % change in income.",
+    "options": [
+      "21.875%",
+      "22.6750%",
+      "20.675%",
+      "22.0625%"
+    ],
+    "correct": 3,
+    "answer": "22.0625%",
+    "solution": "Income = price × tickets sold.\nNew income factor = 1.125 × 1.085 = 1.220625\nIncrease = 0.220625 → 22.0625%",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 65,
+    "question": "Shushan's monthly income is Rs. 45,000 and his monthly expenditure is Rs. 33,000 if his monthly income is increased by 22% while monthly expenditure is increased by 11% then what is his new monthly savings (in Rs.)?",
+    "options": [
+      "18,270",
+      "18,690",
+      "18,000",
+      "19,000"
+    ],
+    "correct": 0,
+    "answer": "18,270",
+    "solution": "New income = 45000 × 1.22 = 54900\nNew expenditure = 33000 × 1.11 = 36630\nNew saving = 54900 - 36630 = Rs. 18270",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 66,
+    "question": "Two years ago the population of a small town was 60,000. It increased by 5% in the first year but decreased by 10% in the second year due to a pandemic. What is its current population (after 2 years)?",
+    "options": [
+      "56,700",
+      "56,900",
+      "3300",
+      "55,700"
+    ],
+    "correct": 0,
+    "answer": "56,700",
+    "solution": "After 1st year (+5%): 60000 × 1.05 = 63000\nAfter 2nd year (-10%): 63000 × 0.9 = 56700",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 67,
+    "question": "The population of the village was 12,000 two years ago. If it increased by 2.5% and 3%, respectively, in the last two years, then what is the present population of the village?",
+    "options": [
+      "12,669",
+      "12,607",
+      "12,652",
+      "12,731"
+    ],
+    "correct": 0,
+    "answer": "12,669",
+    "solution": "Population two years ago = 12000\nAfter +2.5%: 12000 × 1.025 = 12300\nAfter +3%: 12300 × 1.03 = 12669",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 68,
+    "question": "In April 2019, Dinesh purchased a new car for Rs 7,00,000 and sold it in April 2022 at its depreciated cost. If the rate of depreciation in the first year is 20%, 15% in the second year and 10% every year thereafter, what amount of money will Dinesh get as the selling price?",
+    "options": [
+      "Rs 4,28,400",
+      "Rs 4,28,600",
+      "Rs 4,68,400",
+      "Rs 5,28,400"
+    ],
+    "correct": 0,
+    "answer": "Rs 4,28,400",
+    "solution": "Cost in April 2019 = 700000\nAfter year 1 (-20%): 700000 × 0.8 = 560000\nAfter year 2 (-15%): 560000 × 0.85 = 476000\nAfter year 3 (-10%): 476000 × 0.9 = 428400",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 69,
+    "question": "In a village election between three candidates, 80% of the voters cast their votes, out of which 3% votes were declared invalid. The winning candidate got 42,680 votes, which was 55% of the total valid votes. Find the number of valid votes received by the candidate who stood third, given that he received only 10% of the total valid votes.",
+    "options": [
+      "7760",
+      "7700",
+      "7670",
+      "7680"
+    ],
+    "correct": 0,
+    "answer": "7760",
+    "solution": "Let total votes = 1000 units.\nVotes cast = 800 units; valid = 97% of 800 = 776 units\nWinner: 55% of 776 units = 426.8 units = 42680 → 1 unit = 100\nValid votes = 77600\nThird candidate = 10% of 77600 = 7760",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 70,
+    "question": "A person, who spends 68% of his monthly income, is able to save Rs. 14,720 per month. Find his total expenses.",
+    "options": [
+      "Rs. 46,000",
+      "Rs. 38,210",
+      "Rs. 31,280",
+      "Rs. 42,400"
+    ],
+    "correct": 2,
+    "answer": "Rs. 31,280",
+    "solution": "Expenditure = 68% of income, so saving = 32%\n32% of income = 14720 → income = 46000\nExpenditure = 68% of 46000 = Rs. 31280",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 71,
+    "question": "A total of 7,50,000 voters participated in the election. A candidate received 3,82,500 votes which was 60% of the valid votes. What was the percentage of invalid votes in the election?",
+    "options": [
+      "15%",
+      "20%",
+      "12%",
+      "18%"
+    ],
+    "correct": 0,
+    "answer": "15%",
+    "solution": "Winner's 382500 votes are 60% of the valid votes.\nValid votes = 382500 × 100/60 = 637500\nInvalid votes = 750000 - 637500 = 112500\n% invalid = 112500/750000 × 100 = 15%",
+    "exam": "CHSL - 04 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 72,
+    "question": "Prakash spends 27% of his salary on children's education and donates 4% to a trust in a particular month. He spends Rs 3,038 on these two heads, then his total salary for that month is:",
+    "options": [
+      "Rs 4,402",
+      "Rs 9,800",
+      "Rs 11,251",
+      "Rs 13,200"
+    ],
+    "correct": 1,
+    "answer": "Rs 9,800",
+    "solution": "Spent on education and donation = 27% + 4% = 31% of salary\n31% of salary = 3038\nSalary = 3038 × 100/31 = Rs 9800",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 73,
+    "question": "A candidate who scores 20% of the maximum marks in an examination fails by 30 marks. But another candidate who scores 32% marks gets 42 marks more than the required marks to pass. Find the maximum number of marks.",
+    "options": [
+      "500",
+      "700",
+      "400",
+      "600"
+    ],
+    "correct": 3,
+    "answer": "600",
+    "solution": "Let maximum marks = M.\nPass mark = 0.20M + 30 = 0.32M - 42\n0.12M = 72\nM = 600",
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 74,
+    "question": "A dealer gives 10%, 20%, and 30% successive discounts on an item. What is the single equivalent discount on the item?",
+    "options": [
+      "54.8%",
+      "52.8%",
+      "47.6%",
+      "49.6%"
+    ],
+    "correct": 3,
+    "answer": "49.6%",
+    "solution": "10% and 20% → 10 + 20 - 2 = 28%\n28% and 30% → 28 + 30 - (28 × 30)/100 = 58 - 8.4\nSingle equivalent discount = 49.6%",
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 75,
+    "question": "A man spent 30% of his monthly income on rent. He spent 15% of the remaining amount on food. 35% of the amount now left was used for all other expenses. If Rs 1,62,435 was left with him, then his monthly income was:",
+    "options": [
+      "Rs. 4,80,000",
+      "Rs. 4,20,000",
+      "Rs. 3,60,000",
+      "Rs. 5,40,000"
+    ],
+    "correct": 1,
+    "answer": "Rs. 4,20,000",
+    "solution": "Let monthly income = I.\nAfter rent (30%): 0.7I; after food (15% of rest): 0.7 × 0.85I = 0.595I\nAfter other expenses (35% of rest): 0.595 × 0.65I = 0.38675I\n0.38675I = 162435\nI = Rs. 420000",
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 76,
+    "question": "A number is first increased by 10% and then increased by 20%. The number, so obtained, is now decreased by 12%. What is the net increase or decrease percent in the original number?",
+    "options": [
+      "16.16% increase",
+      "14.14% decrease",
+      "11.11% decrease",
+      "12.12% increase"
+    ],
+    "correct": 0,
+    "answer": "16.16% increase",
+    "solution": "Let the number be 100.\nAfter +10%: 110; after +20%: 132\nAfter -12%: 132 × 0.88 = 116.16\nNet change = +16.16%",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 77,
+    "question": "A man spends 72% of his salary and saves Rs 5,740 per month. What is 10% of his annual salary (in Rs)?",
+    "options": [
+      "21600",
+      "24600",
+      "20500",
+      "28400"
+    ],
+    "correct": 1,
+    "answer": "24600",
+    "solution": "Saving = 100 - 72 = 28% of monthly salary\n28% = 5740 → monthly salary = 20500\nAnnual salary = 12 × 20500 = 246000\n10% of annual salary = 24600",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 78,
+    "question": "The population of a city is 3,52,314. It increases annually at the rate of 15% per annum. What was its population 2 years ago?",
+    "options": [
+      "3,02,400",
+      "3,06,360",
+      "2,66,400",
+      "2,56,400"
+    ],
+    "correct": 2,
+    "answer": "2,66,400",
+    "solution": "Let population two years ago = x.\nx × 1.15 × 1.15 = 352314\n1.3225x = 352314\nx = 266400",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 79,
+    "question": "In an election, the winning candidate got 75% of the total valid votes, and 5% of the total votes were declared invalid, while the total number of voters was 1,46,000. What is the number of valid votes cast in favor of the winning candidate in an election?",
+    "options": [
+      "1,06,650",
+      "1,10,250",
+      "1,04,025",
+      "1,08,850"
+    ],
+    "correct": 2,
+    "answer": "1,04,025",
+    "solution": "Total voters = 146000\nValid votes = 95% of 146000 = 138700\nWinner = 75% of 138700 = 104025",
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 80,
+    "question": "Anita scored 36 marks out of 120 but later her teacher increased 6 marks for her. What will be the increase in her percentage?",
+    "options": [
+      "6%",
+      "10%",
+      "8%",
+      "5%"
+    ],
+    "correct": 3,
+    "answer": "5%",
+    "solution": "Initial % = 36/120 × 100 = 30%\nNew marks = 36 + 6 = 42\nNew % = 42/120 × 100 = 35%\nIncrease = 35 - 30 = 5 percentage points",
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 81,
+    "question": "The price of sugar is increased by 40%. By what percentage must one cut down on the consumption of sugar so that no extra amount has to be incurred on sugar?",
+    "options": [
+      "33.5%",
+      "28.5%",
+      "66.6%",
+      "26.6%"
+    ],
+    "correct": 1,
+    "answer": "28.5%",
+    "solution": "With fixed expenditure, consumption ∝ 1/price.\nPrice: 5 → 7, so consumption: 7 → 5\nDecrease = 2 on 7\n% decrease = 2/7 × 100 ≈ 28.57%",
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 82,
+    "question": "37 is what percentage of 55? (correct up to two decimal places)",
+    "options": [
+      "67.27%",
+      "64.91%",
+      "69.41%",
+      "62.77%"
+    ],
+    "correct": 0,
+    "answer": "67.27%",
+    "solution": "Required % = part/total × 100\n= 37/55 × 100\n≈ 67.27%",
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 83,
+    "question": "An increase of 25 percent in the price of onions enables a woman to buy 5 kg less for Rs. 200. The increased price of onions per kg is:",
+    "options": [
+      "Rs. 5 per kg",
+      "Rs. 8 per kg",
+      "Rs. 10 per kg",
+      "Rs. 15 per kg"
+    ],
+    "correct": 2,
+    "answer": "Rs. 10 per kg",
+    "solution": "Let the old price = x per kg; new price = 1.25x.\n200/x - 200/(1.25x) = 5\n200/x - 160/x = 5 → 40/x = 5\nx = 8\nNew price = 1.25 × 8 = Rs. 10 per kg",
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 84,
+    "question": "A number is increased by 30% and then again increased by 30%. By what percentage should the increased number be reduced so as to get back the original number?",
+    "options": [
+      "40.82%",
+      "48.20%",
+      "42.80%",
+      "38.28%"
+    ],
+    "correct": 0,
+    "answer": "40.82%",
+    "solution": "Let the number be 100.\nAfter two 30% increases: 100 × 1.3 × 1.3 = 169\nReduction needed = 169 - 100 = 69\n% reduction = 69/169 × 100 = 40.828...%\nClosest option = 40.82%",
+    "exam": "GD Con - 11 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 85,
+    "question": "After deducting 15% from a certain sum and then 25% from the remainder, there is Rs 4,335 left. Find the original sum.",
+    "options": [
+      "Rs 6,800",
+      "Rs 6,700",
+      "Rs 6,500",
+      "Rs 7,000"
+    ],
+    "correct": 0,
+    "answer": "Rs 6,800",
+    "solution": "Let the original sum = x.\nx × 0.85 × 0.75 = 4335\n0.6375x = 4335\nx = Rs 6800",
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 86,
+    "question": "In an election between two candidates, the one who gets 58% of the votes polled is elected by a majority of 4,032 votes. What is the total number of votes polled?",
+    "options": [
+      "25,200",
+      "24,800",
+      "24,600",
+      "25,800"
+    ],
+    "correct": 0,
+    "answer": "25,200",
+    "solution": "Let total votes = 100x.\nWinner = 58x, loser = 42x\n58x - 42x = 16x = 4032\nx = 252, total votes = 25200",
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 87,
+    "question": "If Ramu's salary is 10% less than Bhema's salary, by what percentage is Bhema's salary more than Ramu's salary?",
+    "options": [
+      "90%",
+      "10.00%",
+      "11.11%",
+      "80%"
+    ],
+    "correct": 2,
+    "answer": "11.11%",
+    "solution": "Let Bheema's salary = 100; Ramu's = 90.\nDifference = 10\n% more than Ramu = 10/90 × 100 = 11.11%",
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 88,
+    "question": "If 85% of (x - y) = 35% of (x + y), then y is what percentage of x?",
+    "options": [
+      "20 1/5 %",
+      "46 2/3 %",
+      "41 2/3 %",
+      "38 1/5 %"
+    ],
+    "correct": 2,
+    "answer": "41 2/3 %",
+    "solution": "0.85(x - y) = 0.35(x + y)\n85x - 85y = 35x + 35y → 50x = 120y\nx/y = 12/5\ny as % of x = 5/12 × 100 = 41 2/3%",
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 89,
+    "question": "In an election between two candidates, the candidate getting 70% of the votes polled is elected by a majority of 16,000 votes. The number of votes polled in favour of the winning candidate is:",
+    "options": [
+      "24000",
+      "30000",
+      "26000",
+      "28000"
+    ],
+    "correct": 3,
+    "answer": "28000",
+    "solution": "Let polled votes = 100x.\nWinner = 70x, loser = 30x\n70x - 30x = 40x = 16000 → x = 400\nWinner's votes = 70 × 400 = 28000",
+    "exam": "GD Con - 17 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 90,
+    "question": "Abdul's salary is Rs 1,50,000 per month. He spends 10% of his salary on paying the school fees. He got an increment of 3% in his salary in the month of July, but the school fee was hiked by 5% the same month. What will be the net change in his savings in the month of July if the other expenditures are the same?",
+    "options": [
+      "Decrease of Rs. 3750",
+      "Decrease of Rs. 2750",
+      "Increase of Rs. 3750",
+      "Increase of Rs. 2750"
+    ],
+    "correct": 2,
+    "answer": "Increase of Rs. 3750",
+    "solution": "Old fees = 10% of 150000 = 15000; old saving = 135000\nNew salary = 150000 × 1.03 = 154500\nNew fees = 15000 × 1.05 = 15750\nNew saving = 154500 - 15750 = 138750\nChange = 138750 - 135000 = +Rs. 3750",
+    "exam": "GD Con - 17 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 91,
+    "question": "A number is first increased by 20% and then reduced by 20%. What would be the percentage change in the number?",
+    "options": [
+      "No change",
+      "Increase by 4%",
+      "Decrease by 4%",
+      "Increase by 2%"
+    ],
+    "correct": 2,
+    "answer": "Decrease by 4%",
+    "solution": "Let the number be 100.\nAfter +20%: 120\nAfter -20%: 120 × 0.8 = 96\nNet change = -4%, a decrease of 4%",
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 92,
+    "question": "John's monthly expenditure is 85% of his monthly salary and Jack's monthly expenditure is 90% of his monthly salary. Their combined expenditure is 88%. If John's monthly salary is Rs 60000, then what is the monthly salary of Jack?",
+    "options": [
+      "Rs.1,00,000",
+      "Rs.80,000",
+      "Rs.70,000",
+      "Rs.90,000"
+    ],
+    "correct": 3,
+    "answer": "Rs.90,000",
+    "solution": "John's expenditure = 85% of 60000 = 51000\nLet Jack's salary = x; his expenditure = 0.9x\n0.88(60000 + x) = 51000 + 0.9x\n52800 + 0.88x = 51000 + 0.9x\n0.02x = 1800 → x = Rs. 90000",
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 93,
+    "question": "According to the wildlife census, there were 550 panthers in 2021 in Rajasthan. If it is expected to increase by 2 percent the next year, then what is the population of the panthers in the year 2022?",
+    "options": [
+      "581",
+      "566",
+      "578",
+      "561"
+    ],
+    "correct": 3,
+    "answer": "561",
+    "solution": "Population in 2021 = 550\nIncrease of 2% = 11\nNext year = 550 + 11 = 561",
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 94,
+    "question": "A scooter's value was reduced by 20 percent and is now worth Rs. 72000. What was its original price?",
+    "options": [
+      "Rs. 88000",
+      "Rs. 94000",
+      "Rs. 90000",
+      "Rs. 100000"
+    ],
+    "correct": 2,
+    "answer": "Rs. 90000",
+    "solution": "Let the original price be P.\nAfter a 20% cut, the price is 80% of P.\n0.8P = 72000\nP = 72000 ÷ 0.8 = Rs. 90000",
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 95,
+    "question": "The cost of a washing machine is Rs 25,000. The cost was first increased by 20% and later on, it was reduced by 20%. The present cost of the washing machine is:",
+    "options": [
+      "Rs. 24,000",
+      "Rs. 25,500",
+      "Rs. 25,000",
+      "Rs. 24,500"
+    ],
+    "correct": 0,
+    "answer": "Rs. 24,000",
+    "solution": "Original cost = Rs. 25000.\nAfter a 20% rise: 25000 × 120/100 = 30000\nAfter a 20% fall: 30000 × 80/100 = 24000\nPresent cost = Rs. 24,000",
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 96,
+    "question": "The population of a town 3 years ago was 84000. Due to migration to cities, it decreases every year at the rate of 10 percent. The present population of the town is:",
+    "options": [
+      "51563",
+      "61236",
+      "41526",
+      "63526"
+    ],
+    "correct": 1,
+    "answer": "61236",
+    "solution": "Population 3 years ago = 84000, falling 10% each year.\nPresent population = 84000 × (1 − 10/100)³\n= 84000 × (9/10)³ = 84000 × 0.729\n= 61236",
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 97,
+    "question": "In an exam, a student scored 40% on the first paper out of a total of 200. How much percentage should the student score in the second paper out of 200 if he has to get 60% marks overall?",
+    "options": [
+      "60%",
+      "85%",
+      "75%",
+      "80%"
+    ],
+    "correct": 3,
+    "answer": "80%",
+    "solution": "Marks in first paper = 40% of 200 = 80\nTotal marks needed = 60% of 400 = 240\nMarks needed in second paper = 240 − 80 = 160\nRequired percentage = 160/200 × 100 = 80%",
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 98,
+    "question": "Two successive price increases of 5% and 5% of an article are equivalent to a single price increase of:",
+    "options": [
+      "10.25%",
+      "10.50%",
+      "10.00%",
+      "9.75%"
+    ],
+    "correct": 0,
+    "answer": "10.25%",
+    "solution": "Two successive increases of 5% each.\nNet change = x + y + xy/100\n= 5 + 5 + (5 × 5)/100\n= 10 + 0.25 = 10.25%",
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 99,
+    "question": "Two years ago, the population of the town was 66000. The population increased by 5% in the first year and decreased by 5% in the second year. Find the present population of the town.",
+    "options": [
+      "68553",
+      "63855",
+      "65835",
+      "65583"
+    ],
+    "correct": 2,
+    "answer": "65835",
+    "solution": "Start with 66000; it rises 5% and then falls 5%.\nAfter the rise: 66000 × 105/100 = 69300\nAfter the fall: 69300 × 95/100 = 65835\nPresent population = 65835",
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 100,
+    "question": "The salary of a person is first decreased by 40 percent and then increased by 40 percent. What will be the percentage decrease in the salary?",
+    "options": [
+      "18 percent",
+      "12 percent",
+      "16 percent",
+      "15 percent"
+    ],
+    "correct": 2,
+    "answer": "16 percent",
+    "solution": "Let the salary be Rs. 100.\nAfter a 40% decrease: 60\nAfter a 40% increase: 60 × 140/100 = 84\nNet decrease = 100 − 84 = 16\nRequired percentage = 16/100 × 100 = 16%",
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 101,
+    "question": "In a storm, 243 trees were left standing out of 300 trees in a garden. What is the percentage decrease in number of trees?",
+    "options": [
+      "19 percent",
+      "22 percent",
+      "24 percent",
+      "21 percent"
+    ],
+    "correct": 0,
+    "answer": "19 percent",
+    "solution": "Trees at the start = 300, trees left = 243.\nTrees lost = 300 − 243 = 57\nPercentage lost = 57/300 × 100 = 19%",
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 102,
+    "question": "The height of a plant increases at the rate of 2% per annum. If its present height is 1.2 m, then what will be the height of the plant after three years?",
+    "options": [
+      "1.254 m",
+      "1.253 m",
+      "1.263 m",
+      "1.273 m"
+    ],
+    "correct": 3,
+    "answer": "1.273 m",
+    "solution": "Current height = 1.2 m, growing 2% each year.\nHeight after 3 years = 1.2 × (1.02)³\n(1.02)³ = 1.061208\n1.2 × 1.061208 ≈ 1.273 m",
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 103,
+    "question": "The value of a painting rises from Rs 140000 to Rs 182000. The percent increase in the value of the painting is:",
+    "options": [
+      "50%",
+      "10%",
+      "30%",
+      "40%"
+    ],
+    "correct": 2,
+    "answer": "30%",
+    "solution": "Price changed from Rs. 140000 to Rs. 182000.\nIncrease = 182000 − 140000 = 42000\nPercentage increase = 42000/140000 × 100 = 30%",
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 104,
+    "question": "If the price of tea increases by 20%, by what percent should the consumption of tea be reduced so that the expenditure on tea does not increase?",
+    "options": [
+      "16 1/3 %",
+      "16 2/3%",
+      "20%",
+      "25%"
+    ],
+    "correct": 1,
+    "answer": "16 2/3%",
+    "solution": "Let the old price of tea be Rs. 100; after a 20% rise it is Rs. 120.\nTo keep spending the same, consumption must fall by the price rise relative to the new price.\nReduction = (120 − 100)/120 × 100\n= 20/120 × 100 = 16 2/3%",
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 105,
+    "question": "The present value of a house is Rs. 46,40,000. If its value depreciates at the rate of 5% per annum, then the value of the house after 3 years will be:",
+    "options": [
+      "Rs. 39,78,220",
+      "Rs. 44,08,000",
+      "Rs. 40,70,520",
+      "Rs. 41,87,600"
+    ],
+    "correct": 0,
+    "answer": "Rs. 39,78,220",
+    "solution": "Present value = Rs. 4640000, depreciating 5% a year.\nValue after 3 years = 4640000 × (95/100)³\n(0.95)³ = 0.857375\n4640000 × 0.857375 = Rs. 3978220",
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 106,
+    "question": "The ticket for an IPL match in Chennai was ₹2,500. When the price of the ticket was lowered, the sale (number of tickets) of the tickets was increased by 50%, but the revenue noticed a reduction of 15%. What was the reduced price of the ticket (rounded off to two decimal places)?",
+    "options": [
+      "₹2,125.67",
+      "₹2,250.33",
+      "₹1416.67",
+      "₹1,450.33"
+    ],
+    "correct": 2,
+    "answer": "₹1416.67",
+    "solution": "Initial income = 2500 tickets × Rs. 2500 = Rs. 6250000\nNew revenue = 85% of 6250000 = 5312500\nNew number of tickets = 150% of 2500 = 3750\nNew ticket price = 5312500 ÷ 3750 = Rs. 1416.67",
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 107,
+    "question": "When the price of a Bluetooth earphone is increased by 12%, its sale (number of Bluetooth earphones) is reduced by 20%. What is the net impact on its revenue?",
+    "options": [
+      "14.0% decrement",
+      "10.4% increment",
+      "14.0% increment",
+      "10.4% decrement"
+    ],
+    "correct": 3,
+    "answer": "10.4% decrement",
+    "solution": "Changes are +12% and −20%.\nNet change = x + y + xy/100\n= 12 − 20 + (12 × −20)/100\n= −8 − 2.4 = −10.4\nNegative sign means a decrease of 10.4%.",
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 108,
+    "question": "The current birth rate per ten thousand is 450, whereas the corresponding death rate is 120 per ten thousand. Find the net growth rate in terms of the population increase in percentage.",
+    "options": [
+      "2.3%",
+      "2%",
+      "3%",
+      "3.3%"
+    ],
+    "correct": 3,
+    "answer": "3.3%",
+    "solution": "Births per 10000 = 450, deaths per 10000 = 120.\nNet growth per 10000 = 450 − 120 = 330\nGrowth rate = 330/10000 × 100 = 3.3%",
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 109,
+    "question": "The weights of two persons, A and B, are in the ratio of 5 : 3 respectively. If the weight of A increases by 5% and the total weight of A and B becomes 92 kg with an increase of 15%, then find the percentage increase in the weight of B. (Correct up to 2 decimal places)",
+    "options": [
+      "31.67 Percent",
+      "30.66 Percent",
+      "32.66 Percent",
+      "36.66 Percent"
+    ],
+    "correct": 0,
+    "answer": "31.67 Percent",
+    "solution": "Let weights of A and B be 5x and 3x.\nAfter a 15% total increase the sum is 92, so initial sum = 92 × 100/115 = 80.\n8x = 80 → x = 10, so A = 50 kg and B = 30 kg.\nA's new weight = 50 × 105/100 = 52.5 kg\nB's new weight = 92 − 52.5 = 39.5 kg\nB's increase = 9.5/30 × 100 ≈ 31.67%",
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 110,
+    "question": "In a college, there are two courses. In M.Com. 450 students passed out of 500, while in M.A. 1500 students passed the exam out of 2000 students. What is the combined pass percentage of the college?",
+    "options": [
+      "78%",
+      "79%",
+      "75.5%",
+      "76.75%"
+    ],
+    "correct": 0,
+    "answer": "78%",
+    "solution": "Total students = 500 (M.Com) + 2000 (M.A.) = 2500\nTotal passed = 450 + 1500 = 1950\nCombined pass percentage = 1950/2500 × 100 = 78%",
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 111,
+    "question": "The price of a mobile first successively decreases by 5% and 2%, and after that, the price is increased successively by 10%, and 20%, respectively. What is the final change in the price of the mobile?",
+    "options": [
+      "17 153/250 %",
+      "21 113/250 %",
+      "22 123/250 %",
+      "22 223/250 %"
+    ],
+    "correct": 3,
+    "answer": "22 223/250 %",
+    "solution": "Let the price be 100.\nApply −5%, −2%, +10%, +20% in turn:\n100 × 0.95 × 0.98 × 1.10 × 1.20\n= 93.1 × 1.32 = 122.892\nNet increase = 22.892% = 22 223/250 %",
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 112,
+    "question": "If the price of potatoes increases by 10 percent, then by how much percent does a user have to cut down on his consumption of potatoes so that the expenditure on potatoes remains unchanged?",
+    "options": [
+      "16.4 percent",
+      "15.8 percent",
+      "12.5 percent",
+      "9.1 percent"
+    ],
+    "correct": 3,
+    "answer": "9.1 percent",
+    "solution": "Let the price of potatoes be 100; after a 10% rise it is 110.\nExpenditure stays the same, so consumption must fall.\nReduction = 10/110 × 100\n= 100/11 ≈ 9.09 ≈ 9.1%",
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 113,
+    "question": "The current value of a car is Rs 8,50,000 and its value is depreciating at the rate of 10% per annum. What will be its value (in Rs) after 4 years?",
+    "options": [
+      "5,47,685",
+      "5,57,685",
+      "5,67,685",
+      "5,57,865"
+    ],
+    "correct": 1,
+    "answer": "5,57,685",
+    "solution": "Present value = Rs. 850000, depreciating 10% a year.\nValue after 4 years = 850000 × (9/10)⁴\n(9/10)⁴ = 6561/10000\n850000 × 6561/10000 = 85 × 6561 = Rs. 557685",
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 114,
+    "question": "Mr. Sharma spends 15% of his total income on rent and 75% of the remaining part on other expenses and still saves Rs. 1,700 monthly. What is his monthly income?",
+    "options": [
+      "Rs. 8,000",
+      "Rs. 7,000",
+      "Rs. 7,500",
+      "Rs. 8,500"
+    ],
+    "correct": 0,
+    "answer": "Rs. 8,000",
+    "solution": "Let total income be 400x.\nRent = 15% of 400x = 60x, so remainder = 340x\nOther expenses = 75% of 340x = 255x\nAmount left = 340x − 255x = 85x = 1700\nx = 20, so income = 400 × 20 = Rs. 8000",
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 115,
+    "question": "Veer buys 200 guavas for Rs. 1,800. Some of these guavas are rotten and are thrown away. He sells the remaining guavas at Rs. 14 each and makes a profit of Rs. 230. The percentage of guavas thrown away is:",
+    "options": [
+      "27.5%",
+      "30.8%",
+      "28.5%",
+      "14.5%"
+    ],
+    "correct": 0,
+    "answer": "27.5%",
+    "solution": "Cost of 200 guavas = Rs. 1800; let x guavas be rotten.\nGood guavas (200 − x) sold at Rs. 14 each.\nProfit: 14(200 − x) − 1800 = 230\n2800 − 14x = 2030 → 14x = 770 → x = 55\nRotten percentage = 55/200 × 100 = 27.5%",
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 116,
+    "question": "In an election between two candidates 10% of the voters did not vote and 150 votes were declared as invalid. The winner got 350 votes more than his opponent thus he secured 50% votes of the total voters on the voter list. Percentage votes of the defeated candidate out of the total voters on the voter list is: (correct to one decimal place)",
+    "options": [
+      "32.5 Percent",
+      "25.6 Percent",
+      "28.5 Percent",
+      "30.2 Percent"
+    ],
+    "correct": 0,
+    "answer": "32.5 Percent",
+    "solution": "Let total voters = 100 units; 10% did not vote, so votes cast = 90 units.\n150 votes were invalid, so valid votes = 90 units − 150.\nWinner got 50% of total = 50 units; loser = 50 units − 350.\n90u − 150 = 50u + 50u − 350 → 10u = 200 → u = 20, total = 2000\nLoser's votes = 1000 − 350 = 650\nLoser's share = 650/2000 × 100 = 32.5%",
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 117,
+    "question": "If 15 percent of 40 percent of a number is 30, then what is the number?",
+    "options": [
+      "500",
+      "400",
+      "600",
+      "800"
+    ],
+    "correct": 0,
+    "answer": "500",
+    "solution": "Let the number be x.\n15% of 40% of x = 30\n0.15 × 0.40 × x = 0.06x = 30\nx = 30 ÷ 0.06 = 500",
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 118,
+    "question": "In an election between two candidates, the one who gets 75% of the votes is elected by a majority of 520 votes. What is the total number of votes polled?",
+    "options": [
+      "1040",
+      "1604",
+      "1314",
+      "1212"
+    ],
+    "correct": 0,
+    "answer": "1040",
+    "solution": "Let total votes be x.\nOne candidate gets 75% of x, the other 25% of x.\nDifference = 50% of x = 520\nx = 520 × 2 = 1040",
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 119,
+    "question": "A vendor sells 40 percent of the oranges he had and throws away 10 percent of the remainder. The next day he sells 50 percent of the remaining and throws away the rest. What percent of his oranges does the vendor throw?",
+    "options": [
+      "45 percent",
+      "60 percent",
+      "33 percent",
+      "27 percent"
+    ],
+    "correct": 2,
+    "answer": "33 percent",
+    "solution": "Let the oranges be 100x.\nSold 40% → 60x left; threw away 10% of 60x = 6x → 54x left.\nNext day sold 50% of 54x = 27x; remaining 27x thrown away.\nTotal thrown = 6x + 27x = 33x\nPercentage = 33x/100x × 100 = 33%",
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 120,
+    "question": "Teena spends 30% of her salary on food, 30% of the rest on fuel, and saves the remaining Rs 4,900. What is Teena's salary?",
+    "options": [
+      "Rs. 10,000",
+      "Rs. 12,000",
+      "Rs. 6,000",
+      "Rs. 8,000"
+    ],
+    "correct": 0,
+    "answer": "Rs. 10,000",
+    "solution": "Let Teena's salary be x.\nFood = 30% of x = 0.3x; rest = 0.7x\nFuel = 30% of 0.7x = 0.21x\nLeft = x − 0.3x − 0.21x = 0.49x = 4900\nx = 4900 ÷ 0.49 = Rs. 10000",
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 121,
+    "question": "If the price of petrol is increased by 40%, by what percentage (rounded off to 1 decimal place) should its consumption be decreased so that the expenditure on petrol remains the same?",
+    "options": [
+      "25.7%",
+      "40.5%",
+      "35.5%",
+      "28.6%"
+    ],
+    "correct": 3,
+    "answer": "28.6%",
+    "solution": "Let the old petrol price be Rs. 100; after a 40% rise it is Rs. 140.\nTo keep spending fixed, consumption must fall by the rise relative to the new price.\nReduction = (140 − 100)/140 × 100\n= 40/140 × 100 ≈ 28.57% ≈ 28.6%",
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 122,
+    "question": "If the price of oil increases by 25 percent and Arpit increases the expenditure on oil by 10 percent, then by how much percent will he reduce the quantity of oil purchased?",
+    "options": [
+      "88 percent",
+      "42 percent",
+      "22 percent",
+      "12 percent"
+    ],
+    "correct": 3,
+    "answer": "12 percent",
+    "solution": "Let the oil price be 100; after a 25% rise it is 125.\nSpending rises 10%, from 100 to 110.\nNew quantity = 110/125 of the old = 88%\nReduction in quantity = (125 − 110)/125 × 100 = 12%",
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 123,
+    "question": "In an election, Santosh got 24,000 more votes than Mantosh. Mantosh and Santosh got 30% and 40% of the total votes, respectively. Find the total number of votes cast.",
+    "options": [
+      "240000",
+      "250000",
+      "254000",
+      "245000"
+    ],
+    "correct": 0,
+    "answer": "240000",
+    "solution": "Santosh got 40% and Mantosh 30% of the total votes.\nDifference = 40% − 30% = 10% of total = 24000\nTotal votes = 24000 × 10 = 240000",
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 124,
+    "question": "By what percentage should a car driver increase the speed of the car to reduce the time by 40% to cover a fixed distance?",
+    "options": [
+      "53 1/6 %",
+      "64 1/3 %",
+      "66 2/3 %",
+      "68 1/3 %"
+    ],
+    "correct": 2,
+    "answer": "66 2/3 %",
+    "solution": "Distance is fixed, so speed is inversely proportional to time.\nNew time = 60% of old time = 3/5 of it.\nNew speed = 5/3 of old speed.\nIncrease = 5/3 − 1 = 2/3\nRequired increase = 2/3 × 100 = 66 2/3%",
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 125,
+    "question": "A number is increased by 8% and then, the increased number is decreased by 8%. What is the net increase or decrease in the number?",
+    "options": [
+      "0.64% increase",
+      "0.36% increase",
+      "0.64% decrease",
+      "0.36% decrease"
+    ],
+    "correct": 2,
+    "answer": "0.64% decrease",
+    "solution": "Changes are +8% and −8%.\nNet change = x + y + xy/100\n= 8 − 8 + (8 × −8)/100\n= −0.64\nNet result: a 0.64% decrease.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 126,
+    "question": "In an assembly election, a candidate got 72% of the total valid votes. 1.2% of the total votes were declared invalid. If the total number of voters is 3,32,000, then the number of valid votes polled in favour of this candidate is: (Consider integral part only)",
+    "options": [
+      "136188",
+      "337877",
+      "133666",
+      "236171"
+    ],
+    "correct": 3,
+    "answer": "236171",
+    "solution": "Total votes = 332000\nInvalid = 1.2% of 332000 = 3984\nValid votes = 332000 − 3984 = 328016\nCandidate's votes = 72% of 328016 = 236171.52 ≈ 236171",
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 127,
+    "question": "The population of a village increased from 90,000 to 98,000 in 1 year. Find the rate of growth of the population. (Rounded off to one decimal place)",
+    "options": [
+      "6.2%",
+      "9.2%",
+      "7.6%",
+      "8.9%"
+    ],
+    "correct": 3,
+    "answer": "8.9%",
+    "solution": "Population rose from 90000 to 98000.\nIncrease = 98000 − 90000 = 8000\nGrowth rate = 8000/90000 × 100 = 80/9 ≈ 8.9%",
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 128,
+    "question": "Find the percentage concentration of wine in the wine-water solution having the ratio of 7 : 1 respectively.",
+    "options": [
+      "76.3%",
+      "87.5%",
+      "49.4%",
+      "52.9%"
+    ],
+    "correct": 1,
+    "answer": "87.5%",
+    "solution": "Wine : water = 7 : 1, so total parts = 8.\nWine fraction = 7/8\nPercentage of wine = 7/8 × 100 = 87.5%",
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 129,
+    "question": "A child aged 8 years weighs 20 kg. By the time the child is 15 years old, he weighs 42 kg. What is the percent increase in weight?",
+    "options": [
+      "110 percent",
+      "80 percent",
+      "120 percent",
+      "100 percent"
+    ],
+    "correct": 0,
+    "answer": "110 percent",
+    "solution": "Weight changed from 20 kg to 42 kg.\nIncrease = 42 − 20 = 22 kg\nPercentage increase = 22/20 × 100 = 110%",
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 130,
+    "question": "There are only two candidates in an election. A person got 40 percent of the votes and lost by 50 votes. Assuming that there were no invalid votes, the total number of votes is:",
+    "options": [
+      "150",
+      "450",
+      "250",
+      "120"
+    ],
+    "correct": 2,
+    "answer": "250",
+    "solution": "With no invalid votes, the loser has 40% and the winner 60%.\nMargin = 60% − 40% = 20% of total = 50\nTotal votes = 50 × 100/20 = 250",
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 131,
+    "question": "In a town there are 5500 people who can vote in an election. If the number of male voters increases by 11% and female voters increases by 20%, then the number of voters becomes 6330. Find the initial number of male and female voters, respectively, in the town.",
+    "options": [
+      "2000, 3500",
+      "3000, 2500",
+      "2500, 3000",
+      "3500, 2000"
+    ],
+    "correct": 1,
+    "answer": "3000, 2500",
+    "solution": "Let males = 100x and females = 100y.\n100x + 100y = 5500 → x + y = 55 ...(1)\nAfter +11% males and +20% females: 111x + 120y = 6330 ...(2)\n120 × (1) gives 120x + 120y = 6600; subtract (2): 9x = 270 → x = 30\ny = 55 − 30 = 25\nMales = 3000, females = 2500",
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 132,
+    "question": "If the number 40 is increased by 40%, then what will be the actual increase?",
+    "options": [
+      "16",
+      "28",
+      "42",
+      "56"
+    ],
+    "correct": 0,
+    "answer": "16",
+    "solution": "Number = 40\nIncreased by 40%: 40 × 140/100 = 56\nActual increase = 56 − 40 = 16",
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 133,
+    "question": "The price of a commodity increases by 10% from 2020 to 2021 and it again increases by 15% from 2021 to 2022. The difference in the prices in 2020 and 2022 is Rs 35. What is the price of the commodity (in Rs) in 2021 (rounded up to one decimal place)?",
+    "options": [
+      "314.5",
+      "154.3",
+      "145.3",
+      "134.5"
+    ],
+    "correct": 2,
+    "answer": "145.3",
+    "solution": "Let the 2020 price be 100x.\n2021 price = 110% of 100x = 110x\n2022 price = 115% of 110x = 126.5x\n126.5x − 100x = 35 → 26.5x = 35 → x ≈ 1.32075\n2021 price = 110 × 1.32075 ≈ 145.28 ≈ 145.3",
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 134,
+    "question": "From 2011 to 2014, a town's population is increasing at the rate of 2% annually. If its population was 13,265 in 2014, then what would have been its population (Approximately) in 2011?",
+    "options": [
+      "12000",
+      "12500",
+      "12275",
+      "12250"
+    ],
+    "correct": 1,
+    "answer": "12500",
+    "solution": "Let the 2011 population be x, growing 2% a year for 3 years.\nx × (1.02)³ = 13265\n(1.02)³ = 1.061208\nx = 13265 ÷ 1.061208 ≈ 12499.9 ≈ 12500",
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 135,
+    "question": "Given that 15% of X's income = 20% of Y's income = 30% of Z's income. The sum of their incomes is Rs 9,000. If Y spends Rs 2,200 from his income, then Y's savings is:",
+    "options": [
+      "Rs 800",
+      "Rs 600",
+      "Rs 500",
+      "Rs 200"
+    ],
+    "correct": 0,
+    "answer": "Rs 800",
+    "solution": "15% of X = 20% of Y = 30% of Z gives X : Y : Z = 1/15 : 1/20 : 1/30 = 4 : 3 : 2.\nLet incomes be 4x, 3x, 2x; total 9x = 9000 → x = 1000.\nY's income = 3x = 3000\nY's savings = income − expenditure = 3000 − 2200 = Rs. 800",
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 136,
+    "question": "The population of a village increases by 0.2% in the first year, it increases by 0.4% in the second year, and due to some disease, it decreases by 0.4% in the third year. What will be its population after 3 years, if at the beginning of the first year it was 2000 (rounded off to two decimal places)?",
+    "options": [
+      "2009.84",
+      "2003.97",
+      "2005.45",
+      "2010.12"
+    ],
+    "correct": 1,
+    "answer": "2003.97",
+    "solution": "Start = 2000.\nYear 1 (+0.2%): × 501/500\nYear 2 (+0.4%): × 251/250\nYear 3 (−0.4%): × 249/250\n2000 × 1.002 × 1.004 × 0.996 ≈ 2003.97",
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 137,
+    "question": "The monthly income of a person was Rs 15,400 and his monthly expenditure was Rs 7,200. His income increased by 20% and his expenditure increased by 5%. Find the percentage increase in his savings.",
+    "options": [
+      "60.31%",
+      "65.24%",
+      "33.17%",
+      "35.12%"
+    ],
+    "correct": 2,
+    "answer": "33.17%",
+    "solution": "Old savings = 15400 − 7200 = 8200\nNew income = 15400 × 1.20 = 18480\nNew expenditure = 7200 × 1.05 = 7560\nNew savings = 18480 − 7560 = 10920\nIncrease = 2720/8200 × 100 ≈ 33.17%",
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 138,
+    "question": "Afzal's monthly income is Rs. 35,000. He spends 20% of his monthly income on food, 30% on clothes, and 15% on rent. How much money does Afzal save monthly?",
+    "options": [
+      "Rs. 16,660",
+      "Rs. 12,250",
+      "Rs. 14,200",
+      "Rs. 15,220"
+    ],
+    "correct": 1,
+    "answer": "Rs. 12,250",
+    "solution": "Spending = 20% + 30% + 15% = 65% of income.\nSavings = 100% − 65% = 35%\nSavings = 35% of 35000 = Rs. 12250",
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 139,
+    "question": "The population of a village increases by 12½% in the first year and decreases by 8% in the second year. If the present population of the village is 3200, then what will be the population of the village after 2 years?",
+    "options": [
+      "3564",
+      "3388",
+      "3312",
+      "3412"
+    ],
+    "correct": 2,
+    "answer": "3312",
+    "solution": "Population = 3200.\nAfter +12.5% (= 1/8): 3200 × 9/8 = 3600\nAfter −8%: 3600 × 92/100 = 3312",
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 140,
+    "question": "The population of a country increases by 8% in the first year, depreciates by 10% in the second year, and again increases by 6% in the third year. If the present population is 6 crore, find the population growth after 3 years.",
+    "options": [
+      "20,35,000",
+      "19,19,200",
+      "18,99,500",
+      "18,19,200"
+    ],
+    "correct": 3,
+    "answer": "18,19,200",
+    "solution": "Present population = 60000000.\nAfter 3 years = 60000000 × 1.08 × 0.90 × 1.06\n= 60000000 × 1.03032 = 61819200\nGrowth = 61819200 − 60000000 = 1819200",
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 141,
+    "question": "Pinky fills her car tank with 20 liters of petrol. She goes on a journey and ends up with just 5.5 liters of petrol left in the tank. What is the percent change in the petrol in the tank?",
+    "options": [
+      "14.5 percent",
+      "72.5 percent",
+      "5.5 percent",
+      "85.5 percent"
+    ],
+    "correct": 1,
+    "answer": "72.5 percent",
+    "solution": "Petrol at start = 20 litres; petrol left = 5.5 litres.\nPetrol used = 20 − 5.5 = 14.5 litres\nPercent change = 14.5/20 × 100 = 72.5%\nSo the petrol in the tank decreased by 72.5%",
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 142,
+    "question": "In an election, Rashika and Nikita were against each other. Rashika received 54% votes and won the election by 1280 votes. How many total votes were cast in the election?",
+    "options": [
+      "16500",
+      "15500",
+      "16000",
+      "15000"
+    ],
+    "correct": 2,
+    "answer": "16000",
+    "solution": "Rashika got 54%, so Nikita got 46%.\nMargin = 54% − 46% = 8% of total = 1280\n1% = 160\nTotal votes = 160 × 100 = 16000",
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 143,
+    "question": "A man spends 87% of his income. His income increased by 18% and he increased his expenditure by 17%. His savings will then be increased by : (Consider up to two decimals only)",
+    "options": [
+      "24.69%",
+      "27.32%",
+      "18.54%",
+      "29.21%"
+    ],
+    "correct": 0,
+    "answer": "24.69%",
+    "solution": "Let salary = 100x, expenditure = 87x, savings = 13x.\nAfter the given changes, salary = 118x and expenditure = 101.79x.\nNew savings = 118x − 101.79x = 16.21x\nIncrease = (16.21x − 13x)/13x × 100 = 3.21/13 × 100 ≈ 24.69%",
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 144,
+    "question": "The salary of Neeta is first increased by 13% and then it is decreased by 13%. What is the change in her salary?",
+    "options": [
+      "Increase of 16.9%",
+      "Decrease of 1.69%",
+      "Increase of 1.69%",
+      "Decrease of 16.9%"
+    ],
+    "correct": 1,
+    "answer": "Decrease of 1.69%",
+    "solution": "Let the salary be 100.\nAfter +13%: 113\nAfter −13%: 113 × 87/100 = 98.31\nChange = 100 − 98.31 = 1.69, a decrease of 1.69%",
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 145,
+    "question": "In a panchayat election, an independent candidate got 28% of the total votes polled and was declared the winner. The rest of the votes were equally divided among the candidates of three national parties. If the total votes polled were 1200, how many votes did each candidate of the national party get?",
+    "options": [
+      "272",
+      "292",
+      "288",
+      "312"
+    ],
+    "correct": 2,
+    "answer": "288",
+    "solution": "Total votes = 1200.\nWinner = 28% of 1200 = 336\nRemaining = 1200 − 336 = 864\nShared equally by 3 candidates: 864 ÷ 3 = 288",
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 146,
+    "question": "The salary of an employee in the month of March is ₹7,500, and the company increases his salary every month by 2%. His salary in the month of May of the same year is:",
+    "options": [
+      "Rs 4,843",
+      "Rs 4,348",
+      "Rs 7,803",
+      "Rs 6,484"
+    ],
+    "correct": 2,
+    "answer": "Rs 7,803",
+    "solution": "March salary = Rs. 7500, rising 2% each month.\nApril: 7500 × 1.02 = 7650\nMay: 7650 × 1.02 = 7803\nMay salary = Rs. 7803",
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 147,
+    "question": "A lady spends 20 percent of her total income on house rent, and 75 percent of the rest on household items. If she saves Rs 600, then what is her income?",
+    "options": [
+      "Rs 2,000",
+      "Rs 1,500",
+      "Rs 4,000",
+      "Rs 3,000"
+    ],
+    "correct": 3,
+    "answer": "Rs 3,000",
+    "solution": "Let income = 100 units.\nRent = 20% → 80 units left\nHousehold items = 75% of 80 = 60 units\nSavings = 80 − 60 = 20 units = Rs. 600\n1 unit = 30, so income = 100 × 30 = Rs. 3000",
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 148,
+    "question": "Due to a delay in the submission of an assignment, Suhani's marks were decreased by 10 percent, and she got 135 marks. What could have been her marks in the assignment if there was no delay in submission?",
+    "options": [
+      "145",
+      "140",
+      "155",
+      "150"
+    ],
+    "correct": 3,
+    "answer": "150",
+    "solution": "Marks after a 10% cut = 135.\n90% of original = 135\nOriginal = 135 × 100/90 = 150",
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 149,
+    "question": "If the price of petrol is increased by 25 percent, then how much should a person decrease the consumption to keep the expenditure same?",
+    "options": [
+      "21 percent",
+      "18 percent",
+      "23 percent",
+      "20 percent"
+    ],
+    "correct": 3,
+    "answer": "20 percent",
+    "solution": "Expenditure = price × consumption; with expenditure fixed, consumption varies inversely with price.\nTake old price = 100, new price = 125 (25% rise).\nConsumption must change in the ratio 100 : 125.\nCut = 25/125 × 100 = 20%",
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 150,
+    "question": "Tina puts Rs. 48000 in a bank account. She takes it out 6 years later, it is now worth Rs. 60000. The percent increase is:",
+    "options": [
+      "25 percent",
+      "28 percent",
+      "12 percent",
+      "22 percent"
+    ],
+    "correct": 0,
+    "answer": "25 percent",
+    "solution": "Initial amount = 48000, amount after 6 years = 60000.\nIncrease = 60000 − 48000 = 12000\nPercentage increase = 12000/48000 × 100 = 25%",
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 151,
+    "question": "If the price of petrol becomes Rs 110/litre from Rs 95/litre, by what percentage the consumption of petrol should be reduced by Ravi so that his expenditure remains the same? (correct up to two decimals)",
+    "options": [
+      "15.29%",
+      "16.34%",
+      "14.63%",
+      "13.64%"
+    ],
+    "correct": 3,
+    "answer": "13.64%",
+    "solution": "Price rises from Rs. 95 to Rs. 110 per litre; expenditure must stay the same.\nConsumption reduces by (new price − old price)/new price.\nReduction = (110 − 95)/110 × 100 = 15/110 × 100\n= 13.64%",
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 152,
+    "question": "The present population of the city is estimated to be 10 lakh and is expected to increase to 12.10 lakh during the next 2 years. The uniform annual rate of growth is:",
+    "options": [
+      "8%",
+      "12%",
+      "10%",
+      "7%"
+    ],
+    "correct": 2,
+    "answer": "10%",
+    "solution": "Population grows from 10 lakh to 12.10 lakh in 2 years at r% per year.\n10 × (1 + r/100)² = 12.10\n(1 + r/100)² = 1.21\n1 + r/100 = 1.1 → r = 10%",
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 153,
+    "question": "The percentage equivalence of the fraction 3/4 is:",
+    "options": [
+      "80%",
+      "65%",
+      "75%",
+      "70%"
+    ],
+    "correct": 2,
+    "answer": "75%",
+    "solution": "Fraction = 3/4\nAs a percentage: 3/4 × 100 = 75%",
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 154,
+    "question": "The price of a car increases successively by 5%, 10% and 20%, respectively. What is the equivalent change in the price?",
+    "options": [
+      "34 4/5 %",
+      "32 1/5 %",
+      "38 3/5 %",
+      "33 3/5 %"
+    ],
+    "correct": 2,
+    "answer": "38 3/5 %",
+    "solution": "For successive increases a% and b%, net change = a + b + ab/100.\n5% and 10%: 5 + 10 + (5 × 10)/100 = 15.5%\n15.5% and 20%: 15.5 + 20 + (15.5 × 20)/100 = 38.6%\nCheck: 1.05 × 1.10 × 1.20 = 1.386\n38.6% = 38 3/5 %",
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 155,
+    "question": "In 2010, the population of a country was 256080000. By 2020, the population had increased by 10 percent. The population in 2020 is:",
+    "options": [
+      "291475000",
+      "281688000",
+      "275040000",
+      "266050000"
+    ],
+    "correct": 1,
+    "answer": "281688000",
+    "solution": "Population in 2010 = 256080000\nIt grows by 10% by 2020.\nPopulation in 2020 = 256080000 × 110/100\n= 281688000",
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 156,
+    "question": "The present population of a village is 50,000. Due to migration to cities, the population decreases at a rate of 5% every year. Find the population of the village after 2 years.",
+    "options": [
+      "41525",
+      "48475",
+      "45125",
+      "44875"
+    ],
+    "correct": 2,
+    "answer": "45125",
+    "solution": "Present population = 50000, falling 5% each year.\nAfter 2 years = 50000 × 95/100 × 95/100\n= 50000 × 0.9025\n= 45125",
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 157,
+    "question": "In a village, the population increased from 12,500 to 15,000 in a year. What is the percentage increase in population in a year?",
+    "options": [
+      "15%",
+      "10%",
+      "25%",
+      "20%"
+    ],
+    "correct": 3,
+    "answer": "20%",
+    "solution": "Population goes from 12,500 to 15,000.\nIncrease = 15000 − 12500 = 2500\nPercentage increase = 2500/12500 × 100 = 20%",
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 158,
+    "question": "2 years ago, the value of my car was Rs 3,62,500. If the value depreciates by 2% every year, then now its value (in Rs) is:",
+    "options": [
+      "348145",
+      "354425",
+      "342254",
+      "338455"
+    ],
+    "correct": 0,
+    "answer": "348145",
+    "solution": "Value 2 years ago = Rs. 3,62,500; depreciation 2% per year.\nAfter 1 year: 362500 × 0.98 = 355250\nAfter 2 years: 355250 × 0.98 = 348145\nPresent value = Rs. 3,48,145",
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 159,
+    "question": "In an election between 2 candidates, 5% of the votes were invalid. The winning candidate got 2200 votes and the losing candidate got 1600 votes. The losing candidate got what percentage of the total votes cast?",
+    "options": [
+      "35%",
+      "30%",
+      "45%",
+      "40%"
+    ],
+    "correct": 3,
+    "answer": "40%",
+    "solution": "Votes of the two candidates = 2200 + 1600 = 3800 = all valid votes.\nValid votes are 95% of the total: 0.95 × T = 3800 → T = 4000\nLosing candidate's share of total votes = 1600/4000 × 100 = 40%",
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 160,
+    "question": "In an election between 2 candidates, the winning candidate gets 2940 valid votes, while the losing candidate gets 40% of the valid votes. If 2% of the votes polled were declared invalid, then what is the total number of votes polled?",
+    "options": [
+      "4500",
+      "5000",
+      "6000",
+      "5500"
+    ],
+    "correct": 1,
+    "answer": "5000",
+    "solution": "Winner got 60% of valid votes = 2940.\nValid votes = 2940/0.60 = 4900\n2% of votes were invalid, so valid votes = 98% of total.\nTotal votes = 4900/0.98 = 5000",
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 161,
+    "question": "P is increased successively by 15% and 20% to get Q. If P = 200, then what is the value of Q?",
+    "options": [
+      "266",
+      "284",
+      "276",
+      "292"
+    ],
+    "correct": 2,
+    "answer": "276",
+    "solution": "Start with 200; increase by 15%, then by 20%.\nQ = 200 × 115/100 × 120/100\n= 200 × 23/20 × 6/5\n= 276",
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 162,
+    "question": "The salary of Amit is 75% of the salary of Aman. The salary of Amit increases by 40% and the salary of Aman increases by 10%. By what approximate percentage is the new salary of Aman more than the new salary of Amit?",
+    "options": [
+      "6.25%",
+      "9.63%",
+      "5.5%",
+      "4.76%"
+    ],
+    "correct": 3,
+    "answer": "4.76%",
+    "solution": "Take Aman's salary = 200 and Amit's = 150 (as given ratio).\nAman after 10% rise = 220\nAmit after 40% rise = 210\nAman's salary exceeds Amit's by (220 − 210)/210 × 100\n= 10/210 × 100 = 4.76%",
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 163,
+    "question": "There are 45 students in a class. 80% of the students passed the exam. How many students failed in the exam?",
+    "options": [
+      "9",
+      "5",
+      "8",
+      "11"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "80% of students passed, so 100 − 80 = 20% failed.\nTotal students = 45\nFailed = 20/100 × 45 = 9",
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 164,
+    "question": "In an examination, 85% of the students passed. If 75 students failed, then how many students appeared for the examination?",
+    "options": [
+      "480",
+      "540",
+      "500",
+      "520"
+    ],
+    "correct": 2,
+    "answer": "500",
+    "solution": "85% passed, so 15% failed.\n15% of total = 75\n1% = 75/15 = 5\nTotal = 5 × 100 = 500 students",
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 165,
+    "question": "If 90 is increased by x%, then it becomes 117. What is the value of x?",
+    "options": [
+      "20",
+      "30",
+      "15",
+      "25"
+    ],
+    "correct": 1,
+    "answer": "30",
+    "solution": "90 increased by x% gives 117.\n90 × (100 + x)/100 = 117\n100 + x = 117 × 100/90 = 130\nx = 30",
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 166,
+    "question": "In a class of 50 students and 6 teachers, each student got a number of chocolates that is equal to 16% of the total number of students, and each teacher got a number of chocolates that is equal to 12% of the total number of students. How many chocolates were there in total?",
+    "options": [
+      "436",
+      "420",
+      "360",
+      "450"
+    ],
+    "correct": 0,
+    "answer": "436",
+    "solution": "Number of students = 50.\nEach student gets 16% of 50 = 8 chocolates → 50 × 8 = 400\nEach teacher gets 12% of 50 = 6 chocolates; 6 teachers → 6 × 6 = 36\nTotal chocolates = 400 + 36 = 436",
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 167,
+    "question": "If the salary of A is 12% more than that of B, then by what percentage is the salary of B less than that of A? [Give your answer correct to 1 place of decimal.]",
+    "options": [
+      "13.7%",
+      "12.7%",
+      "11.7%",
+      "10.7%"
+    ],
+    "correct": 3,
+    "answer": "10.7%",
+    "solution": "Let B's salary = 100.\nA earns 12% more: A = 112\nDifference = 12\nB is less than A by 12/112 × 100 = 10.71% ≈ 10.7%",
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 168,
+    "question": "If an electricity bill is paid before the due date, one gets a reduction of 2 percent on the amount of the bill. By paying the bill before the due date, Rajiv got a reduction of Rs 40 and Ravina got a reduction of Rs 80. What is the sum of the electricity bills of Rajiv and Ravina?",
+    "options": [
+      "Rs 4,000",
+      "Rs 2,000",
+      "Rs 6,000",
+      "Rs 8,000"
+    ],
+    "correct": 2,
+    "answer": "Rs 6,000",
+    "solution": "Rajiv: 2% of his bill = Rs 40 → bill = 40 × 100/2 = Rs 2000\nRavina: 2% of her bill = Rs 80 → bill = 80 × 100/2 = Rs 4000\nTotal of both bills = 2000 + 4000 = Rs 6000",
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 169,
+    "question": "In a town, 80% of the population are adults, of which the population of adult men and women is in the ratio of 2 : 3. If the number of adult men is 1.2 lakh, what is the total population of the town?",
+    "options": [
+      "2 lakh",
+      "3 lakh",
+      "1.5 lakh",
+      "3.75 lakh"
+    ],
+    "correct": 3,
+    "answer": "3.75 lakh",
+    "solution": "Let total population = 100x; adults = 80x.\nAdult men : women = 2 : 3, so men = 80x × 2/5 = 32x\n32x = 1,20,000 → x = 3750\nTotal population = 100 × 3750 = 3,75,000 = 3.75 lakh",
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 170,
+    "question": "The price of tomatoes increases by 10%. The consumption of tomatoes decreases by 15%. What is the percentage change in the expenditure on tomatoes?",
+    "options": [
+      "8% decrease",
+      "7.5% decrease",
+      "6.5% decrease",
+      "7% decrease"
+    ],
+    "correct": 2,
+    "answer": "6.5% decrease",
+    "solution": "Take price = Rs 100 and consumption = 100 kg → expenditure = Rs 10000.\nNew price = Rs 110, new consumption = 85 kg.\nNew expenditure = 110 × 85 = Rs 9350\nDecrease = 10000 − 9350 = 650\nPercentage decrease = 650/10000 × 100 = 6.5%",
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 171,
+    "question": "The male population of a city has increased by 20% from the previous year, while the female population has increased by 42.5%. If the total population of the city has increased by 30%, then the female population of the city was what percentage of male population in the previous year?",
+    "options": [
+      "60%",
+      "80%",
+      "90%",
+      "70%"
+    ],
+    "correct": 1,
+    "answer": "80%",
+    "solution": "Let last year's males = x and females = y.\nThis year: males = 1.2x, females = 1.425y, total = 1.3(x + y)\n1.2x + 1.425y = 1.3x + 1.3y\n0.125y = 0.1x → x/y = 5/4\nFemales as % of males = y/x × 100 = 4/5 × 100 = 80%",
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 172,
+    "question": "In an election between two candidates, one got 60% of the total valid votes, and 10% of the votes were invalid. If the total number of votes cast was 10800, what was the number of valid votes for the other candidate?",
+    "options": [
+      "5832",
+      "4839",
+      "3888",
+      "4820"
+    ],
+    "correct": 2,
+    "answer": "3888",
+    "solution": "Total votes cast = 10800; 10% invalid, so valid = 90%.\nValid votes = 0.9 × 10800 = 9720\nOne candidate got 60% of valid votes, so the other got 40%.\nSecond candidate = 0.4 × 9720 = 3888",
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 173,
+    "question": "Manoj decided to give 25% of his income to his son A and a certain amount to his son B. If he gave ₹2,208 to B which is 92% of the decided amount and is ₹1,542 less than the amount given to A, then what percent of his total income did Manoj decide to give his son B?",
+    "options": [
+      "16%",
+      "12%",
+      "15%",
+      "20%"
+    ],
+    "correct": 0,
+    "answer": "16%",
+    "solution": "Let Manoj's income = I; son A gets 25% of I.\nSon B receives 2208, which is 92% of the decided amount z: z = 2208 × 100/92 = 2400\nA receives 1542 more than 2208: A = 3750\n25% of I = 3750 → I = 15000\nShare decided for B = 2400/15000 × 100 = 16%",
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 174,
+    "question": "Due to a reduction in workforce, the production in a factory decreases by 30%. By what percentage should the working hours per person be increased to restore the original production? (Correct to two decimal places.)",
+    "options": [
+      "43.35%",
+      "42.86%",
+      "37.75%",
+      "40%"
+    ],
+    "correct": 1,
+    "answer": "42.86%",
+    "solution": "Production is proportional to working hours.\nLet production = 100; after a 30% fall it is 70.\nIncrease needed to get back to 100 = 30 on a base of 70.\nRequired % = 30/70 × 100 = 300/7 = 42.86%",
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 175,
+    "question": "If Rahul's monthly salary is Rs 3,00,000 and his salary increases by 15% in the next month, then what will his salary be after the increase of 15%?",
+    "options": [
+      "Rs 4,50,000",
+      "Rs 3,45,000",
+      "Rs 3,55,500",
+      "Rs 4,00,000"
+    ],
+    "correct": 1,
+    "answer": "Rs 3,45,000",
+    "solution": "Monthly salary = Rs 3,00,000, raised by 15%.\nNew salary = 300000 × 115/100\n= Rs 3,45,000",
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 176,
+    "question": "Rahul's monthly income is Rs 1,50,000. Out of this, he saves Rs 1,500. Find the percentage of his savings.",
+    "options": [
+      "4%",
+      "2%",
+      "3%",
+      "1%"
+    ],
+    "correct": 3,
+    "answer": "1%",
+    "solution": "Total income = 150000, savings = 1500\nSavings % = 1500/150000 × 100\n= 1%",
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 177,
+    "question": "For a candidate to pass an examination, he must score 60% marks. If he scored 345 and failed by 15 marks, then what are the total marks for the examination?",
+    "options": [
+      "400",
+      "480",
+      "600",
+      "540"
+    ],
+    "correct": 2,
+    "answer": "600",
+    "solution": "Let maximum marks = 100x; pass mark = 60% = 60x.\nA student scoring 345 fails by 15, so pass mark = 345 + 15 = 360\n60x = 360 → x = 6\nMaximum marks = 100 × 6 = 600",
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 178,
+    "question": "Prakhar scored 82% marks in an examination. If he scored 656 marks, then what are the total marks of the examination?",
+    "options": [
+      "800",
+      "700",
+      "680",
+      "760"
+    ],
+    "correct": 0,
+    "answer": "800",
+    "solution": "Prakhar scored 82% of total marks = 656.\nLet total = 100x → 82x = 656\nx = 8\nTotal marks = 100 × 8 = 800",
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 179,
+    "question": "A fruit seller initially had 'm' kg of apples. He sold 56% of these apples to a customer and was still left with 110 kg of apples. What is the value of 'm'?",
+    "options": [
+      "250",
+      "220",
+      "200",
+      "280"
+    ],
+    "correct": 0,
+    "answer": "250",
+    "solution": "Let total apples = m.\nUnsold apples = 44% of m = 0.44m\n0.44m = 110\nm = 110/0.44 = 250",
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 180,
+    "question": "Meena scored 303 runs against England, in which she hit 32 fours and 4 sixes. What approximate percentage of the total runs were scored by Meena by running between the wickets?",
+    "options": [
+      "46.24%",
+      "49.83%",
+      "31.24%",
+      "47.23%"
+    ],
+    "correct": 1,
+    "answer": "49.83%",
+    "solution": "Total runs = 303, including 32 fours and 4 sixes.\nRuns from boundaries = 32 × 4 + 4 × 6 = 128 + 24 = 152\nRuns by running = 303 − 152 = 151\nRequired % = 151/303 × 100 = 49.83%",
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 181,
+    "question": "Z is increased successively by 11 1/9% and 10% to get R. If R = 165, then what is the value of Z?",
+    "options": [
+      "145",
+      "115",
+      "125",
+      "135"
+    ],
+    "correct": 3,
+    "answer": "135",
+    "solution": "Z is raised by 11 1/9 % (= 1/9): X = Z × 10/9\nX is raised by 10%: R = X × 11/10 = Z × 11/9\nR = 165 → 11Z/9 = 165\nZ = 165 × 9/11 = 135",
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 182,
+    "question": "The population of a town increases by 8% every year. If the present population of the town is 14,580, then what was the population of the town 2 years ago?",
+    "options": [
+      "13,600",
+      "12,200",
+      "13,765",
+      "12,500"
+    ],
+    "correct": 3,
+    "answer": "12,500",
+    "solution": "Let the population 2 years ago = x; it grows 8% each year.\nAfter 2 years: x × 1.08 × 1.08 = 1.1664x\n1.1664x = 14,580\nx = 14580/1.1664 = 12,500",
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 183,
+    "question": "A is 25% less than B. B is 30% more than 120. What is the value of A?",
+    "options": [
+      "117",
+      "111",
+      "114",
+      "108"
+    ],
+    "correct": 0,
+    "answer": "117",
+    "solution": "A = 75% of B, so A : B = 3 : 4.\nB = 130% of 120 = 156\nA = 3/4 × 156 = 117",
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 184,
+    "question": "Which single discount will be equal to two successive discounts of 12% and 5%?",
+    "options": [
+      "17%",
+      "8.5%",
+      "16.4%",
+      "15.2%"
+    ],
+    "correct": 2,
+    "answer": "16.4%",
+    "solution": "Successive discounts of 12% and 5%.\nSingle equivalent discount = 12 + 5 − (12 × 5)/100\n= 17 − 0.6 = 16.4%",
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 185,
+    "question": "A bank agrees to lend a loan to Arvind of Rs. 2,38,75,697 which falls short by 17% for starting his business. How much more loan would he need?",
+    "options": [
+      "Rs 48,90,203",
+      "Rs 43,75,303",
+      "Rs 57,00,108",
+      "Rs 51,25,533"
+    ],
+    "correct": 0,
+    "answer": "Rs 48,90,203",
+    "solution": "Let the total loan = x; the required amount is 17% of x and the rest is Rs 2,38,75,697.\n0.17x = x − 23875697\n0.83x = 23875697 → x = 28765900\nRequired amount = 28765900 − 23875697 = Rs 48,90,203 (check: 0.17 × 28765900 = 4890203)",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 186,
+    "question": "Find 150% of X, if X is the least number which when divided by 6, 7, 8, 9, and 12 remainders 2, 3, 4, 5, and 8 respectively.",
+    "options": [
+      "750",
+      "500",
+      "1000",
+      "1200"
+    ],
+    "correct": 0,
+    "answer": "750",
+    "solution": "Divisor − remainder is the same in each case: 6 − 2 = 7 − 3 = 8 − 4 = 9 − 5 = 12 − 8 = 4.\nSo the number X = LCM − 4.\nLCM of 6, 7, 8, 9, 12 = 504\nLeast X = 504 − 4 = 500\n150% of 500 = 750",
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 187,
+    "question": "If Sunita earns 75/4% more than her boyfriend, find the approximate % her boyfriend earns less than Sunita.",
+    "options": [
+      "16%",
+      "14%",
+      "25%",
+      "11%"
+    ],
+    "correct": 0,
+    "answer": "16%",
+    "solution": "Let the boyfriend's salary = 100.\nSunita earns 75/4 % = 18.75% more: 118.75\nDifference = 18.75\nBoyfriend earns less by 18.75/118.75 × 100 = 3/19 × 100 ≈ 15.79% ≈ 16%",
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 188,
+    "question": "Neeraj's earning was decreased by 60% and after that subsequently increased by 60%. Find the final loss % on his earnings.",
+    "options": [
+      "12%",
+      "36%",
+      "4%",
+      "5%"
+    ],
+    "correct": 1,
+    "answer": "36%",
+    "solution": "Let earnings = 100.\nDecrease by 60%: 40; then increase by 60%: 40 × 1.6 = 64\nNet loss = 100 − 64 = 36\nLoss % = 36%",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 189,
+    "question": "What is 20% of 30% of 40% of 50% of 3600?",
+    "options": [
+      "45.2",
+      "43.2",
+      "41.2",
+      "47.2"
+    ],
+    "correct": 1,
+    "answer": "43.2",
+    "solution": "Required = 20% of 30% of 40% of 50% of 3600\n= 0.2 × 0.3 × 0.4 × 0.5 × 3600\n= 0.012 × 3600\n= 43.2",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 190,
+    "question": "Rakesh spends 15% of his monthly income on household expenses, 20% on books, and 30% on clothes, and saves the rest. On counting, he comes to the conclusion that he has finally saved Rs 12565. Find his monthly income. (In Rs.)",
+    "options": [
+      "37900",
+      "35900",
+      "34900",
+      "36900"
+    ],
+    "correct": 1,
+    "answer": "35900",
+    "solution": "Let monthly income = 100 units.\nSpending = 15 + 20 + 30 = 65 units, savings = 35 units.\n35 units = Rs 12565 → 1 unit = 359\nIncome = 100 × 359 = Rs 35900",
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 191,
+    "question": "In a competitive examination, 80% of candidates passed in Section A, 77% in Section B, and 18% failed in both sections. If 1425 students passed in both sections, find the total number of candidates who appeared in the competitive examination",
+    "options": [
+      "1900",
+      "1700",
+      "1800",
+      "2000"
+    ],
+    "correct": 0,
+    "answer": "1900",
+    "solution": "Passed A = 80%, passed B = 77%, failed both = 18%.\nPassed at least one = 100 − 18 = 82%\nPassed both = 80 + 77 − 82 = 75%\n75% = 1425 → 1% = 19\nTotal candidates = 1900",
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 192,
+    "question": "Dhanasekar donates 19% of his savings to old age home, 23% of the savings to orphanage, and 21% of his savings to foundations for medical help. The remaining amount of Rs 7400 of savings is been deposited in the bank. Find the salary of Dhanasekar, if 40% of the salary is his savings amount. (in Rs.)",
+    "options": [
+      "50000",
+      "40000",
+      "20000",
+      "55000"
+    ],
+    "correct": 0,
+    "answer": "50000",
+    "solution": "Let total savings = x; 19% + 23% + 21% = 63% is used, and Rs 7400 remains.\nRemaining = 37% of x = 7400 → x = 20000\nSavings are 40% of salary: 0.4 × salary = 20000\nSalary = 20000/0.4 = Rs 50000",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 193,
+    "question": "In a competitive examination, 66% of candidates passed in section A and 51% in section B, while 8% failed in both sections. If 450 students passed, the number of candidates who appeared in the competitive examination.",
+    "options": [
+      "2000",
+      "1900",
+      "1700",
+      "1800"
+    ],
+    "correct": 3,
+    "answer": "1800",
+    "solution": "Passed A = 66%, passed B = 51%, failed both = 8%.\nPassed at least one section = 100 − 8 = 92%\nPassed both sections = 66 + 51 − 92 = 25%\nThe 450 students who passed are those who passed both sections (intended reading).\n25% of total = 450 → total = 450 × 100/25 = 1800",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 194,
+    "question": "If 20% of 420 is x% less than 40% of 530, find x. (Up to two decimals)",
+    "options": [
+      "60.37%",
+      "81.25%",
+      "92%",
+      "71.25%"
+    ],
+    "correct": 0,
+    "answer": "60.37%",
+    "solution": "20% of 420 = 84\n40% of 530 = 212\n84 is less than 212 by 212 − 84 = 128\nx = 128/212 × 100 = 60.377… ≈ 60.37% (closest option)",
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 195,
+    "question": "Dhanush donates 22% of his savings to an old age home, 23% of his savings to an orphanage and 24% of his savings to foundations for medical help. The remaining amount of Rs 9300 in savings has been deposited in the bank. Find the salary of Dhanush if 40% of the salary is his savings amount. (In Rs.)",
+    "options": [
+      "20000",
+      "75000",
+      "50000",
+      "40000"
+    ],
+    "correct": 1,
+    "answer": "75000",
+    "solution": "Let savings = X; donations = 22% + 23% + 24% = 69% of X.\nRemaining 31% of X = 9300 → X = 30000\nSavings are 40% of salary: 0.4 × salary = 30000\nSalary = Rs 75000",
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 196,
+    "question": "What is 30% of 40% of 150% of 200% of 360?",
+    "options": [
+      "1.296",
+      "12.96",
+      "1296",
+      "129.6"
+    ],
+    "correct": 3,
+    "answer": "129.6",
+    "solution": "Required = 30% of 40% of 150% of 200% of 360\n= 0.3 × 0.4 × 1.5 × 2 × 360\n= 0.36 × 360\n= 129.6",
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 197,
+    "question": "If 25% of 400 is x% less than 40% of 510, find x. (Up to two decimals)",
+    "options": [
+      "95%",
+      "50.98%",
+      "52.96%",
+      "76.84%"
+    ],
+    "correct": 1,
+    "answer": "50.98%",
+    "solution": "25% of 400 = 100\n40% of 510 = 204\nShortfall = 204 − 100 = 104\nx = 104/204 × 100 ≈ 50.98%",
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 198,
+    "question": "Srithar donates 18% of his savings to old age home, 18% of the savings to orphanage, and 18% of his savings to foundations for medical help. The remaining amount of Rs. 9200 of savings is been deposited in the bank. Find the salary of Srithar, if 80% of the salary is his savings amount. (In Rs.)",
+    "options": [
+      "25000",
+      "35000",
+      "20000",
+      "40000"
+    ],
+    "correct": 0,
+    "answer": "25000",
+    "solution": "Donations = 18% + 18% + 18% = 54% of savings.\nRemaining 46% of savings = 9200 → savings = 20000\nSavings are 80% of salary: 0.8 × salary = 20000\nSalary = Rs 25000",
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 199,
+    "question": "Adithya got 78% marks in the examination. If he secured 663 marks, find the maximum marks.",
+    "options": [
+      "700",
+      "800",
+      "750",
+      "850"
+    ],
+    "correct": 3,
+    "answer": "850",
+    "solution": "Let maximum marks = 100x.\nAdithya scored 78% = 78x = 663\nx = 8.5\nMaximum marks = 100 × 8.5 = 850",
+    "exam": "ALP - 14 Aug 2018 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 200,
+    "question": "15% of 60 is 45% of ________.",
+    "options": [
+      "40",
+      "180",
+      "20",
+      "30"
+    ],
+    "correct": 2,
+    "answer": "20",
+    "solution": "15% of 60 = 9\n9 = 45% of x\nx = 9 × 100/45 = 20",
+    "exam": "ALP - 17 Aug 2018 - Shift 1",
+    "difficulty": "Easy"
   }
 ];
 
-export const mcqQuestions = [
-  {
-    id: 1,
-    difficulty: "Very Hard",
-    question: "A shopkeeper sells an item at 20% profit. If he had bought it at 20% less and sold it for Rs 48 less, he would have still made 20% profit. Find the original cost price.",
-    options: ["Rs 200", "Rs 225", "Rs 240", "Rs 250"],
-    correct: 0,
-    explanation: "Let CP = x. SP = 1.2x. New CP = 0.8x. New SP = 1.2x − 48. Profit 20% on new CP: 1.2(0.8x) = 1.2x − 48 → 0.96x = 1.2x − 48 → 0.24x = 48 → x = 200."
-  },
-  {
-    id: 2,
-    difficulty: "Very Hard",
-    question: "The population of a town increases by 10% in the first year, decreases by 20% in the second year, and increases by 30% in the third year. If the final population is 34,320, what was the initial population?",
-    options: ["28, 000", "30, 000", "32, 000", "35, 000"],
-    correct: 3,
-    explanation: "Let initial = P. P × 1.1 × 0.8 × 1.3 = 34320. P × 1.144 = 34320. P = 34320/1.144 = 30000."
-  },
-  {
-    id: 3,
-    difficulty: "Very Hard",
-    question: "In a class, 60% students passed in English and 70% passed in Maths. If 20% failed in both subjects, what percentage passed in both?",
-    options: ["50%", "48%", "45%", "52%"],
-    correct: 0,
-    explanation: "Passed in at least one subject = 100% − 20% = 80%. Using inclusion-exclusion on passing: P(E or M) = P(E) + P(M) − P(E and M). 80 = 60 + 70 − P(both). P(both) = 50%."
-  },
-  {
-    id: 4,
-    difficulty: "Very Hard",
-    question: "A and B together have Rs 1,210. If 4/15 of A's amount is equal to 2/5 of B's amount, how much does B have?",
-    options: ["Rs 484", "Rs 470", "Rs 460", "Rs 500"],
-    correct: 0,
-    explanation: "(4/15)A = (2/5)B → A/B = (2/5) × (15/4) = 30/20 = 3/2. So A:B = 3:2. Total = 5 parts = 1210. B = (2/5) × 1210 = 484."
-  },
-  {
-    id: 5,
-    difficulty: "Very Hard",
-    question: "A merchant mixes three types of rice costing Rs 40, Rs 50, and Rs 60 per kg in the ratio 2:3:5. He sells the mixture at 20% profit. What is the selling price per kg?",
-    options: ["Rs 63.60", "Rs 62.40", "Rs 61.20", "Rs 64.80"],
-    correct: 0,
-    explanation: "Cost per kg of mixture = (2×40 + 3×50 + 5×60)/(2+3+5) = (80 + 150 + 300)/10 = 530/10 = 53. SP = 53 × 1.2 = 63.60."
-  },
-  {
-    id: 6,
-    difficulty: "Very Hard",
-    question: "The difference between CI and SI on a sum for 2 years at 10% per annum is Rs 50. The sum is:",
-    options: ["Rs 4, 000", "Rs 4, 500", "Rs 5, 000", "Rs 5, 500"],
-    correct: 0,
-    explanation: "CI − SI for 2 years = P(R/100)² = P × (10/100)² = P/100 = 50. P = 5000."
-  },
-  {
-    id: 7,
-    difficulty: "Very Hard",
-    question: "A number is successively increased by 20%, 25%, and then decreased by 40%. The net percentage change is:",
-    options: ["−5%", "−8%", "0%", "−10%"],
-    correct: 3,
-    explanation: "Multiplier = 1.2 × 1.25 × 0.6 = 0.9. Net change = −10%."
-  },
-  {
-    id: 8,
-    difficulty: "Very Hard",
-    question: "In an election, there are 3 candidates. The winner gets 50% more votes than the second and 100% more than the third. If 180 votes were declared invalid and total votes polled were 7980, how many valid votes did the winner get?",
-    options: ["3600", "3400", "3200", "3800"],
-    correct: 0,
-    explanation: "Valid votes = 7980 − 180 = 7800. Let third = x. Winner = 2x. Second = Winner/1.5 = 2x/1.5 = 4x/3. Total: 2x + 4x/3 + x = (6x + 4x + 3x)/3 = 13x/3 = 7800. x = 1800. Winner = 2 × 1800 = 3600."
-  },
-  {
-    id: 9,
-    difficulty: "Very Hard",
-    question: "A man's income is increased by 20% and then the increased income is decreased by 20%. Again, the reduced income is increased by 10%. What is the net percentage change in his income?",
-    options: ["4.6% increase", "4.6% decrease", "5.6% decrease", "5.6% increase"],
-    correct: 3,
-    explanation: "Multiplier = 1.2 × 0.8 × 1.1 = 1.056. Net change = 5.6% increase."
-  },
-  {
-    id: 10,
-    difficulty: "Very Hard",
-    question: "A sum of money becomes 3 times in 5 years at CI. In how many years will it become 27 times?",
-    options: ["15 years", "12 years", "10 years", "20 years"],
-    correct: 0,
-    explanation: "P(1+r)⁵ = 3P → (1+r)⁵ = 3. For 27 times: (1+r)ⁿ = 27 = 3³ = [(1+r)⁵]³ = (1+r)¹⁵. So n = 15 years."
-  },
-  {
-    id: 11,
-    difficulty: "Very Hard",
-    question: "If the price of an article is reduced by 20% and then increased by 25%, and finally reduced by 10%, the net percentage change in price is:",
-    options: ["10% decrease", "8% decrease", "10% increase", "No change"],
-    correct: 0,
-    explanation: "Multiplier = 0.8 × 1.25 × 0.9 = 0.9. Net change = −10%. So 10% decrease."
-  },
-  {
-    id: 12,
-    difficulty: "Very Hard",
-    question: "A dealer purchases goods for Rs 15,000. He sells 1/3 at a loss of 5% and the remaining at a profit of p%. If the overall profit is 10%, find p.",
-    options: ["15%", "17.5%", "20%", "22.5%"],
-    correct: 1,
-    explanation: "1/3 of 15000 = 5000 at 5% loss: SP = 4750. Remaining = 10000 at p%: SP = 10000(1+p/100). Total SP = 15000 × 1.1 = 16500. 4750 + 10000(1+p/100) = 16500. 10000(1+p/100) = 11750. 1+p/100 = 1.175. p = 17.5%."
-  },
-  {
-    id: 13,
-    difficulty: "Very Hard",
-    question: "The population of a town was 1,60,000 three years ago. If it increased by 3%, 2.5%, and 5% respectively in the last 3 years, the present population is:",
-    options: ["1,76,500", "1,77,366", "1,78,024", "1,77,000"],
-    correct: 1,
-    explanation: "160000 × 1.03 × 1.025 × 1.05 = 160000 × 1.03 = 164800. 164800 × 1.025 = 168920. 168920 × 1.05 = 177366. Present population = 1,77,366."
-  },
-  {
-    id: 14,
-    difficulty: "Very Hard",
-    question: "A person's expenditure and savings are in the ratio 4:1. If income increases by 20% and savings increase by 60%, by what percent does the expenditure increase?",
-    options: ["8%", "10%", "12%", "15%"],
-    correct: 1,
-    explanation: "Let income = 5x. Expenditure = 4x, Savings = x. New income = 6x. New savings = 1.6x. New expenditure = 6x − 1.6x = 4.4x. % increase = (0.4x/4x) × 100 = 10%."
-  },
-  {
-    id: 15,
-    difficulty: "Very Hard",
-    question: "A sum of money at SI amounts to Rs 2,240 in 2 years and Rs 2,600 in 5 years. The rate of interest per annum is:",
-    options: ["6%", "5%", "4%", "8%"],
-    correct: 0,
-    explanation: "SI for 3 years = 2600 − 2240 = 360. SI per year = 120. SI for 2 years = 240. Principal = 2240 − 240 = 2000. Rate = (SI per year × 100) / P = (120 × 100)/2000 = 6%."
-  },
-  {
-    id: 16,
-    difficulty: "Very Hard",
-    question: "If the length, breadth, and height of a cuboid are increased by 10%, 20%, and 15% respectively, the percentage increase in volume is:",
-    options: ["51.8%", "52.2%", "53.4%", "51.06%"],
-    correct: 0,
-    explanation: "New volume = V × 1.1 × 1.2 × 1.15 = V × 1.518. % increase = 51.8%."
-  },
-  {
-    id: 17,
-    difficulty: "Very Hard",
-    question: "A man deposits Rs 20,000 in a bank at 10% CI per annum. After 2 years he withdraws Rs 5,000 and the remaining continues at the same rate. What is the total amount after 3 years from the start?",
-    options: ["Rs 20,780", "Rs 21,120", "Rs 21,560", "Rs 22,000"],
-    correct: 1,
-    explanation: "After 2 years: 20000 × (1.1)² = 24200. Withdraws 5000. Remaining = 19200. After 1 more year: 19200 × 1.1 = 21120."
-  },
-  {
-    id: 18,
-    difficulty: "Hard",
-    question: "A reduction of 25% in the price of tea enables a person to buy 5 kg more for Rs 600. The reduced price per kg is:",
-    options: ["Rs 28", "Rs 30", "Rs 32", "Rs 35"],
-    correct: 1,
-    explanation: "Let original price = P. Reduced price = 0.75P. Original qty = 600/P. New qty = 600/0.75P = 800/P. Extra = 800/P − 600/P = 200/P = 5. P = 40. Reduced price = 0.75 × 40 = 30."
-  },
-  {
-    id: 19,
-    difficulty: "Very Hard",
-    question: "A and B invest in a business in the ratio 3:2. If 5% of the total profit goes to charity and A's share of the remaining profit is Rs 8,550, the total profit is:",
-    options: ["Rs 14, 000", "Rs 14, 500", "Rs 15, 000", "Rs 16, 000"],
-    correct: 0,
-    explanation: "Remaining profit = 95% of total. A's share = 3/5 of 95% of total = 8550. Total × 0.95 × 0.6 = 8550. Total × 0.57 = 8550. Total = 8550/0.57 = 15000."
-  },
-  {
-    id: 20,
-    difficulty: "Hard",
-    question: "Two students appeared for an exam. One of them scored 9 marks more than the other, and the marks of the higher scorer was 56% of the total marks of both. What are the marks of the higher scorer?",
-    options: ["42", "40", "36", "45"],
-    correct: 0,
-    explanation: "Let higher = H, lower = H − 9. H = 56% of (H + H − 9) = 0.56(2H − 9). H = 1.12H − 5.04. 5.04 = 0.12H. H = 42."
-  },
-  {
-    id: 21,
-    difficulty: "Hard",
-    question: "A factory produced 8000 bulbs in a year. 10% were tested. Among tested bulbs, 5% were found defective. What percentage of bulbs produced were defective (among those tested)?",
-    options: ["0.25%", "0.5%", "1%", "5%"],
-    correct: 1,
-    explanation: "Tested = 10% of 8000 = 800. Defective among tested = 5% of 800 = 40. % of total = (40/8000) × 100 = 0.5%."
-  },
-  {
-    id: 22,
-    difficulty: "Very Hard",
-    question: "A's income is 60% more than B's, and C's income is 40% of the combined income of A and B. If C's income is Rs 8,320, what is B's income?",
-    options: ["Rs 7, 000", "Rs 6, 000", "Rs 8, 000", "Rs 9, 000"],
-    correct: 0,
-    explanation: "Let B = x. A = 1.6x. Combined = 2.6x. C = 40% of 2.6x = 1.04x = 8320. x = 8320/1.04 = 8000. B = Rs 8000."
-  },
-  {
-    id: 23,
-    difficulty: "Hard",
-    question: "A sum is divided between A and B such that A's share is 30% more than B's share. If B's share is Rs 4,000, what percentage of the total is A's share?",
-    options: ["56.52%", "54.5%", "52%", "58%"],
-    correct: 0,
-    explanation: "B = 4000. A = 1.3 × 4000 = 5200. Total = 9200. A's % = (5200/9200) × 100 = 56.52%."
-  },
-  {
-    id: 24,
-    difficulty: "Hard",
-    question: "A number is first increased by 30% and then decreased by k%. If the number returns to its original value, what is k?",
-    options: ["23.08%", "21.35%", "20.08%", "25%"],
-    correct: 0,
-    explanation: "After 30% increase: 1.3N. After k% decrease: 1.3N × (1 − k/100) = N. 1 − k/100 = 1/1.3 = 10/13. k/100 = 3/13. k = 300/13 = 23.08%."
-  },
-  {
-    id: 25,
-    difficulty: "Very Hard",
-    question: "A man sold two plots of land for Rs 7,20,000 each. On one he gained 20% and on the other he lost 20%. What was the overall percentage gain or loss in the transaction?",
-    options: ["4% gain", "4% loss", "2% loss", "No gain no loss"],
-    correct: 1,
-    explanation: "When SP is same and profit% = loss% = x%, net loss = x²/100 = 400/100 = 4%. CP1 = 720000/1.2 = 600000. CP2 = 720000/0.8 = 900000. Total CP = 1500000. Total SP = 1440000. Loss = 60000. Loss% = 60000/1500000 × 100 = 4%."
-  },
-  {
-    id: 26,
-    difficulty: "Hard",
-    question: "In a mixture of milk and water, 30% is water. If 3 litres of water are added to 20 litres of the mixture, the percentage of water in the new mixture is:",
-    options: ["36.52%", "39.13%", "41.5%", "43%"],
-    correct: 1,
-    explanation: "Water in original mixture = 30% of 20 = 6 litres. Milk = 14 litres. After adding 3 litres water: water = 9, total = 23. Water% = (9/23) × 100 = 39.13%."
-  },
-  {
-    id: 27,
-    difficulty: "Hard",
-    question: "The value of a machine depreciates at 10% per annum for the first 2 years and then 15% per annum for the next year. If the initial value is Rs 2,00,000, the value after 3 years is:",
-    options: ["Rs 1,35,700", "Rs 1,37,700", "Rs 1,38,600", "Rs 1,40,000"],
-    correct: 1,
-    explanation: "After 2 years at 10%: 200000 × (0.9)² = 200000 × 0.81 = 162000. After 1 year at 15%: 162000 × 0.85 = 137700."
-  },
-  {
-    id: 28,
-    difficulty: "Very Hard",
-    question: "If the income tax is increased from 18% to 22%, a person's after-tax income decreases from Rs 41,000 to Rs 39,000. What is the person's income?",
-    options: ["Rs 48, 000", "Rs 45, 000", "Rs 50, 000", "Rs 52, 000"],
-    correct: 0,
-    explanation: "After-tax income at 18%: 0.82 × I = 41000 → I = 50000. Verify: 0.78 × 50000 = 39000. Correct. Income = Rs 50,000."
-  },
-  {
-    id: 29,
-    difficulty: "Hard",
-    question: "A sells to B at 20% profit. B sells to C at 25% profit. If C pays Rs 225, what did A pay?",
-    options: ["Rs 150", "Rs 145", "Rs 140", "Rs 155"],
-    correct: 0,
-    explanation: "B's SP = 225. B's CP = 225/1.25 = 180 = A's SP. A's CP = 180/1.2 = 150."
-  },
-  {
-    id: 30,
-    difficulty: "Hard",
-    question: "A worker's salary increases by 10% first year, 20% second year, and decreases by 5% third year. If the final salary is Rs 25,080, the initial salary was:",
-    options: ["Rs 19, 000", "Rs 18, 000", "Rs 20, 000", "Rs 21, 000"],
-    correct: 0,
-    explanation: "Initial × 1.1 × 1.2 × 0.95 = 25080. Initial × 1.254 = 25080. Initial = 25080/1.254 = 20000."
-  },
-  {
-    id: 31,
-    difficulty: "Very Hard",
-    question: "A fruit seller buys oranges at 2 for Rs 5 and sells them at 5 for Rs 14. His profit percentage is:",
-    options: ["12%", "10%", "8%", "14%"],
-    correct: 0,
-    explanation: "CP of 1 orange = 5/2 = 2.50. SP of 1 orange = 14/5 = 2.80. Profit = 0.30. Profit% = (0.30/2.50) × 100 = 12%."
-  },
-  {
-    id: 32,
-    difficulty: "Hard",
-    question: "In an examination, 52% candidates failed in English, 42% failed in Mathematics, and 17% failed in both. What percentage passed in both subjects?",
-    options: ["23%", "21%", "19%", "25%"],
-    correct: 0,
-    explanation: "Failed in at least one = 52 + 42 − 17 = 77%. Passed in both = 100 − 77 = 23%."
-  },
-  {
-    id: 33,
-    difficulty: "Hard",
-    question: "The price of petrol rose by 32%. A motorist wants to reduce consumption so that expenditure rises by only 10%. By what percent should he reduce consumption?",
-    options: ["16.67%", "15.25%", "14.67%", "18.50%"],
-    correct: 0,
-    explanation: "Let original consumption = C, price = P. New expenditure = 1.1PC. New price = 1.32P. New consumption = C'. 1.32P × C' = 1.1PC. C' = 1.1C/1.32 = 110C/132 = 5C/6. Reduction = C/6. % reduction = (1/6) × 100 = 16.67%."
-  },
-  {
-    id: 34,
-    difficulty: "Very Hard",
-    question: "A's salary is 50% more than B's. B's salary is 25% less than C's. A's salary is what percentage of C's salary?",
-    options: ["112.5%", "108%", "100%", "120%"],
-    correct: 0,
-    explanation: "B = 0.75C. A = 1.5B = 1.5 × 0.75C = 1.125C. A as % of C = 112.5%."
-  },
-  {
-    id: 35,
-    difficulty: "Hard",
-    question: "A shopkeeper uses a weight that is 20% less than the actual weight while selling goods at cost price. His profit percentage is:",
-    options: ["20%", "22%", "30%", "25%"],
-    correct: 3,
-    explanation: "He gives 800g instead of 1000g but charges for 1000g. Profit% = [(1000 − 800)/800] × 100 = 200/800 × 100 = 25%."
-  },
-  {
-    id: 36,
-    difficulty: "Hard",
-    question: "The ratio of the number of boys to girls in a school is 3:2. If 20% of the boys and 30% of the girls are scholarship holders, what percentage of students are scholarship holders?",
-    options: ["22%", "24%", "25%", "26%"],
-    correct: 1,
-    explanation: "Boys = 3 parts, girls = 2 parts. Total = 5 parts. Scholarship = 20% of 3 + 30% of 2 = 0.6 + 0.6 = 1.2 out of 5. % = (1.2/5) × 100 = 24%."
-  },
-  {
-    id: 37,
-    difficulty: "Very Hard",
-    question: "A person invests Rs 5,000 at 12% per annum CI. What is the amount after 3 years (compounded annually)?",
-    options: ["Rs 6,980.50", "Rs 7,024.64", "Rs 7,100.00", "Rs 7,200.40"],
-    correct: 1,
-    explanation: "A = 5000 × (1.12)³ = 5000 × 1.404928 = 7024.64."
-  },
-  {
-    id: 38,
-    difficulty: "Hard",
-    question: "A number when successively increased by 20% and then by x% gives 180. If the number is 120, find x.",
-    options: ["20%", "22%", "30%", "25%"],
-    correct: 3,
-    explanation: "120 × 1.2 × (1 + x/100) = 180. 144 × (1 + x/100) = 180. 1 + x/100 = 180/144 = 1.25. x = 25%."
-  },
-  {
-    id: 39,
-    difficulty: "Hard",
-    question: "A farmer has a field with dimensions 120m × 80m. Due to a measurement error, the length is recorded as 5% more and the breadth as 4% less. The percentage error in the calculated area is:",
-    options: ["0.6%", "0.8%", "1.0%", "1.2%"],
-    correct: 1,
-    explanation: "% error in area = 5 − 4 − (5×4)/100 = 1 − 0.2 = 0.8%. (Using the net change formula with +5% and −4%)."
-  },
-  {
-    id: 40,
-    difficulty: "Very Hard",
-    question: "In a company, 65% of employees are male. 20% of males and 40% of females have management degrees. If an employee is selected at random, what is the probability (as a percentage) that the employee has a management degree?",
-    options: ["25%", "27%", "29%", "31%"],
-    correct: 1,
-    explanation: "Males with degree = 20% of 65 = 13. Females with degree = 40% of 35 = 14. Total = 13 + 14 = 27%."
-  },
-  {
-    id: 41,
-    difficulty: "Hard",
-    question: "A's marks are 40% less than B's marks. B's marks are what percent more than A's?",
-    options: ["40%", "50%", "60%", "66.67%"],
-    correct: 3,
-    explanation: "A = 0.6B. B as % more than A: [(B − A)/A] × 100 = [(B − 0.6B)/0.6B] × 100 = (0.4/0.6) × 100 = 66.67%. Formula: x/(100−x) × 100 = 40/60 × 100 = 66.67%."
-  },
-  {
-    id: 42,
-    difficulty: "Hard",
-    question: "A sum of money doubles itself in 8 years at SI. At the same rate, in how many years will it triple?",
-    options: ["12 years", "14 years", "18 years", "16 years"],
-    correct: 3,
-    explanation: "Doubles in 8 years → SI for 8 years = P → R = 100/8 = 12.5%. To triple: SI = 2P. Time = (2P × 100)/(P × 12.5) = 16 years."
-  },
-  {
-    id: 43,
-    difficulty: "Very Hard",
-    question: "The annual incomes of A and B are in the ratio 5:4. Their annual expenses are in the ratio 3:2. If each saves Rs 1,600 per year, A's annual income is:",
-    options: ["Rs 3,500", "Rs 4,000", "Rs 4,500", "Rs 5,000"],
-    correct: 1,
-    explanation: "Income: 5x, 4x. Expenses: 3y, 2y. 5x − 3y = 1600 ...(1). 4x − 2y = 1600 → y = 2x − 800 ...(2). Sub in (1): 5x − 3(2x − 800) = 1600 → 5x − 6x + 2400 = 1600 → x = 800. A's income = 5 × 800 = 4000."
-  },
-  {
-    id: 44,
-    difficulty: "Hard",
-    question: "A person spends 60% of income on expenses. When income increases by 35%, expenses increase by 40%. The percentage change in savings is:",
-    options: ["25% increase", "27.5% increase", "30% increase", "35% increase"],
-    correct: 1,
-    explanation: "Income = 100, Expenses = 60, Savings = 40. New income = 135. New expenses = 60 × 1.4 = 84. New savings = 135 − 84 = 51. % change = (11/40) × 100 = 27.5% increase."
-  },
-  {
-    id: 45,
-    difficulty: "Hard",
-    question: "A city's population grows at 4% per annum. If the current population is 1,08,160, what was the population 2 years ago?",
-    options: ["95,000", "98,000", "1,02,000", "1,00,000"],
-    correct: 3,
-    explanation: "P × (1.04)² = 108160. P × 1.0816 = 108160. P = 108160/1.0816 = 100000."
-  },
-  {
-    id: 46,
-    difficulty: "Very Hard",
-    question: "A certain sum amounts to Rs 7,260 at 10% per annum CI in 2 years. The same sum at 10% per annum SI for 3 years will amount to:",
-    options: ["Rs 7,800", "Rs 8,000", "Rs 7,900", "Rs 8,200"],
-    correct: 0,
-    explanation: "P × (1.1)² = 7260 → P × 1.21 = 7260 → P = 6000. SI for 3 years = 6000 × 10 × 3/100 = 1800. Amount = 6000 + 1800 = 7800."
-  },
-  {
-    id: 47,
-    difficulty: "Hard",
-    question: "The marked price of an article is 60% more than its cost price. If a discount of 25% is given, the profit percentage is:",
-    options: ["15%", "18%", "22%", "20%"],
-    correct: 3,
-    explanation: "Let CP = 100. MP = 160. Discount = 25% of 160 = 40. SP = 120. Profit = 20. Profit% = 20%. Alternatively: Net = 60 − 25 − (60×25)/100 = 35 − 15 = 20%."
-  },
-  {
-    id: 48,
-    difficulty: "Very Hard",
-    question: "If the income tax rate increases from 20% to 25%, a person's net income (after tax) decreases by Rs 4,000. What is the person's gross income?",
-    options: ["Rs 60,000", "Rs 70,000", "Rs 75,000", "Rs 80,000"],
-    correct: 3,
-    explanation: "Old net = 0.80I. New net = 0.75I. Decrease = 0.05I = 4000. I = 80000."
-  },
-  {
-    id: 49,
-    difficulty: "Hard",
-    question: "The diagonal of a square increases by 20%. The percentage increase in the area of the square is:",
-    options: ["40%", "44%", "48%", "50%"],
-    correct: 1,
-    explanation: "Area of square = d²/2 where d is diagonal. If d increases by 20%, new area = (1.2d)²/2 = 1.44d²/2. % increase = 44%."
-  },
-  {
-    id: 50,
-    difficulty: "Hard",
-    question: "A sum of Rs 4,000 is lent at 5% per annum CI. The difference between CI of 2nd year and 1st year is:",
-    options: ["Rs 8", "Rs 10", "Rs 12", "Rs 15"],
-    correct: 1,
-    explanation: "CI for 1st year = 4000 × 0.05 = 200. Amount after 1st year = 4200. CI for 2nd year = 4200 × 0.05 = 210. Difference = 210 − 200 = 10."
-  },
-  {
-    id: 51,
-    difficulty: "Very Hard",
-    question: "A and B start a business with investments in the ratio 3:4. After 6 months, A doubles his investment. If the total annual profit is Rs 51,000, what is A's share?",
-    options: ["Rs 24,000", "Rs 25,000", "Rs 28,000", "Rs 27,000"],
-    correct: 3,
-    explanation: "A's capital-months = 3x × 6 + 6x × 6 = 18x + 36x = 54x. B's capital-months = 4x × 12 = 48x. Ratio = 54:48 = 9:8. A's share = (9/17) × 51000 = 27000."
-  },
-  {
-    id: 52,
-    difficulty: "Very Hard",
-    question: "A tank is filled with a mixture of 30% acid. 10 litres are drawn off and replaced with water. This process is repeated once more. If the final concentration of acid is 19.2%, what is the capacity of the tank?",
-    options: ["40 litres", "45 litres", "55 litres", "50 litres"],
-    correct: 3,
-    explanation: "After each replacement, concentration is multiplied by (1 − 10/V). After 2 replacements: 30% × (1 − 10/V)² = 19.2%. (1 − 10/V)² = 19.2/30 = 0.64. 1 − 10/V = 0.8. 10/V = 0.2. V = 50 litres."
-  },
-  {
-    id: 53,
-    difficulty: "Hard",
-    question: "A company increases the number of employees by 15% and reduces the salary per head by 10%. What is the net change in the total salary bill?",
-    options: ["3% increase", "3.5% increase", "5% increase", "5.5% decrease"],
-    correct: 1,
-    explanation: "Net change = 15 − 10 − (15×10)/100 = 5 − 1.5 = 3.5%. Total salary bill increases by 3.5%."
-  },
-  {
-    id: 54,
-    difficulty: "Very Hard",
-    question: "The price of a laptop is first increased by 25%, then decreased by 20%, and then again increased by 10%. If the final price is Rs 33,000, the original price was:",
-    options: ["Rs 28,000", "Rs 29,000", "Rs 31,000", "Rs 30,000"],
-    correct: 3,
-    explanation: "Original × 1.25 × 0.80 × 1.10 = 33000. Original × 1.1 = 33000. Original = 30000."
-  },
-  {
-    id: 55,
-    difficulty: "Hard",
-    question: "The salary of an employee increases by 10% every year. If his salary after 2 years is Rs 26,620, what was his original salary?",
-    options: ["Rs 21,000", "Rs 22,000", "Rs 23,000", "Rs 24,000"],
-    correct: 1,
-    explanation: "S × (1.1)² = 26620. S × 1.21 = 26620. S = 26620/1.21 = 22000."
-  },
-  {
-    id: 56,
-    difficulty: "Very Hard",
-    question: "A candidate in an examination attempted 80% of the questions. Of those attempted, 75% were correct. Each correct answer gets 3 marks and each wrong answer has a penalty of 1 mark. If the candidate scored 192 marks, the total number of questions in the exam was:",
-    options: ["80", "90", "100", "120"],
-    correct: 3,
-    explanation: "Let total = N. Attempted = 0.8N. Correct = 75% of 0.8N = 0.6N. Wrong = 25% of 0.8N = 0.2N. Score = 3(0.6N) − 1(0.2N) = 1.8N − 0.2N = 1.6N = 192. N = 120. Verify: Attempted = 96, Correct = 72, Wrong = 24. Score = 216 − 24 = 192."
-  },
-  {
-    id: 57,
-    difficulty: "Hard",
-    question: "A swimming pool can be filled by pipe A in 5 hours. Due to a leak at the bottom, it takes 20% more time to fill. The leak empties the full pool in how many hours?",
-    options: ["25 hours", "28 hours", "35 hours", "30 hours"],
-    correct: 3,
-    explanation: "With leak, time = 5 × 1.2 = 6 hours. Rate of A = 1/5, combined rate = 1/6. Leak rate = 1/5 − 1/6 = 1/30. Leak empties in 30 hours."
-  },
-  {
-    id: 58,
-    difficulty: "Very Hard",
-    question: "The market share of company X was 30% in Year 1 and 36% in Year 2. The total market size increased by 25%. What is the percentage increase in company X's sales?",
-    options: ["40%", "45%", "48%", "50%"],
-    correct: 3,
-    explanation: "Let market size Year 1 = M. X's sales Y1 = 0.3M. Market Y2 = 1.25M. X's sales Y2 = 0.36 × 1.25M = 0.45M. % increase = (0.45M − 0.3M)/0.3M × 100 = 0.15/0.3 × 100 = 50%."
-  },
-  {
-    id: 59,
-    difficulty: "Hard",
-    question: "If 70% of students in a school are boys and the number of girls is 240, the number of boys is:",
-    options: ["480", "520", "600", "560"],
-    correct: 3,
-    explanation: "Girls = 30% of total. 30% of total = 240. Total = 800. Boys = 70% of 800 = 560."
-  },
-  {
-    id: 60,
-    difficulty: "Hard",
-    question: "The cost of manufacturing an article increases by 18%. If the manufacturer wants to maintain the same profit percentage (previously 20%), by how much percent should the selling price increase?",
-    options: ["15%", "16%", "20%", "18%"],
-    correct: 3,
-    explanation: "Old CP = 100, Old SP = 120 (20% profit). New CP = 118. For same 20% profit: New SP = 118 × 1.2 = 141.6. % increase in SP = (141.6 − 120)/120 × 100 = 21.6/120 × 100 = 18%."
-  },
-  {
-    id: 61,
-    difficulty: "Very Hard",
-    question: "Ram spends 40% of his salary on food, 20% on house rent, 10% on entertainment, and 10% on transport. The remaining amount of Rs 9,000 is saved. His expenditure on food is:",
-    options: ["Rs 16,000", "Rs 17,000", "Rs 19,000", "Rs 18,000"],
-    correct: 3,
-    explanation: "Expenditure = 40 + 20 + 10 + 10 = 80%. Savings = 20% = 9000. Salary = 45000. Food = 40% of 45000 = 18000."
-  },
-  {
-    id: 62,
-    difficulty: "Hard",
-    question: "In a village, 60% of the people own land. Of those who own land, 30% own more than 5 acres. If 120 people own more than 5 acres, the total population of the village is:",
-    options: ["600", "640", "700", "667"],
-    correct: 3,
-    explanation: "30% of 60% of total = 120. 0.18 × total = 120. Total = 120/0.18 = 666.67 ≈ 667."
-  },
-  {
-    id: 63,
-    difficulty: "Very Hard",
-    question: "If the radius of a cylinder is increased by 10% and its height is decreased by 20%, the percentage change in volume is:",
-    options: ["3.2% decrease", "2.8% decrease", "3.2% increase", "No change"],
-    correct: 0,
-    explanation: "Volume = πr²h. New volume = π(1.1r)² × (0.8h) = π × 1.21r² × 0.8h = 0.968πr²h. % change = (0.968 − 1) × 100 = −3.2%. Decrease of 3.2%."
-  },
-  {
-    id: 64,
-    difficulty: "Hard",
-    question: "A student scores 50% in the first paper (200 marks), 60% in the second paper (150 marks), and 50% in the third paper (250 marks). What is the overall percentage?",
-    options: ["51.67%", "52.5%", "53.33%", "54%"],
-    correct: 1,
-    explanation: "Marks: 50% of 200 = 100. 60% of 150 = 90. 50% of 250 = 125. Total = 315 out of 600. Overall% = (315/600) × 100 = 52.5%."
-  },
-  {
-    id: 65,
-    difficulty: "Hard",
-    question: "An article is listed at Rs 900. Two successive discounts of d% each bring the price to Rs 576. What is d?",
-    options: ["15", "18", "25", "20"],
-    correct: 3,
-    explanation: "900 × (1 − d/100)² = 576. (1 − d/100)² = 576/900 = 0.64. 1 − d/100 = 0.8. d = 20."
-  },
-  {
-    id: 66,
-    difficulty: "Very Hard",
-    question: "A sum of money at CI amounts to Rs 10,816 in 2 years and Rs 11,248.64 in 3 years. The rate of interest per annum is:",
-    options: ["2%", "3%", "5%", "4%"],
-    correct: 3,
-    explanation: "Rate = [(Amount after 3 years / Amount after 2 years) − 1] × 100 = [(11248.64/10816) − 1] × 100 = [1.04 − 1] × 100 = 4%."
-  },
-  {
-    id: 67,
-    difficulty: "Hard",
-    question: "A shopkeeper sells an article at a gain of 15%. If he had sold it for Rs 27 more, his gain would have been 20%. The cost price of the article is:",
-    options: ["Rs 480", "Rs 500", "Rs 540", "Rs 600"],
-    correct: 2,
-    explanation: "1.15C + 27 = 1.20C. 27 = 0.05C. C = 540."
-  },
-  {
-    id: 68,
-    difficulty: "Very Hard",
-    question: "If two numbers are respectively 25% and 20% of a third number, what percentage is the first number of the second?",
-    options: ["115%", "120%", "125%", "130%"],
-    correct: 2,
-    explanation: "First = 0.25N, Second = 0.20N. First/Second = 0.25/0.20 = 1.25 = 125%."
-  },
-  {
-    id: 69,
-    difficulty: "Hard",
-    question: "A person buys a TV set whose marked price is Rs 18,000. He gets a discount of 20% on it. After that he pays 10% sales tax. The amount he pays is:",
-    options: ["Rs 15,120", "Rs 15,480", "Rs 15,840", "Rs 16,200"],
-    correct: 2,
-    explanation: "After 20% discount: 18000 × 0.8 = 14400. After 10% tax: 14400 × 1.1 = 15840."
-  },
-  {
-    id: 70,
-    difficulty: "Hard",
-    question: "The price of a commodity first rose by 12% and then fell by 12%. If the present price is Rs 9,85,600, the original price was:",
-    options: ["Rs 9,90,000", "Rs 10,00,000", "Rs 10,10,000", "Rs 10,20,000"],
-    correct: 1,
-    explanation: "P × 1.12 × 0.88 = 985600. P × 0.9856 = 985600. P = 1000000 = Rs 10,00,000."
-  },
-  {
-    id: 71,
-    difficulty: "Very Hard",
-    question: "A family consumes 25 kg of rice per month at Rs 60 per kg. The price of rice rises by 20%. To keep the rice expenditure unchanged, the new monthly consumption is:",
-    options: ["18 kg", "19.5 kg", "20 kg", "20.83 kg"],
-    correct: 3,
-    explanation: "Original expenditure = 25 × 60 = 1500. New price = 72. New consumption = 1500/72 = 20.83 kg. Alternatively: reduction = 20/120 × 100 = 16.67%. New consumption = 25 × 5/6 = 20.83 kg."
-  },
-  {
-    id: 72,
-    difficulty: "Hard",
-    question: "Three successive percentage increases of 10%, 20%, and x% result in an overall increase of 46.52%. What is x?",
-    options: ["8%", "9%", "10%", "11%"],
-    correct: 3,
-    explanation: "1.10 × 1.20 × (1 + x/100) = 1.4652. 1.32 × (1 + x/100) = 1.4652. 1 + x/100 = 1.4652/1.32 = 1.11. x = 11%."
-  },
-  {
-    id: 73,
-    difficulty: "Hard",
-    question: "The cost of an apple is 150% of the cost of an orange. If the cost of 5 apples and 3 oranges is Rs 21, the cost of 2 apples is:",
-    options: ["Rs 5", "Rs 6", "Rs 7", "Rs 8"],
-    correct: 1,
-    explanation: "Let orange = x. Apple = 1.5x. 5(1.5x) + 3x = 21. 7.5x + 3x = 21. 10.5x = 21. x = 2. Apple = 3. Cost of 2 apples = 6."
-  },
-  {
-    id: 74,
-    difficulty: "Very Hard",
-    question: "A and B enter a partnership with investments of Rs 50,000 and Rs 40,000. At the end of the year, 20% of the profit is donated to charity and then A gets 60% of the remaining. If A gets Rs 48,000, what is the total profit?",
-    options: ["Rs 90,000", "Rs 95,000", "Rs 1,00,000", "Rs 1,05,000"],
-    correct: 2,
-    explanation: "After charity: 80% of profit. A gets 60% of 80% = 48% of total profit = 48000. Total profit = 48000/0.48 = 100000."
-  },
-  {
-    id: 75,
-    difficulty: "Hard",
-    question: "If the income of A is 25% less than that of B, and the income of C is 50% more than that of A, then C's income is what percentage of B's income?",
-    options: ["100%", "108.5%", "112.5%", "115%"],
-    correct: 2,
-    explanation: "A = 0.75B. C = 1.5A = 1.5 × 0.75B = 1.125B. C as % of B = 112.5%."
-  },
-  {
-    id: 76,
-    difficulty: "Hard",
-    question: "A vendor sells 40% of his apples and throws away 30% of the remainder. Next day he sells 50% of the remainder and throws away the rest. What total percentage of the original apples does he throw away?",
-    options: ["35%", "37%", "39%", "41%"],
-    correct: 2,
-    explanation: "Start = 100. Sells 40% → left 60. Throws 30% of 60 = 18 → left 42. Sells 50% of 42 = 21 → left 21, all thrown. Total thrown = 18 + 21 = 39%."
-  },
-  {
-    id: 77,
-    difficulty: "Very Hard",
-    question: "Two successive price increases of 20% and 10% followed by two successive decreases of 10% and 20%. The net effect on the price is:",
-    options: ["4.16% decrease", "3.2% decrease", "4.96% decrease", "No change"],
-    correct: 2,
-    explanation: "Multiplier = 1.2 × 1.1 × 0.9 × 0.8 = 0.9504. Net change = −4.96%."
-  },
-  {
-    id: 78,
-    difficulty: "Hard",
-    question: "The cost of production of a pen is Rs 48. The manufacturer sells it to a wholesaler at 25% profit, the wholesaler to a retailer at 20% profit, and the retailer to a customer at 30% profit. The customer pays:",
-    options: ["Rs 90", "Rs 92.40", "Rs 93.60", "Rs 96"],
-    correct: 2,
-    explanation: "Manufacturer to wholesaler: 48 × 1.25 = 60. Wholesaler to retailer: 60 × 1.2 = 72. Retailer to customer: 72 × 1.3 = 93.60."
-  },
-  {
-    id: 79,
-    difficulty: "Hard",
-    question: "If the income of a person is Rs 3,00,000 and he pays tax at 10% on the first Rs 1,50,000 and 20% on the remaining income, what percentage of his total income does he pay as tax?",
-    options: ["12%", "13%", "14%", "15%"],
-    correct: 3,
-    explanation: "Tax = 10% of 150000 + 20% of 150000 = 15000 + 30000 = 45000. % of income = (45000/300000) × 100 = 15%."
-  },
-  {
-    id: 80,
-    difficulty: "Very Hard",
-    question: "A shopkeeper allows a 10% discount on the marked price and still gains 26%. If the cost price of an article is Rs 200, the marked price is:",
-    options: ["Rs 270", "Rs 275", "Rs 280", "Rs 290"],
-    correct: 2,
-    explanation: "SP = 200 × 1.26 = 252. SP = MP × 0.9. MP = 252/0.9 = 280."
-  },
-  {
-    id: 81,
-    difficulty: "Hard",
-    question: "A, B, and C divide Rs 4,200 among themselves in the ratio 7:8:6. If A gives 10% of his share to B, then B's new share is:",
-    options: ["Rs 1,540", "Rs 1,600", "Rs 1,700", "Rs 1,740"],
-    correct: 3,
-    explanation: "A's share = 7/21 × 4200 = 1400. B's share = 8/21 × 4200 = 1600. A gives 10% of 1400 = 140 to B. B's new share = 1600 + 140 = 1740."
-  },
-  {
-    id: 82,
-    difficulty: "Hard",
-    question: "If each edge of a cube is increased by 50%, the percentage increase in the surface area is:",
-    options: ["100%", "112.5%", "125%", "150%"],
-    correct: 2,
-    explanation: "Surface area ∝ edge². New SA = (1.5)² × old SA = 2.25 × old SA. % increase = 125%."
-  },
-  {
-    id: 83,
-    difficulty: "Very Hard",
-    question: "Ravi's salary was decreased by 25% and subsequently increased by 25%. He then received a 10% bonus on the resulting salary. What is the overall percentage change from his original salary?",
-    options: ["3.125% decrease", "3.125% increase", "6.25% decrease", "6.25% increase"],
-    correct: 1,
-    explanation: "After −25% and +25%: multiplier = 0.75 × 1.25 = 0.9375. After 10% bonus: 0.9375 × 1.10 = 1.03125. Overall change = 3.125% increase."
-  },
-  {
-    id: 84,
-    difficulty: "Hard",
-    question: "The price of 3 varieties of pulses are Rs 80, Rs 100, and Rs 120 per kg. They are mixed in the ratio 2:3:5. The selling price of the mixture to get 25% profit is:",
-    options: ["Rs 125", "Rs 127.50", "Rs 130", "Rs 132.50"],
-    correct: 3,
-    explanation: "Cost of mixture per kg = (2×80 + 3×100 + 5×120)/(2+3+5) = (160 + 300 + 600)/10 = 1060/10 = 106. SP = 106 × 1.25 = Rs 132.50."
-  },
-  {
-    id: 85,
-    difficulty: "Hard",
-    question: "A man bought 2 cycles for Rs 5,700 total. He sold one at 10% profit and the other at 20% loss. If the selling prices of both are equal, the cost price of the cycle sold at profit is:",
-    options: ["Rs 2,200", "Rs 2,400", "Rs 2,600", "Rs 2,800"],
-    correct: 1,
-    explanation: "Let CP of first = x, second = 5700 − x. SP1 = 1.1x, SP2 = 0.8(5700 − x). Setting equal: 1.1x = 0.8(5700 − x) = 4560 − 0.8x. 1.9x = 4560. x = 2400. Verify: SP1 = 2640, SP2 = 0.8 × 3300 = 2640."
-  },
-  {
-    id: 86,
-    difficulty: "Very Hard",
-    question: "The population of a country is 10 million. It grows at 2% per annum for the first 2 years and then at 3% per annum for the next 2 years. What is the population at the end of 4 years (in millions, rounded to 2 decimal places)?",
-    options: ["10.92", "10.97", "11.03", "11.04"],
-    correct: 3,
-    explanation: "After 2 years at 2%: 10 × (1.02)² = 10 × 1.0404 = 10.404. After 2 more years at 3%: 10.404 × (1.03)² = 10.404 × 1.0609 = 11.0376. Rounded to 2 decimals = 11.04."
-  },
-  {
-    id: 87,
-    difficulty: "Hard",
-    question: "In a test, 55% students passed in subject A, 62% in subject B, and 30% in both. A student is selected at random. What is the probability (as %) that the student passed in at least one subject?",
-    options: ["83%", "85%", "87%", "89%"],
-    correct: 2,
-    explanation: "P(A or B) = P(A) + P(B) − P(A and B) = 55 + 62 − 30 = 87%."
-  },
-  {
-    id: 88,
-    difficulty: "Very Hard",
-    question: "A container has 80 litres of pure milk. 8 litres are drawn out and replaced with water. This is done 3 times. The quantity of milk in the container now is:",
-    options: ["52.488 litres", "56.2 litres", "58.32 litres", "60 litres"],
-    correct: 2,
-    explanation: "Milk remaining = 80 × (1 − 8/80)³ = 80 × (0.9)³ = 80 × 0.729 = 58.32 litres."
-  },
-  {
-    id: 89,
-    difficulty: "Hard",
-    question: "A man has Rs 10,000 in his account. He deposits 15% of it. Later he withdraws 20% of the updated balance. What is the final balance?",
-    options: ["Rs 9,000", "Rs 9,200", "Rs 9,500", "Rs 10,000"],
-    correct: 1,
-    explanation: "After deposit: 10000 + 15% of 10000 = 10000 + 1500 = 11500. After withdrawal: 11500 − 20% of 11500 = 11500 − 2300 = 9200."
-  },
-  {
-    id: 90,
-    difficulty: "Hard",
-    question: "Two numbers are such that the first is 75% of the second. The second number is what percentage more than the first?",
-    options: ["25%", "30%", "33.33%", "40%"],
-    correct: 2,
-    explanation: "First = 0.75 × Second. Second = First/0.75 = (4/3) × First. % more = (1/3) × 100 = 33.33%."
-  },
-  {
-    id: 91,
-    difficulty: "Very Hard",
-    question: "In a survey of 2000 people, 45% liked product A only, 35% liked product B only, 10% liked both, and the rest liked neither. How many people liked neither product?",
-    options: ["150", "180", "200", "220"],
-    correct: 2,
-    explanation: "Liked A only = 45%, B only = 35%, both = 10%. Total who liked at least one = 45 + 35 + 10 = 90%. Neither = 10% of 2000 = 200."
-  },
-  {
-    id: 92,
-    difficulty: "Hard",
-    question: "A tank contains 200 litres of a 15% salt solution. How many litres of water must be evaporated to make the solution 20% salt?",
-    options: ["40 litres", "45 litres", "50 litres", "55 litres"],
-    correct: 2,
-    explanation: "Salt = 15% of 200 = 30 litres. After evaporation, salt is still 30 litres but concentration = 20%. So 20% of new volume = 30. New volume = 150. Water evaporated = 200 − 150 = 50 litres."
-  },
-  {
-    id: 93,
-    difficulty: "Very Hard",
-    question: "The price of sugar increases by 40%. A family reduces consumption so that expenditure increases by only 12%. The percentage reduction in consumption is:",
-    options: ["15%", "18%", "20%", "22%"],
-    correct: 2,
-    explanation: "Let original consumption = C, price = P. New expenditure = 1.12PC. New price = 1.4P. New consumption = C'. 1.4P × C' = 1.12PC. C' = 1.12C/1.4 = 0.8C. Reduction = 20%."
-  },
-  {
-    id: 94,
-    difficulty: "Hard",
-    question: "A's weight is 25% more than B's, and B's weight is 20% more than C's. By what percentage is A's weight more than C's?",
-    options: ["45%", "48%", "50%", "52%"],
-    correct: 2,
-    explanation: "B = 1.2C. A = 1.25B = 1.25 × 1.2C = 1.5C. A is 50% more than C."
-  },
-  {
-    id: 95,
-    difficulty: "Very Hard",
-    question: "A scores 36% in an exam and fails by 24 marks. B scores 48% and gets 48 marks more than the passing marks. The maximum marks are:",
-    options: ["500", "550", "600", "650"],
-    correct: 2,
-    explanation: "Pass mark = 36% of M + 24 = 48% of M − 48. 12% of M = 72. M = 600."
-  },
-  {
-    id: 96,
-    difficulty: "Hard",
-    question: "A dealer offers a discount of 10% on the marked price. To gain 17%, by what percent must the marked price be above the cost price?",
-    options: ["25%", "27%", "30%", "33%"],
-    correct: 2,
-    explanation: "SP = CP × 1.17. SP = MP × 0.9. So MP = CP × 1.17/0.9 = 1.3CP. MP is 30% above CP."
-  },
-  {
-    id: 97,
-    difficulty: "Very Hard",
-    question: "The total surface area of a cube is increased by 44%. The volume of the cube increases by approximately:",
-    options: ["72.8%", "75.2%", "78%", "80%"],
-    correct: 0,
-    explanation: "SA ∝ a². If SA increases by 44%, then a² → 1.44a², so a → 1.2a. Volume ∝ a³. New volume = (1.2)³ × old = 1.728 × old. % increase = 72.8%."
-  },
-  {
-    id: 98,
-    difficulty: "Hard",
-    question: "The income of a company increases by 20% annually. If the current income is Rs 18,66,240, what was the income 3 years ago?",
-    options: ["Rs 10,00,000", "Rs 10,50,000", "Rs 10,80,000", "Rs 11,00,000"],
-    correct: 2,
-    explanation: "I × (1.2)³ = 1866240. I × 1.728 = 1866240. I = 1866240/1.728 = 1080000 = Rs 10,80,000."
-  },
-  {
-    id: 99,
-    difficulty: "Very Hard",
-    question: "If 75% of a number is added to 75, the result is the number itself. The number is:",
-    options: ["250", "275", "300", "325"],
-    correct: 2,
-    explanation: "0.75N + 75 = N. 75 = 0.25N. N = 300."
-  },
-  {
-    id: 100,
-    difficulty: "Very Hard",
-    question: "A person earns a 10% raise each year. After receiving the raise for 3 consecutive years, his salary is Rs 26,620. What was his salary before the first raise?",
-    options: ["Rs 19,000", "Rs 19,500", "Rs 20,000", "Rs 20,500"],
-    correct: 2,
-    explanation: "S × (1.1)³ = 26620. S × 1.331 = 26620. S = 26620/1.331 = 20000."
-  }
-];
+export const easyMcqQuestions = [];
+
+export const mcqQuestions = [];

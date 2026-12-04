@@ -55,7 +55,9 @@ function Navbar() {
           <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>Home</Link>
           <Link to="/subjects" className={`nav-link ${location.pathname.startsWith('/subjects') || location.pathname.startsWith('/topic') ? 'active' : ''}`}>Subjects</Link>
           <Link to="/mock-test" className={`nav-link ${location.pathname === '/mock-test' ? 'active' : ''}`}>Mock Test</Link>
+          <Link to="/papers" className={`nav-link ${location.pathname === '/papers' ? 'active' : ''}`}>Papers</Link>
           <Link to="/dashboard" className={`nav-link ${location.pathname === '/dashboard' ? 'active' : ''}`}>Dashboard</Link>
+          <Link to="/search" className={`nav-link ${location.pathname === '/search' ? 'active' : ''}`}>Search</Link>
           <Link to="/favorites" className={`nav-link ${location.pathname === '/favorites' ? 'active' : ''}`}>Favorites</Link>
           <button className="theme-toggle" onClick={toggleTheme} title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}>
             {theme === 'dark' ? '☀️' : '🌙'}

@@ -1,7 +1,26 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { subjects } from '../data/subjects';
+import { practiceCounts } from '../data/practiceCounts';
+import { readPracticeProgress } from '../utils/practiceStorage';
 import './SubjectDetail.css';
+
+// Practice progress line for a topic card: attempted out of total, from saved progress
+function TopicProgress({ topicId }) {
+  const total = practiceCounts[topicId];
+  if (!total) return null;
+  const { attempts, solved } = readPracticeProgress(topicId);
+  const attempted = Object.keys(attempts).length;
+  const pct = Math.min(100, Math.round((attempted / total) * 100));
+  return (
+    <span className="topic-progress">
+      <span className="topic-progress-text">
+        {attempted} / {total} practised{solved.length > 0 && ` · ${solved.length} solved`}
+      </span>
+      <span className="topic-progress-track"><span className="topic-progress-fill" style={{ width: `${pct}%` }} /></span>
+    </span>
+  );
+}
 
 function SubjectDetail() {
   const { subjectId } = useParams();
@@ -35,7 +54,10 @@ function SubjectDetail() {
         {subject.topics.map(topic => (
           <Link key={topic.id} to={`/topic/${topic.id}`} className="topic-card available">
             <span className="topic-icon">{topic.icon}</span>
-            <span className="topic-name">{topic.name}</span>
+            <span className="topic-text">
+              <span className="topic-name">{topic.name}</span>
+              <TopicProgress topicId={topic.id} />
+            </span>
           </Link>
         ))}
       </div>

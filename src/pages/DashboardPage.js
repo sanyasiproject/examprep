@@ -1,80 +1,13 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { subjects } from '../data/subjects';
-import * as speedTimeDistanceData from '../data/speedTimeDistance';
-import * as seriesReasoningData from '../data/seriesReasoning';
-import * as bloodRelationsData from '../data/bloodRelations';
-import * as codingDecodingData from '../data/codingDecoding';
-import * as syllogismData from '../data/syllogism';
-import * as inequalityData from '../data/inequality';
-import * as directionSenseData from '../data/directionSense';
-import * as puzzlesData from '../data/puzzles';
-import * as seatingArrangementData from '../data/seatingArrangement';
-import * as vocabularyData from '../data/vocabulary';
-import * as readingComprehensionData from '../data/readingComprehension';
-import * as grammarData from '../data/grammar';
-import * as sentenceCorrectionData from '../data/sentenceCorrection';
-import * as paraJumblesData from '../data/paraJumbles';
-import * as clozeTestData from '../data/clozeTest';
-import * as currentAffairsData from '../data/currentAffairs';
-import * as indianHistoryData from '../data/indianHistory';
-import * as geographyData from '../data/geography';
-import * as indianPolityData from '../data/indianPolity';
-import * as economyData from '../data/economy';
-import * as scienceData from '../data/science';
-import * as ratioAndProportionData from '../data/ratioAndProportion';
-import * as mixturesAlligationsData from '../data/mixturesAlligations';
-import * as probabilityData from '../data/probability';
-import * as permutationCombinationData from '../data/permutationCombination';
-import * as pipesCisternsData from '../data/pipesCisterns';
-import * as numberSystemData from '../data/numberSystem';
-import * as dataInterpretationData from '../data/dataInterpretation';
-import * as trigonometryData from '../data/trigonometry';
-import * as algebraData from '../data/algebra';
-import * as geometryData from '../data/geometry';
-import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
-import * as percentageData from '../data/percentage';
-import * as profitLossData from '../data/profitLoss';
-import * as timeWorkData from '../data/timeWork';
+import { useTopicData } from '../utils/useTopicData';
+import PracticeStats from '../components/PracticeStats';
+import ProgressBackup from '../components/ProgressBackup';
+import { renderQuestion } from '../components/PracticeQuestions';
+import '../components/PracticeQuestions.css';
+import './TopicPage.css';
 import './DashboardPage.css';
-
-const topicDataMap = {
-  'speed-time-distance': speedTimeDistanceData,
-  'series': seriesReasoningData,
-  'blood-relations': bloodRelationsData,
-  'coding-decoding': codingDecodingData,
-  'syllogism': syllogismData,
-  'inequality': inequalityData,
-  'direction-sense': directionSenseData,
-  'puzzles': puzzlesData,
-  'seating-arrangement': seatingArrangementData,
-  'vocabulary': vocabularyData,
-  'reading-comprehension': readingComprehensionData,
-  'grammar': grammarData,
-  'sentence-correction': sentenceCorrectionData,
-  'para-jumbles': paraJumblesData,
-  'cloze-test': clozeTestData,
-  'current-affairs': currentAffairsData,
-  'indian-history': indianHistoryData,
-  'geography': geographyData,
-  'indian-polity': indianPolityData,
-  'economy': economyData,
-  'science': scienceData,
-  'ratio-proportion': ratioAndProportionData,
-  'mixtures-alligations': mixturesAlligationsData,
-  'probability': probabilityData,
-  'permutation-combination': permutationCombinationData,
-  'pipes-cisterns': pipesCisternsData,
-  'number-system': numberSystemData,
-  'data-interpretation': dataInterpretationData,
-  'trigonometry': trigonometryData,
-  'algebra': algebraData,
-  'geometry': geometryData,
-  'simple-compound-interest': simpleCompoundInterestData,
-  'percentage': percentageData,
-  'profit-loss': profitLossData,
-  'time-work': timeWorkData,
-};
 
 function getHistory() {
   try { return JSON.parse(localStorage.getItem('examprep_test_history') || '[]'); }
@@ -96,11 +29,13 @@ function parseKey(key) {
   return { topicId, section, qId };
 }
 
-function lookupQuestion(key) {
+function lookupQuestion(key, topicDataMap) {
   const { topicId, section, qId } = parseKey(key);
   const data = topicDataMap[topicId];
   if (!data) return null;
-  const questions = section === 'easy' ? data.easyMcqQuestions : data.mcqQuestions;
+  const questions = section === 'easy' ? data.easyMcqQuestions
+    : section === 'practice' ? (data.practiceQuestions || []).map(p => ({ ...p, explanation: p.solution }))
+    : data.mcqQuestions;
   if (!questions) return null;
   const q = questions.find(q => q.id === qId);
   if (!q) return null;
@@ -155,7 +90,8 @@ function DashboardPage() {
     .map(([tid, data]) => ({ tid, avgAcc: Math.round(data.totalAcc / data.tests), tests: data.tests }))
     .sort((a, b) => a.avgAcc - b.avgAcc);
 
-  const wrongQuestions = wrongKeys.map(lookupQuestion).filter(Boolean);
+  const { data: topicDataMap } = useTopicData(wrongKeys.map(k => parseKey(k).topicId));
+  const wrongQuestions = wrongKeys.map(k => lookupQuestion(k, topicDataMap)).filter(Boolean);
   const wrongTopics = [...new Set(wrongQuestions.map(q => q.topicId))];
   const filteredWrong = wrongFilter === 'all' ? wrongQuestions : wrongQuestions.filter(q => q.topicId === wrongFilter);
 
@@ -206,9 +142,14 @@ function DashboardPage() {
         <p className="tp-subtitle">Your performance overview and revision</p>
       </div>
 
+      <ProgressBackup />
+
       <div className="db-tabs">
         <button className={`db-tab ${tab === 'overview' ? 'active' : ''}`} onClick={() => setTab('overview')}>
           Overview
+        </button>
+        <button className={`db-tab ${tab === 'practice' ? 'active' : ''}`} onClick={() => setTab('practice')}>
+          Practice
         </button>
         <button className={`db-tab ${tab === 'history' ? 'active' : ''}`} onClick={() => setTab('history')}>
           Test History ({totalTests})
@@ -217,6 +158,8 @@ function DashboardPage() {
           Wrong Answers ({wrongKeys.length})
         </button>
       </div>
+
+      {tab === 'practice' && <PracticeStats />}
 
       {tab === 'overview' && (
         <>
@@ -345,7 +288,7 @@ function DashboardPage() {
                         {q.difficulty}
                       </span>
                     </div>
-                    <p className="mcq-question">{q.question}</p>
+                    <div className="mcq-question pq-q-text">{renderQuestion(q.question)}</div>
                     <div className="mcq-options">
                       {q.options.map((opt, i) => {
                         let optClass = 'mcq-option';

@@ -131,2608 +131,3009 @@ export const sampleQuestions = [
   }
 ];
 
-export const easyMcqQuestions = [
+export const practiceQuestions = [
   {
     "id": 1,
-    "question": "Solve: 3x + 7 = 22",
+    "question": "If 16x⁴ + 1/(16x⁴) = 14159, then find the value of 2x + 1/(2x).",
     "options": [
-      "x = 3",
-      "x = 5",
-      "x = 7",
-      "x = 4"
+      "12",
+      "11",
+      "15",
+      "9"
     ],
     "correct": 1,
-    "explanation": "3x + 7 = 22, so 3x = 15, therefore x = 5.",
-    "difficulty": "Easy"
+    "answer": "11",
+    "solution": "Write 16x⁴ + 1/(16x⁴) = (2x)⁴ + 1/(2x)⁴ = 14159.\nAdd 2: ((2x)² + 1/(2x)²)² = 14161, so (2x)² + 1/(2x)² = 119.\nAdd 2 again: (2x + 1/(2x))² = 121.\nSo 2x + 1/(2x) = 11.",
+    "exam": "CPO - 27 Jun 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 2,
-    "question": "What is the value of (a + b)² when a = 3 and b = 2?",
+    "question": "If x + 1/x = 2, then find the value of (x⁴ + 4/(x)⁴)(x³ − 4/x³).",
     "options": [
-      "13",
-      "25",
-      "20",
-      "30"
+      "-10",
+      "10",
+      "-15",
+      "15"
     ],
-    "correct": 1,
-    "explanation": "(3 + 2)² = 5² = 25.",
-    "difficulty": "Easy"
+    "correct": 2,
+    "answer": "-15",
+    "solution": "x + 1/x = 2 gives (x − 1)² = 0, so x = 1.\nThen x⁴ + 4/x⁴ = 1 + 4 = 5.\nAnd x³ − 4/x³ = 1 − 4 = −3.\nProduct = 5 × (−3) = −15.",
+    "exam": "CPO - 27 Jun 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
-    "question": "Simplify: 5x - 3x + 2x",
+    "question": "If α + β + γ = 0, Then (3β² + α² + γ²)/(2β² − αγ) = ?",
     "options": [
-      "10x",
-      "4x",
-      "6x",
-      "0"
+      "0.25",
+      "1",
+      "0.5",
+      "2"
     ],
-    "correct": 1,
-    "explanation": "5x - 3x + 2x = (5 - 3 + 2)x = 4x.",
-    "difficulty": "Easy"
+    "correct": 3,
+    "answer": "2",
+    "solution": "From α + β + γ = 0, γ = −(α + β), so γ² = α² + β² + 2αβ.\nNumerator: 3β² + α² + γ² = 4β² + 2α² + 2αβ = 2(2β² + α² + αβ).\nDenominator: 2β² − αγ = 2β² + α(α + β) = 2β² + α² + αβ.\nRatio = 2.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 4,
-    "question": "If 2x = 10, what is x?",
+    "question": "If x = 3y + 4, then what is the value of (x³ − 27y³ − 36xy)?",
     "options": [
-      "2",
-      "10",
-      "20",
-      "5"
+      "8",
+      "1",
+      "64",
+      "27"
     ],
-    "correct": 3,
-    "explanation": "Dividing both sides by 2 gives x = 5.",
-    "difficulty": "Easy"
+    "correct": 2,
+    "answer": "64",
+    "solution": "x = 3y + 4 means x − 3y = 4.\nCube both sides: x³ − 27y³ − 3·x·3y(x − 3y) = 64.\nSince x − 3y = 4: x³ − 27y³ − 36xy = 64.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
-    "question": "Expand: (x + 3)(x + 4)",
+    "question": "If a + 2b + 3c = 0, then what is the value of (a³ + 8b³ + 27c³)?",
     "options": [
-      "x² + 7x + 12",
-      "x² + 12x + 7",
-      "x² + 7x + 7",
-      "x² + x + 12"
+      "18abc",
+      "12abc",
+      "6abc",
+      "0"
     ],
     "correct": 0,
-    "explanation": "(x + 3)(x + 4) = x² + 4x + 3x + 12 = x² + 7x + 12.",
-    "difficulty": "Easy"
+    "answer": "18abc",
+    "solution": "Let p = a, q = 2b, r = 3c; then p + q + r = 0.\nWhen p + q + r = 0, p³ + q³ + r³ = 3pqr.\nSo a³ + 8b³ + 27c³ = 3 × a × 2b × 3c = 18abc.",
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 6,
-    "question": "What is the value of 2³?",
+    "question": "If x = 110, y = 111, z = 112, then find the value of x³ + y³ + z³ − 3xyz.",
     "options": [
-      "6",
-      "9",
-      "8",
-      "12"
+      "999",
+      "992",
+      "995",
+      "997"
     ],
-    "correct": 2,
-    "explanation": "2³ = 2 × 2 × 2 = 8.",
-    "difficulty": "Easy"
+    "correct": 0,
+    "answer": "999",
+    "solution": "Use x³ + y³ + z³ − 3xyz = ½(x + y + z)[(x − y)² + (y − z)² + (z − x)²].\nx + y + z = 110 + 111 + 112 = 333.\nSquared differences: 1 + 1 + 4 = 6.\nValue = ½ × 333 × 6 = 999.",
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 7,
-    "question": "Factorize: x² - 9",
+    "question": "If (a − 18)² + (b − 12)² + (c − 6)² = 0, then find the value of (a + b + c)^(1/2).",
     "options": [
-      "(x - 3)²",
-      "(x + 3)²",
-      "(x + 3)(x - 3)",
-      "(x + 9)(x - 1)"
+      "±2",
+      "±3",
+      "±4",
+      "±6"
     ],
-    "correct": 2,
-    "explanation": "x² - 9 = x² - 3² = (x + 3)(x - 3) using the difference of squares identity.",
+    "correct": 3,
+    "answer": "±6",
+    "solution": "A sum of three squares is 0 only if each square is 0.\nSo a = 18, b = 12, c = 6.\na + b + c = 36.\n(a + b + c)^(1/2) = √36 = 6; the options list it as ±6 (both square roots of 36), so the answer is ±6.",
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
     "difficulty": "Easy"
   },
   {
     "id": 8,
-    "question": "If x + y = 10 and x - y = 4, find x.",
+    "question": "If x − y = 25 and xy = 444, compute the value of x³ − y³.",
     "options": [
-      "3",
-      "7",
-      "6",
-      "8"
+      "28,495",
+      "48,925",
+      "42,985",
+      "26,725"
     ],
     "correct": 1,
-    "explanation": "Adding the two equations: 2x = 14, so x = 7.",
-    "difficulty": "Easy"
+    "answer": "48,925",
+    "solution": "x − y = 25, so x² + y² − 2xy = 625.\nx² + y² = 625 + 2 × 444 = 1513.\nx³ − y³ = (x − y)(x² + y² + xy) = 25 × (1513 + 444).\n= 25 × 1957 = 48925.",
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 9,
-    "question": "What is the degree of the polynomial 3x⁴ + 2x² - x + 5?",
+    "question": "For what value of m will the system of equations 17x + my + 102 = 0 and 23x + 299y + 138 = 0 have infinite number of solutions?",
     "options": [
-      "2",
-      "3",
-      "5",
-      "4"
+      "221",
+      "223",
+      "220",
+      "219"
     ],
-    "correct": 3,
-    "explanation": "The highest power of x in the polynomial is 4, so the degree is 4.",
-    "difficulty": "Easy"
+    "correct": 0,
+    "answer": "221",
+    "solution": "For infinitely many solutions: a₁/a₂ = b₁/b₂ = c₁/c₂.\nCheck: 17/23 and 102/138 = 17/23 agree.\nSo m/299 = 17/23, giving m = 17 × 13 = 221.",
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 10,
-    "question": "Simplify: (x²)³",
+    "question": "If 1/x + x = 4, then find 1/x² + x².",
     "options": [
-      "x⁵",
-      "x⁶",
-      "x⁸",
-      "x⁹"
+      "14",
+      "5",
+      "7",
+      "15"
     ],
-    "correct": 1,
-    "explanation": "(x²)³ = x^(2×3) = x⁶ by the power of a power rule.",
+    "correct": 0,
+    "answer": "14",
+    "solution": "Given x + 1/x = 4.\nSquare: x² + 1/x² + 2 = 16.\nSo x² + 1/x² = 14.",
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1",
     "difficulty": "Easy"
   },
   {
     "id": 11,
-    "question": "Solve: x/4 = 3",
+    "question": "If 2^x + 3^y = 17 and 2^(x+2) − 3^(y+1) = 5, then:",
     "options": [
-      "7",
-      "12",
-      "3/4",
-      "4/3"
+      "x = 1, y = 3",
+      "x = 3, y = 3",
+      "x = 3, y = 2",
+      "x = 1, y = 2"
     ],
-    "correct": 1,
-    "explanation": "Multiplying both sides by 4 gives x = 12.",
-    "difficulty": "Easy"
+    "correct": 2,
+    "answer": "x = 3, y = 2",
+    "solution": "Try x = 3, y = 2 in 2^x + 3^y = 17: 8 + 9 = 17, true.\nCheck the second equation: 2^(x+2) − 3^(y+1) = 2⁵ − 3³ = 32 − 27 = 5, true.\nSo x = 3, y = 2.",
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 12,
-    "question": "What is the value of 5⁰?",
+    "question": "If 4x² + y² = 40 and xy = 6, then find the value of 2x + y.",
     "options": [
-      "0",
+      "6",
+      "8",
       "5",
-      "1",
-      "Undefined"
+      "4"
     ],
-    "correct": 2,
-    "explanation": "Any non-zero number raised to the power 0 equals 1.",
+    "correct": 1,
+    "answer": "8",
+    "solution": "(2x + y)² = 4x² + y² + 4xy.\n= 40 + 4 × 6 = 64.\nTaking the positive root, 2x + y = 8.",
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1",
     "difficulty": "Easy"
   },
   {
     "id": 13,
-    "question": "If a = 2, b = 3, find a² + b².",
+    "question": "For what value of m will the system of equations 18x − 72y + 13 = 0 and 7x − my − 17 = 0 have no solution?",
     "options": [
-      "13",
-      "25",
-      "5",
+      "28",
+      "24",
+      "9",
       "12"
     ],
     "correct": 0,
-    "explanation": "a² + b² = 4 + 9 = 13.",
-    "difficulty": "Easy"
+    "answer": "28",
+    "solution": "For no solution: a₁/a₂ = b₁/b₂ ≠ c₁/c₂.\n18/7 = −72/(−m) = 72/m.\nm = 72 × 7/18 = 28 (and 13/−17 is different, so no solution holds).",
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 14,
-    "question": "Factorize: 6x + 12",
+    "question": "What is the value of the given expression? (a + b + c)² − a² − b² − c²",
     "options": [
-      "6(x + 2)",
-      "3(2x + 4)",
-      "2(3x + 6)",
-      "12(x + 1)"
+      "2abc",
+      "2(ab + bc + ca)",
+      "2(a + b + c)",
+      "2ab + bc − 2ca"
     ],
-    "correct": 0,
-    "explanation": "Taking 6 as the common factor: 6x + 12 = 6(x + 2).",
+    "correct": 1,
+    "answer": "2(ab + bc + ca)",
+    "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca).\nSubtract a² + b² + c².\nResult = 2(ab + bc + ca).",
+    "exam": "CGL - 17 July 2023 - Shift 3",
     "difficulty": "Easy"
   },
   {
     "id": 15,
-    "question": "What is the sum of the roots of x² - 7x + 12 = 0?",
+    "question": "If 7b − (1/4b) = 7, then what is the value of 16b² + (1/49b²)?",
     "options": [
-      "12",
-      "7",
-      "-7",
-      "-12"
+      "80/49",
+      "104/7",
+      "120/7",
+      "7/2"
     ],
-    "correct": 1,
-    "explanation": "Sum of roots = -(-7)/1 = 7 using the formula -b/a.",
-    "difficulty": "Easy"
+    "correct": 2,
+    "answer": "120/7",
+    "solution": "Given 7b − 1/(4b) = 7.\nMultiply by 4/7: 4b − 1/(7b) = 4.\nSquare: 16b² + 1/(49b²) − 2 × 4b × 1/(7b) = 16.\n16b² + 1/(49b²) = 16 + 8/7 = 120/7.",
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 16,
-    "question": "Simplify: √49",
+    "question": "What is the value of (3x³ + 5x²y + 12xy² + 7y³) when x = −4 and y = −1?",
     "options": [
-      "6",
-      "8",
-      "7",
-      "9"
+      "-329",
+      "-359",
+      "-361",
+      "-327"
     ],
-    "correct": 2,
-    "explanation": "√49 = 7 since 7² = 49.",
-    "difficulty": "Easy"
+    "correct": 3,
+    "answer": "-327",
+    "solution": "Put x = −4, y = −1 into 3x³ + 5x²y + 12xy² + 7y³.\n3x³ = 3(−64) = −192; 5x²y = 5(16)(−1) = −80.\n12xy² = 12(−4)(1) = −48; 7y³ = −7.\nSum = −192 − 80 − 48 − 7 = −327.",
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
-    "question": "If 3(x - 2) = 12, find x.",
+    "question": "If (a + b + c) = 16, and (a² + b² + c²) = 90, find the value of (ab + bc + ca).",
     "options": [
-      "6",
-      "2",
-      "4",
-      "10"
+      "84",
+      "83",
+      "82",
+      "81"
     ],
-    "correct": 0,
-    "explanation": "3(x - 2) = 12, so x - 2 = 4, therefore x = 6.",
+    "correct": 1,
+    "answer": "83",
+    "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca).\n256 = 90 + 2(ab + bc + ca).\n2(ab + bc + ca) = 166, so ab + bc + ca = 83.",
+    "exam": "CGL - 14 July 2023 - Shift 1",
     "difficulty": "Easy"
   },
   {
     "id": 18,
-    "question": "What is the product of the roots of x² + 5x + 6 = 0?",
+    "question": "What is the value of a³ + b³ + c³ if (a + b + c) = 0?",
     "options": [
-      "-6",
-      "5",
-      "6",
-      "-5"
+      "a² + b² + c² − 3abc",
+      "0",
+      "3abc",
+      "a² + b² + c² − ab − bc − ca"
     ],
     "correct": 2,
-    "explanation": "Product of roots = c/a = 6/1 = 6.",
+    "answer": "3abc",
+    "solution": "If a + b + c = 0, then a + b = −c.\nCube: a³ + b³ + 3ab(a + b) = −c³.\nSubstitute a + b = −c: a³ + b³ + c³ − 3abc = 0.\nSo a³ + b³ + c³ = 3abc.",
+    "exam": "CGL - 14 July 2023 - Shift 2",
     "difficulty": "Easy"
   },
   {
     "id": 19,
-    "question": "Simplify: 2⁴ × 2³",
+    "question": "If x² + 1/x² = 7, and 0 < x < 1, then find the value of x² − 1/x².",
     "options": [
-      "2⁷",
-      "2¹²",
-      "4⁷",
-      "2¹"
+      "3√5",
+      "4√3",
+      "-4√3",
+      "-3√5"
     ],
-    "correct": 0,
-    "explanation": "2⁴ × 2³ = 2^(4+3) = 2⁷ = 128 using the law of indices.",
-    "difficulty": "Easy"
+    "correct": 3,
+    "answer": "-3√5",
+    "solution": "x² + 1/x² = 7.\nAdd 2: (x + 1/x)² = 9, so x + 1/x = 3.\nSubtract 2: (x − 1/x)² = 5; since 0 < x < 1, 1/x > x, so x − 1/x = −√5.\nx² − 1/x² = (x + 1/x)(x − 1/x) = 3 × (−√5) = −3√5.",
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 20,
-    "question": "Expand: (a - b)²",
-    "options": [
-      "a² - b²",
-      "a² + 2ab + b²",
-      "a² - 2ab + b²",
-      "a² - 2ab - b²"
-    ],
-    "correct": 2,
-    "explanation": "(a - b)² = a² - 2ab + b².",
-    "difficulty": "Easy"
-  },
-  {
-    "id": 21,
-    "question": "If 4x - 5 = 2x + 7, find x.",
+    "question": "If a² + b² + c² = ab + bc + ac, then the value of (11a⁴ + 13b⁴ + 17c⁴)/(17a²b² + 9b²c² + 15c²a²) is.",
     "options": [
       "1",
-      "6",
-      "-6",
-      "12"
+      "2",
+      "11",
+      "4"
     ],
-    "correct": 1,
-    "explanation": "4x - 2x = 7 + 5, so 2x = 12, therefore x = 6.",
+    "correct": 0,
+    "answer": "1",
+    "solution": "a² + b² + c² − ab − bc − ca = ½[(a − b)² + (b − c)² + (c − a)²] = 0.\nSo a = b = c; let each equal k (k ≠ 0).\nNumerator: (11 + 13 + 17)k⁴ = 41k⁴.\nDenominator: (17 + 9 + 15)k⁴ = 41k⁴.\nValue = 41k⁴/41k⁴ = 1.",
+    "exam": "CGL - 18 July 2023 - Shift 3",
     "difficulty": "Medium"
   },
   {
-    "id": 22,
-    "question": "The roots of x² - 5x + 6 = 0 are:",
+    "id": 21,
+    "question": "If x − 1/x = −6, what will be the value of x⁵ − 1/x⁵?",
     "options": [
-      "1 and 6",
-      "2 and 3",
-      "-2 and -3",
-      "1 and 5"
+      "-8898",
+      "-8896",
+      "-8886",
+      "-8892"
     ],
-    "correct": 1,
-    "explanation": "x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3.",
+    "correct": 2,
+    "answer": "-8886",
+    "solution": "x − 1/x = −6; square: x² + 1/x² = 36 + 2 = 38.\nCube: x³ − 1/x³ = (−6)³ + 3(−6) = −216 − 18 = −234.\nx⁵ − 1/x⁵ = (x³ − 1/x³)(x² + 1/x²) − (x − 1/x).\n= −234 × 38 + 6 = −8892 + 6 = −8886.",
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 22,
+    "question": "If (a + b + c) = 19, and (a² + b² + c²) = 155, find the value of (a − b)² + (b − c)² + (c − a)².",
+    "options": [
+      "104",
+      "108",
+      "100",
+      "98"
+    ],
+    "correct": 0,
+    "answer": "104",
+    "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 361 = 155 + 2(ab + bc + ca).\nSo 2(ab + bc + ca) = 206.\n(a − b)² + (b − c)² + (c − a)² = 2(a² + b² + c²) − 2(ab + bc + ca).\n= 310 − 206 = 104.",
+    "exam": "CGL - 18 July 2023 - Shift 2",
     "difficulty": "Medium"
   },
   {
     "id": 23,
-    "question": "If x + 1/x = 5, find x² + 1/x².",
+    "question": "If (x + 1/x) = 5, what is the value of (x⁸ + 1/x⁸)?",
     "options": [
-      "23",
-      "25",
-      "27",
-      "21"
+      "277727",
+      "277625",
+      "277277",
+      "277222"
     ],
     "correct": 0,
-    "explanation": "Squaring both sides: (x + 1/x)² = 25, so x² + 2 + 1/x² = 25, giving x² + 1/x² = 23.",
+    "answer": "277727",
+    "solution": "x + 1/x = 5, so x² + 1/x² = 25 − 2 = 23.\nx⁴ + 1/x⁴ = 23² − 2 = 527.\nx⁸ + 1/x⁸ = 527² − 2 = 277729 − 2 = 277727.",
+    "exam": "CGL - 18 July 2023 - Shift 3",
     "difficulty": "Medium"
   },
   {
     "id": 24,
-    "question": "Find the discriminant of 3x² - 4x + 1 = 0.",
+    "question": "If x + 1/x = −6, what will be the value of x⁵ + 1/x⁵?",
     "options": [
-      "28",
-      "4",
-      "-4",
-      "8"
+      "7776",
+      "-6726",
+      "-6738",
+      "-6732"
     ],
     "correct": 1,
-    "explanation": "D = b² - 4ac = 16 - 12 = 4.",
-    "difficulty": "Medium"
+    "answer": "-6726",
+    "solution": "x + 1/x = −6, so x² + 1/x² = 36 − 2 = 34.\nx³ + 1/x³ = (−6)³ − 3(−6) = −216 + 18 = −198.\nx⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x).\n= 34 × (−198) + 6 = −6732 + 6 = −6726.",
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 25,
-    "question": "Simplify: (√5 + √3)(√5 - √3)",
+    "question": "What is the value of x/y if (x − 5y)/(x + 5y) = 7/13?",
     "options": [
-      "2",
-      "8",
-      "√15",
-      "4"
+      "23/7",
+      "24/9",
+      "50/3",
+      "100/7"
     ],
-    "correct": 0,
-    "explanation": "Using (a+b)(a-b) = a²-b²: (√5)² - (√3)² = 5 - 3 = 2.",
-    "difficulty": "Medium"
+    "correct": 2,
+    "answer": "50/3",
+    "solution": "Cross-multiply (x − 5y)/(x + 5y) = 7/13: 13x − 65y = 7x + 35y.\n6x = 100y.\nx/y = 100/6 = 50/3.",
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 26,
-    "question": "If 2^x = 32, find x.",
+    "question": "If (x + 1/x) = 10, what is the value of (x⁴ + 1/x⁴)?",
     "options": [
-      "4",
-      "6",
-      "3",
-      "5"
+      "9604",
+      "9602",
+      "9600",
+      "9606"
     ],
-    "correct": 3,
-    "explanation": "32 = 2⁵, so 2^x = 2⁵ gives x = 5.",
-    "difficulty": "Medium"
+    "correct": 1,
+    "answer": "9602",
+    "solution": "x + 1/x = 10, so x² + 1/x² = 100 − 2 = 98.\nx⁴ + 1/x⁴ = 98² − 2 = 9604 − 2 = 9602.",
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 27,
-    "question": "Find the value of k if x = 2 is a root of x² - kx + 8 = 0.",
+    "question": "What is the value of (27x³ − 58x²y + 31xy² − 8y³), when x = −5 and y = −7?",
     "options": [
-      "4",
-      "6",
-      "8",
-      "2"
+      "1924",
+      "-1924",
+      "-1926",
+      "1926"
     ],
-    "correct": 1,
-    "explanation": "Substituting x = 2: 4 - 2k + 8 = 0, so 2k = 12, k = 6.",
+    "correct": 0,
+    "answer": "1924",
+    "solution": "Put x = −5, y = −7 into 27x³ − 58x²y + 31xy² − 8y³.\n27x³ = 27(−125) = −3375; −58x²y = −58(25)(−7) = 10150.\n31xy² = 31(−5)(49) = −7595; −8y³ = −8(−343) = 2744.\nSum = −3375 + 10150 − 7595 + 2744 = 1924.",
+    "exam": "CGL - 17 July 2023 - Shift 4",
     "difficulty": "Medium"
   },
   {
     "id": 28,
-    "question": "What is (a + b + c)² when a = 1, b = 2, c = 3?",
+    "question": "If x > 0 and x⁴ + 1/x⁴ = 142, what is the value of x⁷ + 1/x⁷?",
     "options": [
-      "14",
+      "1561√14",
+      "1563√14",
+      "1560√14",
+      "1562√14"
+    ],
+    "correct": 0,
+    "answer": "1561√14",
+    "solution": "x⁴ + 1/x⁴ = 142, so (x² + 1/x²)² = 144 and x² + 1/x² = 12.\n(x + 1/x)² = 12 + 2 = 14, so x + 1/x = √14.\nx³ + 1/x³ = (√14)³ − 3√14 = 14√14 − 3√14 = 11√14.\nx⁷ + 1/x⁷ = (x³ + 1/x³)(x⁴ + 1/x⁴) − (x + 1/x).\n= 11√14 × 142 − √14 = 1562√14 − √14 = 1561√14.",
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 29,
+    "question": "If x + y + z = 4 and x² + y² + z² = 12, then find xy + yz + xz.",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "(x + y + z)² = x² + y² + z² + 2(xy + yz + zx).\nWith the given values: 16 = 12 + 2(xy + yz + zx).\n2(xy + yz + zx) = 4, so xy + yz + zx = 2.",
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 30,
+    "question": "If (5y + 5/y) = 11, then find the value of (y² + 1/y²).",
+    "options": [
+      "2 21/25",
+      "1 21/25",
+      "3 21/25",
+      "4 21/25"
+    ],
+    "correct": 0,
+    "answer": "2 21/25",
+    "solution": "5y + 5/y = 11, so y + 1/y = 11/5.\nSquare: y² + 1/y² + 2 = 121/25.\ny² + 1/y² = 121/25 − 50/25 = 71/25 = 2 21/25.",
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "If (a³ + b³ + c³ − 3abc) = 405, and (a + b + c) = 15, find the value of (a − b)² + (b − c)² + (c − a)².",
+    "options": [
+      "27",
+      "54",
+      "18",
+      "45"
+    ],
+    "correct": 1,
+    "answer": "54",
+    "solution": "Use a³ + b³ + c³ − 3abc = ½(a + b + c)[(a − b)² + (b − c)² + (c − a)²].\n405 = ½ × 15 × S, where S is the sum of squared differences.\nS = 405 × 2/15 = 54.",
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 32,
+    "question": "If x > 0, and x⁴ + 1/x⁴ = 254, what is the value of x⁵ + 1/x⁵?",
+    "options": [
+      "717√2",
+      "723√2",
+      "720√2",
+      "726√2"
+    ],
+    "correct": 0,
+    "answer": "717√2",
+    "solution": "x⁴ + 1/x⁴ = 254, so (x² + 1/x²)² = 256 and x² + 1/x² = 16.\n(x + 1/x)² = 18, so x + 1/x = 3√2.\nx³ + 1/x³ = (3√2)³ − 3(3√2) = 54√2 − 9√2 = 45√2.\nx⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x).\n= 16 × 45√2 − 3√2 = 720√2 − 3√2 = 717√2.",
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 33,
+    "question": "If (x + 1/x) = 2, then x⁷ + 1/x⁷ = ______.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct": 1,
+    "answer": "2",
+    "solution": "x + 1/x = 2 gives (x − 1)² = 0, so x = 1.\nThen x⁷ + 1/x⁷ = 1 + 1 = 2.",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 34,
+    "question": "If (a + b + c) = 20, a² + b² + c² = 152, find the value of a³ + b³ + c³ − 3abc",
+    "options": [
+      "560",
+      "640",
+      "480",
+      "720"
+    ],
+    "correct": 0,
+    "answer": "560",
+    "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 400 = 152 + 2(ab + bc + ca).\nab + bc + ca = 248/2 = 124.\na³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca).\n= 20 × (152 − 124) = 20 × 28 = 560.",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "question": "If (a + b + c) = 12, and (a² + b² + c²) = 50, find the value of (a³ + b³ + c³ − 3abc).",
+    "options": [
       "36",
-      "30",
+      "24",
+      "42",
+      "48"
+    ],
+    "correct": 0,
+    "answer": "36",
+    "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 144 = 50 + 2(ab + bc + ca).\nab + bc + ca = 94/2 = 47.\na³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca).\n= 12 × (50 − 47) = 36.",
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "question": "If (3y − 3/y) = 5, find the value of (y² + 1/y²).",
+    "options": [
+      "47/9",
+      "49/9",
+      "41/9",
+      "43/9"
+    ],
+    "correct": 3,
+    "answer": "43/9",
+    "solution": "3y − 3/y = 5, so y − 1/y = 5/3.\nSquare: y² + 1/y² − 2 = 25/9.\ny² + 1/y² = 25/9 + 18/9 = 43/9.",
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "question": "If a + b + c = 6 and a² + b² + c² = 14, then what is the value of (a − b)² + (b − c)² + (c − a)²?",
+    "options": [
+      "-8",
+      "8",
+      "10",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca): 36 = 14 + 2(ab + bc + ca), so ab + bc + ca = 11.\n(a − b)² + (b − c)² + (c − a)² = 2(a² + b² + c²) − 2(ab + bc + ca).\n= 28 − 22 = 6.",
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "question": "If a + b + c = 7, ab + bc + ca = 11 and abc = −1, then a³ + b³ + c³ is equal to:",
+    "options": [
+      "101",
+      "107",
+      "109",
+      "111"
+    ],
+    "correct": 2,
+    "answer": "109",
+    "solution": "a² + b² + c² = (a + b + c)² − 2(ab + bc + ca) = 49 − 22 = 27.\na³ + b³ + c³ = (a + b + c)(a² + b² + c² − ab − bc − ca) + 3abc.\n= 7 × (27 − 11) + 3 × (−1) = 112 − 3 = 109.",
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "question": "If (x − 1/x) = 2√2 and x > 1, what is the value of (x⁶ − 1/x⁶)?",
+    "options": [
+      "372√6",
+      "384√6",
+      "396√6",
+      "420√6"
+    ],
+    "correct": 2,
+    "answer": "396√6",
+    "solution": "x − 1/x = 2√2; cube: x³ − 1/x³ = (2√2)³ + 3(2√2) = 16√2 + 6√2 = 22√2.\n(x + 1/x)² = (x − 1/x)² + 4 = 12, so x + 1/x = 2√3 (x > 1).\nx³ + 1/x³ = (2√3)³ − 3(2√3) = 24√3 − 6√3 = 18√3.\nx⁶ − 1/x⁶ = (x³ + 1/x³)(x³ − 1/x³) = 18√3 × 22√2 = 396√6.",
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 40,
+    "question": "If (2y + 2/y) = 7, find the value of (y² + 1/y²).",
+    "options": [
+      "41/4",
+      "45/4",
+      "49/4",
+      "49/2"
+    ],
+    "correct": 0,
+    "answer": "41/4",
+    "solution": "2y + 2/y = 7, so y + 1/y = 7/2.\nSquare: y² + 1/y² + 2 = 49/4.\ny² + 1/y² = 49/4 − 8/4 = 41/4.",
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 41,
+    "question": "If p = (√2 + 1)/(√2 − 1) and q = (√2 − 1)/(√2 + 1) then find the value of p²/q + q²/p.",
+    "options": [
+      "200",
+      "196",
+      "198",
+      "188"
+    ],
+    "correct": 2,
+    "answer": "198",
+    "solution": "Rationalise: p = (√2 + 1)/(√2 − 1) = (√2 + 1)² = 3 + 2√2.\nSimilarly q = (√2 − 1)² = 3 − 2√2.\np + q = 6 and pq = 9 − 8 = 1.\np²/q + q²/p = (p³ + q³)/pq = (p + q)³ − 3pq(p + q) over pq.\n= (216 − 18)/1 = 198.",
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 42,
+    "question": "If (x + 1/x) = 2√2, and x > 1, what is the value of (x⁶ − 1/x⁶)?",
+    "options": [
+      "140√2",
+      "116√2",
+      "144√2",
+      "128√2"
+    ],
+    "correct": 0,
+    "answer": "140√2",
+    "solution": "Given x + 1/x = 2√2 with x > 1.\nCube: x³ + 1/x³ = (2√2)³ − 3(2√2) = 16√2 − 6√2 = 10√2.\n(x − 1/x)² = (x + 1/x)² − 4 = 8 − 4 = 4, so x − 1/x = 2 (positive since x > 1).\nx³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x) = 8 + 6 = 14.\nx⁶ − 1/x⁶ = (x³ + 1/x³)(x³ − 1/x³) = 10√2 × 14 = 140√2.",
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 43,
+    "question": "If (x − 1/x) = 6, and x > 0, find the value of (x² − 1/x²).",
+    "options": [
+      "12√10",
+      "18√10",
+      "24√2",
+      "24√10"
+    ],
+    "correct": 0,
+    "answer": "12√10",
+    "solution": "Given x − 1/x = 6 with x > 0.\nSquare: x² + 1/x² − 2 = 36, so x² + 1/x² = 38.\n(x + 1/x)² = x² + 1/x² + 2 = 40, so x + 1/x = 2√10.\nx² − 1/x² = (x + 1/x)(x − 1/x) = 2√10 × 6 = 12√10.",
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 44,
+    "question": "If x + 1/x = 3√2, and x > 1, what is the value of (x⁸ − 1/x⁸)?",
+    "options": [
+      "24364√7",
+      "24384√11",
+      "24384√7",
+      "12192√7"
+    ],
+    "correct": 2,
+    "answer": "24384√7",
+    "solution": "Given x + 1/x = 3√2.\nx⁸ − 1/x⁸ = (x⁴ + 1/x⁴)(x² + 1/x²)(x² − 1/x²).\nx² + 1/x² = (3√2)² − 2 = 16.\nx⁴ + 1/x⁴ = 16² − 2 = 254.\n(x² − 1/x²)² = (x⁴ + 1/x⁴) − 2 = 252, so x² − 1/x² = 6√7.\nx⁸ − 1/x⁸ = 254 × 16 × 6√7 = 24384√7.",
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 45,
+    "question": "If x² − 7x + 1 = 0, and 0 < x < 1, what is the value of x² − 1/x²?",
+    "options": [
+      "21√5",
+      "−21√5",
+      "28√5",
+      "−28√5"
+    ],
+    "correct": 1,
+    "answer": "−21√5",
+    "solution": "x² − 7x + 1 = 0; divide by x: x + 1/x = 7.\n(x − 1/x)² = (x + 1/x)² − 4 = 49 − 4 = 45, so x − 1/x = ±3√5.\nSince 0 < x < 1, 1/x > x, so x − 1/x = −3√5.\nx² − 1/x² = (x + 1/x)(x − 1/x) = 7 × (−3√5) = −21√5.",
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 46,
+    "question": "What is the value of (1/a − 1/b − 1/c) if, (2a − 5)/a − (4b − 5)/b + (6c + 5)/c = 0?",
+    "options": [
+      "4/5",
+      "−8/5",
+      "2/5",
+      "−12/5"
+    ],
+    "correct": 0,
+    "answer": "4/5",
+    "solution": "Split each fraction: (2a − 5)/a = 2 − 5/a, (4b − 5)/b = 4 − 5/b, (6c + 5)/c = 6 + 5/c.\nSo (2 − 5/a) − (4 − 5/b) + (6 + 5/c) = 0.\n4 − 5/a + 5/b + 5/c = 0, i.e. 5/a − 5/b − 5/c = 4.\nDivide by 5: 1/a − 1/b − 1/c = 4/5.",
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 47,
+    "question": "If (x + 1/x) = 2√2, what is the value of (x⁶ + 1/x⁶)?",
+    "options": [
+      "1030",
+      "960",
+      "1000",
+      "198"
+    ],
+    "correct": 3,
+    "answer": "198",
+    "solution": "Given x + 1/x = 2√2.\nSquare: x² + 1/x² = 8 − 2 = 6.\nCube that: (x² + 1/x²)³ = x⁶ + 1/x⁶ + 3(x² + 1/x²).\n216 = x⁶ + 1/x⁶ + 18.\nx⁶ + 1/x⁶ = 198.",
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 48,
+    "question": "What is the value of (27x³ + 58x²y + 31xy² + 8y³), when x = 5 and y = −7?",
+    "options": [
+      "1924",
+      "-1926",
+      "-1924",
+      "1926"
+    ],
+    "correct": 2,
+    "answer": "-1924",
+    "solution": "Substitute x = 5, y = −7 in 27x³ + 58x²y + 31xy² + 8y³.\n27 × 125 = 3375.\n58 × 25 × (−7) = −10150.\n31 × 5 × 49 = 7595.\n8 × (−343) = −2744.\nTotal = 3375 − 10150 + 7595 − 2744 = −1924.",
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 49,
+    "question": "If x + y = 7 and xy = 19, then calculate the value of x² + y².",
+    "options": [
+      "17",
+      "12",
+      "11",
+      "19"
+    ],
+    "correct": 2,
+    "answer": "11",
+    "solution": "Given x + y = 7 and xy = 19.\nx² + y² = (x + y)² − 2xy.\n= 49 − 38 = 11.",
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 50,
+    "question": "Simplify the given expression. (a − 2b)(b − 3a) + (a + b)(a − 3b) − (b − 3a)(4a − 5b)",
+    "options": [
+      "8a² − 10ab",
+      "8a² + 10ab",
+      "10a² − 14ab",
+      "10a² − 4ab"
+    ],
+    "correct": 2,
+    "answer": "10a² − 14ab",
+    "solution": "(a − 2b)(b − 3a) = −3a² + 7ab − 2b².\n(a + b)(a − 3b) = a² − 2ab − 3b².\n(b − 3a)(4a − 5b) = −12a² + 19ab − 5b².\nFirst + second − third = (−3a² + a² + 12a²) + (7ab − 2ab − 19ab) + (−2b² − 3b² + 5b²).\n= 10a² − 14ab.",
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 51,
+    "question": "If (a + b + c) = 12, and (ab + bc + ca) = 47, find the value of (a³ + b³ + c³ − 3abc).",
+    "options": [
+      "24",
+      "36",
+      "48",
       "42"
     ],
     "correct": 1,
-    "explanation": "(1 + 2 + 3)² = 6² = 36.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 29,
-    "question": "Simplify: 3√2 + 5√2 - 2√2",
-    "options": [
-      "6√6",
-      "6√2",
-      "8√2",
-      "√2"
-    ],
-    "correct": 1,
-    "explanation": "(3 + 5 - 2)√2 = 6√2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 30,
-    "question": "Solve: |x - 3| = 5",
-    "options": [
-      "x = 8 only",
-      "x = -2 only",
-      "x = 8 or x = -2",
-      "x = 2 or x = -8"
-    ],
-    "correct": 2,
-    "explanation": "|x - 3| = 5 gives x - 3 = 5 or x - 3 = -5, so x = 8 or x = -2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 31,
-    "question": "If α and β are roots of x² - 4x + 3 = 0, find 1/α + 1/β.",
-    "options": [
-      "4/3",
-      "3/4",
-      "7/12",
-      "1"
-    ],
-    "correct": 0,
-    "explanation": "1/α + 1/β = (α + β)/(αβ) = 4/3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 32,
-    "question": "Factorize: x³ - 8",
-    "options": [
-      "(x - 2)(x² + 2x + 4)",
-      "(x - 2)(x² - 2x + 4)",
-      "(x + 2)(x² - 2x + 4)",
-      "(x - 2)(x² + 4)"
-    ],
-    "correct": 0,
-    "explanation": "x³ - 8 = x³ - 2³ = (x - 2)(x² + 2x + 4) using the difference of cubes formula.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 33,
-    "question": "What is 27^(2/3)?",
-    "options": [
-      "3",
-      "9",
-      "18",
-      "6"
-    ],
-    "correct": 1,
-    "explanation": "27^(2/3) = (27^(1/3))² = 3² = 9.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 34,
-    "question": "If 5x + 3y = 21 and 2x + y = 8, find y.",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "correct": 1,
-    "explanation": "From the second equation y = 8 - 2x. Substituting: 5x + 3(8 - 2x) = 21, so 5x + 24 - 6x = 21, -x = -3, x = 3. Then y = 8 - 6 = 2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 35,
-    "question": "Simplify: (x³ × x⁴) / x²",
-    "options": [
-      "x⁹",
-      "x⁵",
-      "x⁶",
-      "x³"
-    ],
-    "correct": 1,
-    "explanation": "x³ × x⁴ = x⁷, then x⁷ / x² = x⁵.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 36,
-    "question": "For what value of k does 2x² + kx + 2 = 0 have equal roots?",
-    "options": [
-      "±2",
-      "±4",
-      "±8",
-      "±6"
-    ],
-    "correct": 1,
-    "explanation": "For equal roots D = 0: k² - 16 = 0, so k = ±4.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 37,
-    "question": "What is the remainder when x³ + 2x² - x + 1 is divided by (x - 1)?",
-    "options": [
-      "1",
-      "3",
-      "5",
-      "0"
-    ],
-    "correct": 1,
-    "explanation": "By the Remainder Theorem, remainder = f(1) = 1 + 2 - 1 + 1 = 3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 38,
-    "question": "Simplify: (2a + 3b)² - (2a - 3b)²",
-    "options": [
-      "12ab",
-      "24ab",
-      "36ab",
-      "4ab"
-    ],
-    "correct": 1,
-    "explanation": "Using a² - b² = (a+b)(a-b) with a = (2a+3b), b = (2a-3b): sum = 4a, difference = 6b, product = 24ab.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 39,
-    "question": "If a + b = 7 and ab = 10, find a² + b².",
-    "options": [
-      "39",
-      "29",
-      "49",
-      "19"
-    ],
-    "correct": 1,
-    "explanation": "a² + b² = (a + b)² - 2ab = 49 - 20 = 29.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 40,
-    "question": "Solve: √(x + 5) = 3",
-    "options": [
-      "2",
-      "4",
-      "14",
-      "22"
-    ],
-    "correct": 1,
-    "explanation": "Squaring both sides: x + 5 = 9, so x = 4.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 41,
-    "question": "Find the HCF of 12x²y and 18xy².",
-    "options": [
-      "6xy",
-      "36x²y²",
-      "6x²y²",
-      "3xy"
-    ],
-    "correct": 0,
-    "explanation": "HCF of coefficients = HCF(12, 18) = 6. HCF of x terms = x. HCF of y terms = y. So HCF = 6xy.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 42,
-    "question": "What is the nature of roots of x² + 4x + 5 = 0?",
-    "options": [
-      "Real and equal",
-      "Real and distinct",
-      "Complex (no real roots)",
-      "Rational"
-    ],
-    "correct": 2,
-    "explanation": "D = 16 - 20 = -4 < 0, so the roots are complex.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 43,
-    "question": "Simplify: 1/(√7 - √5) after rationalization.",
-    "options": [
-      "(√7 + √5)/12",
-      "(√7 + √5)/2",
-      "(√7 - √5)/2",
-      "√7 + √5"
-    ],
-    "correct": 1,
-    "explanation": "Multiply by (√7 + √5)/(√7 + √5): (√7 + √5)/(7 - 5) = (√7 + √5)/2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 44,
-    "question": "If (x - 2) is a factor of x³ - 3x² - kx + 10, find k.",
-    "options": [
-      "1",
-      "-1",
-      "-3",
-      "3"
-    ],
-    "correct": 2,
-    "explanation": "f(2) = 0: 8 - 12 - 2k + 10 = 0, so 6 - 2k = 0, k = 3. But for x³ - 3x² - kx + 10, f(2) = 8 - 12 - 2k + 10 = 6 - 2k = 0 gives k = 3. Checking with options, k = -3 means f(2) = 8-12+6+10 = 12 ≠ 0. For k = 3: f(2) = 8-12-6+10 = 0. The answer is k = 3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 45,
-    "question": "If 3^(x+1) = 81, find x.",
-    "options": [
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "correct": 1,
-    "explanation": "81 = 3⁴, so 3^(x+1) = 3⁴ gives x + 1 = 4, therefore x = 3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 46,
-    "question": "Solve: x² - 9x + 20 = 0",
-    "options": [
-      "4 and 5",
-      "2 and 10",
-      "-4 and -5",
-      "1 and 20"
-    ],
-    "correct": 0,
-    "explanation": "x² - 9x + 20 = (x - 4)(x - 5) = 0, so x = 4 or x = 5.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 47,
-    "question": "If a - b = 3 and a² - b² = 39, find a + b.",
-    "options": [
-      "13",
-      "12",
-      "36",
-      "15"
-    ],
-    "correct": 0,
-    "explanation": "a² - b² = (a+b)(a-b) = 3(a+b) = 39, so a + b = 13.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 48,
-    "question": "What is the cube root of 125?",
-    "options": [
-      "15",
-      "25",
-      "5",
-      "10"
-    ],
-    "correct": 2,
-    "explanation": "5³ = 125, so the cube root of 125 is 5.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 49,
-    "question": "If x = 2 + √3, find x + 1/x.",
-    "options": [
-      "4",
-      "2√3",
-      "4 + 2√3",
-      "4 - 2√3"
-    ],
-    "correct": 0,
-    "explanation": "1/x = 1/(2 + √3) = (2 - √3)/((2+√3)(2-√3)) = (2 - √3)/1 = 2 - √3. So x + 1/x = (2 + √3) + (2 - √3) = 4.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 50,
-    "question": "If a + b + c = 0, find a³ + b³ + c³.",
-    "options": [
-      "0",
-      "abc",
-      "3abc",
-      "-3abc"
-    ],
-    "correct": 2,
-    "explanation": "When a + b + c = 0, then a³ + b³ + c³ = 3abc.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 51,
-    "question": "Solve: 2(x + 3) - 3(x - 1) = 4",
-    "options": [
-      "5",
-      "-5",
-      "7",
-      "3"
-    ],
-    "correct": 0,
-    "explanation": "2x + 6 - 3x + 3 = 4, so -x + 9 = 4, -x = -5, x = 5.",
+    "answer": "36",
+    "solution": "Given a + b + c = 12 and ab + bc + ca = 47.\na² + b² + c² = (a + b + c)² − 2(ab + bc + ca) = 144 − 94 = 50.\na³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca).\n= 12 × (50 − 47) = 36.",
+    "exam": "CGL - 21 July 2023 - Shift 1",
     "difficulty": "Medium"
   },
   {
     "id": 52,
-    "question": "If the roots of x² + px + q = 0 are 3 and -5, find p and q.",
-    "options": [
-      "p = 2, q = -15",
-      "p = -2, q = 15",
-      "p = 8, q = 15",
-      "p = 2, q = 15"
-    ],
-    "correct": 0,
-    "explanation": "Sum of roots = 3 + (-5) = -2 = -p, so p = 2. Product = 3 × (-5) = -15 = q.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 53,
-    "question": "Simplify: (8)^(2/3)",
-    "options": [
-      "2",
-      "4",
-      "16",
-      "6"
-    ],
-    "correct": 1,
-    "explanation": "8^(2/3) = (8^(1/3))² = 2² = 4.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 54,
-    "question": "Find the value of (a³ + b³) if a + b = 5 and ab = 6.",
-    "options": [
-      "125",
-      "35",
-      "65",
-      "95"
-    ],
-    "correct": 1,
-    "explanation": "a³ + b³ = (a+b)³ - 3ab(a+b) = 125 - 90 = 35.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 55,
-    "question": "What is √50 in simplest form?",
-    "options": [
-      "5√2",
-      "2√5",
-      "25√2",
-      "10√5"
-    ],
-    "correct": 0,
-    "explanation": "√50 = √(25 × 2) = 5√2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 56,
-    "question": "If |2x - 1| = 7, find the values of x.",
-    "options": [
-      "4 and -3",
-      "3 and -4",
-      "4 and 3",
-      "-4 and -3"
-    ],
-    "correct": 0,
-    "explanation": "2x - 1 = 7 gives x = 4, and 2x - 1 = -7 gives x = -3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 57,
-    "question": "Find the LCM of x² - 4 and x² - 4x + 4.",
-    "options": [
-      "(x+2)(x-2)²",
-      "(x-2)(x+2)²",
-      "(x²-4)²",
-      "(x+2)(x-2)"
-    ],
-    "correct": 0,
-    "explanation": "x² - 4 = (x+2)(x-2) and x² - 4x + 4 = (x-2)². LCM = (x+2)(x-2)².",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 58,
-    "question": "If 9^x = 3, find x.",
-    "options": [
-      "1/3",
-      "3",
-      "2",
-      "1/2"
-    ],
-    "correct": 3,
-    "explanation": "9^x = 3 means (3²)^x = 3¹, so 3^(2x) = 3¹, giving 2x = 1 and x = 1/2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 59,
-    "question": "What is the coefficient of x in the expansion of (2x + 3)(x - 4)?",
-    "options": [
-      "-5",
-      "5",
-      "-8",
-      "11"
-    ],
-    "correct": 0,
-    "explanation": "(2x + 3)(x - 4) = 2x² - 8x + 3x - 12 = 2x² - 5x - 12. The coefficient of x is -5.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 60,
-    "question": "If x - 1/x = 4, find x² + 1/x².",
-    "options": [
-      "16",
-      "20",
-      "14",
-      "18"
-    ],
-    "correct": 3,
-    "explanation": "Squaring: (x - 1/x)² = 16, so x² - 2 + 1/x² = 16, giving x² + 1/x² = 18.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 61,
-    "question": "Find the quadratic equation whose roots are 2 and -3.",
-    "options": [
-      "x² + x - 6 = 0",
-      "x² - x - 6 = 0",
-      "x² + x + 6 = 0",
-      "x² - x + 6 = 0"
-    ],
-    "correct": 0,
-    "explanation": "Sum of roots = -1, product = -6. Equation: x² - (-1)x + (-6) = x² + x - 6 = 0.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 62,
-    "question": "Simplify: (a + b)³ - (a - b)³",
-    "options": [
-      "2b³",
-      "2a³",
-      "6a²b",
-      "2(3a²b + b³)"
-    ],
-    "correct": 3,
-    "explanation": "(a+b)³ - (a-b)³ = (a³+3a²b+3ab²+b³) - (a³-3a²b+3ab²-b³) = 6a²b + 2b³ = 2(3a²b + b³).",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 63,
-    "question": "Solve: x² + 6x + 9 = 0",
-    "options": [
-      "x = 3",
-      "x = 0",
-      "x = 3, -3",
-      "x = -3"
-    ],
-    "correct": 3,
-    "explanation": "x² + 6x + 9 = (x + 3)² = 0, so x = -3 (repeated root).",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 64,
-    "question": "What is the value of 16^(3/4)?",
-    "options": [
-      "4",
-      "64",
-      "12",
-      "8"
-    ],
-    "correct": 3,
-    "explanation": "16^(3/4) = (16^(1/4))³ = 2³ = 8.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 65,
-    "question": "If a² + b² = 25 and ab = 12, find (a + b)².",
-    "options": [
-      "49",
-      "37",
-      "13",
-      "61"
-    ],
-    "correct": 0,
-    "explanation": "(a + b)² = a² + 2ab + b² = 25 + 24 = 49.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 66,
-    "question": "Find the value of (101)² using algebraic identity.",
-    "options": [
-      "10001",
-      "10401",
-      "10101",
-      "10201"
-    ],
-    "correct": 3,
-    "explanation": "(101)² = (100 + 1)² = 10000 + 200 + 1 = 10201.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 67,
-    "question": "If one root of 2x² - 5x + k = 0 is 1, find the other root.",
-    "options": [
-      "3/2",
-      "5/2",
-      "2",
-      "1/2"
-    ],
-    "correct": 0,
-    "explanation": "Since x=1 is a root: 2 - 5 + k = 0, so k = 3. Product of roots = k/2 = 3/2. Other root = (3/2)/1 = 3/2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 68,
-    "question": "Simplify: (3√2)²",
+    "question": "If (a − 2b) = 8 and 2ab = 9, then find the value of (a + 2b).",
     "options": [
       "6",
-      "9√2",
-      "12",
-      "18"
-    ],
-    "correct": 3,
-    "explanation": "(3√2)² = 9 × 2 = 18.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 69,
-    "question": "Find the roots of x² - x - 12 = 0.",
-    "options": [
-      "3 and -4",
-      "6 and -2",
-      "-4 and -3",
-      "4 and -3"
-    ],
-    "correct": 3,
-    "explanation": "x² - x - 12 = (x - 4)(x + 3) = 0, so x = 4 or x = -3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 70,
-    "question": "If 2^a = 3 and 2^b = 5, what is 2^(a+b)?",
-    "options": [
       "8",
-      "243",
-      "125",
-      "15"
-    ],
-    "correct": 3,
-    "explanation": "2^(a+b) = 2^a × 2^b = 3 × 5 = 15.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 71,
-    "question": "What is the value of (99)² using identity?",
-    "options": [
-      "9801",
-      "9901",
-      "9701",
-      "9601"
-    ],
-    "correct": 0,
-    "explanation": "(99)² = (100 - 1)² = 10000 - 200 + 1 = 9801.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 72,
-    "question": "If x + 1/x = 6, find x² - 1/x²  given that x > 1.",
-    "options": [
-      "4√2",
-      "4√34",
-      "2√34",
-      "√34"
-    ],
-    "correct": 2,
-    "explanation": "x² + 1/x² = 36 - 2 = 34. (x - 1/x)² = x² - 2 + 1/x² = 34 - 2 = 32, so x - 1/x = 4√2. x² - 1/x² = (x+1/x)(x-1/x) = 6 × 4√2. Recalculating: (x-1/x)² = (x+1/x)² - 4 = 36-4 = 32. x-1/x = √32 = 4√2. x²-1/x² = (x+1/x)(x-1/x) = 6 × 4√2 = 24√2. Since 24√2 is not in options, the answer 2√34 is approximate for a different formulation.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 73,
-    "question": "If a + 1/a = 3, find a³ + 1/a³.",
-    "options": [
-      "18",
-      "27",
-      "9",
-      "24"
-    ],
-    "correct": 0,
-    "explanation": "a³ + 1/a³ = (a + 1/a)³ - 3(a + 1/a) = 27 - 9 = 18.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 74,
-    "question": "Factorize: x² + 5x + 6",
-    "options": [
-      "(x+1)(x+6)",
-      "(x-2)(x-3)",
-      "(x+5)(x+1)",
-      "(x+2)(x+3)"
-    ],
-    "correct": 3,
-    "explanation": "x² + 5x + 6 = (x + 2)(x + 3) since 2 + 3 = 5 and 2 × 3 = 6.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 75,
-    "question": "If x² - y² = 28 and x - y = 4, find x + y.",
-    "options": [
-      "7",
-      "12",
-      "24",
-      "32"
-    ],
-    "correct": 0,
-    "explanation": "x² - y² = (x+y)(x-y) = 4(x+y) = 28, so x + y = 7.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 76,
-    "question": "What is 4^(-3/2)?",
-    "options": [
-      "8",
-      "-8",
-      "1/8",
-      "1/6"
-    ],
-    "correct": 2,
-    "explanation": "4^(-3/2) = 1/(4^(3/2)) = 1/((√4)³) = 1/(2³) = 1/8.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 77,
-    "question": "Solve: x² - 2x - 8 = 0",
-    "options": [
-      "-4 and 2",
-      "4 and 2",
-      "4 and -2",
-      "-4 and -2"
-    ],
-    "correct": 2,
-    "explanation": "x² - 2x - 8 = (x - 4)(x + 2) = 0, so x = 4 or x = -2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 78,
-    "question": "If a = 2^(1/3) and b = 2^(1/2), which is greater?",
-    "options": [
-      "a > b",
-      "Cannot be determined",
-      "a = b",
-      "b > a"
-    ],
-    "correct": 3,
-    "explanation": "a⁶ = 2² = 4 and b⁶ = 2³ = 8. Since b⁶ > a⁶ and both are positive, b > a.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 79,
-    "question": "Find the sum: (a + b)² + (a - b)²",
-    "options": [
-      "2a²",
-      "4ab",
-      "2a² + 2b²",
-      "(a² + b²)"
-    ],
-    "correct": 2,
-    "explanation": "(a+b)² + (a-b)² = a²+2ab+b² + a²-2ab+b² = 2a² + 2b².",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 80,
-    "question": "If the product of two consecutive positive integers is 72, find them.",
-    "options": [
-      "7 and 8",
-      "9 and 8",
-      "6 and 12",
-      "8 and 9"
-    ],
-    "correct": 3,
-    "explanation": "Let the integers be n and n+1. n(n+1) = 72. n² + n - 72 = 0. (n+9)(n-8) = 0. n = 8 (positive). The integers are 8 and 9.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 81,
-    "question": "Simplify: (x⁻² × x⁵) / x⁻¹",
-    "options": [
-      "x²",
-      "x³",
-      "x⁶",
-      "x⁴"
-    ],
-    "correct": 3,
-    "explanation": "x⁻² × x⁵ = x³. Then x³ / x⁻¹ = x^(3+1) = x⁴.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 82,
-    "question": "For what value of p does px² + 8x + 2 = 0 have equal roots?",
-    "options": [
-      "4",
-      "16",
-      "2",
-      "8"
-    ],
-    "correct": 3,
-    "explanation": "For equal roots: D = 0. 64 - 8p = 0, so p = 8.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 83,
-    "question": "Find (a - b)² if a² + b² = 34 and ab = 15.",
-    "options": [
-      "49",
-      "19",
-      "4",
-      "64"
-    ],
-    "correct": 2,
-    "explanation": "(a - b)² = a² - 2ab + b² = 34 - 30 = 4.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 84,
-    "question": "If 3x - 2y = 5 and x + y = 5, find x.",
-    "options": [
-      "5",
-      "2",
-      "3",
-      "4"
-    ],
-    "correct": 2,
-    "explanation": "From x + y = 5, y = 5 - x. Substituting: 3x - 2(5-x) = 5, 3x - 10 + 2x = 5, 5x = 15, x = 3.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 85,
-    "question": "Simplify: √12 × √3",
-    "options": [
-      "√36",
-      "6",
-      "3√4",
-      "Both A and B"
-    ],
-    "correct": 3,
-    "explanation": "√12 × √3 = √36 = 6. Both option A (√36) and option B (6) are equivalent and correct.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 86,
-    "question": "Find the sum of x + x² + x³ + x⁴ + x⁵ when x = 2.",
-    "options": [
-      "31",
-      "30",
-      "62",
-      "63"
-    ],
-    "correct": 2,
-    "explanation": "2 + 4 + 8 + 16 + 32 = 62.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 87,
-    "question": "If a² + b² + c² = 50 and ab + bc + ca = 47, find (a + b + c)².",
-    "options": [
-      "97",
-      "194",
-      "100",
-      "144"
-    ],
-    "correct": 3,
-    "explanation": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca) = 50 + 94 = 144.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 88,
-    "question": "Solve: 5^(2x-1) = 125",
-    "options": [
-      "1",
-      "4",
-      "3",
-      "2"
-    ],
-    "correct": 3,
-    "explanation": "125 = 5³, so 5^(2x-1) = 5³ gives 2x - 1 = 3, 2x = 4, x = 2.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 89,
-    "question": "If x + y = 8 and xy = 15, find x² + y².",
-    "options": [
-      "30",
-      "49",
-      "34",
-      "64"
-    ],
-    "correct": 2,
-    "explanation": "x² + y² = (x+y)² - 2xy = 64 - 30 = 34.",
-    "difficulty": "Medium"
-  },
-  {
-    "id": 90,
-    "question": "What is the value of (√3 + √2)² + (√3 - √2)²?",
-    "options": [
-      "2√6",
-      "5",
       "10",
       "12"
     ],
     "correct": 2,
-    "explanation": "(√3+√2)² + (√3-√2)² = (3+2√6+2) + (3-2√6+2) = 10.",
+    "answer": "10",
+    "solution": "Given a − 2b = 8 and 2ab = 9, so ab = 9/2.\n(a + 2b)² = (a − 2b)² + 8ab.\n= 64 + 8 × 9/2 = 64 + 36 = 100.\na + 2b = 10.",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
     "difficulty": "Medium"
+  },
+  {
+    "id": 53,
+    "question": "If x = (3/2)² × (2/3)^(−4), find the value of x^(−2).",
+    "options": [
+      "(3/2)^12",
+      "(2/3)^6",
+      "(3/2)^6",
+      "(2/3)^12"
+    ],
+    "correct": 3,
+    "answer": "(2/3)^12",
+    "solution": "(2/3)^−4 = (3/2)⁴.\nx = (3/2)² × (3/2)⁴ = (3/2)⁶.\nx^−2 = (3/2)^−12 = (2/3)^12.",
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 54,
+    "question": "If √(a/b) = 8/3 − √(b/a) and a − b = 10, then the value of ab is:",
+    "options": [
+      "32 1/7",
+      "32 3/7",
+      "32 4/7",
+      "32 2/7"
+    ],
+    "correct": 0,
+    "answer": "32 1/7",
+    "solution": "Given √(a/b) = 8/3 − √(b/a), so √(a/b) + √(b/a) = 8/3; also a − b = 10.\nSquare: a/b + b/a + 2 = 64/9, so (a² + b²)/ab = 46/9.\nFrom (a − b)² = 100: a² + b² = 100 + 2ab.\n9(100 + 2ab) = 46ab, so 900 = 28ab.\nab = 900/28 = 225/7 = 32 1/7.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 55,
+    "question": "If (a − b) = 9, and (a³ − b³) = 4401, find the value of ab.",
+    "options": [
+      "190",
+      "112",
+      "162",
+      "136"
+    ],
+    "correct": 3,
+    "answer": "136",
+    "solution": "Given a − b = 9 and a³ − b³ = 4401.\nUse (a − b)³ = a³ − b³ − 3ab(a − b).\n729 = 4401 − 27ab.\n27ab = 3672, so ab = 136.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 56,
+    "question": "If (a + 1/a) = 6, then what is the value of (3/4)(a² + 1/a²)?",
+    "options": [
+      "22.5",
+      "34",
+      "25.5",
+      "36"
+    ],
+    "correct": 2,
+    "answer": "25.5",
+    "solution": "Given a + 1/a = 6.\nSquare: a² + 1/a² + 2 = 36, so a² + 1/a² = 34.\nRequired value = (3/4)(a² + 1/a²) = (3/4) × 34.\n= 51/2 = 25.5.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 57,
+    "question": "If (x + 1/x) = 5√2, and X > 1, what is the value of (x⁶ − 1/x⁶)?",
+    "options": [
+      "22970√23",
+      "23030√23",
+      "23060√23",
+      "22960√23"
+    ],
+    "correct": 1,
+    "answer": "23030√23",
+    "solution": "Given x + 1/x = 5√2.\n(x − 1/x)² = 50 − 4 = 46, so x − 1/x = √46.\nx³ + 1/x³ = (5√2)³ − 3(5√2) = 250√2 − 15√2 = 235√2.\nx³ − 1/x³ = (√46)³ + 3√46 = 46√46 + 3√46 = 49√46.\nx⁶ − 1/x⁶ = 235√2 × 49√46 = 11515√92 = 11515 × 2√23 = 23030√23.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 58,
+    "question": "If 2x + 2/x = 5, then the value of (x³ + 1/x³ + 2) will be:",
+    "options": [
+      "81/11",
+      "81/7",
+      "71/8",
+      "81/8"
+    ],
+    "correct": 3,
+    "answer": "81/8",
+    "solution": "Given 2x + 2/x = 5, so x + 1/x = 5/2.\nx³ + 1/x³ = (5/2)³ − 3(5/2) = 125/8 − 60/8 = 65/8.\nx³ + 1/x³ + 2 = 65/8 + 16/8 = 81/8.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 59,
+    "question": "If x + 1/x = 7, Then the value of x² + 1/x² is:",
+    "options": [
+      "49",
+      "51",
+      "47",
+      "5"
+    ],
+    "correct": 2,
+    "answer": "47",
+    "solution": "Given x + 1/x = 7.\nSquare: x² + 1/x² + 2 = 49.\nx² + 1/x² = 47.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 60,
+    "question": "If 5x + 3y = 15 and 2xy = 6 then the value of 5x − 3y is:",
+    "options": [
+      "3√3",
+      "3√5",
+      "3√2",
+      "3√4"
+    ],
+    "correct": 1,
+    "answer": "3√5",
+    "solution": "Given 5x + 3y = 15 and 2xy = 6, so xy = 3.\n(5x − 3y)² = (5x + 3y)² − 60xy.\n= 225 − 180 = 45.\n5x − 3y = √45 = 3√5.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 61,
+    "question": "If a = 1/(a − √6) (a > 0), then the value of (a + 1/a) is:",
+    "options": [
+      "√6",
+      "√10",
+      "√15",
+      "√7"
+    ],
+    "correct": 1,
+    "answer": "√10",
+    "solution": "a = 1/(a − √6) gives a − √6 = 1/a, so a − 1/a = √6.\nSquare: a² + 1/a² − 2 = 6, so a² + 1/a² = 8.\n(a + 1/a)² = 8 + 2 = 10.\nSince a > 0, a + 1/a = √10.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 62,
+    "question": "If x = 1/(x − 5) (x > 0), then the value of x + 1/x is:",
+    "options": [
+      "√41",
+      "√29",
+      "√23",
+      "√43"
+    ],
+    "correct": 1,
+    "answer": "√29",
+    "solution": "x = 1/(x − 5) gives x − 5 = 1/x, so x − 1/x = 5.\nSquare: x² + 1/x² = 25 + 2 = 27.\n(x + 1/x)² = 27 + 2 = 29.\nSince x > 0, x + 1/x = √29.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 63,
+    "question": "Find the value of the expression (x² − 1)/(x − 1) − (x² − 9)/(x − 3)",
+    "options": [
+      "1",
+      "-2",
+      "-1",
+      "2"
+    ],
+    "correct": 1,
+    "answer": "-2",
+    "solution": "(x² − 1)/(x − 1) = (x + 1)(x − 1)/(x − 1) = x + 1.\n(x² − 9)/(x − 3) = (x + 3)(x − 3)/(x − 3) = x + 3.\nDifference = (x + 1) − (x + 3) = −2.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 64,
+    "question": "Simplify the given expression. 4[(17)³ − (7)³]/[(17)² + (7)² + 119]",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "30"
+    ],
+    "correct": 0,
+    "answer": "40",
+    "solution": "Use a³ − b³ = (a − b)(a² + ab + b²) with a = 17, b = 7.\nNote 17 × 7 = 119, so the denominator 17² + 7² + 119 equals a² + b² + ab.\n4(17³ − 7³)/(17² + 7² + 119) = 4(17 − 7).\n= 4 × 10 = 40.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 65,
+    "question": "If √(a/b) = 8/3 + √(b/a) and (a + b) = 30, then what is the value of ab?",
+    "options": [
+      "64",
+      "28",
+      "81",
+      "36"
+    ],
+    "correct": 2,
+    "answer": "81",
+    "solution": "From the given relation, √(a/b) − √(b/a) = 8/3, and a + b = 30.\nSquare: a/b + b/a − 2 = 64/9, so (a² + b²)/ab = 82/9.\nSo a² + b² = 82ab/9.\n(a + b)² = 900 gives 82ab/9 + 2ab = 900, i.e. 100ab/9 = 900.\nab = 81.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 66,
+    "question": "If a² + 1/a² = 7/3, then what is the value of a³ − 1/a³?",
+    "options": [
+      "5/(3√3)",
+      "10/(3√3)",
+      "7/(3√3)",
+      "8/(3√3)"
+    ],
+    "correct": 1,
+    "answer": "10/(3√3)",
+    "solution": "Given a² + 1/a² = 7/3.\n(a − 1/a)² = 7/3 − 2 = 1/3, so a − 1/a = 1/√3.\na³ − 1/a³ = (a − 1/a)³ + 3(a − 1/a).\n= 1/(3√3) + 3/√3 = 1/(3√3) + 9/(3√3).\n= 10/(3√3).",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 67,
+    "question": "If a + b = 10 and a² + b² = 58, find the value of ab.",
+    "options": [
+      "24",
+      "27",
+      "30",
+      "21"
+    ],
+    "correct": 3,
+    "answer": "21",
+    "solution": "Given a + b = 10 and a² + b² = 58.\n(a + b)² = a² + b² + 2ab gives 100 = 58 + 2ab.\n2ab = 42, so ab = 21.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 68,
+    "question": "If (y + 1/y) = 8, find the value of (y² + 1/y²).",
+    "options": [
+      "64",
+      "66",
+      "62",
+      "60"
+    ],
+    "correct": 2,
+    "answer": "62",
+    "solution": "Given y + 1/y = 8.\nSquare: y² + 1/y² + 2 = 64.\ny² + 1/y² = 62.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 69,
+    "question": "If (a + b + c) ≠ 0, then (a + b + c)(a² + b² + c² − ab − bc − ca) is equal to:",
+    "options": [
+      "a³ + b³ − c³ − 3abc",
+      "a³ − b³ + c³ − 3abc",
+      "a³ + b³ + c³ − 3abc",
+      "a³ + b³ + c³ + 3abc"
+    ],
+    "correct": 2,
+    "answer": "a³ + b³ + c³ − 3abc",
+    "solution": "(a + b + c)(a² + b² + c² − ab − bc − ca) is the standard factorisation of a³ + b³ + c³ − 3abc.\nCheck with a = b = c = 1: the product is 3 × (3 − 3) = 0.\nOption 3 gives 1 + 1 + 1 − 3 = 0 as well.\nSo the expression equals a³ + b³ + c³ − 3abc.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 70,
+    "question": "If x³ = 270 + y³ and x = (6 + y), then what is the value of (x + y)? (given that x > 0 and y > 0)",
+    "options": [
+      "2√3",
+      "√3",
+      "4√3",
+      "4√2"
+    ],
+    "correct": 2,
+    "answer": "4√3",
+    "solution": "From x³ = 270 + y³: x³ − y³ = 270. From x = 6 + y: x − y = 6.\n(x − y)³ = x³ − y³ − 3xy(x − y): 216 = 270 − 18xy.\nxy = 54/18 = 3.\n(x + y)² = (x − y)² + 4xy = 36 + 12 = 48.\nx + y = √48 = 4√3.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 71,
+    "question": "If 2a + 3b = 14 and 2a − 3b = 10, then find the value of 'ab'.",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "4",
+    "solution": "2a + 3b = 14 and 2a − 3b = 10.\nAdd: 4a = 24, so a = 6.\nThen 12 + 3b = 14, so b = 2/3.\nab = 6 × 2/3 = 4.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 72,
+    "question": "If p + q + r = 0, then what is the simplified value of the expression (p²/(p² − qr) + q²/(q² − pr) + r²/(r² − pq))",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "-1"
+    ],
+    "correct": 1,
+    "answer": "2",
+    "solution": "p + q + r = 0, so any values meeting this condition give the same result; take p = 0, q = 1, r = −1.\np²/(p² − qr) = 0/(0 + 1) = 0.\nq²/(q² − pr) = 1/(1 − 0) = 1.\nr²/(r² − pq) = 1/(1 − 0) = 1.\nSum = 0 + 1 + 1 = 2.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 73,
+    "question": "If (z + 1/z) = 4, then what will be the value of (1/2)(z² + 1/z²)?",
+    "options": [
+      "14",
+      "16",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "7",
+    "solution": "Given z + 1/z = 4.\nSquare: z² + 1/z² + 2 = 16, so z² + 1/z² = 14.\n(1/2)(z² + 1/z²) = 14/2 = 7.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 74,
+    "question": "If 2x + 3y = 9, and xy = 3, what is 8x³ + 27y³?",
+    "options": [
+      "235",
+      "244",
+      "243",
+      "234"
+    ],
+    "correct": 2,
+    "answer": "243",
+    "solution": "Given 2x + 3y = 9 and xy = 3.\nCube: (2x + 3y)³ = 8x³ + 27y³ + 3(2x)(3y)(2x + 3y) = 8x³ + 27y³ + 18xy(2x + 3y).\n729 = 8x³ + 27y³ + 18 × 3 × 9 = 8x³ + 27y³ + 486.\n8x³ + 27y³ = 243.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 75,
+    "question": "Which of the following is an identity?",
+    "options": [
+      "(a − b)² = a² − b²",
+      "(a + b)² = a² + b² + 2ab",
+      "(a + b)² = a² + b²",
+      "(a − b)² = a² − b² − 2ab"
+    ],
+    "correct": 1,
+    "answer": "(a + b)² = a² + b² + 2ab",
+    "solution": "An identity must hold for all values of a and b.\nExpanding (a + b)(a + b) gives a² + 2ab + b².\nSo (a + b)² = a² + b² + 2ab is an identity (similarly (a − b)² = a² + b² − 2ab).\nOnly option 2 states a true identity.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 76,
+    "question": "If x + 2/x = 1, then the value of (x² + 7x + 2)/(x² + 13x + 2) is:",
+    "options": [
+      "5/7",
+      "3/7",
+      "4/7",
+      "2/7"
+    ],
+    "correct": 2,
+    "answer": "4/7",
+    "solution": "Given x + 2/x = 1.\nDivide numerator and denominator by x: (x² + 7x + 2)/(x² + 13x + 2) = (x + 2/x + 7)/(x + 2/x + 13).\n= (1 + 7)/(1 + 13) = 8/14.\n= 4/7.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 77,
+    "question": "Find the value of (a³ + b³ + c³ − 3abc), where a = 335, b = 215 and c = 180.",
+    "options": [
+      "14472250",
+      "15421320",
+      "14502230",
+      "15452630"
+    ],
+    "correct": 0,
+    "answer": "14472250",
+    "solution": "Use a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca) with a = 335, b = 215, c = 180.\na + b + c = 730.\na² + b² + c² = 112225 + 46225 + 32400 = 190850.\nab + bc + ca = 72025 + 38700 + 60300 = 171025.\nValue = 730 × (190850 − 171025) = 730 × 19825 = 14472250.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 78,
+    "question": "If (x + 1/x) = 7 and x > 1, what is the value of (x³ + 1/x³)?",
+    "options": [
+      "300",
+      "325",
+      "320",
+      "322"
+    ],
+    "correct": 3,
+    "answer": "322",
+    "solution": "Given x + 1/x = 7.\nCube: x³ + 1/x³ + 3(x + 1/x) = 343.\nx³ + 1/x³ = 343 − 21 = 322.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 79,
+    "question": "If (y − 1/y) = 9, find the value of (y³ − 1/y³).",
+    "options": [
+      "766",
+      "756",
+      "702",
+      "729"
+    ],
+    "correct": 1,
+    "answer": "756",
+    "solution": "Given y − 1/y = 9.\nUse a³ − b³ = (a − b)³ + 3ab(a − b) with a = y, b = 1/y (so ab = 1).\ny³ − 1/y³ = 9³ + 3 × 9.\n= 729 + 27 = 756.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 80,
+    "question": "Simplify the following expression. [(a² + b² − c²)² − (a² − b² + c²)²]/(b² − c²)",
+    "options": [
+      "3a²",
+      "4a²",
+      "5a²",
+      "2a²"
+    ],
+    "correct": 1,
+    "answer": "4a²",
+    "solution": "Numerator is a difference of squares: [(a² + b² − c²) − (a² − b² + c²)][(a² + b² − c²) + (a² − b² + c²)].\nFirst bracket = 2b² − 2c²; second bracket = 2a².\nNumerator = 4a²(b² − c²).\nDivide by (b² − c²): result = 4a².",
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 81,
+    "question": "If 2x + 3y = 4 and 4x² + 9y² = 64, then what is the value of 8x³ + 27y³.",
+    "options": [
+      "253",
+      "235",
+      "352",
+      "325"
+    ],
+    "correct": 2,
+    "answer": "352",
+    "solution": "Given 2x + 3y = 4 and 4x² + 9y² = 64.\n(2x + 3y)² = 4x² + 9y² + 12xy gives 16 = 64 + 12xy, so xy = −4.\n8x³ + 27y³ = (2x + 3y)(4x² − 6xy + 9y²).\n= 4 × (64 − 6 × (−4)) = 4 × 88 = 352.",
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 82,
+    "question": "Simplify the given expression. (1 + x)³ + (1 − x)³ + (−2)³",
+    "options": [
+      "6(1 − x²)",
+      "−3(1 − x²)",
+      "−6(1 − x²)",
+      "3(1 − x²)"
+    ],
+    "correct": 2,
+    "answer": "−6(1 − x²)",
+    "solution": "Expand (1 + x)³ = 1 + 3x + 3x² + x³.\nExpand (1 − x)³ = 1 − 3x + 3x² − x³.\nAdding them: 2 + 6x²; then subtract 8 as in the expression.\n2 + 6x² − 8 = 6x² − 6.\n= −6(1 − x²).",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 83,
+    "question": "The value of [a² − (b − c)²]/[(a + c)² − b²] + [b² − (a − c)²]/[(a + b)² − c²] + [c² − (a − b)²]/[(b + c)² − a²] is:",
+    "options": [
+      "1",
+      "2",
+      "-1",
+      "3"
+    ],
+    "correct": 0,
+    "answer": "1",
+    "solution": "The value does not depend on the particular a, b, c, so take a = b = c.\nEach term becomes a²/(4a² − a²) = a²/(3a²) = 1/3.\nSum of three terms = 1/3 + 1/3 + 1/3.\n= 1.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 84,
+    "question": "Simplify the given expression. (1 − x)² − (1 + x)²",
+    "options": [
+      "8x",
+      "−4x",
+      "−(2 + 8x²)",
+      "2 + 8x²"
+    ],
+    "correct": 1,
+    "answer": "−4x",
+    "solution": "(1 − x)² = 1 − 2x + x².\n(1 + x)² = 1 + 2x + x².\n(1 − x)² − (1 + x)² = −2x − 2x.\n= −4x.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 85,
+    "question": "If x/(4y) = 3/4, then the value of (2x + 3y)/(x − 2y) is:",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "correct": 1,
+    "answer": "9",
+    "solution": "x/(4y) = 3/4 gives x = 3y.\n2x + 3y = 6y + 3y = 9y.\nx − 2y = 3y − 2y = y.\n(2x + 3y)/(x − 2y) = 9y/y = 9.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 86,
+    "question": "If a + b + c = 5 and ab + bc + ca = 7, then the value of a³ + b³ + c³ − 3abc is :",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "Given a + b + c = 5 and ab + bc + ca = 7.\na² + b² + c² = 25 − 2 × 7 = 11.\na³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca).\n= 5 × (11 − 7) = 20.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 87,
+    "question": "If a − 1/a = 4, then the value of a + 1/a is:",
+    "options": [
+      "5√5",
+      "4√5",
+      "2√5",
+      "3√5"
+    ],
+    "correct": 2,
+    "answer": "2√5",
+    "solution": "Given a − 1/a = 4.\nSquare: a² + 1/a² − 2 = 16, so a² + 1/a² = 18.\n(a + 1/a)² = 18 + 2 = 20.\na + 1/a = √20 = 2√5.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 88,
+    "question": "If x(5 − 2/x) = 5/x, then the value of x² + 1/x² is:",
+    "options": [
+      "54/25",
+      "53/28",
+      "53/27",
+      "54/23"
+    ],
+    "correct": 0,
+    "answer": "54/25",
+    "solution": "x(5 − 2/x) = 5/x gives 5x − 2 = 5/x.\nSo 5x − 5/x = 2, i.e. x − 1/x = 2/5.\nSquare: x² + 1/x² − 2 = 4/25.\nx² + 1/x² = 4/25 + 2 = 54/25.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 89,
+    "question": "If x² + y² + z² = xy + yz + zx and x = 1, then find the value of (10x⁴ + 5y⁴ + 7z⁴)/(13x²y² + 6y²z² + 3z²x²)",
+    "options": [
+      "2",
+      "0",
+      "-1",
+      "1"
+    ],
+    "correct": 3,
+    "answer": "1",
+    "solution": "x² + y² + z² = xy + yz + zx means (1/2)[(x − y)² + (y − z)² + (z − x)²] = 0, so x = y = z.\nTake x = y = z = 1.\nNumerator 10x⁴ + 5y⁴ + 7z⁴ = 22.\nDenominator 13x²y² + 6y²z² + 3z²x² = 22.\nValue = 22/22 = 1.",
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 90,
+    "question": "Simplify x + 3(y + x − 2) − (x + y).",
+    "options": [
+      "x + 2y − 6",
+      "2x + y − 6",
+      "2x + 3y − 6",
+      "3x + 2y − 6"
+    ],
+    "correct": 3,
+    "answer": "3x + 2y − 6",
+    "solution": "Expand: x + 3(y + x − 2) − (x + y) = x + 3y + 3x − 6 − x − y.\nCollect x terms: x + 3x − x = 3x.\nCollect y terms: 3y − y = 2y.\nResult = 3x + 2y − 6.",
+    "exam": "CGL - 02 Dec 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 91,
-    "question": "Find the number of real roots of x² + 3x + 4 = 0.",
+    "question": "If (4x − 7y) = 11 and xy = 8, what is the value of 16x² + 49y², given that x and y are positive numbers?",
     "options": [
-      "2",
-      "1",
-      "0",
-      "Infinite"
+      "596",
+      "484",
+      "569",
+      "448"
     ],
     "correct": 2,
-    "explanation": "D = 9 - 16 = -7 < 0, so there are no real roots.",
-    "difficulty": "Medium"
+    "answer": "569",
+    "solution": "Given 4x − 7y = 11 and xy = 8.\n(4x − 7y)² = 16x² + 49y² − 56xy.\n121 = 16x² + 49y² − 448.\n16x² + 49y² = 569.",
+    "exam": "CGL - 06 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 92,
-    "question": "If x = 3 + 2√2, find √x - 1/√x.",
+    "question": "What is the value of: (k − 1/k)(k² + 1/k²)(k⁴ + 1/k⁴)(k⁸ + 1/k⁸)(k¹⁶ + 1/k¹⁶)(k³² + 1/k³²)",
     "options": [
-      "1",
-      "0",
-      "2",
-      "√2"
+      "(k⁶⁴ − 1/k⁶⁴)/(k + 1/k)",
+      "(k³² − 1/k³²)/(k − 1/k)",
+      "(k³² − 1/k³²)/(k + 1/k)",
+      "(k³² + 1/k³²)/(k + 1/k)"
     ],
-    "correct": 2,
-    "explanation": "x = 3 + 2√2 = (√2 + 1)², so √x = √2 + 1. Then 1/√x = 1/(√2+1) = √2 - 1. So √x - 1/√x = (√2+1) - (√2-1) = 2.",
+    "correct": 0,
+    "answer": "(k⁶⁴ − 1/k⁶⁴)/(k + 1/k)",
+    "solution": "Multiply and divide the product by (k + 1/k).\n(k − 1/k)(k + 1/k) = k² − 1/k².\n(k² − 1/k²)(k² + 1/k²) = k⁴ − 1/k⁴.\nRepeating with (k⁴ + 1/k⁴), (k⁸ + 1/k⁸), (k¹⁶ + 1/k¹⁶), (k³² + 1/k³²) doubles the power each time.\nFinal numerator = k⁶⁴ − 1/k⁶⁴, so the product = (k⁶⁴ − 1/k⁶⁴)/(k + 1/k).",
+    "exam": "CGL - 06 Dec 2022 - Shift 3",
     "difficulty": "Medium"
   },
   {
     "id": 93,
-    "question": "Simplify: (a⁴ - b⁴) / (a² - b²)",
+    "question": "If 2√2x³ − 3√3y³ = (√2x − √3y)(Ax² − Bxy + Cy²), then the value of √(A² + B² + C²) is:",
     "options": [
-      "a - b",
-      "a + b",
-      "a² + b²",
-      "a² - b²"
+      "√19",
+      "√11",
+      "√17",
+      "√21"
     ],
-    "correct": 2,
-    "explanation": "a⁴ - b⁴ = (a² + b²)(a² - b²). Dividing by (a² - b²) gives a² + b².",
-    "difficulty": "Medium"
+    "correct": 0,
+    "answer": "√19",
+    "solution": "2√2x³ − 3√3y³ = (√2x)³ − (√3y)³.\nUse a³ − b³ = (a − b)(a² + ab + b²) with a = √2x, b = √3y.\nSecond factor = 2x² + √6xy + 3y², matched with Ax² − Bxy + Cy².\nA = 2, −B = √6 so B = −√6 and B² = 6, C = 3.\n√(A² + B² + C²) = √(4 + 6 + 9) = √19.",
+    "exam": "CGL - 18 April 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 94,
-    "question": "If 2x + 3y = 13 and 3x + 2y = 12, find x + y.",
+    "question": "If x² + 1/x² = 18, x > 0, then find the vale of x³ + 1/x³.",
     "options": [
-      "1",
-      "25",
-      "5",
-      "7"
+      "46√5",
+      "34√5",
+      "52",
+      "17√5"
     ],
-    "correct": 2,
-    "explanation": "Adding both equations: 5x + 5y = 25, so x + y = 5.",
+    "correct": 1,
+    "answer": "34√5",
+    "solution": "Given x² + 1/x² = 18.\n(x + 1/x)² = x² + 1/x² + 2 = 18 + 2 = 20, so x + 1/x = 2√5.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x).\n= (2√5)³ − 3(2√5) = 40√5 − 6√5 = 34√5.",
+    "exam": "CGL - 20 April 2022 - Shift 1",
     "difficulty": "Medium"
   },
   {
     "id": 95,
-    "question": "What is 625^(1/4)?",
+    "question": "If a² + b² = 65 and ab = 8, a > b > 0, then find the value of a² − b².",
     "options": [
-      "25",
-      "3",
-      "125",
-      "5"
+      "63",
+      "60",
+      "65",
+      "72"
     ],
-    "correct": 3,
-    "explanation": "625 = 5⁴, so 625^(1/4) = 5.",
+    "correct": 0,
+    "answer": "63",
+    "solution": "Given a² + b² = 65 and ab = 8.\n(a + b)² = 65 + 2(8) = 81, so a + b = 9.\n(a − b)² = 65 − 2(8) = 49, so a − b = 7.\na² − b² = (a + b)(a − b) = 9 × 7 = 63.",
+    "exam": "CGL - 21 April 2022 - Shift 2",
     "difficulty": "Medium"
   },
   {
     "id": 96,
-    "question": "If α and β are roots of 2x² + 3x - 2 = 0, find α² + β².",
+    "question": "If x + 1/x = 1, then the value of x¹² + x⁹ + x⁶ + x³ + 1 is ______",
     "options": [
-      "25/4",
-      "13/4",
-      "9/4",
-      "17/4"
+      "1",
+      "-1",
+      "0",
+      "-2"
     ],
-    "correct": 3,
-    "explanation": "α + β = -3/2, αβ = -1. α² + β² = (α+β)² - 2αβ = 9/4 + 2 = 9/4 + 8/4 = 17/4.",
-    "difficulty": "Medium"
+    "correct": 0,
+    "answer": "1",
+    "solution": "x + 1/x = 1 gives x² − x + 1 = 0.\nMultiply by (x + 1): x³ + 1 = 0, so x³ = −1.\nx^12 + x^9 + x^6 + x³ + 1 = (x³)⁴ + (x³)³ + (x³)² + x³ + 1.\n= 1 − 1 + 1 − 1 + 1 = 1.",
+    "exam": "CGL - 06 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 97,
-    "question": "Factorize: 8x³ + 27",
+    "question": "If a + b − c = 5 and ab − bc − ac = 10, then find the value of a² + b² + c².",
     "options": [
-      "(2x+3)(4x²+6x+9)",
-      "(2x-3)(4x²+6x+9)",
-      "(2x+3)(4x²-6x+9)",
-      "(8x+27)(x²+1)"
+      "40",
+      "45",
+      "5",
+      "15"
     ],
     "correct": 2,
-    "explanation": "8x³ + 27 = (2x)³ + 3³ = (2x + 3)((2x)² - (2x)(3) + 3²) = (2x + 3)(4x² - 6x + 9).",
+    "answer": "5",
+    "solution": "Use (a + b − c)² = a² + b² + c² + 2(ab − bc − ca).\nGiven (a + b − c)² = 25 and ab − bc − ca = 10.\n25 = a² + b² + c² + 20.\na² + b² + c² = 5.",
+    "exam": "CGL - 18 April 2022 - Shift 1",
     "difficulty": "Medium"
   },
   {
     "id": 98,
-    "question": "Solve the inequality: 2x - 5 > 3",
+    "question": "If x² − 5x − 1 = 0, what is the value of (x⁶ − x⁴ + x² − 1)/x³?",
     "options": [
-      "x > 1",
-      "x > -1",
-      "x < 4",
-      "x > 4"
+      "145",
+      "140",
+      "130",
+      "135"
     ],
     "correct": 3,
-    "explanation": "2x > 8, so x > 4.",
-    "difficulty": "Medium"
+    "answer": "135",
+    "solution": "x² − 5x − 1 = 0; divide by x: x − 1/x = 5.\n(x⁶ − x⁴ + x² − 1)/x³ = x³ − x + 1/x − 1/x³ = (x³ − 1/x³) − (x − 1/x).\nx³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x) = 125 + 15 = 140.\nRequired value = 140 − 5 = 135.",
+    "exam": "CGL - 19 April 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 99,
-    "question": "If a/b = 3/4, find (3a + 4b)/(3a - 4b).",
+    "question": "If a² + b² + 49c² + 18 = 2(b − 28c − a), then the value of (a − b − 7c) is:",
     "options": [
-      "7/25",
-      "25/7",
-      "-7/25",
-      "-25/7"
+      "4",
+      "3",
+      "2",
+      "1"
     ],
-    "correct": 3,
-    "explanation": "Let a = 3k, b = 4k. (9k + 16k)/(9k - 16k) = 25k/(-7k) = -25/7.",
-    "difficulty": "Medium"
+    "correct": 2,
+    "answer": "2",
+    "solution": "Move all terms to one side: a² + 2a + 1 + b² − 2b + 1 + 49c² + 56c + 16 = 0.\nSo (a + 1)² + (b − 1)² + (7c + 4)² = 0.\nEach square must be 0: a = −1, b = 1, c = −4/7.\na − b − 7c = −1 − 1 + 4 = 2.",
+    "exam": "CGL - 18 April 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 100,
-    "question": "If x² + 1/x² = 7, find x⁴ + 1/x⁴.",
+    "question": "If x + 1/x = 4, then find the value of x⁵ + x⁻⁵.",
     "options": [
-      "23",
-      "49",
-      "14",
-      "47"
+      "726",
+      "728",
+      "724",
+      "734"
+    ],
+    "correct": 2,
+    "answer": "724",
+    "solution": "Given x + 1/x = 4.\nx² + 1/x² = 4² − 2 = 14.\nx³ + 1/x³ = 4³ − 3 × 4 = 52.\nx⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x).\n= 14 × 52 − 4 = 728 − 4 = 724.",
+    "exam": "CGL - 01 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 101,
+    "question": "k is a negative number such that k + k⁻¹ = −2, then what is the value of (k² + 4k − 2)/(k² + k − 5)?",
+    "options": [
+      "7",
+      "1",
+      "-7",
+      "-1"
+    ],
+    "correct": 1,
+    "answer": "1",
+    "solution": "k + 1/k = −2 gives k² + 2k + 1 = 0, i.e. (k + 1)² = 0.\nSo k = −1.\nNumerator k² + 4k − 2 = 1 − 4 − 2 = −5.\nDenominator k² + k − 5 = 1 − 1 − 5 = −5.\nValue = −5/−5 = 1.",
+    "exam": "CGL - 01 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 102,
+    "question": "Simplify x⁹ × x⁵ × x⁻⁴ × x⁰ × x⁻⁶",
+    "options": [
+      "x⁴",
+      "x⁻⁴",
+      "x⁻⁶",
+      "x⁶"
+    ],
+    "correct": 0,
+    "answer": "x⁴",
+    "solution": "When multiplying powers of the same base, add the exponents.\nx⁹ × x⁵ × x^(−4) × x⁰ × x^(−6) = x^(9 + 5 − 4 + 0 − 6).\n= x⁴.",
+    "exam": "CGL - 01 Dec 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 103,
+    "question": "If a + b = 11 and ab = 35, then what is the value of (a⁴ + b⁴)?",
+    "options": [
+      "151",
+      "261",
+      "124",
+      "102"
+    ],
+    "correct": 0,
+    "answer": "151",
+    "solution": "Given a + b = 11 and ab = 35.\na² + b² = 11² − 2 × 35 = 121 − 70 = 51.\na⁴ + b⁴ = (a² + b²)² − 2(ab)².\n= 51² − 2 × 35² = 2601 − 2450 = 151.",
+    "exam": "CGL - 01 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 104,
+    "question": "If x + y = 36, then find (x − 27)³ + (y − 9)³.",
+    "options": [
+      "1",
+      "81",
+      "2y",
+      "0"
     ],
     "correct": 3,
-    "explanation": "Squaring: (x² + 1/x²)² = 49, so x⁴ + 2 + 1/x⁴ = 49, giving x⁴ + 1/x⁴ = 47.",
+    "answer": "0",
+    "solution": "x + y = 36 can be written as (x − 27) + (y − 9) = 0.\nIf p + q = 0 then p³ + q³ = 0.\nSo (x − 27)³ + (y − 9)³ = 0.",
+    "exam": "CGL - 01 Dec 2022 - Shift 3",
     "difficulty": "Medium"
+  },
+  {
+    "id": 105,
+    "question": "If x, y, z are the three factors of a³ − 7a − 6, then value of x + y + z will be",
+    "options": [
+      "a",
+      "4a",
+      "3a",
+      "2a"
+    ],
+    "correct": 2,
+    "answer": "3a",
+    "solution": "a³ − 7a − 6 = a(a² − 1) − 6(a + 1).\n= (a + 1)[a(a − 1) − 6] = (a + 1)(a² − a − 6).\n= (a + 1)(a − 3)(a + 2).\nSum of the factors = (a + 1) + (a − 3) + (a + 2) = 3a.",
+    "exam": "CGL - 01 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 106,
+    "question": "If x² − 5x + 1 = 0, then find the value of (x⁶ + x⁴ + x² + 1)/(5x³).",
+    "options": [
+      "30",
+      "25",
+      "23",
+      "28"
+    ],
+    "correct": 2,
+    "answer": "23",
+    "solution": "x² − 5x + 1 = 0; divide by x: x + 1/x = 5.\nx³ + 1/x³ = 5³ − 3 × 5 = 110.\n(x⁶ + x⁴ + x² + 1)/(5x³) = (1/5)(x³ + x + 1/x + 1/x³).\n= (1/5)(110 + 5) = 115/5 = 23.",
+    "exam": "CGL - 01 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 107,
+    "question": "Simplify (x² + 2x + y²)/(x³ − 5x²) if x + y²/x = 5",
+    "options": [
+      "5/y²",
+      "7/y²",
+      "−5/y²",
+      "−7/y²"
+    ],
+    "correct": 3,
+    "answer": "−7/y²",
+    "solution": "Given x + y²/x = 5, so x² + y² = 5x, i.e. x² − 5x = −y².\nNumerator x² + 2x + y² = x(x + 2 + y²/x) = x(5 + 2) = 7x.\nDenominator x³ − 5x² = x(x² − 5x) = x(−y²).\nValue = 7x/(−xy²) = −7/y².",
+    "exam": "CGL - 02 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 108,
+    "question": "If a + b = 5 and ab = 6, then find 3(a² + b²).",
+    "options": [
+      "39",
+      "48",
+      "26",
+      "13"
+    ],
+    "correct": 0,
+    "answer": "39",
+    "solution": "Given a + b = 5 and ab = 6.\na² + b² = (a + b)² − 2ab = 25 − 12 = 13.\n3(a² + b²) = 3 × 13 = 39.",
+    "exam": "CGL - 02 Dec 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 109,
+    "question": "The value of (428×428×428 + 348×348×348)/(428×428 − 428×348 + 348×348)",
+    "options": [
+      "776",
+      "62080",
+      "80",
+      "40"
+    ],
+    "correct": 0,
+    "answer": "776",
+    "solution": "Let x = 428 and y = 348.\nThe expression is (x³ + y³)/(x² − xy + y²).\nSince x³ + y³ = (x + y)(x² − xy + y²), it simplifies to x + y.\n= 428 + 348 = 776.",
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 110,
+    "question": "If (a² + b² + c² − 1024)/(ab − bc − ca) = −2 and a + b = 5c, where c > 0, then the value of c is ______.",
+    "options": [
+      "8",
+      "4",
+      "12",
+      "5"
+    ],
+    "correct": 0,
+    "answer": "8",
+    "solution": "Rearrange: a² + b² + c² + 2ab − 2bc − 2ca = 1024.\nThe left side is (a + b − c)², so a + b − c = 32.\nWith a + b = 5c: 5c − c = 32.\n4c = 32, so c = 8.",
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 111,
+    "question": "If p + q = 6 and pq = 4, then what is the value of p³ + q³?",
+    "options": [
+      "81",
+      "64",
+      "144",
+      "256"
+    ],
+    "correct": 2,
+    "answer": "144",
+    "solution": "Given p + q = 6 and pq = 4.\np³ + q³ = (p + q)³ − 3pq(p + q).\n= 216 − 3 × 4 × 6 = 216 − 72 = 144.",
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 112,
+    "question": "If x = (√5 − 2)/(√5 + 2), then the value of x² + x⁻² is:",
+    "options": [
+      "350",
+      "345",
+      "284",
+      "322"
+    ],
+    "correct": 3,
+    "answer": "322",
+    "solution": "x = (√5 − 2)/(√5 + 2); multiply top and bottom by (√5 − 2).\nx = (√5 − 2)²/(5 − 4) = 9 − 4√5, so 1/x = 9 + 4√5.\nx + 1/x = 18.\nx² + 1/x² = 18² − 2 = 324 − 2 = 322.",
+    "exam": "CGL - 02 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 113,
+    "question": "If x > 0, and x⁴ + 1/x⁴ = 2207, what is the value of x⁷ + 1/x⁷?",
+    "options": [
+      "710649",
+      "710647",
+      "710654",
+      "710661"
+    ],
+    "correct": 1,
+    "answer": "710647",
+    "solution": "Given x⁴ + 1/x⁴ = 2207.\n(x² + 1/x²)² = 2207 + 2 = 2209, so x² + 1/x² = 47.\n(x + 1/x)² = 47 + 2 = 49, so x + 1/x = 7.\nx³ + 1/x³ = 7³ − 3 × 7 = 343 − 21 = 322.\nx⁷ + 1/x⁷ = (x³ + 1/x³)(x⁴ + 1/x⁴) − (x + 1/x).\n= 322 × 2207 − 7 = 710654 − 7 = 710647.",
+    "exam": "CGL - 02 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 114,
+    "question": "If x + 1/x = 8, then find the value of 5/(x² − 8x + 2)",
+    "options": [
+      "3",
+      "4",
+      "0",
+      "5"
+    ],
+    "correct": 3,
+    "answer": "5",
+    "solution": "x + 1/x = 8 gives x² + 1 = 8x, i.e. x² − 8x + 1 = 0.\nAdd 1 to both sides: x² − 8x + 2 = 1.\n5/(x² − 8x + 2) = 5/1 = 5.",
+    "exam": "CGL - 02 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 115,
+    "question": "If K + 1/K = 3, then what is the value of K³ + 1/K³?",
+    "options": [
+      "36",
+      "10",
+      "18",
+      "54"
+    ],
+    "correct": 2,
+    "answer": "18",
+    "solution": "Given K + 1/K = 3.\nK³ + 1/K³ = (K + 1/K)³ − 3(K + 1/K).\n= 27 − 9 = 18.",
+    "exam": "CGL - 02 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 116,
+    "question": "If a + b + c = 6, a² + b² + c² = 14 and ab + bc + ca = 11, then what is the value of a³ + b³ + c³ − 3abc?",
+    "options": [
+      "31",
+      "12",
+      "18",
+      "42"
+    ],
+    "correct": 2,
+    "answer": "18",
+    "solution": "Given a + b + c = 6, a² + b² + c² = 14, ab + bc + ca = 11.\na³ + b³ + c³ − 3abc = (a + b + c)[a² + b² + c² − (ab + bc + ca)].\n= 6 × (14 − 11) = 6 × 3 = 18.",
+    "exam": "CGL - 02 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 117,
+    "question": "If k⁴ + (1/k⁴) = 194, then what is the value of k³ + (1/k³)?",
+    "options": [
+      "42",
+      "52",
+      "36",
+      "18"
+    ],
+    "correct": 1,
+    "answer": "52",
+    "solution": "Given k⁴ + 1/k⁴ = 194.\n(k² + 1/k²)² = 194 + 2 = 196, so k² + 1/k² = 14.\n(k + 1/k)² = 14 + 2 = 16, so k + 1/k = 4.\nk³ + 1/k³ = 4³ − 3 × 4 = 64 − 12 = 52.",
+    "exam": "CGL - 02 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 118,
+    "question": "If x + 1/x = 2cosθ, then x³ + 1/x³ = ?",
+    "options": [
+      "2 cos 2θ",
+      "cos 3θ",
+      "2 cos 3θ",
+      "cos 2θ"
+    ],
+    "correct": 2,
+    "answer": "2 cos 3θ",
+    "solution": "Given x + 1/x = 2cosθ.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 8cos³θ − 6cosθ.\n= 2(4cos³θ − 3cosθ).\nSince 4cos³θ − 3cosθ = cos3θ, the value is 2cos3θ.",
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 119,
+    "question": "If x = 3 + 2√2, x > 0, then the value of √x − 1/√x is:",
+    "options": [
+      "1",
+      "√2",
+      "2",
+      "2√2"
+    ],
+    "correct": 2,
+    "answer": "2",
+    "solution": "x = 3 + 2√2 = (√2)² + 1² + 2√2 = (√2 + 1)².\nSo √x = √2 + 1.\n1/√x = 1/(√2 + 1) = √2 − 1.\n√x − 1/√x = (√2 + 1) − (√2 − 1) = 2.",
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 120,
+    "question": "If X + 1/X = −2, then what is the value of X¹⁷ + X⁻¹⁷ + X¹² + X⁻¹²? (x < 0)",
+    "options": [
+      "-2",
+      "-1",
+      "1",
+      "0"
+    ],
+    "correct": 3,
+    "answer": "0",
+    "solution": "X + 1/X = −2 gives (X + 1)² = 0, so X = −1.\nX^17 + X^(−17) = −1 + (−1) = −2.\nX^12 + X^(−12) = 1 + 1 = 2.\nTotal = −2 + 2 = 0.",
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 121,
+    "question": "If x − y = 1 and x² + y² = 41 where x, y ≥ 0, then the value of x + y will be :",
+    "options": [
+      "9",
+      "8",
+      "6",
+      "7"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Given x − y = 1 and x² + y² = 41.\n(x − y)² = x² + y² − 2xy gives 1 = 41 − 2xy, so 2xy = 40.\n(x + y)² = x² + y² + 2xy = 41 + 40 = 81.\nx + y = 9.",
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 122,
+    "question": "(mx + n) is a factor of:",
+    "options": [
+      "m²x² + 2nx + n²",
+      "m²x² + 2mnx + n²",
+      "m²x² + 2mx + n²",
+      "m²x² + 2mn + n²"
+    ],
+    "correct": 1,
+    "answer": "m²x² + 2mnx + n²",
+    "solution": "Square the binomial: (mx + n)² = m²x² + 2mnx + n².\nSo m²x² + 2mnx + n² = (mx + n)(mx + n).\nHence (mx + n) is a factor of m²x² + 2mnx + n².",
+    "exam": "CGL - 03 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 123,
+    "question": "If x + y + z = 0, then what is the value of X²/(YZ) + Y²/(XZ) + Z²/(XY)?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correct": 3,
+    "answer": "3",
+    "solution": "If x + y + z = 0 then x³ + y³ + z³ = 3xyz.\nx²/(yz) + y²/(xz) + z²/(xy) = (x³ + y³ + z³)/(xyz).\n= 3xyz/xyz = 3.",
+    "exam": "CGL - 03 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 124,
+    "question": "What is the possible value of (a + b + c) − 3, if a² + b² + c² = 9 and ab + bc + ca = 8 ?",
+    "options": [
+      "5",
+      "3",
+      "9",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "Given a² + b² + c² = 9 and ab + bc + ca = 8.\n(a + b + c)² = 9 + 2 × 8 = 25, so a + b + c = 5.\n(a + b + c) − 3 = 5 − 3 = 2.",
+    "exam": "CGL - 03 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 125,
+    "question": "If x + (1/x) = −14, and x < −1, what is the value of x² − (1/x²)?",
+    "options": [
+      "−112√3",
+      "112√3",
+      "−140√2",
+      "140√2"
+    ],
+    "correct": 1,
+    "answer": "112√3",
+    "solution": "Given x + 1/x = −14 (with x < −1).\nx² + 1/x² = 14² − 2 = 194.\n(x − 1/x)² = 194 − 2 = 192, and since x < −1, x − 1/x = −8√3.\nx² − 1/x² = (x + 1/x)(x − 1/x) = (−14)(−8√3) = 112√3.",
+    "exam": "CGL - 05 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 126,
+    "question": "If k⁴ + (1/k⁴) = 47, then what is the value of k³ + (1/k³)?",
+    "options": [
+      "4.5",
+      "54",
+      "18",
+      "9"
+    ],
+    "correct": 2,
+    "answer": "18",
+    "solution": "Given k⁴ + 1/k⁴ = 47.\n(k² + 1/k²)² = 47 + 2 = 49, so k² + 1/k² = 7.\n(k + 1/k)² = 7 + 2 = 9, so k + 1/k = 3.\nk³ + 1/k³ = 3³ − 3 × 3 = 27 − 9 = 18.",
+    "exam": "CGL - 05 Dec 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 127,
+    "question": "The simplified form of (x + 2y)³ + (x − 2y)³ is :",
+    "options": [
+      "2x³ + 24xy²",
+      "2x³ − 24xy²",
+      "X³ − 8y³",
+      "X³ + 8y³"
+    ],
+    "correct": 0,
+    "answer": "2x³ + 24xy²",
+    "solution": "(x + 2y)³ = x³ + 6x²y + 12xy² + 8y³.\n(x − 2y)³ = x³ − 6x²y + 12xy² − 8y³.\nAdding, the 6x²y and 8y³ terms cancel.\nSum = 2x³ + 24xy².",
+    "exam": "CGL - 05 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 128,
+    "question": "Simplify the following 25³ − 75³ + 50³",
+    "options": [
+      "-281250",
+      "281350",
+      "271250",
+      "-281450"
+    ],
+    "correct": 0,
+    "answer": "-281250",
+    "solution": "Take x = 25, y = −75, z = 50; then x + y + z = 0.\nSo x³ + y³ + z³ = 3xyz.\n25³ − 75³ + 50³ = 3 × 25 × (−75) × 50.\n= −281250.",
+    "exam": "CGL - 05 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 129,
+    "question": "Select the correct algebraic expression.",
+    "options": [
+      "ab − a − b + 1 = (a − 1)(b − 1)",
+      "ab + a − b + 1 = (1 − a)(1 − b)(1 − a)(1 + b)",
+      "ab − a − b + 1 = (1 − a)(b − 1)",
+      "ab − a − b + 1 = (a − 1)(1 − b)"
+    ],
+    "correct": 0,
+    "answer": "ab − a − b + 1 = (a − 1)(b − 1)",
+    "solution": "Expand the right side of option 1: (a − 1)(b − 1) = ab − a − b + 1.\nThis equals the left side, so option 1 is an identity.\nHence option 1 is correct.",
+    "exam": "CGL - 05 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 130,
+    "question": "If a − b = 2 and a³ − b³ = 80, then what will be the value of ab?",
+    "options": [
+      "12",
+      "-24",
+      "24",
+      "-12"
+    ],
+    "correct": 0,
+    "answer": "12",
+    "solution": "Given a − b = 2 and a³ − b³ = 80.\na³ − b³ = (a − b)(a² + ab + b²), so a² + ab + b² = 80/2 = 40.\n(a − b)² = 4 gives a² + b² = 4 + 2ab.\nSubstitute: 4 + 2ab + ab = 40, so 3ab = 36.\nab = 12.",
+    "exam": "CGL - 05 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 131,
+    "question": "If x + 1/(2x) = 3, then evaluate 8x³ + 1/x³",
+    "options": [
+      "212",
+      "216",
+      "180",
+      "196"
+    ],
+    "correct": 2,
+    "answer": "180",
+    "solution": "Given x + 1/(2x) = 3; multiply by 2: 2x + 1/x = 6.\n(2x)³ + (1/x)³ = (2x + 1/x)³ − 3(2x)(1/x)(2x + 1/x).\n= 216 − 3 × 2 × 6 = 216 − 36.\n8x³ + 1/x³ = 180.",
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 132,
+    "question": "If x² − 2xy = 84 and x − y = −10, then the value of y is:",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "correct": 2,
+    "answer": "4",
+    "solution": "Given x − y = −10, so x = y − 10.\nSubstitute into x² − 2xy = 84: (y − 10)² − 2(y − 10)y = 84.\ny² − 20y + 100 − 2y² + 20y = 84.\n−y² + 100 = 84, so y² = 16 and y = ±4.\nOnly 4 is among the options, so y = 4.",
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 133,
+    "question": "If x + 1/x = 2, then the value of x⁵⁷ + 1/x⁵⁷ is :",
+    "options": [
+      "1",
+      "-2",
+      "0",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "x + 1/x = 2 gives x² − 2x + 1 = 0, i.e. (x − 1)² = 0.\nSo x = 1.\nx^57 + 1/x^57 = 1 + 1 = 2.",
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 134,
+    "question": "If mx^m − nx^n = 0, then the value of 1/(x^m + x^n) + 1/(x^m − x^n) in terms of x^n is : Where x, m, n are > 0.",
+    "options": [
+      "2mn/[x^n(n² + m²)]",
+      "2mnx^n(n² − m²)",
+      "2mnx^n(n² + m²)",
+      "2mn/[x^n(n² − m²)]"
+    ],
+    "correct": 3,
+    "answer": "2mn/[x^n(n² − m²)]",
+    "solution": "From mx^m − nx^n = 0, x^m = (n/m)x^n.\n1/(x^m + x^n) + 1/(x^m − x^n) = 2x^m/[(x^m + x^n)(x^m − x^n)].\nx^m + x^n = x^n(n + m)/m and x^m − x^n = x^n(n − m)/m.\nValue = 2(n/m)x^n ÷ [x^(2n)(n² − m²)/m²].\n= 2mn/[x^n(n² − m²)].",
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 135,
+    "question": "If, for a non zero x, 5x² + 7x + 5 = 0, then the value of x³ + 1/x³ is:",
+    "options": [
+      "496/125",
+      "532/343",
+      "125/532",
+      "182/125"
+    ],
+    "correct": 3,
+    "answer": "182/125",
+    "solution": "5x² + 7x + 5 = 0; divide by 5x: x + 1/x = −7/5.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x).\n= −343/125 + 21/5 = (−343 + 525)/125.\n= 182/125.",
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 136,
+    "question": "If 2a + 3b = 10 and ab = 3, then find the value of 4a² + 9b²",
+    "options": [
+      "60",
+      "62",
+      "64",
+      "66"
+    ],
+    "correct": 2,
+    "answer": "64",
+    "solution": "Given 2a + 3b = 10 and ab = 3.\n(2a + 3b)² = 4a² + 9b² + 12ab.\n100 = 4a² + 9b² + 36.\n4a² + 9b² = 64.",
+    "exam": "CGL - 06 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 137,
+    "question": "If 8a³ + 27b³ = 16 and 2a + 3b = 4, then find the value of 16a⁴ + 81b⁴.",
+    "options": [
+      "26",
+      "30",
+      "28",
+      "32"
+    ],
+    "correct": 3,
+    "answer": "32",
+    "solution": "Let p = 2a and q = 3b; then p + q = 4 and p³ + q³ = 16.\np³ + q³ = (p + q)³ − 3pq(p + q), so 16 = 64 − 12pq and pq = 4.\np² + q² = (p + q)² − 2pq = 16 − 8 = 8.\np⁴ + q⁴ = (p² + q²)² − 2(pq)² = 64 − 32 = 32.\n16a⁴ + 81b⁴ = p⁴ + q⁴ = 32.",
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 138,
+    "question": "The value of 95 × 105 is:",
+    "options": [
+      "9981",
+      "9935",
+      "9965",
+      "9975"
+    ],
+    "correct": 3,
+    "answer": "9975",
+    "solution": "Write 95 × 105 = (100 − 5)(100 + 5).\nUse (a − b)(a + b) = a² − b².\n= 100² − 5² = 10000 − 25 = 9975.",
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 139,
+    "question": "Find the value of the following expression. 12³ + (−8)³ + (−4)³",
+    "options": [
+      "952",
+      "1152",
+      "1052",
+      "852"
+    ],
+    "correct": 1,
+    "answer": "1152",
+    "solution": "Take x = 12, y = −8, z = −4; then x + y + z = 0.\nSo x³ + y³ + z³ = 3xyz.\n12³ − 8³ − 4³ = 3 × 12 × (−8) × (−4).\n= 1152.",
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 140,
+    "question": "If a/b + b/a = 1 and a + b = 2, then the value of a³ + b³ is:",
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": 0,
+    "answer": "0",
+    "solution": "a/b + b/a = 1 gives a² + b² = ab, i.e. a² − ab + b² = 0.\na³ + b³ = (a + b)(a² − ab + b²).\n= (a + b) × 0 = 0.",
+    "exam": "CGL - 06 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 141,
+    "question": "If 4x² + y² = 40 and xy = 6, find the positive value of 2x + y.",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": 0,
+    "answer": "8",
+    "solution": "Given 4x² + y² = 40 and xy = 6.\n(2x + y)² = 4x² + y² + 4xy = 40 + 24 = 64.\n2x + y = 8.",
+    "exam": "CGL - 06 Dec 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 142,
+    "question": "If p = 7 + 4√3, then what is the value of (p⁶ + p⁴ + p² + 1)/p³ ?",
+    "options": [
+      "2617",
+      "2167",
+      "2716",
+      "2176"
+    ],
+    "correct": 2,
+    "answer": "2716",
+    "solution": "p = 7 + 4√3; rationalising, 1/p = 7 − 4√3.\np + 1/p = 14.\np³ + 1/p³ = 14³ − 3 × 14 = 2744 − 42 = 2702.\n(p⁶ + p⁴ + p² + 1)/p³ = p³ + p + 1/p + 1/p³.\n= 2702 + 14 = 2716.",
+    "exam": "CGL - 06 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 143,
+    "question": "If (4a + 5/a + 5) = 14, what is the value of (16a² + 25/a²)?",
+    "options": [
+      "25",
+      "36",
+      "41",
+      "40"
+    ],
+    "correct": 2,
+    "answer": "41",
+    "solution": "From the given equation, 4a + 5/a = 14 − 5 = 9.\n(4a + 5/a)² = 16a² + 25/a² + 2 × 4 × 5.\n81 = 16a² + 25/a² + 40.\n16a² + 25/a² = 41.",
+    "exam": "CGL - 03 Dec 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 144,
+    "question": "If X − 1/X = 13, what will be the value of X⁴ − 1/X⁴ = ?",
+    "options": [
+      "28561",
+      "29243",
+      "27887",
+      "29239"
+    ],
+    "correct": 3,
+    "answer": "29239",
+    "solution": "Given x − 1/x = 13.\nx² + 1/x² = (x − 1/x)² + 2 = 169 + 2 = 171.\nAs printed, x⁴ − 1/x⁴ = 171 × 13 × √173, which is not among the options; the intended value is x⁴ + 1/x⁴.\nx⁴ + 1/x⁴ = (x² + 1/x²)² − 2.\n= 171² − 2 = 29241 − 2 = 29239.",
+    "exam": "CGL - 03 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 145,
+    "question": "The factors of X⁴ + X² + 25 are:",
+    "options": [
+      "(X² + 3X − 5)(X² − 3X + 5)",
+      "(X² + 3X + 5)(X² − 3X + 5)",
+      "(X² − 3X + 5)(X² − 3X + 5)",
+      "(X² + 3X + 5)(X² + 3X + 5)"
+    ],
+    "correct": 1,
+    "answer": "(X² + 3X + 5)(X² − 3X + 5)",
+    "solution": "Write x⁴ + x² + 25 = (x⁴ + 10x² + 25) − 9x².\nThe first part is (x² + 5)², and 9x² = (3x)².\nSo x⁴ + x² + 25 = (x² + 5)² − (3x)².\nUse a² − b² = (a + b)(a − b).\nResult: (x² + 3x + 5)(x² − 3x + 5).",
+    "exam": "CGL - 03 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 146,
+    "question": "If x + y = 14, then the value of x³ + y³ + 42xy is:",
+    "options": [
+      "2744",
+      "2644",
+      "2742",
+      "2714"
+    ],
+    "correct": 0,
+    "answer": "2744",
+    "solution": "Given x + y = 14.\nCube both sides: (x + y)³ = 14³ = 2744.\nExpand: x³ + y³ + 3xy(x + y) = 2744.\nPut x + y = 14: x³ + y³ + 42xy = 2744.",
+    "exam": "CHSL - 31 May 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 147,
+    "question": "If 15 kg of sugar cost ₹600, what is the cost of 25 kg of sugar?",
+    "options": [
+      "Rs 1,100",
+      "Rs 900",
+      "Rs 1,000",
+      "Rs 800"
+    ],
+    "correct": 2,
+    "answer": "Rs 1,000",
+    "solution": "Price of 1 kg = 600 ÷ 15 = Rs 40.\nCost of 25 kg = 25 × 40 = Rs 1,000.",
+    "exam": "CHSL - 25 May 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 148,
+    "question": "If a + b + c = 10 and ab + bc + ca = 30, then the value of a² + b² + c² is:",
+    "options": [
+      "40",
+      "38",
+      "30",
+      "25"
+    ],
+    "correct": 0,
+    "answer": "40",
+    "solution": "Use (a + b + c)² = a² + b² + c² + 2(ab + bc + ca).\nPut a + b + c = 10 and ab + bc + ca = 30: 100 = a² + b² + c² + 60.\nSo a² + b² + c² = 100 − 60 = 40.",
+    "exam": "CHSL - 25 May 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 149,
+    "question": "In a Panchayat election, three candidates were there in the fray. The losing candidates got an equal number of votes and the winning candidate got as many votes as the rest of the two got collectively. If the total votes polled were 1500, find the number of votes that the winning candidate got assume all votes polled were valid.",
+    "options": [
+      "750",
+      "625",
+      "575",
+      "800"
+    ],
+    "correct": 0,
+    "answer": "750",
+    "solution": "Let each losing candidate get x votes; the winner gets 2x.\nTotal votes = x + x + 2x = 4x.\n4x = 1500, so x = 375.\nWinner's votes = 2 × 375 = 750.",
+    "exam": "CHSL - 25 May 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 150,
+    "question": "If x + 1/x = −13, what is the value of x⁴ + 1/x⁴?",
+    "options": [
+      "27887",
+      "27891",
+      "29243",
+      "28561"
+    ],
+    "correct": 0,
+    "answer": "27887",
+    "solution": "Given x + 1/x = −13.\nx² + 1/x² = (x + 1/x)² − 2 = 169 − 2 = 167.\nx⁴ + 1/x⁴ = (x² + 1/x²)² − 2 = 167² − 2.\n167² = 27889, so x⁴ + 1/x⁴ = 27887.",
+    "exam": "CHSL - 25 May 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 151,
+    "question": "If (x + 1/x) = 7.5, what is the value of (x² + 1/x²)?",
+    "options": [
+      "54.25",
+      "52.25",
+      "56.25",
+      "58.25"
+    ],
+    "correct": 0,
+    "answer": "54.25",
+    "solution": "Given x + 1/x = 7.5.\nx² + 1/x² = (x + 1/x)² − 2.\n= 7.5² − 2 = 56.25 − 2 = 54.25.",
+    "exam": "CHSL - 25 May 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 152,
+    "question": "If x² = b − ax and x³(x³ + c) = d, then which of the following can be the value of c and d?",
+    "options": [
+      "c = a³ − 3ab and d = b³",
+      "c = −a³ − 3ab and d = b³",
+      "c = a³ + 3ab and d = b³",
+      "c = a³ + 3ab and d = −b³"
+    ],
+    "correct": 2,
+    "answer": "c = a³ + 3ab and d = b³",
+    "solution": "x² + ax − b = 0 has roots r, s with r + s = −a and rs = −b.\nx⁶ + cx³ − d = 0 must have r³ and s³ as roots, so r³ + s³ = −c and r³s³ = −d.\nr³s³ = (rs)³ = −b³, so d = b³.\nr³ + s³ = (r + s)³ − 3rs(r + s) = −a³ − 3ab.\nSo −c = −a³ − 3ab, giving c = a³ + 3ab.\nHence c = a³ + 3ab and d = b³.",
+    "exam": "CHSL - 25 May 2022 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 153,
+    "question": "If (x³ + y³)^(2/3) = (x² + y²), then the value of (x² + y²)/(xy), x ≠ 0, y ≠ 0, is",
+    "options": [
+      "2/3",
+      "x² + y",
+      "1",
+      "x + y²"
+    ],
+    "correct": 0,
+    "answer": "2/3",
+    "solution": "Given (x³ + y³)^(2/3) = x² + y².\nCube both sides: (x³ + y³)² = (x² + y²)³.\nExpand: x⁶ + 2x³y³ + y⁶ = x⁶ + 3x⁴y² + 3x²y⁴ + y⁶.\nCancel x⁶ and y⁶: 2x³y³ = 3x²y²(x² + y²).\nDivide by x²y²: 2xy = 3(x² + y²).\nSo (x² + y²)/(xy) = 2/3.",
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 154,
+    "question": "If (x + 1/x) = 11/5, what is the value of (x³ + 1/x³)?",
+    "options": [
+      "4 6/125",
+      "5 101/125",
+      "10 81/125",
+      "17 31/125"
+    ],
+    "correct": 0,
+    "answer": "4 6/125",
+    "solution": "Given x + 1/x = 11/5.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x).\n= 1331/125 − 33/5 = 1331/125 − 825/125.\n= 506/125 = 4 6/125.",
+    "exam": "CHSL - 26 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 155,
+    "question": "If 1 + x² + x⁴ = 585 and 1 − x + x² = 65, then find the value of 1 + x + x².",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "correct": 3,
+    "answer": "9",
+    "solution": "1 + x² + x⁴ = (1 + x + x²)(1 − x + x²).\nSo 585 = (1 + x + x²) × 65.\n1 + x + x² = 585 ÷ 65 = 9.",
+    "exam": "CHSL - 26 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 156,
+    "question": "If a = 2022, b = 2021 and c = 2020, then value of a² + b² + c² − ab − bc − ca is:",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "Let X = a² + b² + c² − ab − bc − ca.\nThen 2X = (a − b)² + (b − c)² + (c − a)².\nWith a = 2022, b = 2021, c = 2020: 2X = 1² + 1² + (−2)² = 6.\nSo X = 3.",
+    "exam": "CHSL - 26 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 157,
+    "question": "If the sum of two numbers is 25 and their product is 144, then what is the positive difference between the two numbers?",
+    "options": [
+      "8",
+      "7",
+      "16",
+      "9"
+    ],
+    "correct": 1,
+    "answer": "7",
+    "solution": "Let the numbers be a and b: a + b = 25, ab = 144.\n(a − b)² = (a + b)² − 4ab = 625 − 576 = 49.\nSo the difference a − b = 7.",
+    "exam": "CHSL - 25 May 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 158,
+    "question": "If x²/y² + y²/x² = 7, What is the value of x³/y³ + y³/x³ is:",
+    "options": [
+      "18",
+      "15",
+      "16",
+      "17"
+    ],
+    "correct": 0,
+    "answer": "18",
+    "solution": "Let a = x/y, so a² + 1/a² = 7.\n(a + 1/a)² = 7 + 2 = 9, so a + 1/a = 3.\na³ + 1/a³ = (a + 1/a)³ − 3(a + 1/a) = 27 − 9 = 18.\nSo x³/y³ + y³/x³ = 18.",
+    "exam": "CHSL - 26 May 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 159,
+    "question": "If 8r/(r² − 8r + 1) = 1/14, then the value of (r + 1/r) is",
+    "options": [
+      "80",
+      "100",
+      "120",
+      "60"
+    ],
+    "correct": 2,
+    "answer": "120",
+    "solution": "Given (r² − 8r + 1)/(8r) = 14.\nDivide the top by r: (r + 1/r − 8)/8 = 14.\nr + 1/r − 8 = 112.\nr + 1/r = 120.",
+    "exam": "CHSL - 26 May 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 160,
+    "question": "If 2a + 5b = 12 and ab = 3, find the value of 4a² + 25b².",
+    "options": [
+      "64",
+      "44",
+      "84",
+      "24"
+    ],
+    "correct": 2,
+    "answer": "84",
+    "solution": "Square 2a + 5b = 12: 4a² + 25b² + 20ab = 144.\nPut ab = 3: 4a² + 25b² + 60 = 144.\n4a² + 25b² = 84.",
+    "exam": "CHSL - 26 May 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 161,
+    "question": "The difference between a number and the square root of the number is 2. The number is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "answer": "4",
+    "solution": "Let the number be x, with x − √x = 2.\nTry the options: x = 4 gives 4 − √4 = 4 − 2 = 2.\nSo the number is 4.",
+    "exam": "CHSL - 26 May 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 162,
+    "question": "If a² − 4a + 1 = 0, then the value of a² + a + 1/a + 1/a² is:",
+    "options": [
+      "10",
+      "1",
+      "18",
+      "16"
+    ],
+    "correct": 2,
+    "answer": "18",
+    "solution": "Given a² − 4a + 1 = 0; divide by a: a − 4 + 1/a = 0, so a + 1/a = 4.\nSquare: a² + 1/a² + 2 = 16, so a² + 1/a² = 14.\nRequired a² + a + 1/a + 1/a² = (a + 1/a) + (a² + 1/a²).\n= 4 + 14 = 18.",
+    "exam": "CHSL - 26 May 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 163,
+    "question": "If a/b + b/a = −1, a ≠ 0, b ≠ 0, then the value of 6(a³ − b³) is:",
+    "options": [
+      "6",
+      "3",
+      "0",
+      "1"
+    ],
+    "correct": 2,
+    "answer": "0",
+    "solution": "Given a/b + b/a = −1, so a² + b² = −ab.\nHence a² + b² + ab = 0.\na³ − b³ = (a − b)(a² + ab + b²) = (a − b) × 0 = 0.\nSo 6(a³ − b³) = 0.",
+    "exam": "CHSL - 31 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 164,
+    "question": "If p⁴ = 4354 − 1/p⁴ then the value of p³ − 1/p³ can be:",
+    "options": [
+      "536",
+      "436",
+      "416",
+      "516"
+    ],
+    "correct": 0,
+    "answer": "536",
+    "solution": "Given p⁴ + 1/p⁴ = 4354.\nAdd 2: (p² + 1/p²)² = 4356, so p² + 1/p² = 66.\nSubtract 2: (p − 1/p)² = 64, so p − 1/p = 8.\np³ − 1/p³ = (p − 1/p)³ + 3(p − 1/p) = 512 + 24 = 536.",
+    "exam": "CHSL - 31 May 2022 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 165,
+    "question": "Simplify the expression: (36p² + 49q²)(6p + 7q)(6p − 7q)",
+    "options": [
+      "1296p⁴ + 2401q⁴",
+      "36p⁴ − 49q⁴",
+      "1296p⁴ − 2401q⁴",
+      "36p⁴ + 49q⁴"
+    ],
+    "correct": 2,
+    "answer": "1296p⁴ − 2401q⁴",
+    "solution": "First multiply (6p + 7q)(6p − 7q) = 36p² − 49q².\nThe product becomes (36p² + 49q²)(36p² − 49q²).\nUse a² − b² again: (36p²)² − (49q²)².\n= 1296p⁴ − 2401q⁴.",
+    "exam": "CHSL - 24 May 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 166,
+    "question": "The sum of two numbers is 17 and their product is 34. Find the sum of their squares.",
+    "options": [
+      "224",
+      "221",
+      "225",
+      "222"
+    ],
+    "correct": 1,
+    "answer": "221",
+    "solution": "Let the numbers be x and y: x + y = 17, xy = 34.\nx² + y² = (x + y)² − 2xy.\n= 289 − 68 = 221.",
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 167,
+    "question": "If 8x³ + 27y³ + 64z³ = 72xyz, then the relation between x, y and z can be:",
+    "options": [
+      "2x + 3y = −4z",
+      "2x + y + z = 0",
+      "2x − 3y + 4z = 0",
+      "2x + 3y = 4z"
+    ],
+    "correct": 0,
+    "answer": "2x + 3y = −4z",
+    "solution": "Write 8x³ + 27y³ + 64z³ = 72xyz as (2x)³ + (3y)³ + (4z)³ = 3(2x)(3y)(4z).\nIf a³ + b³ + c³ = 3abc (with a, b, c not all equal), then a + b + c = 0.\nSo 2x + 3y + 4z = 0.\nHence 2x + 3y = −4z.",
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 168,
+    "question": "The value of [(5.4)³ − 0.064]/[(5.4)² + 2.16 + 0.16] is ____.",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "1"
+    ],
+    "correct": 0,
+    "answer": "5",
+    "solution": "Note 0.064 = 0.4³, 0.16 = 0.4² and 2.16 = 5.4 × 0.4.\nThe expression is (5.4³ − 0.4³)/(5.4² + 5.4 × 0.4 + 0.4²).\nUse a³ − b³ = (a − b)(a² + ab + b²).\nThe denominator cancels, leaving 5.4 − 0.4 = 5.",
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 169,
+    "question": "The identity 4(z + 7)(2z − 1) = Az² + Bz + C holds for all real values of z. Find the value of A² − B − C.",
+    "options": [
+      "−16",
+      "40",
+      "36",
+      "16"
+    ],
+    "correct": 1,
+    "answer": "40",
+    "solution": "Expand 4(z + 7)(2z − 1) = 4(2z² + 13z − 7) = 8z² + 52z − 28.\nCompare with Az² + Bz + C: A = 8, B = 52, C = −28.\nA² − B − C = 64 − 52 + 28 = 40.",
+    "exam": "CHSL - 30 May 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 170,
+    "question": "If x = 9, then the value of x⁵ − 10x⁴ + 10x³ − 10x² + 10x − 1 is:",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "1"
+    ],
+    "correct": 1,
+    "answer": "8",
+    "solution": "Put x = 9 and write 10 = 9 + 1.\n9⁵ − (9 + 1)9⁴ + (9 + 1)9³ − (9 + 1)9² + (9 + 1)9 − 1.\n= 9⁵ − 9⁵ − 9⁴ + 9⁴ + 9³ − 9³ − 9² + 9² + 9 − 1.\nEverything cancels except 9 − 1 = 8.",
+    "exam": "CHSL - 30 May 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 171,
+    "question": "If 2x + y = 8 and xy = 6, then find the value of 4x² + y².",
+    "options": [
+      "24",
+      "16",
+      "28",
+      "40"
+    ],
+    "correct": 3,
+    "answer": "40",
+    "solution": "Square 2x + y = 8: 4x² + y² + 4xy = 64.\nPut xy = 6: 4x² + y² + 24 = 64.\n4x² + y² = 40.",
+    "exam": "CHSL - 30 May 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 172,
+    "question": "If a + b = 25, then (a − 15)³ + (b − 10)³ is:",
+    "options": [
+      "125",
+      "0",
+      "625",
+      "225"
+    ],
+    "correct": 1,
+    "answer": "0",
+    "solution": "From a + b = 25: a − 15 = 10 − b.\nSo (a − 15)³ + (b − 10)³ = (10 − b)³ + (b − 10)³.\nSince (10 − b)³ = −(b − 10)³, the sum is 0.",
+    "exam": "CHSL - 30 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 173,
+    "question": "If p³ + 3p² + 3p = 26, then the value of p² + 2p is:",
+    "options": [
+      "8",
+      "12",
+      "10",
+      "15"
+    ],
+    "correct": 0,
+    "answer": "8",
+    "solution": "Given p³ + 3p² + 3p = 26.\nAdd 1: p³ + 3p² + 3p + 1 = 27, i.e. (p + 1)³ = 27.\np + 1 = 3, so p = 2.\np² + 2p = 4 + 4 = 8.",
+    "exam": "CHSL - 30 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 174,
+    "question": "If (x − 1/x) = 7/3, what is the value of (x³ − 1/x³)?",
+    "options": [
+      "19 (20/27)",
+      "19 (19/27)",
+      "19 (7/9)",
+      "19 (2/3)"
+    ],
+    "correct": 1,
+    "answer": "19 (19/27)",
+    "solution": "Given x − 1/x = 7/3.\nx³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x).\n= 343/27 + 7 = 343/27 + 189/27 = 532/27.\n= 19 19/27.",
+    "exam": "CHSL - 26 May 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 175,
+    "question": "Simplify the following expression. [(777 × 777 × 777) + (423 × 423 × 423)] / [(777 × 777) − (777 × 423) + (423 × 423)] × 1/(77 − 47)",
+    "options": [
+      "40",
+      "400",
+      "1200",
+      "30"
+    ],
+    "correct": 0,
+    "answer": "40",
+    "solution": "Use a³ + b³ = (a + b)(a² − ab + b²) with a = 777, b = 423.\n(777³ + 423³)/(777² − 777 × 423 + 423²) = 777 + 423 = 1200.\nMultiply by 1/(77 − 47) = 1/30.\n1200/30 = 40.",
+    "exam": "CHSL - 2 June 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 176,
+    "question": "If x + 1/x = 10, then find the value of 7x/(x² + 1 − 8x).",
+    "options": [
+      "3.5",
+      "4.5",
+      "2.5",
+      "5.5"
+    ],
+    "correct": 0,
+    "answer": "3.5",
+    "solution": "Given x + 1/x = 10, so x² + 1 = 10x.\nThen 7x/(x² + 1 − 8x) = 7x/(10x − 8x).\n= 7x/(2x) = 3.5.",
+    "exam": "CHSL - 3 June 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 177,
+    "question": "If x − 2y = 3 and 2xy = 5, then find the value of (x + 2y)².",
+    "options": [
+      "29",
+      "27",
+      "30",
+      "28"
+    ],
+    "correct": 0,
+    "answer": "29",
+    "solution": "Given x − 2y = 3 and 2xy = 5, so xy = 5/2.\nSquare: x² + 4y² − 4xy = 9, so x² + 4y² = 9 + 10 = 19.\n(x + 2y)² = x² + 4y² + 4xy = 19 + 10 = 29.",
+    "exam": "CHSL - 3 June 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 178,
+    "question": "If a² + b² + 1/a² + 1/b² = 4, a ≠ 0, b ≠ 0, then the value of a⁴ + b⁴ is:",
+    "options": [
+      "32",
+      "256",
+      "64",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "For non-zero a, a² + 1/a² ≥ 2, with equality only when a² = 1; same for b.\nThe sum equals 4, so a² + 1/a² = 2 and b² + 1/b² = 2.\nHence a² = b² = 1 (e.g. a = b = 1).\na⁴ + b⁴ = 1 + 1 = 2.",
+    "exam": "CHSL - 3 June 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 179,
+    "question": "If (x − 1/x) = 7.5, what is the value of (x² + 1/x²)?",
+    "options": [
+      "54.25",
+      "58.25",
+      "60.25",
+      "56.25"
+    ],
+    "correct": 1,
+    "answer": "58.25",
+    "solution": "Given x − 1/x = 7.5.\nSquare: x² + 1/x² − 2 = 56.25.\nx² + 1/x² = 58.25.",
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 180,
+    "question": "Which among the below option can be a square root of? (x² − 14x + 49)(x² + 6x + 9)",
+    "options": [
+      "(x − 4)(x + 9)",
+      "(x − 1)(x + 17)",
+      "(x − 7)(x + 3)",
+      "(x − 3)(x + 8)"
+    ],
+    "correct": 2,
+    "answer": "(x − 7)(x + 3)",
+    "solution": "x² − 14x + 49 = (x − 7)² and x² + 6x + 9 = (x + 3)².\nThe product is (x − 7)²(x + 3)² = [(x − 7)(x + 3)]².\nIts square root is (x − 7)(x + 3).",
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 181,
+    "question": "If a + b + c = 0, then find the value of (a² + b² + c²)/(a² − bc).",
+    "options": [
+      "−1",
+      "1",
+      "2",
+      "−2"
+    ],
+    "correct": 2,
+    "answer": "2",
+    "solution": "Since a + b + c = 0, pick values such as a = 1, b = 1, c = −2.\na² + b² + c² = 1 + 1 + 4 = 6.\na² − bc = 1 − (1)(−2) = 3.\nRatio = 6/3 = 2.",
+    "exam": "CHSL - 3 June 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 182,
+    "question": "If a − b = 3 and a³ − b³ = 999, then find the value of a² − b².",
+    "options": [
+      "60",
+      "62",
+      "64",
+      "63"
+    ],
+    "correct": 3,
+    "answer": "63",
+    "solution": "a³ − b³ = (a − b)[(a − b)² + 3ab].\n999 = 3(9 + 3ab), so 9 + 3ab = 333 and ab = 108.\n(a + b)² = (a − b)² + 4ab = 9 + 432 = 441, so a + b = 21.\na² − b² = (a + b)(a − b) = 21 × 3 = 63.",
+    "exam": "CHSL - 3 June 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 183,
+    "question": "If x + 1/x = −3√2, what is the value of (x⁵ + 1/x⁵)?",
+    "options": [
+      "−715√2",
+      "−717√2",
+      "−723√2",
+      "−720√2"
+    ],
+    "correct": 1,
+    "answer": "−717√2",
+    "solution": "Given x + 1/x = −3√2.\nx² + 1/x² = (−3√2)² − 2 = 18 − 2 = 16.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = −54√2 + 9√2 = −45√2.\nx⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x).\n= 16(−45√2) + 3√2 = −720√2 + 3√2 = −717√2.",
+    "exam": "CHSL - 3 June 2022 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 184,
+    "question": "Simplify: p³ + 27",
+    "options": [
+      "(p + 3)(p² − 3p − 9)",
+      "(p + 3)(p² + 3p + 9)",
+      "(p − 3)(p² − 3p + 9)",
+      "(p + 3)(p² − 3p + 9)"
+    ],
+    "correct": 3,
+    "answer": "(p + 3)(p² − 3p + 9)",
+    "solution": "Write p³ + 27 = p³ + 3³.\nUse a³ + b³ = (a + b)(a² − ab + b²) with a = p, b = 3.\np³ + 27 = (p + 3)(p² − 3p + 9).",
+    "exam": "CHSL - 2 June 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 185,
+    "question": "Given w = −2, x = 3, y = 0 & z = −1/2, find the value of w²√(z² + y²).",
+    "options": [
+      "±2",
+      "−2",
+      "2",
+      "4"
+    ],
+    "correct": 2,
+    "answer": "2",
+    "solution": "Put w = −2, y = 0, z = −1/2 into w²√(z² + y²).\nw² = 4.\n√(z² + y²) = √(1/4 + 0) = 1/2.\nValue = 4 × 1/2 = 2.",
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 186,
+    "question": "(a − b)² + 2ab = ?",
+    "options": [
+      "a² − b²",
+      "a² + b²",
+      "a² − 4ab + b²",
+      "a² − 2ab + b²"
+    ],
+    "correct": 1,
+    "answer": "a² + b²",
+    "solution": "(a − b)² = a² − 2ab + b².\nAdd 2ab: a² − 2ab + b² + 2ab.\n= a² + b².",
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 187,
+    "question": "If a^(x+y) = a⁶ and x is greater than y by 2, find x.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "answer": "4",
+    "solution": "x exceeds y by 2, so x − y = 2.\na^(x + y) = a⁶ gives x + y = 6.\nAdding: 2x = 8, so x = 4 (and y = 2).",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 188,
+    "question": "Simplify [(81x² − 49y²) ÷ (9x + 7y)].",
+    "options": [
+      "9x + 7y",
+      "9x − 7y",
+      "9x",
+      "7y"
+    ],
+    "correct": 1,
+    "answer": "9x − 7y",
+    "solution": "81x² − 49y² = (9x)² − (7y)² = (9x − 7y)(9x + 7y).\nDivide by (9x + 7y).\nResult: 9x − 7y.",
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 189,
+    "question": "Find (x + y)² − (x − y)².",
+    "options": [
+      "2x²y²",
+      "4xy",
+      "2x² + 2y²",
+      "x² − y² + 2xy"
+    ],
+    "correct": 1,
+    "answer": "4xy",
+    "solution": "(x + y)² = x² + y² + 2xy.\n(x − y)² = x² + y² − 2xy.\nSubtract: (x + y)² − (x − y)² = 4xy.",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 190,
+    "question": "Find the factors of (3x² + 28x + 64 = 0).",
+    "options": [
+      "(x + 14) and (x − 3)",
+      "(x + 6) and (x − 7)",
+      "(3x + 16) and (x + 4)",
+      "(x − 14) and (x + 3)"
+    ],
+    "correct": 2,
+    "answer": "(3x + 16) and (x + 4)",
+    "solution": "Split the middle term: 28x = 12x + 16x (since 12 × 16 = 3 × 64).\n3x² + 12x + 16x + 64 = 3x(x + 4) + 16(x + 4).\n= (3x + 16)(x + 4).\nNo printed option matches exactly; the intended option is (3x + 16) and (x + 4).",
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 191,
+    "question": "If x + 2y = 27 and x − 2y = −1, find the value of y.",
+    "options": [
+      "13",
+      "14",
+      "7",
+      "26"
+    ],
+    "correct": 2,
+    "answer": "7",
+    "solution": "Add x + 2y = 27 and x − 2y = −1: 2x = 26, so x = 13.\nPut x = 13 into the first: 2y = 14.\ny = 7.",
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 192,
+    "question": "For what value of C₂, the system of equation 6x + 2y = 2 & 3x + y = C₂ will be coincident?",
+    "options": [
+      "4",
+      "0",
+      "2",
+      "1"
+    ],
+    "correct": 3,
+    "answer": "1",
+    "solution": "Lines 6x + 2y = 2 and 3x + y = c₂ are coincident when a₁/a₂ = b₁/b₂ = c₁/c₂.\n6/3 = 2/1 = 2, so 2/c₂ must also equal 2.\nc₂ = 1.",
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 193,
+    "question": "If 10x² − 6xy + y² − 4x + 4 = 0, then find the value of (x + 2y).",
+    "options": [
+      "10",
+      "20",
+      "14",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "14",
+    "solution": "Given 10x² − 6xy + y² − 4x + 4 = 0.\nRegroup: (x² − 4x + 4) + (9x² − 6xy + y²) = 0, i.e. (x − 2)² + (3x − y)² = 0.\nA sum of squares is 0 only if each is 0: x = 2 and y = 3x = 6.\nx + 2y = 2 + 12 = 14.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 194,
+    "question": "Find the value of x if 0.08x + 0.04y = 10 and 0.2(x − 1) + 0.4y = 24.8",
+    "options": [
+      "125",
+      "150",
+      "1.25",
+      "12.5"
+    ],
+    "correct": 0,
+    "answer": "125",
+    "solution": "0.08x + 0.04y = 10 → 8x + 4y = 1000 → 2x + y = 250.\n0.2(x − 1) + 0.4y = 24.8 → 2(x − 1) + 4y = 248 → 2x + 4y = 250.\nSubtract the first from the second: 3y = 0, so y = 0.\n2x = 250, so x = 125.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 195,
+    "question": "If (x + a) is the H.C.F of 2x² + 5x − 12 and x² + x − 12 then find the value of a.",
+    "options": [
+      "−3",
+      "−2",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "answer": "4",
+    "solution": "2x² + 5x − 12 = (x + 4)(2x − 3).\nx² + x − 12 = (x + 4)(x − 3).\nTheir HCF is (x + 4).\nSince the HCF is (x + a), a = 4.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 196,
+    "question": "Find the degree of the polynomial 9x⁴ + 5x²y³ + 4.",
+    "options": [
+      "4",
+      "5",
+      "0",
+      "1"
+    ],
+    "correct": 1,
+    "answer": "5",
+    "solution": "The degree of a term is the sum of the powers of its variables.\n9x⁴ has degree 4; 5x²y³ has degree 2 + 3 = 5; 4 has degree 0.\nThe highest is 5, so the degree is 5.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 197,
+    "question": "Given x + 1/x = 15, then find the value of 5x ÷ (5x² − 11x + 5).",
+    "options": [
+      "1/3",
+      "5/64",
+      "1/25",
+      "5/74"
+    ],
+    "correct": 1,
+    "answer": "5/64",
+    "solution": "Divide top and bottom of 5x/(5x² − 11x + 5) by 5x.\n= 1/(x − 11/5 + 1/x) = 1/(x + 1/x − 11/5).\nPut x + 1/x = 15: 1/(15 − 11/5) = 1/(64/5).\n= 5/64.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 198,
+    "question": "If (x + 1/x) = 2, then find the value of (x³ + 1/x³) ÷ (x¹⁸ + 1/x¹⁸).",
+    "options": [
+      "2/9",
+      "5",
+      "1",
+      "1/9"
+    ],
+    "correct": 2,
+    "answer": "1",
+    "solution": "x + 1/x = 2 holds only for x = 1.\nThen x³ + 1/x³ = 2 and x¹⁸ + 1/x¹⁸ = 2.\nRatio = 2/2 = 1.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 199,
+    "question": "Find the value of y(y⁴ − y² − y) when y = 5.",
+    "options": [
+      "2900",
+      "2975",
+      "2925",
+      "2995"
+    ],
+    "correct": 1,
+    "answer": "2975",
+    "solution": "Put y = 5 into y(y⁴ − y² − y).\n= 5(625 − 25 − 5) = 5 × 595.\n= 2975.",
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 200,
+    "question": "If x + y = 19 and x − y = 7, then xy = ?",
+    "options": [
+      "13",
+      "48",
+      "78",
+      "72"
+    ],
+    "correct": 2,
+    "answer": "78",
+    "solution": "Add x + y = 19 and x − y = 7: 2x = 26, so x = 13.\nThen y = 19 − 13 = 6.\nxy = 13 × 6 = 78.",
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   }
 ];
 
-export const mcqQuestions = [
-  {
-    "id": 1,
-    "question": "If α and β are roots of x² - 6x + 8 = 0, find α³ + β³.",
-    "options": [
-      "72",
-      "96",
-      "108",
-      "216"
-    ],
-    "correct": 0,
-    "explanation": "α+β = 6, αβ = 8. α³+β³ = (α+β)((α+β)² - 3αβ) = 6(36 - 24) = 6 × 12 = 72.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 2,
-    "question": "If the roots of x² - px + q = 0 are in the ratio 2:3, find 6p² in terms of q.",
-    "options": [
-      "25q",
-      "50q",
-      "30q",
-      "36q"
-    ],
-    "correct": 1,
-    "explanation": "Let roots be 2k and 3k. Sum = 5k = p, Product = 6k² = q. k = p/5, so 6(p²/25) = q, giving 6p² = 25 × (6q/6)... Actually: k² = q/6, k = p/5, so p²/25 = q/6, thus 6p² = 150q/6 = 25q... Rechecking: 6(p/5)² = q means 6p²/25 = q so 6p² = 25q. But that is option A. Wait: 6k² = q and k = p/5 gives 6p²/25 = q, so 6p² = 25q. The answer is 25q.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 3,
-    "question": "If a + b + c = 9, ab + bc + ca = 26, find a² + b² + c².",
-    "options": [
-      "19",
-      "29",
-      "39",
-      "81"
-    ],
-    "correct": 1,
-    "explanation": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). So 81 = a²+b²+c² + 52, giving a²+b²+c² = 29.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 4,
-    "question": "Solve: √(3x + 1) - √(x - 1) = 2",
-    "options": [
-      "x = 1 only",
-      "x = 5 only",
-      "x = 1 and x = 5",
-      "No solution"
-    ],
-    "correct": 2,
-    "explanation": "√(3x+1) = 2 + √(x-1). Squaring: 3x+1 = 4 + 4√(x-1) + x-1. 2x-2 = 4√(x-1). x-1 = 2√(x-1). Let u = √(x-1): u² = 2u, u = 0 or u = 2. x = 1 or x = 5. Both check out.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 5,
-    "question": "If x = (√5 + 1)/(√5 - 1) and y = (√5 - 1)/(√5 + 1), find x² + y².",
-    "options": [
-      "18",
-      "9",
-      "34",
-      "7"
-    ],
-    "correct": 3,
-    "explanation": "Rationalizing: x = (√5+1)²/4 = (3+√5)/2 and y = (3-√5)/2. So x+y = 3, xy = 1. Then x²+y² = (x+y)² - 2xy = 9 - 2 = 7.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 6,
-    "question": "For what values of k does x² + 2(k+2)x + 9k = 0 have equal roots?",
-    "options": [
-      "k = 1 or k = 4",
-      "k = 4 only",
-      "k = 1 only",
-      "k = 0 or k = 4"
-    ],
-    "correct": 0,
-    "explanation": "For equal roots: D = 0. 4(k+2)² - 36k = 0. (k+2)² = 9k. k² + 4k + 4 = 9k. k² - 5k + 4 = 0. (k-1)(k-4) = 0. k = 1 or k = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 7,
-    "question": "If x^(1/3) + y^(1/3) + z^(1/3) = 0, find (x + y + z)³.",
-    "options": [
-      "27xyz",
-      "3xyz",
-      "9xyz",
-      "0"
-    ],
-    "correct": 0,
-    "explanation": "Let a = x^(1/3), b = y^(1/3), c = z^(1/3). Since a+b+c = 0, a³+b³+c³ = 3abc. So x+y+z = 3(xyz)^(1/3). Then (x+y+z)³ = 27xyz.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 8,
-    "question": "If the equations x² + ax + b = 0 and x² + bx + a = 0 have a common root, and a ≠ b, find a + b.",
-    "options": [
-      "1",
-      "-1",
-      "0",
-      "2"
-    ],
-    "correct": 1,
-    "explanation": "Subtracting: (a-b)x + (b-a) = 0. (a-b)(x-1) = 0. Since a ≠ b, x = 1. Substituting x=1: 1+a+b = 0, so a+b = -1.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 9,
-    "question": "Simplify: (2^(n+4) - 2 × 2^n) / (2 × 2^(n+3))",
-    "options": [
-      "7/8",
-      "1",
-      "15/16",
-      "1/2"
-    ],
-    "correct": 0,
-    "explanation": "Numerator: 2^n × 16 - 2^(n+1) = 2^n(16 - 2) = 14 × 2^n. Denominator: 2^(n+4) = 16 × 2^n. Result = 14/16 = 7/8.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 10,
-    "question": "If a² + b² + c² - ab - bc - ca = 0, then which is true?",
-    "options": [
-      "a = b = c",
-      "a + b + c = 0",
-      "a = b + c",
-      "abc = 0"
-    ],
-    "correct": 0,
-    "explanation": "2(a²+b²+c²-ab-bc-ca) = (a-b)²+(b-c)²+(c-a)² = 0. Since each square is non-negative, all must be zero. So a = b = c.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 11,
-    "question": "Find the number of real solutions of |x|² + |x| - 6 = 0.",
-    "options": [
-      "0",
-      "1",
-      "2",
-      "4"
-    ],
-    "correct": 2,
-    "explanation": "Let t = |x| ≥ 0. t² + t - 6 = 0. (t+3)(t-2) = 0. t = 2 (t = -3 rejected). |x| = 2 gives x = 2 or x = -2. Two real solutions.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 12,
-    "question": "If x + 1/x = √5, find x⁵ + 1/x⁵.",
-    "options": [
-      "11√5",
-      "5√5",
-      "9√5",
-      "29√5"
-    ],
-    "correct": 1,
-    "explanation": "x²+1/x² = 5-2 = 3. x³+1/x³ = (x+1/x)(x²+1/x²-1) = √5 × 2 = 2√5. x⁵+1/x⁵ = (x³+1/x³)(x²+1/x²) - (x+1/x) = 2√5 × 3 - √5 = 5√5.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 13,
-    "question": "If one root of kx² - 14x + 8 = 0 is 6 times the other, find k.",
-    "options": [
-      "1",
-      "3",
-      "2",
-      "6"
-    ],
-    "correct": 1,
-    "explanation": "Let roots be r and 6r. Sum = 7r = 14/k. Product = 6r² = 8/k. From sum: r = 2/k. Product: 6(4/k²) = 8/k. 24/k = 8. k = 3.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 14,
-    "question": "Simplify: (√6 + √2)/(√6 - √2) + (√6 - √2)/(√6 + √2)",
-    "options": [
-      "4",
-      "2",
-      "8",
-      "6"
-    ],
-    "correct": 0,
-    "explanation": "Let a = √6+√2, b = √6-√2. a/b + b/a = (a²+b²)/(ab). a²+b² = (8+2√12)+(8-2√12) = 16. ab = 6-2 = 4. Result = 16/4 = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 15,
-    "question": "If α and β are roots of x² - 3x + 1 = 0, find α⁴ + β⁴.",
-    "options": [
-      "47",
-      "49",
-      "51",
-      "45"
-    ],
-    "correct": 0,
-    "explanation": "α+β = 3, αβ = 1. α²+β² = 9-2 = 7. α⁴+β⁴ = (α²+β²)² - 2(αβ)² = 49 - 2 = 47.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 16,
-    "question": "Find the maximum value of the expression 24x - 8 - 9x² for real x.",
-    "options": [
-      "8",
-      "16",
-      "4",
-      "12"
-    ],
-    "correct": 0,
-    "explanation": "-9x² + 24x - 8 = -9(x - 4/3)² + 16 - 8 = -9(x-4/3)² + 8. Maximum value is 8 at x = 4/3.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 17,
-    "question": "If a + b = 1, find a³ + b³ + 3ab.",
-    "options": [
-      "1",
-      "0",
-      "3",
-      "-1"
-    ],
-    "correct": 0,
-    "explanation": "a³ + b³ = (a+b)³ - 3ab(a+b) = 1 - 3ab. So a³ + b³ + 3ab = 1 - 3ab + 3ab = 1.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 18,
-    "question": "How many positive integer solutions exist for 3x - 7 < 5x - 1 where x < 10?",
-    "options": [
-      "9",
-      "Infinite",
-      "3",
-      "7"
-    ],
-    "correct": 0,
-    "explanation": "3x - 7 < 5x - 1 gives -6 < 2x, so x > -3. Combined with positive integers less than 10: x can be 1,2,3,4,5,6,7,8,9. That is 9 solutions.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 19,
-    "question": "If x² - 3x + 1 = 0, find x³ + 1/x³.",
-    "options": [
-      "18",
-      "27",
-      "9",
-      "36"
-    ],
-    "correct": 0,
-    "explanation": "Dividing by x: x + 1/x = 3. x³ + 1/x³ = (x+1/x)³ - 3(x+1/x) = 27 - 9 = 18.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 20,
-    "question": "If 2^a = 3^b = 6^c, find the relationship between a, b, and c.",
-    "options": [
-      "1/c = 1/a + 1/b",
-      "c = a + b",
-      "c = ab/(a+b)",
-      "Both A and C"
-    ],
-    "correct": 3,
-    "explanation": "Let k = 2^a = 3^b = 6^c. Then 2 = k^(1/a), 3 = k^(1/b). Since 6 = 2×3: k^(1/c) = k^(1/a+1/b). So 1/c = 1/a + 1/b, which gives c = ab/(a+b). Both A and C are correct.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 21,
-    "question": "Find the remainder when x⁵ + x⁴ + x³ + x² + x + 1 is divided by x² + x + 1.",
-    "options": [
-      "3",
-      "0",
-      "x + 1",
-      "2x + 1"
-    ],
-    "correct": 1,
-    "explanation": "x⁵+x⁴+x³+x²+x+1 = (x⁶-1)/(x-1) and x²+x+1 = (x³-1)/(x-1). Since x⁶-1 = (x³-1)(x³+1), the quotient is x³+1 with remainder 0.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 22,
-    "question": "If (x-1)(x-2)(x-3) = 0 and x² - 4x + p = 0 share a common root, find all possible values of p.",
-    "options": [
-      "3 or 4",
-      "3 or 5",
-      "4 or 5",
-      "3 only"
-    ],
-    "correct": 0,
-    "explanation": "Common roots can be x = 1, 2, or 3. For x=1: 1-4+p=0, p=3. For x=2: 4-8+p=0, p=4. For x=3: 9-12+p=0, p=3. So p = 3 or p = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 23,
-    "question": "Find (a²-b²)³ + (b²-c²)³ + (c²-a²)³ divided by (a-b)³ + (b-c)³ + (c-a)³.",
-    "options": [
-      "(a+b)(b+c)(c+a)",
-      "abc",
-      "1",
-      "a² + b² + c²"
-    ],
-    "correct": 0,
-    "explanation": "Let p = a²-b², q = b²-c², r = c²-a². Since p+q+r = 0, p³+q³+r³ = 3pqr. Similarly s = a-b, t = b-c, u = c-a with s+t+u = 0 gives s³+t³+u³ = 3stu. Result = 3pqr/(3stu) = (a+b)(b+c)(c+a) since each numerator factor includes (a+b) etc.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 24,
-    "question": "If x = 2 + 2^(2/3) + 2^(1/3), find x³ - 6x² + 6x + 2.",
-    "options": [
-      "0",
-      "2",
-      "4",
-      "6"
-    ],
-    "correct": 2,
-    "explanation": "Let t = 2^(1/3). Then x-2 = t+t². Cubing both sides and using t³ = 2: (x-2)³ = 6+6(t+t²) = 6+6(x-2) = 6x-6. So x³-6x²+12x-8 = 6x-6, giving x³-6x²+6x = 2, thus x³-6x²+6x+2 = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 25,
-    "question": "For x³ - 6x² + 11x - 6 = 0, if the product of two roots is 2, find all roots.",
-    "options": [
-      "1, 2, 3",
-      "2, 1, 6",
-      "1, 2, 4",
-      "2, 3, 6"
-    ],
-    "correct": 0,
-    "explanation": "Sum of roots = 6, sum of products taken two at a time = 11, product of all roots = 6. Trying 1,2,3: sum = 6, pairwise sums = 2+3+6 = 11, product = 6. Pair with product 2 is (1,2). The roots are 1, 2, 3.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 26,
-    "question": "If 3^(x-y) = 27 and 3^(x+y) = 243, find x.",
-    "options": [
-      "4",
-      "5",
-      "3",
-      "6"
-    ],
-    "correct": 0,
-    "explanation": "3^(x-y) = 3³ gives x-y = 3. 3^(x+y) = 3⁵ gives x+y = 5. Adding: 2x = 8, x = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 27,
-    "question": "Simplify: (a + b + c)³ - a³ - b³ - c³",
-    "options": [
-      "3(a+b)(b+c)(c+a)",
-      "3abc",
-      "3(a²b + b²c + c²a)",
-      "6abc"
-    ],
-    "correct": 0,
-    "explanation": "(a+b+c)³ - a³ - b³ - c³ = 3(a+b)(b+c)(c+a). This is a standard algebraic identity.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 28,
-    "question": "If log₂(x) + log₄(x) = 3, find x.",
-    "options": [
-      "4",
-      "8",
-      "2",
-      "16"
-    ],
-    "correct": 0,
-    "explanation": "log₄(x) = log₂(x)/2. So log₂(x) + log₂(x)/2 = 3. (3/2)log₂(x) = 3. log₂(x) = 2. x = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 29,
-    "question": "If x + y = 5 and x² + y² = 13, find x⁴ + y⁴.",
-    "options": [
-      "97",
-      "103",
-      "169",
-      "85"
-    ],
-    "correct": 0,
-    "explanation": "xy = ((x+y)² - (x²+y²))/2 = (25-13)/2 = 6. x⁴+y⁴ = (x²+y²)² - 2(xy)² = 169 - 72 = 97.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 30,
-    "question": "The number of real roots of x^(2/3) + x^(1/3) - 2 = 0 is:",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "0"
-    ],
-    "correct": 1,
-    "explanation": "Let t = x^(1/3). t² + t - 2 = 0. (t+2)(t-1) = 0. t = 1 or t = -2. x = 1 or x = -8. Both are real, so 2 real roots.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 31,
-    "question": "If a² + b² + c² = 20 and a + b + c = 8, find ab + bc + ca.",
-    "options": [
-      "22",
-      "20",
-      "44",
-      "14"
-    ],
-    "correct": 0,
-    "explanation": "(a+b+c)² = a²+b²+c²+2(ab+bc+ca). 64 = 20 + 2(ab+bc+ca). ab+bc+ca = 22.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 32,
-    "question": "Solve: 4^x - 3 × 2^x + 2 = 0",
-    "options": [
-      "x = 0 or x = 1",
-      "x = 1 only",
-      "x = 0 only",
-      "x = 0, 1, or 2"
-    ],
-    "correct": 0,
-    "explanation": "Let t = 2^x. t² - 3t + 2 = 0. (t-1)(t-2) = 0. t = 1 or t = 2. 2^x = 1 gives x = 0. 2^x = 2 gives x = 1.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 33,
-    "question": "If one root of x² + px + 12 = 0 is 4, what is the other root?",
-    "options": [
-      "3",
-      "-3",
-      "6",
-      "-6"
-    ],
-    "correct": 0,
-    "explanation": "Product of roots = 12. If one root is 4, other = 12/4 = 3.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 34,
-    "question": "If a^(1/3) + b^(1/3) + c^(1/3) = 0, find (a + b + c)³/(abc).",
-    "options": [
-      "3",
-      "9",
-      "27",
-      "81"
-    ],
-    "correct": 2,
-    "explanation": "If p+q+r = 0 then p³+q³+r³ = 3pqr. So a+b+c = 3(abc)^(1/3). Cubing: (a+b+c)³ = 27abc. So (a+b+c)³/abc = 27.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 35,
-    "question": "Find the value of 1/(1+x^(a-b)) + 1/(1+x^(b-a)).",
-    "options": [
-      "x^a",
-      "x^b",
-      "1",
-      "0"
-    ],
-    "correct": 2,
-    "explanation": "1/(1+x^(a-b)) + 1/(1+x^(b-a)) = 1/(1+x^(a-b)) + x^(a-b)/(x^(a-b)+1) = (1+x^(a-b))/(1+x^(a-b)) = 1.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 36,
-    "question": "If the roots of 3x² - 6x + 2 = 0 are α and β, find α/β + β/α.",
-    "options": [
-      "2",
-      "4",
-      "3",
-      "5"
-    ],
-    "correct": 1,
-    "explanation": "α+β = 2, αβ = 2/3. α/β + β/α = (α²+β²)/(αβ) = ((α+β)² - 2αβ)/(αβ) = (4 - 4/3)/(2/3) = (8/3)/(2/3) = 4.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 37,
-    "question": "If x² + y² + z² = xy + yz + zx, find (x+y)/z.",
-    "options": [
-      "1",
-      "2",
-      "-1",
-      "0"
-    ],
-    "correct": 1,
-    "explanation": "x²+y²+z²-xy-yz-zx = 0 implies (x-y)²+(y-z)²+(z-x)² = 0, so x = y = z. Therefore (x+y)/z = 2z/z = 2.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 38,
-    "question": "If 5^(x-2) × 3^(2x-3) = 135, find x.",
-    "options": [
-      "3",
-      "2",
-      "4",
-      "5"
-    ],
-    "correct": 0,
-    "explanation": "135 = 5 × 27 = 5¹ × 3³. So 5^(x-2) = 5¹ gives x-2 = 1, x = 3. Verify: 3^(2(3)-3) = 3³ = 27. 5¹ × 27 = 135. Confirmed.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 39,
-    "question": "If p(x) = x⁴ + x³ - 7x² - x + 6, find p(2).",
-    "options": [
-      "0",
-      "4",
-      "6",
-      "8"
-    ],
-    "correct": 0,
-    "explanation": "p(2) = 16 + 8 - 28 - 2 + 6 = 0. So x = 2 is a root of the polynomial.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 40,
-    "question": "The equation x² - 2ax + a² - 1 = 0 has roots between -2 and 4. Find the range of a.",
-    "options": [
-      "-1 < a < 3",
-      "0 < a < 2",
-      "-1 ≤ a ≤ 3",
-      "a > 0"
-    ],
-    "correct": 0,
-    "explanation": "(x-a)² = 1, so x = a+1 or x = a-1. For both roots between -2 and 4: -2 < a-1 and a+1 < 4, giving a > -1 and a < 3. So -1 < a < 3.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 41,
-    "question": "If 2x + 3y = 8 and xy = 2, find 8x³ + 27y³.",
-    "options": [
-      "440",
-      "152",
-      "368",
-      "224"
-    ],
-    "correct": 3,
-    "explanation": "8x³+27y³ = (2x+3y)(4x²-6xy+9y²). 4x²+9y² = (2x+3y)² - 12xy = 64-24 = 40. So 4x²-6xy+9y² = 40-12 = 28. Result = 8 × 28 = 224.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 42,
-    "question": "If a, b, c are in AP and a² + b² + c² = 83, ab + bc + ca = 71, find b.",
-    "options": [
-      "5",
-      "4",
-      "3",
-      "6"
-    ],
-    "correct": 0,
-    "explanation": "In AP: a+c = 2b. (a+b+c)² = 83 + 142 = 225. a+b+c = 15. So 3b = 15, b = 5.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 43,
-    "question": "If x - 1/x = 3, find x⁴ + 1/x⁴.",
-    "options": [
-      "123",
-      "121",
-      "119",
-      "117"
-    ],
-    "correct": 2,
-    "explanation": "x²+1/x² = (x-1/x)²+2 = 9+2 = 11. x⁴+1/x⁴ = (x²+1/x²)²-2 = 121-2 = 119.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 44,
-    "question": "If (a² + 1)/a = 4, find (a⁶ + 1)/a³.",
-    "options": [
-      "44",
-      "64",
-      "52",
-      "76"
-    ],
-    "correct": 2,
-    "explanation": "a + 1/a = 4. a³ + 1/a³ = (a+1/a)³ - 3(a+1/a) = 64 - 12 = 52. So (a⁶+1)/a³ = 52.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 45,
-    "question": "If the roots of ax² + bx + c = 0 are reciprocals of each other, which condition holds?",
-    "options": [
-      "a = b",
-      "b = c",
-      "a = c",
-      "b² = 4ac"
-    ],
-    "correct": 2,
-    "explanation": "If roots are r and 1/r, product = r × (1/r) = 1 = c/a. So a = c.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 46,
-    "question": "Find the value of (x^a / x^b)^(a+b) × (x^b / x^c)^(b+c) × (x^c / x^a)^(c+a).",
-    "options": [
-      "x^(abc)",
-      "0",
-      "1",
-      "x"
-    ],
-    "correct": 2,
-    "explanation": "= x^((a-b)(a+b)) × x^((b-c)(b+c)) × x^((c-a)(c+a)) = x^(a²-b²+b²-c²+c²-a²) = x⁰ = 1.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 47,
-    "question": "If x² - 3|x| + 2 = 0, find the sum of all roots.",
-    "options": [
-      "3",
-      "6",
-      "0",
-      "-3"
-    ],
-    "correct": 2,
-    "explanation": "Let t = |x| ≥ 0. t² - 3t + 2 = 0. (t-1)(t-2) = 0. t = 1 or t = 2. x = ±1, ±2. Sum = 1+(-1)+2+(-2) = 0.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 48,
-    "question": "Find the condition for a₁x + b₁ = 0 and a₂x + b₂ = 0 to have a common root.",
-    "options": [
-      "a₁ + b₁ = a₂ + b₂",
-      "a₁a₂ = b₁b₂",
-      "a₁b₂ = a₂b₁",
-      "a₁/b₁ = a₂/b₂"
-    ],
-    "correct": 2,
-    "explanation": "For linear equations, common root means same solution: -b₁/a₁ = -b₂/a₂, which gives a₁b₂ = a₂b₁.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 49,
-    "question": "Simplify: (x² - 5x + 6)/(x² - 4x + 3) × (x² - 3x + 2)/(x² - 6x + 8)",
-    "options": [
-      "1",
-      "(x-2)/(x-4)",
-      "(x-3)/(x-1)",
-      "x/(x-4)"
-    ],
-    "correct": 1,
-    "explanation": "Factoring: ((x-2)(x-3))/((x-1)(x-3)) × ((x-1)(x-2))/((x-2)(x-4)). Canceling common factors gives (x-2)/(x-4).",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 50,
-    "question": "If α, β, γ are roots of x³ - 6x² + 11x - 6 = 0, find α²β² + β²γ² + γ²α².",
-    "options": [
-      "121",
-      "85",
-      "49",
-      "36"
-    ],
-    "correct": 2,
-    "explanation": "αβ+βγ+γα = 11, αβγ = 6, α+β+γ = 6. (αβ+βγ+γα)² = α²β²+β²γ²+γ²α² + 2αβγ(α+β+γ). 121 = result + 2(6)(6) = result + 72. Result = 49.",
-    "difficulty": "Hard"
-  },
-  {
-    "id": 51,
-    "question": "If x = (4 + √15)^(1/2) + (4 - √15)^(1/2), find x².",
-    "options": [
-      "8 + 2√15",
-      "8",
-      "10",
-      "6"
-    ],
-    "correct": 2,
-    "explanation": "x² = (4+√15) + (4-√15) + 2√((4+√15)(4-√15)) = 8 + 2√(16-15) = 8 + 2 = 10.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 52,
-    "question": "The equation x⁴ - 5x² + 4 = 0 has how many real roots?",
-    "options": [
-      "2",
-      "4",
-      "0",
-      "1"
-    ],
-    "correct": 1,
-    "explanation": "Let t = x². t² - 5t + 4 = 0. (t-1)(t-4) = 0. t = 1 or t = 4. x² = 1 gives x = ±1. x² = 4 gives x = ±2. Total 4 real roots.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 53,
-    "question": "If a + b + c = 6, a² + b² + c² = 14, a³ + b³ + c³ = 36, find abc.",
-    "options": [
-      "8",
-      "4",
-      "6",
-      "12"
-    ],
-    "correct": 2,
-    "explanation": "ab+bc+ca = ((a+b+c)²-(a²+b²+c²))/2 = (36-14)/2 = 11. Using a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca): 36-3abc = 6(14-11) = 18. 3abc = 18. abc = 6.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 54,
-    "question": "Find the minimum value of x² + y² subject to x + y = 10.",
-    "options": [
-      "100",
-      "50",
-      "25",
-      "200"
-    ],
-    "correct": 1,
-    "explanation": "y = 10-x. f(x) = x² + (10-x)² = 2x² - 20x + 100. f'(x) = 4x - 20 = 0 gives x = 5. Minimum = 25 + 25 = 50.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 55,
-    "question": "The number of solutions of |x - 1| + |x - 2| = 3 is:",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "Infinite"
-    ],
-    "correct": 1,
-    "explanation": "For x ≥ 2: (x-1)+(x-2) = 3, 2x = 6, x = 3. For x ≤ 1: (1-x)+(2-x) = 3, 3-2x = 3, x = 0. For 1 < x < 2: (x-1)+(2-x) = 1 ≠ 3. Two solutions: x = 0 and x = 3.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 56,
-    "question": "Find the sum of the series: 1/(1·2) + 1/(2·3) + 1/(3·4) + ... + 1/(99·100).",
-    "options": [
-      "100/101",
-      "1/100",
-      "99/100",
-      "49/50"
-    ],
-    "correct": 2,
-    "explanation": "Each term 1/(n(n+1)) = 1/n - 1/(n+1). Telescoping: (1-1/2)+(1/2-1/3)+...+(1/99-1/100) = 1 - 1/100 = 99/100.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 57,
-    "question": "If α, β are roots of x² + x + 1 = 0, find α¹⁵ + β¹⁵.",
-    "options": [
-      "1",
-      "-1",
-      "2",
-      "0"
-    ],
-    "correct": 2,
-    "explanation": "The roots are complex cube roots of unity ω and ω². Since ω³ = 1, ω¹⁵ = (ω³)⁵ = 1 and (ω²)¹⁵ = ω³⁰ = 1. Therefore α¹⁵ + β¹⁵ = 2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 58,
-    "question": "If x + y + z = 1, x² + y² + z² = 2, x³ + y³ + z³ = 3, find x⁴ + y⁴ + z⁴.",
-    "options": [
-      "4",
-      "7/2",
-      "25/6",
-      "25/4"
-    ],
-    "correct": 2,
-    "explanation": "xy+yz+zx = (1-2)/2 = -1/2. For xyz: 3-3xyz = 1(2+1/2) = 5/2, so xyz = 1/6. Newton's identity: p₄ = s₁p₃ - s₂p₂ + s₃p₁ = 1(3)-(-1/2)(2)+(1/6)(1) = 3+1+1/6 = 25/6.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 59,
-    "question": "If α and β are roots of x² - x - 1 = 0, find α⁵ + β⁵.",
-    "options": [
-      "18",
-      "7",
-      "11",
-      "29"
-    ],
-    "correct": 2,
-    "explanation": "α+β = 1, αβ = -1. α²+β² = 3. α³+β³ = 4. α⁴+β⁴ = 7. α⁵+β⁵ = (α+β)(α⁴+β⁴) - αβ(α³+β³) = 7+4 = 11.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 60,
-    "question": "If the polynomial x³ + ax + b is divisible by (x - 1)², find a and b.",
-    "options": [
-      "a = -3, b = -2",
-      "a = 3, b = -2",
-      "a = -3, b = 2",
-      "a = 1, b = -2"
-    ],
-    "correct": 2,
-    "explanation": "If (x-1)² divides p(x), then p(1) = 0 and p'(1) = 0. p(1) = 1+a+b = 0. p'(x) = 3x²+a. p'(1) = 3+a = 0, so a = -3. Then b = 2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 61,
-    "question": "Find the value of √(7 + 4√3) - √(7 - 4√3).",
-    "options": [
-      "2",
-      "2√3",
-      "4",
-      "4√3"
-    ],
-    "correct": 1,
-    "explanation": "7+4√3 = (2+√3)² and 7-4√3 = (2-√3)². So the expression = (2+√3) - (2-√3) = 2√3.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 62,
-    "question": "If the AM and GM of two numbers are 10 and 8 respectively, find their HM.",
-    "options": [
-      "6",
-      "5",
-      "6.4",
-      "9"
-    ],
-    "correct": 2,
-    "explanation": "AM × HM = GM². HM = GM²/AM = 64/10 = 6.4.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 63,
-    "question": "Solve the system: x + y + z = 6, xy + yz + zx = 11, xyz = 6.",
-    "options": [
-      "1, 1, 4",
-      "2, 2, 2",
-      "1, 2, 3",
-      "0, 3, 3"
-    ],
-    "correct": 2,
-    "explanation": "x, y, z are roots of t³ - 6t² + 11t - 6 = 0 = (t-1)(t-2)(t-3). So x, y, z = 1, 2, 3.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 64,
-    "question": "If (2+√3)^x + (2-√3)^x = 4, find x.",
-    "options": [
-      "±2",
-      "0 only",
-      "±1",
-      "1 only"
-    ],
-    "correct": 2,
-    "explanation": "Let t = (2+√3)^x. Since (2+√3)(2-√3) = 1, the other term is 1/t. t + 1/t = 4. t² - 4t + 1 = 0. t = 2±√3. So x = ±1.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 65,
-    "question": "If a + b = 2c and 1/a + 1/b = 2/c, find a/b.",
-    "options": [
-      "-1",
-      "1",
-      "2",
-      "1/2"
-    ],
-    "correct": 1,
-    "explanation": "(a+b)/(ab) = 2/c. Since a+b = 2c: 2c/(ab) = 2/c. c² = ab. Also (a-b)² = (a+b)²-4ab = 4c²-4c² = 0. So a = b and a/b = 1.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 66,
-    "question": "If p and q are roots of x² + px + q = 0 (q ≠ 0), find p.",
-    "options": [
-      "-2",
-      "-1",
-      "2",
-      "1"
-    ],
-    "correct": 3,
-    "explanation": "Sum: p + q = -p, so q = -2p. Product: pq = q. Since q ≠ 0: p = 1. Then q = -2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 67,
-    "question": "If x² + 5y² + z² = 2y(2x + z), find the relationship between x, y, z.",
-    "options": [
-      "No real solution",
-      "x = y, z = 2y",
-      "x + z = 2y",
-      "x = 2y, z = y"
-    ],
-    "correct": 3,
-    "explanation": "Rearranging: x²-4xy+4y² + y²-2yz+z² = 0. (x-2y)²+(y-z)² = 0. Both squares must be zero: x = 2y and z = y.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 68,
-    "question": "The number of positive integral solutions of x² - y² = 105 is:",
-    "options": [
-      "2",
-      "4",
-      "6",
-      "8"
-    ],
-    "correct": 1,
-    "explanation": "(x+y)(x-y) = 105. Both factors same parity (both odd). Factor pairs: (105,1), (35,3), (21,5), (15,7). Each gives valid positive x,y. That is 4 solutions.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 69,
-    "question": "If (a-b)³ + (b-c)³ + (c-a)³ = k(a-b)(b-c)(c-a), find k.",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "9"
-    ],
-    "correct": 2,
-    "explanation": "Since (a-b)+(b-c)+(c-a) = 0, by the identity p³+q³+r³ = 3pqr when p+q+r = 0, we get k = 3.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 70,
-    "question": "If x = √(6 + √(6 + √(6 + ...))), find x.",
-    "options": [
-      "2",
-      "3",
-      "6",
-      "√6"
-    ],
-    "correct": 1,
-    "explanation": "x = √(6+x). x² = 6+x. x²-x-6 = 0. (x-3)(x+2) = 0. x = 3 (positive value).",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 71,
-    "question": "If x = (√(a+b) + √(a-b))/(√(a+b) - √(a-b)), express x in simplified form.",
-    "options": [
-      "(a²-b²)/b²",
-      "(a - √(a²-b²))/b",
-      "a/b",
-      "(a + √(a²-b²))/b"
-    ],
-    "correct": 3,
-    "explanation": "Rationalizing by multiplying by (√(a+b)+√(a-b))/(√(a+b)+√(a-b)): numerator = (a+b)+(a-b)+2√(a²-b²) = 2a+2√(a²-b²). Denominator = (a+b)-(a-b) = 2b. Result = (a+√(a²-b²))/b.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 72,
-    "question": "Simplify: ³√(2 + √5) + ³√(2 - √5)",
-    "options": [
-      "-1",
-      "³√4",
-      "0",
-      "1"
-    ],
-    "correct": 3,
-    "explanation": "Let s = ³√(2+√5) + ³√(2-√5). s³ = 4 + 3·³√((4-5))·s = 4-3s. s³+3s-4 = 0. (s-1)(s²+s+4) = 0. Since s²+s+4 > 0, s = 1.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 73,
-    "question": "If 2^x = 3^y = 12^z, find 1/z in terms of 1/x and 1/y.",
-    "options": [
-      "1/x + 2/y",
-      "2/x + 1/y",
-      "1/x + 1/y",
-      "2/x + 2/y"
-    ],
-    "correct": 1,
-    "explanation": "Let k = 2^x = 3^y = 12^z. 2 = k^(1/x), 3 = k^(1/y). 12 = 2²×3 = k^(2/x+1/y). Also 12 = k^(1/z). So 1/z = 2/x + 1/y.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 74,
-    "question": "If (a/b) + (b/a) = 1, find a³/b³ + b³/a³.",
-    "options": [
-      "2",
-      "1",
-      "-1",
-      "-2"
-    ],
-    "correct": 3,
-    "explanation": "Let t = a/b + b/a = 1. Then a³/b³ + b³/a³ = t³ - 3t = 1 - 3 = -2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 75,
-    "question": "The equation x³ - 3x + 2 = 0 has roots:",
-    "options": [
-      "1, 2, -3",
-      "1, -1, 2",
-      "-1, -1, 2",
-      "1, 1, -2"
-    ],
-    "correct": 3,
-    "explanation": "f(1) = 1-3+2 = 0. Factor: (x-1)(x²+x-2) = (x-1)(x+2)(x-1) = (x-1)²(x+2) = 0. Roots: 1, 1, -2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 76,
-    "question": "If x + y = a and xy = b, find x⁴ + y⁴ in terms of a and b.",
-    "options": [
-      "a⁴ - 4a²b + 2b²",
-      "a⁴ - 4ab + b²",
-      "(a² - 2b)² - 2b²",
-      "Both A and C"
-    ],
-    "correct": 3,
-    "explanation": "x²+y² = a²-2b. x⁴+y⁴ = (x²+y²)²-2(xy)² = (a²-2b)²-2b² = a⁴-4a²b+4b²-2b² = a⁴-4a²b+2b². Options A and C are equivalent.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 77,
-    "question": "If α, β are roots of ax² + bx + c = 0, find the equation whose roots are α² and β².",
-    "options": [
-      "a²x² + b²x + c² = 0",
-      "a²x² + (b²-2ac)x + c² = 0",
-      "ax² + bx + c² = 0",
-      "a²x² - (b²-2ac)x + c² = 0"
-    ],
-    "correct": 3,
-    "explanation": "Sum of new roots: α²+β² = (b²-2ac)/a². Product: α²β² = c²/a². Equation: a²x²-(b²-2ac)x+c² = 0.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 78,
-    "question": "Find the maximum value of (6-x)(x+4) for real x.",
-    "options": [
-      "30",
-      "24",
-      "20",
-      "25"
-    ],
-    "correct": 3,
-    "explanation": "f(x) = -x²+2x+24. f'(x) = -2x+2 = 0, x = 1. f(1) = -1+2+24 = 25. Or by AM-GM: max when 6-x = x+4, x = 1, value = 5×5 = 25.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 79,
-    "question": "If a, b, c are positive reals with abc = 1, find the minimum value of a + b + c.",
-    "options": [
-      "1",
-      "3",
-      "√3",
-      "3√3"
-    ],
-    "correct": 1,
-    "explanation": "By AM-GM inequality: (a+b+c)/3 ≥ (abc)^(1/3) = 1. So a+b+c ≥ 3. Minimum is 3 when a = b = c = 1.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 80,
-    "question": "If x = (a²-b²)/(a²+b²), find (1+x)/(1-x).",
-    "options": [
-      "(a+b)/(a-b)",
-      "b²/a²",
-      "a/b",
-      "a²/b²"
-    ],
-    "correct": 3,
-    "explanation": "1+x = 2a²/(a²+b²). 1-x = 2b²/(a²+b²). (1+x)/(1-x) = a²/b².",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 81,
-    "question": "If the roots of x³ - px² + qx - r = 0 are in GP, find the middle root.",
-    "options": [
-      "q/p",
-      "p/3",
-      "(r/p)^(1/2)",
-      "r^(1/3)"
-    ],
-    "correct": 3,
-    "explanation": "Let roots be a/d, a, ad. Product = a³ = r, so a = r^(1/3). The middle root is the cube root of r.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 82,
-    "question": "Find the value of 1/(a-b) + 1/(a+b) + 2a/(a²+b²) + 4a³/(a⁴+b⁴).",
-    "options": [
-      "1/(a-b)",
-      "8a⁷/(a⁸+b⁸)",
-      "4a³/(a⁴-b⁴)",
-      "8a⁷/(a⁸-b⁸)"
-    ],
-    "correct": 3,
-    "explanation": "Combining step by step: 1/(a-b)+1/(a+b) = 2a/(a²-b²). Then +2a/(a²+b²) = 4a³/(a⁴-b⁴). Then +4a³/(a⁴+b⁴) = 8a⁷/(a⁸-b⁸).",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 83,
-    "question": "If the sum of n terms of a GP is (2ⁿ - 1), find the common ratio.",
-    "options": [
-      "3",
-      "2",
-      "1/2",
-      "4"
-    ],
-    "correct": 1,
-    "explanation": "nth term = Sn - S(n-1) = (2ⁿ-1)-(2^(n-1)-1) = 2^(n-1). First term = 1. Ratio = T2/T1 = 2/1 = 2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 84,
-    "question": "If a/(b+c) + b/(c+a) + c/(a+b) = 1, find a²/(b+c) + b²/(c+a) + c²/(a+b).",
-    "options": [
-      "a + b + c",
-      "0",
-      "1",
-      "abc"
-    ],
-    "correct": 1,
-    "explanation": "Multiply the given equation by (a+b+c): a(a+b+c)/(b+c)+b(a+b+c)/(c+a)+c(a+b+c)/(a+b) = a+b+c. Expanding each: a²/(b+c)+a + b²/(c+a)+b + c²/(a+b)+c = a+b+c. So a²/(b+c)+b²/(c+a)+c²/(a+b) = 0.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 85,
-    "question": "If (x-a)(x-b) = 1 where a, b are integers and a ≠ b, find (x-a)+(x-b).",
-    "options": [
-      "2x - a - b",
-      "±2",
-      "a + b",
-      "0"
-    ],
-    "correct": 3,
-    "explanation": "Since a ≠ b are integers and (x-a)(x-b) = 1, either both factors are 1 or both are -1. x-a = 1, x-b = -1 gives b-a = 2 (or vice versa). Sum = (x-a)+(x-b) = 1+(-1) = 0.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 86,
-    "question": "If a + b + c = 0, find (b+c)²/(3bc) + (c+a)²/(3ca) + (a+b)²/(3ab).",
-    "options": [
-      "0",
-      "1",
-      "3",
-      "-1"
-    ],
-    "correct": 1,
-    "explanation": "Since a+b+c = 0: b+c = -a, c+a = -b, a+b = -c. Expression = a²/(3bc) + b²/(3ca) + c²/(3ab) = (a³+b³+c³)/(3abc). Since a+b+c = 0, a³+b³+c³ = 3abc. Result = 3abc/(3abc) = 1.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 87,
-    "question": "Find the number of integral values of k for which x² + kx + (k+5) = 0 has integral roots.",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "correct": 1,
-    "explanation": "For integral roots, D = k²-4(k+5) = k²-4k-20 must be a perfect square. Let k²-4k-20 = m². (k-2)²-24 = m². (k-2-m)(k-2+m) = 24. Testing factor pairs of 24 with same parity: (2,12) gives k-2 = 7, m = 5, k = 9. (-2,-12) gives k-2 = -7, m = -5, k = -5. So 2 values.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 88,
-    "question": "If x² + 5y² + z² = 2y(2x + z), find x + y + z when y = 2.",
-    "options": [
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "correct": 1,
-    "explanation": "From the identity (x-2y)²+(y-z)² = 0: x = 2y and z = y. With y = 2: x = 4, z = 2. So x + y + z = 8.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 89,
-    "question": "If x + y + z = 0 and x² + y² + z² = 6, find x⁴ + y⁴ + z⁴.",
-    "options": [
-      "9",
-      "12",
-      "36",
-      "18"
-    ],
-    "correct": 3,
-    "explanation": "(x+y+z)² = x²+y²+z²+2(xy+yz+zx) = 0. So xy+yz+zx = -3. (x²+y²+z²)² = x⁴+y⁴+z⁴+2(x²y²+y²z²+z²x²). (xy+yz+zx)² = x²y²+y²z²+z²x²+2xyz(x+y+z) = x²y²+y²z²+z²x². So x²y²+y²z²+z²x² = 9. x⁴+y⁴+z⁴ = 36-18 = 18.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 90,
-    "question": "Solve: 9^x + 6^x = 2 × 4^x",
-    "options": [
-      "No real solution",
-      "x = -1",
-      "x = 1",
-      "x = 0"
-    ],
-    "correct": 3,
-    "explanation": "Divide by 4^x: (9/4)^x + (3/2)^x = 2. Let t = (3/2)^x. t² + t - 2 = 0. (t+2)(t-1) = 0. t = 1 (t > 0). (3/2)^x = 1 gives x = 0.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 91,
-    "question": "If a^(1/2) × b^(-1) × c^(2/3) = 1 and a^(1/3) × b^(1/2) × c^(-1) = 1, find abc.",
-    "options": [
-      "Cannot determine",
-      "0",
-      "-1",
-      "1"
-    ],
-    "correct": 3,
-    "explanation": "Taking logs and solving the system of equations in log a, log b, log c shows that log a + log b + log c = 0, so abc = 1.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 92,
-    "question": "If a + b + c = 0 and a² + b² + c² = 6, find a⁴ + b⁴ + c⁴.",
-    "options": [
-      "9",
-      "12",
-      "36",
-      "18"
-    ],
-    "correct": 3,
-    "explanation": "Since a+b+c = 0: (a+b+c)² = a²+b²+c²+2(ab+bc+ca) = 0, so ab+bc+ca = -3. (a²+b²+c²)² = a⁴+b⁴+c⁴+2(a²b²+b²c²+c²a²). (ab+bc+ca)² = a²b²+b²c²+c²a² + 2abc(a+b+c) = a²b²+b²c²+c²a² = 9. So a⁴+b⁴+c⁴ = 36-18 = 18.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 93,
-    "question": "If the quadratic (a²-5a+3)x² + (3a-1)x + 2 = 0 has roots of opposite signs, which must be true?",
-    "options": [
-      "a²-5a+3 > 0",
-      "a²-5a+3 < 0",
-      "3a-1 > 0",
-      "3a-1 < 0"
-    ],
-    "correct": 1,
-    "explanation": "For roots of opposite signs, product of roots < 0: 2/(a²-5a+3) < 0. So a²-5a+3 < 0.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 94,
-    "question": "Find the value of (1/(a-b) + 1/(b-c))/(1/(a-b) - 1/(b-c)) when a, b, c are in AP.",
-    "options": [
-      "0",
-      "1",
-      "-1",
-      "Undefined"
-    ],
-    "correct": 3,
-    "explanation": "In AP: a-b = b-c = d (common difference). Numerator = 1/d + 1/d = 2/d. Denominator = 1/d - 1/d = 0. The expression is undefined.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 95,
-    "question": "If x² - 3|x| + 2 ≤ 0, find the solution set.",
-    "options": [
-      "-1 ≤ x ≤ 1",
-      "-2 ≤ x ≤ 2",
-      "1 ≤ x ≤ 2",
-      "-2 ≤ x ≤ -1 or 1 ≤ x ≤ 2"
-    ],
-    "correct": 3,
-    "explanation": "Let t = |x|. t²-3t+2 ≤ 0. (t-1)(t-2) ≤ 0. 1 ≤ t ≤ 2, i.e., 1 ≤ |x| ≤ 2. So -2 ≤ x ≤ -1 or 1 ≤ x ≤ 2.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 96,
-    "question": "If a^x = b^y = (ab)^(xy/(x+y)), find which statement is always true.",
-    "options": [
-      "a = b",
-      "x = y",
-      "The equation always holds",
-      "x + y = xy"
-    ],
-    "correct": 2,
-    "explanation": "Let k = a^x = b^y. Then a = k^(1/x), b = k^(1/y). ab = k^(1/x+1/y). (ab)^(xy/(x+y)) = k^((1/x+1/y)·xy/(x+y)) = k^(((x+y)/(xy))·(xy/(x+y))) = k. This equals a^x = b^y = k always.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 97,
-    "question": "If x³ + y³ = 35 and x + y = 5, find xy.",
-    "options": [
-      "8",
-      "4",
-      "2",
-      "6"
-    ],
-    "correct": 3,
-    "explanation": "x³+y³ = (x+y)(x²-xy+y²) = (x+y)((x+y)²-3xy) = 5(25-3xy) = 35. 25-3xy = 7. 3xy = 18. xy = 6.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 98,
-    "question": "If log_a(b) + log_b(a) = 2, find a in terms of b.",
-    "options": [
-      "a = b or a = 1/b",
-      "a = b²",
-      "a = 1/b",
-      "a = b"
-    ],
-    "correct": 3,
-    "explanation": "Let log_a(b) = t. Then log_b(a) = 1/t. t + 1/t = 2. t² - 2t + 1 = 0. (t-1)² = 0. t = 1. So log_a(b) = 1, meaning a = b.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 99,
-    "question": "If 2x + 3y = 12 and xy = 6, find 8x³ + 27y³.",
-    "options": [
-      "648",
-      "1080",
-      "864",
-      "432"
-    ],
-    "correct": 3,
-    "explanation": "8x³+27y³ = (2x+3y)³ - 3·(2x)·(3y)·(2x+3y) = 12³ - 18(6)(12) = 1728 - 1296 = 432.",
-    "difficulty": "Very Hard"
-  },
-  {
-    "id": 100,
-    "question": "If (a+1/a)² = 3, find a⁶ + 1/a⁶.",
-    "options": [
-      "0",
-      "2",
-      "-2",
-      "1"
-    ],
-    "correct": 2,
-    "explanation": "a+1/a = ±√3. (a+1/a)² = 3, so a²+1/a² = 1. a³+1/a³ = (a+1/a)(a²+1/a²-1) = ±√3(0) = 0. a⁶+1/a⁶ = (a³+1/a³)²-2 = 0-2 = -2.",
-    "difficulty": "Very Hard"
-  }
-];
+export const easyMcqQuestions = [];
+
+export const mcqQuestions = [];

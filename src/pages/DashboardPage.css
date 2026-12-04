@@ -234,3 +234,104 @@
   .db-stat-value { font-size: 1.3rem; }
   .db-stat-card { padding: 14px; }
 }
+
+/* Practice tab */
+.db-practice-table-wrap { overflow-x: auto; }
+
+.db-practice-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.db-practice-table th,
+.db-practice-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.db-practice-table th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.db-practice-table a { color: var(--primary-light); }
+.db-practice-table td.correct { color: #22c55e; }
+.db-practice-table td.wrong { color: #ef4444; }
+
+.db-acc { font-weight: 700; }
+.db-acc.good { color: #22c55e; }
+.db-acc.mid { color: #f59e0b; }
+.db-acc.weak { color: #ef4444; }
+
+@media (max-width: 768px) {
+  .db-tabs { flex-wrap: wrap; overflow-x: visible; }
+  .db-tab { flex: 1 1 auto; text-align: center; }
+}
+
+/* Backup panel */
+.db-backup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.db-backup-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.db-backup-text strong { color: var(--text); font-size: 0.95rem; }
+
+.db-backup-actions { display: flex; gap: 10px; }
+
+.db-backup-btn {
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-section);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.db-backup-btn:hover { border-color: var(--primary); }
+
+.db-backup-msg {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--primary-light);
+}
+
+.db-revise-link {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 18px;
+  margin: 4px 0 8px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.db-revise-link:hover { opacity: 0.9; }

@@ -1,80 +1,10 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import * as speedTimeDistanceData from '../data/speedTimeDistance';
-import * as seriesReasoningData from '../data/seriesReasoning';
-import * as bloodRelationsData from '../data/bloodRelations';
-import * as codingDecodingData from '../data/codingDecoding';
-import * as syllogismData from '../data/syllogism';
-import * as inequalityData from '../data/inequality';
-import * as directionSenseData from '../data/directionSense';
-import * as puzzlesData from '../data/puzzles';
-import * as seatingArrangementData from '../data/seatingArrangement';
-import * as vocabularyData from '../data/vocabulary';
-import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
-import * as percentageData from '../data/percentage';
-import * as profitLossData from '../data/profitLoss';
-import * as timeWorkData from '../data/timeWork';
-import * as readingComprehensionData from '../data/readingComprehension';
-import * as grammarData from '../data/grammar';
-import * as sentenceCorrectionData from '../data/sentenceCorrection';
-import * as paraJumblesData from '../data/paraJumbles';
-import * as clozeTestData from '../data/clozeTest';
-import * as currentAffairsData from '../data/currentAffairs';
-import * as indianHistoryData from '../data/indianHistory';
-import * as geographyData from '../data/geography';
-import * as indianPolityData from '../data/indianPolity';
-import * as economyData from '../data/economy';
-import * as scienceData from '../data/science';
-import * as ratioAndProportionData from '../data/ratioAndProportion';
-import * as mixturesAlligationsData from '../data/mixturesAlligations';
-import * as probabilityData from '../data/probability';
-import * as permutationCombinationData from '../data/permutationCombination';
-import * as pipesCisternsData from '../data/pipesCisterns';
-import * as numberSystemData from '../data/numberSystem';
-import * as dataInterpretationData from '../data/dataInterpretation';
-import * as trigonometryData from '../data/trigonometry';
-import * as algebraData from '../data/algebra';
-import * as geometryData from '../data/geometry';
 import { subjects } from '../data/subjects';
+import PracticeQuestions from '../components/PracticeQuestions';
+import { usePracticeProgress } from '../utils/usePracticeProgress';
+import { useTopicData } from '../utils/useTopicData';
 import './TopicPage.css';
-
-const topicDataMap = {
-  'speed-time-distance': speedTimeDistanceData,
-  'series': seriesReasoningData,
-  'blood-relations': bloodRelationsData,
-  'coding-decoding': codingDecodingData,
-  'syllogism': syllogismData,
-  'inequality': inequalityData,
-  'direction-sense': directionSenseData,
-  'puzzles': puzzlesData,
-  'seating-arrangement': seatingArrangementData,
-  'vocabulary': vocabularyData,
-  'simple-compound-interest': simpleCompoundInterestData,
-  'percentage': percentageData,
-  'profit-loss': profitLossData,
-  'time-work': timeWorkData,
-  'reading-comprehension': readingComprehensionData,
-  'grammar': grammarData,
-  'sentence-correction': sentenceCorrectionData,
-  'para-jumbles': paraJumblesData,
-  'cloze-test': clozeTestData,
-  'current-affairs': currentAffairsData,
-  'indian-history': indianHistoryData,
-  'geography': geographyData,
-  'indian-polity': indianPolityData,
-  'economy': economyData,
-  'science': scienceData,
-  'ratio-proportion': ratioAndProportionData,
-  'mixtures-alligations': mixturesAlligationsData,
-  'probability': probabilityData,
-  'permutation-combination': permutationCombinationData,
-  'pipes-cisterns': pipesCisternsData,
-  'number-system': numberSystemData,
-  'data-interpretation': dataInterpretationData,
-  'trigonometry': trigonometryData,
-  'algebra': algebraData,
-  'geometry': geometryData,
-};
 
 const FAVORITES_KEY = 'examprep_favorites';
 
@@ -94,10 +24,16 @@ function saveFavorites(favs) {
 
 function TopicPage() {
   const { topicId } = useParams();
-  const data = topicDataMap[topicId] || {};
-  const { theory = [], formulas = [], wordList = [], sampleQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
+  const { data: loadedTopics, loading } = useTopicData([topicId]);
+  const data = loadedTopics[topicId] || {};
+  const { theory = [], formulas = [], wordList = [], sampleQuestions = [], practiceQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
 
   const isVocab = topicId === 'vocabulary';
+
+  const practiceProgress = usePracticeProgress(topicId);
+  const solvedSet = new Set(practiceProgress.solved);
+  const unsolvedPractice = practiceQuestions.filter(q => !solvedSet.has(q.id));
+  const solvedPractice = practiceQuestions.filter(q => solvedSet.has(q.id));
 
   const allTopics = subjects.flatMap(s => s.topics.map(t => ({ ...t, subjectId: s.id, subjectName: s.name })));
   const topicMeta = allTopics.find(t => t.id === topicId);
@@ -108,9 +44,11 @@ function TopicPage() {
       ? { id: 'wordlist', label: 'Word List', icon: '📖' }
       : { id: 'formulas', label: 'Formulas', icon: '📝' },
     { id: 'examples', label: 'Solved Examples', icon: '💡' },
-    { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
-    { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
-  ];
+    practiceQuestions.length > 0 && { id: 'practice', label: `Practice Questions (${unsolvedPractice.length})`, icon: '🧮' },
+    practiceQuestions.length > 0 && { id: 'solved', label: `Solved (${solvedPractice.length})`, icon: '✅' },
+    easyMcqQuestions.length > 0 && { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
+    mcqQuestions.length > 0 && { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
+  ].filter(Boolean);
 
   const [activeTab, setActiveTab] = useState('theory');
   const [expandedTheory, setExpandedTheory] = useState(0);
@@ -140,6 +78,11 @@ function TopicPage() {
       return updated;
     });
   }, [topicId]);
+
+  const practiceFavorite = {
+    isFav: (qId) => isFavorited(qId, 'practice'),
+    toggle: (qId) => toggleFavorite(qId, 'practice'),
+  };
 
   const isFavorited = (qId, section) => {
     return favorites.includes(`${topicId}_${section}_${qId}`);
@@ -246,6 +189,7 @@ function TopicPage() {
         ))}
       </div>
 
+      {loading && <p className="tp-subtitle">Loading…</p>}
       <div className="tp-content">
         {activeTab === 'theory' && (
           <div className="theory-section">
@@ -277,9 +221,9 @@ function TopicPage() {
             <div className="formula-grid">
               {formulas.map((f, idx) => (
                 <div key={idx} className="formula-card">
-                  <div className="formula-name">{f.name}</div>
+                  <div className="formula-name">{f.name || f.title}</div>
                   <div className="formula-expr">{f.formula}</div>
-                  <div className="formula-note">{f.note}</div>
+                  <div className="formula-note">{f.note || f.description}</div>
                 </div>
               ))}
             </div>
@@ -363,6 +307,28 @@ function TopicPage() {
               </div>
             ))}
           </div>
+        )}
+
+        {activeTab === 'solved' && (
+          <PracticeQuestions
+            key={`${topicId}-solved`}
+            questions={solvedPractice}
+            progress={practiceProgress}
+            favorite={practiceFavorite}
+            mode="solved"
+            emptyText="Nothing here yet. In Practice Questions, answer questions and use “Move to Solved”, “Move correct to Solved” or “Move all attempted to Solved”."
+          />
+        )}
+
+        {activeTab === 'practice' && (
+          <PracticeQuestions
+            key={topicId}
+            questions={unsolvedPractice}
+            progress={practiceProgress}
+            favorite={practiceFavorite}
+            mode="practice"
+            emptyText="All practice questions are in Solved. Use “Back to Practice” there to try them again."
+          />
         )}
 
         {(activeTab === 'easy-mcq' || activeTab === 'mcq') && (() => {

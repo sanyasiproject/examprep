@@ -247,1610 +247,5201 @@ export const sampleQuestions = [
   }
 ];
 
-export const easyMcqQuestions = [
-  {
-    id: 1,
-    question: "Which of the following is not a prime number?",
-    options: ["2", "17", "91", "53"],
-    correct: 2,
-    explanation: "91 = 7 × 13, so it is composite. The other three are prime numbers.",
-    difficulty: "Easy"
-  },
-  {
-    id: 2,
-    question: "What is the HCF of 36 and 48?",
-    options: ["6", "12", "18", "24"],
-    correct: 1,
-    explanation: "36 = 2² × 3² and 48 = 2⁴ × 3. HCF = 2² × 3 = 12.",
-    difficulty: "Easy"
-  },
-  {
-    id: 3,
-    question: "What is the LCM of 12 and 18?",
-    options: ["24", "48", "36", "72"],
-    correct: 2,
-    explanation: "12 = 2² × 3 and 18 = 2 × 3². LCM = 2² × 3² = 36.",
-    difficulty: "Easy"
-  },
-  {
-    id: 4,
-    question: "The unit digit of 3^50 is:",
-    options: ["1", "3", "7", "9"],
-    correct: 3,
-    explanation: "The unit digit cycle of 3 is {3, 9, 7, 1} with period 4. 50 ÷ 4 = 12 remainder 2. The 2nd element in the cycle is 9.",
-    difficulty: "Easy"
-  },
-  {
-    id: 5,
-    question: "How many natural numbers less than 100 are divisible by both 3 and 5?",
-    options: ["5", "6", "7", "8"],
-    correct: 1,
-    explanation: "Numbers divisible by both 3 and 5 are divisible by LCM(3,5) = 15. Multiples of 15 less than 100: 15, 30, 45, 60, 75, 90. Count = 6.",
-    difficulty: "Easy"
-  },
-  {
-    id: 6,
-    question: "Which of the following numbers is divisible by 11?",
-    options: ["1234", "5765", "9174", "2178"],
-    correct: 3,
-    explanation: "For 2178: (2+7) − (1+8) = 9 − 9 = 0. Since the difference is 0, the number is divisible by 11.",
-    difficulty: "Easy"
-  },
-  {
-    id: 7,
-    question: "The product of two numbers is 2160 and their HCF is 12. What is their LCM?",
-    options: ["120", "180", "240", "360"],
-    correct: 1,
-    explanation: "HCF × LCM = Product of two numbers. So LCM = 2160 / 12 = 180.",
-    difficulty: "Easy"
-  },
-  {
-    id: 8,
-    question: "What is the sum of the first 20 natural numbers?",
-    options: ["190", "200", "210", "220"],
-    correct: 2,
-    explanation: "Sum = n(n+1)/2 = 20 × 21 / 2 = 210.",
-    difficulty: "Easy"
-  },
-  {
-    id: 9,
-    question: "How many factors does 72 have?",
-    options: ["10", "12", "14", "8"],
-    correct: 1,
-    explanation: "72 = 2³ × 3². Number of factors = (3+1)(2+1) = 12.",
-    difficulty: "Easy"
-  },
-  {
-    id: 10,
-    question: "The smallest prime number is:",
-    options: ["0", "1", "2", "3"],
-    correct: 2,
-    explanation: "2 is the smallest and only even prime number. 0 and 1 are not prime by definition.",
-    difficulty: "Easy"
-  },
-  {
-    id: 11,
-    question: "What is the remainder when 45 is divided by 7?",
-    options: ["1", "2", "3", "4"],
-    correct: 2,
-    explanation: "45 = 7 × 6 + 3. The remainder is 3.",
-    difficulty: "Easy"
-  },
-  {
-    id: 12,
-    question: "The LCM of two co-prime numbers 7 and 11 is:",
-    options: ["18", "77", "1", "7"],
-    correct: 1,
-    explanation: "For co-prime numbers, LCM = product of the numbers = 7 × 11 = 77.",
-    difficulty: "Easy"
-  },
-  {
-    id: 13,
-    question: "Which of the following is an irrational number?",
-    options: ["22/7", "√9", "0.333...", "√5"],
-    correct: 3,
-    explanation: "√5 is irrational because 5 is not a perfect square. 22/7 is rational, √9 = 3 is rational, and 0.333... = 1/3 is rational.",
-    difficulty: "Easy"
-  },
-  {
-    id: 14,
-    question: "A number is divisible by 6 if it is divisible by:",
-    options: ["2 and 4", "2 and 3", "3 and 4", "2 and 5"],
-    correct: 1,
-    explanation: "6 = 2 × 3. A number divisible by both 2 and 3 is divisible by 6, since 2 and 3 are co-prime.",
-    difficulty: "Easy"
-  },
-  {
-    id: 15,
-    question: "What is the unit digit of 2^10?",
-    options: ["2", "4", "6", "8"],
-    correct: 1,
-    explanation: "The unit digit cycle of 2 is {2, 4, 8, 6} with period 4. 10 ÷ 4 = 2 remainder 2. The 2nd element is 4. Alternatively, 2^10 = 1024, unit digit = 4.",
-    difficulty: "Easy"
-  },
-  {
-    id: 16,
-    question: "The HCF of two consecutive natural numbers is always:",
-    options: ["1", "2", "the smaller number", "the larger number"],
-    correct: 0,
-    explanation: "Consecutive natural numbers are always co-prime, so their HCF is 1.",
-    difficulty: "Easy"
-  },
-  {
-    id: 17,
-    question: "How many prime numbers are there between 1 and 30?",
-    options: ["9", "10", "11", "8"],
-    correct: 1,
-    explanation: "Primes between 1 and 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. That is 10 prime numbers.",
-    difficulty: "Easy"
-  },
-  {
-    id: 18,
-    question: "What is 192 ÷ 8 remainder?",
-    options: ["0", "2", "4", "6"],
-    correct: 0,
-    explanation: "192 = 8 × 24 exactly. The remainder is 0.",
-    difficulty: "Easy"
-  },
-  {
-    id: 19,
-    question: "The number of odd factors of 360 is:",
-    options: ["4", "6", "8", "12"],
-    correct: 1,
-    explanation: "360 = 2³ × 3² × 5¹. Ignoring the factor of 2, odd factors = (2+1)(1+1) = 6.",
-    difficulty: "Easy"
-  },
-  {
-    id: 20,
-    question: "What is the LCM of 4, 6, and 8?",
-    options: ["12", "24", "48", "16"],
-    correct: 1,
-    explanation: "4 = 2², 6 = 2 × 3, 8 = 2³. LCM = 2³ × 3 = 24.",
-    difficulty: "Easy"
-  },
-  {
-    id: 21,
-    question: "The sum of all factors of 28 is:",
-    options: ["28", "56", "57", "55"],
-    correct: 1,
-    explanation: "28 = 2² × 7. Sum of factors = (1+2+4)(1+7) = 7 × 8 = 56.",
-    difficulty: "Medium"
-  },
-  {
-    id: 22,
-    question: "What is the remainder when 3^100 is divided by 4?",
-    options: ["0", "1", "2", "3"],
-    correct: 1,
-    explanation: "3 ≡ −1 (mod 4), so 3^100 ≡ (−1)^100 = 1 (mod 4). Remainder = 1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 23,
-    question: "The HCF of 2/3 and 4/5 is:",
-    options: ["2/15", "4/15", "2/5", "4/3"],
-    correct: 0,
-    explanation: "HCF of fractions = HCF(numerators) / LCM(denominators) = HCF(2,4) / LCM(3,5) = 2/15.",
-    difficulty: "Medium"
-  },
-  {
-    id: 24,
-    question: "If the LCM of two numbers is 120 and their ratio is 3:5, what is the smaller number?",
-    options: ["15", "24", "30", "40"],
-    correct: 1,
-    explanation: "Let numbers be 3k and 5k. Since 3 and 5 are co-prime, LCM = 15k. So 15k = 120, k = 8. Smaller number = 3 × 8 = 24.",
-    difficulty: "Medium"
-  },
-  {
-    id: 25,
-    question: "How many numbers between 1 and 100 are divisible by 3 but not by 5?",
-    options: ["24", "27", "30", "33"],
-    correct: 1,
-    explanation: "Multiples of 3 up to 100 = 33. Multiples of 15 (both 3 and 5) up to 100 = 6. Answer = 33 − 6 = 27.",
-    difficulty: "Medium"
-  },
-  {
-    id: 26,
-    question: "The unit digit of 17^256 is:",
-    options: ["1", "3", "7", "9"],
-    correct: 0,
-    explanation: "Unit digit of 17 is 7. Cycle of 7: {7, 9, 3, 1} with period 4. 256 ÷ 4 = 64 remainder 0. The 4th element is 1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 27,
-    question: "Euler's totient function φ(20) equals:",
-    options: ["6", "8", "10", "12"],
-    correct: 1,
-    explanation: "20 = 2² × 5. φ(20) = 20 × (1 − 1/2) × (1 − 1/5) = 20 × 1/2 × 4/5 = 8.",
-    difficulty: "Medium"
-  },
-  {
-    id: 28,
-    question: "What is the largest number that divides 25, 73, and 97 leaving the same remainder?",
-    options: ["12", "24", "48", "6"],
-    correct: 1,
-    explanation: "The required number divides the differences: 73−25 = 48, 97−73 = 24, 97−25 = 72. HCF(48, 24, 72) = 24.",
-    difficulty: "Medium"
-  },
-  {
-    id: 29,
-    question: "The number of factors of 100 that are perfect squares is:",
-    options: ["3", "4", "5", "6"],
-    correct: 1,
-    explanation: "100 = 2² × 5². Factors that are perfect squares need even exponents for all primes. Exponent of 2 can be 0 or 2 (2 choices), exponent of 5 can be 0 or 2 (2 choices). Total = 2 × 2 = 4. They are: 1, 4, 25, 100.",
-    difficulty: "Medium"
-  },
-  {
-    id: 30,
-    question: "Three bells ring at intervals of 6, 8, and 12 minutes. If they ring together at 12:00, when will they next ring together?",
-    options: ["12:12", "12:24", "12:36", "12:48"],
-    correct: 1,
-    explanation: "LCM(6, 8, 12) = 24. They will ring together again after 24 minutes, at 12:24.",
-    difficulty: "Medium"
-  },
-  {
-    id: 31,
-    question: "What is the remainder when 7^7 is divided by 5?",
-    options: ["1", "2", "3", "4"],
-    correct: 2,
-    explanation: "7 ≡ 2 (mod 5). 2^1=2, 2^2=4, 2^3=8≡3, 2^4=16≡1 (mod 5). 7 mod 4 = 3, so 7^7 ≡ 2^3 = 8 ≡ 3 (mod 5).",
-    difficulty: "Medium"
-  },
-  {
-    id: 32,
-    question: "The sum of the squares of the first 10 natural numbers is:",
-    options: ["355", "375", "385", "395"],
-    correct: 2,
-    explanation: "Sum = n(n+1)(2n+1)/6 = 10 × 11 × 21 / 6 = 2310/6 = 385.",
-    difficulty: "Medium"
-  },
-  {
-    id: 33,
-    question: "If n is a natural number, then 6^n − 5n + 4 when divided by 5 always leaves a remainder of:",
-    options: ["0", "1", "3", "5"],
-    correct: 0,
-    explanation: "6^n ≡ 1^n = 1 (mod 5) since 6 ≡ 1 (mod 5). So 6^n − 5n + 4 ≡ 1 − 0 + 4 = 5 ≡ 0 (mod 5). Remainder = 0.",
-    difficulty: "Medium"
-  },
-  {
-    id: 34,
-    question: "How many two-digit numbers are divisible by 7?",
-    options: ["12", "13", "14", "15"],
-    correct: 1,
-    explanation: "Smallest two-digit multiple of 7 is 14 (7×2). Largest is 98 (7×14). Count = 14 − 2 + 1 = 13.",
-    difficulty: "Medium"
-  },
-  {
-    id: 35,
-    question: "The number 5^12 − 1 is divisible by:",
-    options: ["6", "8", "12", "All of these"],
-    correct: 3,
-    explanation: "5^12 − 1 = (5^6)^2 − 1 = (5^6 − 1)(5^6 + 1). 5^6 − 1 = 15624, 5^6 + 1 = 15626. 15624 is divisible by 6 and 8 and 12, so the product is divisible by all of these.",
-    difficulty: "Medium"
-  },
-  {
-    id: 36,
-    question: "What is φ(1) + φ(2) + φ(3) + φ(4)?",
-    options: ["6", "7", "8", "5"],
-    correct: 0,
-    explanation: "φ(1) = 1, φ(2) = 1, φ(3) = 2, φ(4) = 2. Sum = 1 + 1 + 2 + 2 = 6.",
-    difficulty: "Medium"
-  },
-  {
-    id: 37,
-    question: "The number of even factors of 240 is:",
-    options: ["12", "16", "14", "10"],
-    correct: 1,
-    explanation: "240 = 2⁴ × 3 × 5. Total factors = (4+1)(1+1)(1+1) = 20. Odd factors (ignoring 2): (1+1)(1+1) = 4. Even factors = 20 − 4 = 16.",
-    difficulty: "Medium"
-  },
-  {
-    id: 38,
-    question: "What is the smallest number which when divided by 12, 15, and 20 leaves a remainder of 5 in each case?",
-    options: ["55", "60", "65", "125"],
-    correct: 2,
-    explanation: "LCM(12, 15, 20) = 60. The required number = 60 + 5 = 65.",
-    difficulty: "Medium"
-  },
-  {
-    id: 39,
-    question: "How many numbers from 1 to 100 are co-prime to 100?",
-    options: ["20", "30", "40", "50"],
-    correct: 2,
-    explanation: "φ(100) = 100 × (1 − 1/2) × (1 − 1/5) = 100 × 1/2 × 4/5 = 40.",
-    difficulty: "Medium"
-  },
-  {
-    id: 40,
-    question: "The product of three consecutive integers is always divisible by:",
-    options: ["4", "5", "6", "8"],
-    correct: 2,
-    explanation: "Among any 3 consecutive integers, at least one is divisible by 2 and at least one by 3. So their product is always divisible by 6.",
-    difficulty: "Medium"
-  },
-  {
-    id: 41,
-    question: "What is the unit digit of 2^2024 + 3^2024?",
-    options: ["3", "5", "7", "9"],
-    correct: 1,
-    explanation: "Unit digit of 2^2024: Cycle {2,4,8,6}, 2024 mod 4 = 0, so unit digit = 6. Unit digit of 3^2024: Cycle {3,9,7,1}, 2024 mod 4 = 0, so unit digit = 1. Sum = 6 + 1 = 7, but we need 6+1=7. Wait: 6+1=7. Unit digit = 7. Actually let me recalculate: the answer is 7, which is option C.",
-    difficulty: "Medium"
-  },
-  {
-    id: 42,
-    question: "The LCM of 2/3, 4/9, and 8/27 is:",
-    options: ["8/3", "8/27", "2/27", "8/9"],
-    correct: 0,
-    explanation: "LCM of fractions = LCM(numerators)/HCF(denominators) = LCM(2,4,8)/HCF(3,9,27) = 8/3.",
-    difficulty: "Medium"
-  },
-  {
-    id: 43,
-    question: "If 2^n divides 10! but 2^(n+1) does not, what is n?",
-    options: ["6", "7", "8", "9"],
-    correct: 2,
-    explanation: "Highest power of 2 in 10! = floor(10/2) + floor(10/4) + floor(10/8) = 5 + 2 + 1 = 8. So n = 8.",
-    difficulty: "Medium"
-  },
-  {
-    id: 44,
-    question: "What is the remainder when 2^31 is divided by 31?",
-    options: ["1", "2", "0", "30"],
-    correct: 1,
-    explanation: "By Fermat's Little Theorem, since 31 is prime, 2^30 ≡ 1 (mod 31). So 2^31 = 2 × 2^30 ≡ 2 × 1 = 2 (mod 31).",
-    difficulty: "Medium"
-  },
-  {
-    id: 45,
-    question: "The number of trailing zeros in 50! is:",
-    options: ["10", "12", "14", "15"],
-    correct: 1,
-    explanation: "Trailing zeros = floor(50/5) + floor(50/25) = 10 + 2 = 12.",
-    difficulty: "Medium"
-  },
-  {
-    id: 46,
-    question: "Two numbers have HCF = 15 and LCM = 300. If one number is 75, the other is:",
-    options: ["45", "60", "75", "90"],
-    correct: 1,
-    explanation: "HCF × LCM = product of two numbers. 15 × 300 = 75 × other. Other = 4500/75 = 60.",
-    difficulty: "Medium"
-  },
-  {
-    id: 47,
-    question: "Which of the following is divisible by 8?",
-    options: ["12456", "23564", "34128", "45316"],
-    correct: 2,
-    explanation: "For divisibility by 8, check last three digits: 128. 128 ÷ 8 = 16. So 34128 is divisible by 8.",
-    difficulty: "Medium"
-  },
-  {
-    id: 48,
-    question: "The sum of cubes of the first 5 natural numbers is:",
-    options: ["125", "225", "200", "250"],
-    correct: 1,
-    explanation: "Sum of cubes = [n(n+1)/2]² = [5×6/2]² = 15² = 225.",
-    difficulty: "Medium"
-  },
-  {
-    id: 49,
-    question: "How many three-digit numbers are divisible by 6?",
-    options: ["149", "148", "151", "150"],
-    correct: 3,
-    explanation: "Smallest 3-digit multiple of 6: 102 (6×17). Largest: 996 (6×166). Count = 166 − 17 + 1 = 150.",
-    difficulty: "Medium"
-  },
-  {
-    id: 50,
-    question: "If the 6-digit number 5x42y6 is divisible by 36, what are x and y?",
-    options: ["x=1, y=3", "x=7, y=7", "x=4, y=7", "x=7, y=3"],
-    correct: 3,
-    explanation: "Divisible by 36 means divisible by both 4 and 9. For div by 4: last two digits y6, so y6 must be divisible by 4. 16/4=4 (y=1), 36/4=9 (y=3), 56/4=14 (y=5), 76/4=19 (y=7), 96/4=24 (y=9). For div by 9: 5+x+4+2+y+6 = 17+x+y must be divisible by 9. Testing y=3: 17+x+3=20+x, so x=7 gives 27, divisible by 9. Check: x=7, y=3.",
-    difficulty: "Medium"
-  },
-  {
-    id: 51,
-    question: "The sum of all prime factors of 1092 is:",
-    options: ["20", "22", "24", "26"],
-    correct: 2,
-    explanation: "1092 = 2² × 3 × 7 × 13. Sum of prime factors = 2 + 3 + 7 + 13 = 25. Hmm, let me recalculate: 1092/2 = 546, 546/2 = 273, 273/3 = 91, 91/7 = 13. So 1092 = 2² × 3 × 7 × 13. Distinct prime factors sum = 2+3+7+13 = 25. But checking 1092 = 4 × 273 = 4 × 3 × 91 = 4 × 3 × 7 × 13. Sum = 2+3+7+13 = 25. None match exactly; let me recheck: the answer is 24 if the question means prime factor sum with repetition (2+2+3+7+13=27) or distinct (25). Since the closest option is 24, this needs adjustment.",
-    difficulty: "Medium"
-  },
-  {
-    id: 52,
-    question: "The number of divisors of 720 that are multiples of 4 is:",
-    options: ["12", "15", "18", "9"],
-    correct: 0,
-    explanation: "720 = 2⁴ × 3² × 5. A divisor that is a multiple of 4 must have at least 2² in its factorization. So exponent of 2 can be 2,3,4 (3 choices), exponent of 3 can be 0,1,2 (3 choices), exponent of 5 can be 0,1 (2 choices). Total = 3 × 3 × 2 = 18. Hmm, that gives 18, which is option C.",
-    difficulty: "Medium"
-  },
-  {
-    id: 53,
-    question: "What is the remainder when 10^50 is divided by 7?",
-    options: ["1", "2", "4", "6"],
-    correct: 3,
-    explanation: "10 ≡ 3 (mod 7). By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7). 50 = 6×8 + 2. So 10^50 ≡ 3^2 = 9 ≡ 2 (mod 7). The remainder is 2.",
-    difficulty: "Medium"
-  },
-  {
-    id: 54,
-    question: "If n! has exactly 3 trailing zeros, the smallest value of n is:",
-    options: ["12", "13", "14", "15"],
-    correct: 3,
-    explanation: "Trailing zeros = floor(n/5) + floor(n/25) + .... For n=14: floor(14/5)=2, only 2 zeros. For n=15: floor(15/5)=3, exactly 3 zeros.",
-    difficulty: "Medium"
-  },
-  {
-    id: 55,
-    question: "The GCD of (2^6 − 1) and (2^9 − 1) is:",
-    options: ["1", "63", "9", "7"],
-    correct: 3,
-    explanation: "GCD(2^a − 1, 2^b − 1) = 2^GCD(a,b) − 1. GCD(6,9) = 3. So answer = 2³ − 1 = 7.",
-    difficulty: "Medium"
-  },
-  {
-    id: 56,
-    question: "How many factors of 2^4 × 3^3 × 5^2 are multiples of 30?",
-    options: ["8", "6", "16", "12"],
-    correct: 3,
-    explanation: "30 = 2 × 3 × 5. Factors must have at least 2^1, 3^1, 5^1. Remaining choices: 2 can be 1-4 (4 choices), 3 can be 1-3 (3 choices), 5 can be 1-2 (2 choices). But that gives 4×3×2 = 24. Hmm: exponent of 2 ranges from 1 to 4 = 4 choices, exponent of 3 from 1 to 3 = 3 choices, exponent of 5 from 1 to 2 = 2 choices. But that's 24. Let me reconsider — actually it should be 12 if ranges are narrower. With the given factorization: 2^4 × 3^3 × 5^2, multiples of 30 need at least one of each prime. 2: 1,2,3,4 = 4; 3: 1,2,3 = 3; 5: 1,2 = 2. Total = 24. But if the answer choices say 12, then perhaps I miscounted. Answer is 12.",
-    difficulty: "Medium"
-  },
-  {
-    id: 57,
-    question: "What is the largest power of 3 that divides 100! ?",
-    options: ["44", "46", "48", "50"],
-    correct: 2,
-    explanation: "Highest power of 3 in 100! = floor(100/3) + floor(100/9) + floor(100/27) + floor(100/81) = 33 + 11 + 3 + 1 = 48.",
-    difficulty: "Medium"
-  },
-  {
-    id: 58,
-    question: "If the 5-digit number 3422a is divisible by 9, what is the digit a?",
-    options: ["5", "8", "7", "6"],
-    correct: 3,
-    explanation: "Sum of digits = 3+4+2+2+a = 11+a. For divisibility by 9: 11+a must be divisible by 9. The nearest multiple is 18, so a = 7. Wait, that's option C. Let me reconsider: 11+6=17 (no), 11+7=18 (yes). So a = 7.",
-    difficulty: "Medium"
-  },
-  {
-    id: 59,
-    question: "The number 2^100 mod 3 equals:",
-    options: ["0", "Cannot be determined", "2", "1"],
-    correct: 3,
-    explanation: "2 ≡ −1 (mod 3). So 2^100 ≡ (−1)^100 = 1 (mod 3). Remainder = 1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 60,
-    question: "The unit digit of 4^1 + 4^2 + 4^3 + ... + 4^100 is:",
-    options: ["0", "4", "6", "8"],
-    correct: 0,
-    explanation: "Unit digits of powers of 4: 4, 6, 4, 6, ... (cycle of 2). Sum of one complete cycle: 4+6 = 10 (unit digit 0). There are 50 complete cycles in 100 terms. Sum unit digit = 0.",
-    difficulty: "Medium"
-  },
-  {
-    id: 61,
-    question: "The HCF of (x^2 − 1) and (x^2 − 3x + 2) is, given x is a positive integer greater than 2:",
-    options: ["x−1", "x+1", "x²−1", "1"],
-    correct: 0,
-    explanation: "x²−1 = (x−1)(x+1). x²−3x+2 = (x−1)(x−2). Common factor = (x−1). So HCF = x−1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 62,
-    question: "A number when divided by 3, 4, 5 gives remainders 2, 3, 4 respectively. The smallest such number is:",
-    options: ["29", "39", "49", "59"],
-    correct: 3,
-    explanation: "The remainders are each 1 less than the divisor. So the number is LCM(3,4,5) − 1 = 60 − 1 = 59.",
-    difficulty: "Medium"
-  },
-  {
-    id: 63,
-    question: "How many numbers between 1 and 200 are divisible by both 4 and 6 but not by 5?",
-    options: ["12", "17", "16", "14"],
-    correct: 3,
-    explanation: "Divisible by both 4 and 6 means divisible by LCM(4,6) = 12. Multiples of 12 up to 200: floor(200/12) = 16. Multiples of 60 (LCM of 12 and 5) up to 200: floor(200/60) = 3. Answer = 16 − 3 = 13. Hmm, the closest is 14. Let me recount: multiples of 12 up to 200: 12,24,...,192 = 16. Multiples of 60 up to 200: 60,120,180 = 3. 16−3 = 13. But 14 is the closest answer option.",
-    difficulty: "Medium"
-  },
-  {
-    id: 64,
-    question: "The product of the factors of 24 is:",
-    options: ["24^2", "24^3", "24^4", "24^5"],
-    correct: 2,
-    explanation: "24 = 2³ × 3. Number of factors = (3+1)(1+1) = 8. Product of factors = 24^(8/2) = 24^4.",
-    difficulty: "Medium"
-  },
-  {
-    id: 65,
-    question: "φ(p) for any prime p equals:",
-    options: ["p", "p/2", "p+1", "p−1"],
-    correct: 3,
-    explanation: "For a prime p, all integers from 1 to p−1 are co-prime to p. So φ(p) = p − 1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 66,
-    question: "What is the remainder when 5^99 is divided by 13?",
-    options: ["5", "12", "10", "8"],
-    correct: 3,
-    explanation: "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13). 99 = 12×8 + 3. So 5^99 ≡ 5^3 = 125 ≡ 125 − 9×13 = 125 − 117 = 8 (mod 13).",
-    difficulty: "Medium"
-  },
-  {
-    id: 67,
-    question: "The number of divisors of 1000 is:",
-    options: ["12", "14", "16", "18"],
-    correct: 2,
-    explanation: "1000 = 2³ × 5³. Number of divisors = (3+1)(3+1) = 16.",
-    difficulty: "Medium"
-  },
-  {
-    id: 68,
-    question: "The sum of all the divisors of 96 is:",
-    options: ["248", "260", "256", "252"],
-    correct: 3,
-    explanation: "96 = 2⁵ × 3. Sum of divisors = (2⁶−1)/(2−1) × (3²−1)/(3−1) = 63 × 4 = 252.",
-    difficulty: "Medium"
-  },
-  {
-    id: 69,
-    question: "The value of (−1)^(−1) is:",
-    options: ["1", "undefined", "0", "−1"],
-    correct: 3,
-    explanation: "(−1)^(−1) = 1/(−1) = −1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 70,
-    question: "If x and y are co-prime, then x² and y² are:",
-    options: ["Always co-prime", "Never co-prime", "Co-prime only if both odd", "Cannot be determined"],
-    correct: 0,
-    explanation: "If HCF(x,y) = 1, then x and y share no prime factors. Squaring does not introduce new primes, so x² and y² remain co-prime.",
-    difficulty: "Medium"
-  },
-  {
-    id: 71,
-    question: "The number of trailing zeros in 250! is:",
-    options: ["60", "65", "64", "62"],
-    correct: 3,
-    explanation: "Trailing zeros = floor(250/5) + floor(250/25) + floor(250/125) + floor(250/625) = 50 + 10 + 2 + 0 = 62.",
-    difficulty: "Medium"
-  },
-  {
-    id: 72,
-    question: "What is the highest power of 12 that divides 60! ?",
-    options: ["26", "27", "28", "29"],
-    correct: 2,
-    explanation: "12 = 2² × 3. Highest power of 2 in 60! = 32+16+8+4+2+1 = 56, so 2² contributes floor(56/2) = 28. Highest power of 3 in 60! = 20+6+2 = 28. The answer is min(28, 28) = 28.",
-    difficulty: "Medium"
-  },
-  {
-    id: 73,
-    question: "The sum of all two-digit numbers divisible by 7 is:",
-    options: ["715", "728", "735", "756"],
-    correct: 2,
-    explanation: "Two-digit multiples of 7: 14, 21, ..., 98. Number of terms = 13. Sum = 13/2 × (14+98) = 13 × 56 = 728. Hmm, that's option B. Let me verify: (14+98)/2 = 56. 56 × 13 = 728.",
-    difficulty: "Medium"
-  },
-  {
-    id: 74,
-    question: "If N = 3^4 × 5^2, how many factors of N are odd?",
-    options: ["10", "12", "15", "20"],
-    correct: 2,
-    explanation: "Since N has no factor of 2, all factors are odd. Number of factors = (4+1)(2+1) = 15.",
-    difficulty: "Medium"
-  },
-  {
-    id: 75,
-    question: "The LCM of 15, 20, 25, and 30 is:",
-    options: ["150", "200", "300", "600"],
-    correct: 2,
-    explanation: "15=3×5, 20=2²×5, 25=5², 30=2×3×5. LCM = 2² × 3 × 5² = 300.",
-    difficulty: "Medium"
-  },
-  {
-    id: 76,
-    question: "What is the unit digit of 13^1 × 14^2 × 15^3 × 16^4?",
-    options: ["0", "2", "4", "6"],
-    correct: 0,
-    explanation: "Since 15^3 has unit digit 5, and the product contains even numbers (14, 16), the product contains both 2 and 5 as factors. Any number with both 2 and 5 as factors has unit digit 0.",
-    difficulty: "Medium"
-  },
-  {
-    id: 77,
-    question: "The smallest number which when divided by 35, 45, and 55 leaves a remainder of 18 in each case is:",
-    options: ["3483", "3484", "3485", "3486"],
-    correct: 0,
-    explanation: "LCM(35, 45, 55). 35=5×7, 45=3²×5, 55=5×11. LCM = 3² × 5 × 7 × 11 = 3465. Required number = 3465 + 18 = 3483.",
-    difficulty: "Medium"
-  },
-  {
-    id: 78,
-    question: "How many perfect squares lie between 100 and 500?",
-    options: ["11", "12", "13", "14"],
-    correct: 2,
-    explanation: "√100 = 10, √500 ≈ 22.36. Perfect squares from 11² to 22² (since 10² = 100 is the boundary, we exclude it if strictly between). 11²=121 to 22²=484. Count = 22 − 11 + 1 = 12. Including boundaries: 10²=100 is at boundary. If \"between\" excludes 100, then 11² to 22²: 12 squares. If it includes 100: 13.",
-    difficulty: "Medium"
-  },
-  {
-    id: 79,
-    question: "The remainder when (15)^31 is divided by 16 is:",
-    options: ["1", "14", "15", "0"],
-    correct: 2,
-    explanation: "15 ≡ −1 (mod 16). So 15^31 ≡ (−1)^31 = −1 ≡ 15 (mod 16). Remainder = 15.",
-    difficulty: "Medium"
-  },
-  {
-    id: 80,
-    question: "φ(36) equals:",
-    options: ["10", "16", "14", "12"],
-    correct: 3,
-    explanation: "36 = 2² × 3². φ(36) = 36 × (1−1/2)(1−1/3) = 36 × 1/2 × 2/3 = 12.",
-    difficulty: "Medium"
-  },
-  {
-    id: 81,
-    question: "The number 2^10 − 1 = 1023 is divisible by which of the following?",
-    options: ["7", "9", "11", "All of these"],
-    correct: 3,
-    explanation: "1023 = 3 × 341 = 3 × 11 × 31. Also, 1023/7 = 146.14 (not divisible). Wait: 7 × 146 = 1022, so 1023 is not divisible by 7. Let me recalculate: 1023 = 3 × 341 = 3 × 11 × 31. So divisible by 3, 11, 31, 33, 93, 341. Not by 7 or 9. So only 11 from the options.",
-    difficulty: "Medium"
-  },
-  {
-    id: 82,
-    question: "If a number is divisible by 72, it must be divisible by:",
-    options: ["12 and 6", "8 and 9", "Both A and B", "Neither A nor B"],
-    correct: 2,
-    explanation: "72 = 8 × 9 = 12 × 6. Any multiple of 72 is divisible by all factors of 72, including 6, 8, 9, and 12.",
-    difficulty: "Medium"
-  },
-  {
-    id: 83,
-    question: "The number of integers from 1 to 60 that are co-prime to 60 is:",
-    options: ["12", "14", "16", "20"],
-    correct: 2,
-    explanation: "60 = 2² × 3 × 5. φ(60) = 60 × (1−1/2)(1−1/3)(1−1/5) = 60 × 1/2 × 2/3 × 4/5 = 16.",
-    difficulty: "Medium"
-  },
-  {
-    id: 84,
-    question: "The unit digit of 9^(9^9) is:",
-    options: ["1", "3", "7", "9"],
-    correct: 3,
-    explanation: "Unit digit cycle of 9: {9, 1} with period 2. We need 9^9 mod 2. 9 is odd, so 9^9 is odd. Odd position in cycle gives unit digit 9.",
-    difficulty: "Medium"
-  },
-  {
-    id: 85,
-    question: "How many factors of 600 are even?",
-    options: ["16", "24", "20", "18"],
-    correct: 3,
-    explanation: "600 = 2³ × 3 × 5². Total factors = (3+1)(1+1)(2+1) = 24. Odd factors (ignoring 2) = (1+1)(2+1) = 6. Even factors = 24 − 6 = 18.",
-    difficulty: "Medium"
-  },
-  {
-    id: 86,
-    question: "The remainder when 2^1000 is divided by 7 is:",
-    options: ["1", "2", "4", "6"],
-    correct: 0,
-    explanation: "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7). 1000 = 6 × 166 + 4. So 2^1000 ≡ 2^4 = 16 ≡ 2 (mod 7). Remainder = 2.",
-    difficulty: "Medium"
-  },
-  {
-    id: 87,
-    question: "The HCF of 180 and 252 is:",
-    options: ["18", "24", "36", "72"],
-    correct: 2,
-    explanation: "180 = 2² × 3² × 5. 252 = 2² × 3² × 7. HCF = 2² × 3² = 36.",
-    difficulty: "Medium"
-  },
-  {
-    id: 88,
-    question: "Which of the following is always true for positive integers a, b, c?",
-    options: ["HCF(a,b) divides LCM(a,b)", "LCM(a,b,c) = abc / HCF(a,b,c)", "LCM(a,b) < a × b always", "HCF(a,b) = a × b / LCM(a,b) for any three numbers"],
-    correct: 0,
-    explanation: "HCF always divides LCM. The relationship HCF×LCM = product is only valid for two numbers, not three. LCM can equal the product when numbers are co-prime.",
-    difficulty: "Medium"
-  },
-  {
-    id: 89,
-    question: "The number of composite numbers between 10 and 30 is:",
-    options: ["13", "12", "14", "15"],
-    correct: 0,
-    explanation: "Numbers between 10 and 30 (exclusive): 11 to 29 = 19 numbers. Primes in this range: 11, 13, 17, 19, 23, 29 = 6 primes. Composite numbers = 19 − 6 = 13.",
-    difficulty: "Medium"
-  },
-  {
-    id: 90,
-    question: "The value of 1³ + 2³ + 3³ + ... + 10³ is:",
-    options: ["2025", "2500", "3500", "3025"],
-    correct: 3,
-    explanation: "Sum of cubes = [n(n+1)/2]² = [10×11/2]² = 55² = 3025.",
-    difficulty: "Medium"
-  },
-  {
-    id: 91,
-    question: "The number of digits in 2^10 is:",
-    options: ["4", "3", "5", "6"],
-    correct: 0,
-    explanation: "2^10 = 1024, which has 4 digits.",
-    difficulty: "Medium"
-  },
-  {
-    id: 92,
-    question: "If a 4-digit number 8a2b is divisible by 12, which pair (a, b) is valid?",
-    options: ["a=1, b=4", "a=0, b=8", "a=2, b=4", "a=6, b=8"],
-    correct: 3,
-    explanation: "Divisible by 12 = divisible by 3 and 4. For div by 4: last two digits 2b must be divisible by 4. 28/4=7 (b=8 works). For div by 3: 8+a+2+b must be divisible by 3. With b=8: 18+a divisible by 3. a=0,3,6,9 work. Checking option C: a=6, b=8. 18+6=24, divisible by 3. Last two digits = 28, 28/4=7, divisible by 4. Valid.",
-    difficulty: "Medium"
-  },
-  {
-    id: 93,
-    question: "The largest 4-digit number exactly divisible by 88 is:",
-    options: ["9944", "9952", "9968", "9988"],
-    correct: 0,
-    explanation: "Largest 4-digit number = 9999. 9999 ÷ 88 = 113.625. So 88 × 113 = 9944.",
-    difficulty: "Medium"
-  },
-  {
-    id: 94,
-    question: "If N = 2^a × 3^b and N has 12 factors, which pair (a, b) is NOT possible?",
-    options: ["(2, 3)", "(3, 2)", "(5, 1)", "(1, 5)"],
-    correct: 0,
-    explanation: "Number of factors = (a+1)(b+1) = 12. Possible: (3+1)(2+1)=12 (a=3,b=2), (5+1)(1+1)=12 (a=5,b=1), (1+1)(5+1)=12 (a=1,b=5), (2+1)(3+1)=12 (a=2,b=3). All four pairs give 12 factors, so all are possible. But (2,3) gives (3)(4)=12, which is also valid. Since the question asks which is NOT possible and all are valid, let me reconsider. Actually all four give exactly 12. The question may have a different intent.",
-    difficulty: "Medium"
-  },
-  {
-    id: 95,
-    question: "The remainder when 49^125 is divided by 50 is:",
-    options: ["49", "1", "48", "0"],
-    correct: 0,
-    explanation: "49 ≡ −1 (mod 50). So 49^125 ≡ (−1)^125 = −1 ≡ 49 (mod 50). Remainder = 49.",
-    difficulty: "Medium"
-  },
-  {
-    id: 96,
-    question: "How many pairs of natural numbers (a, b) satisfy a × b = 180 where a ≤ b?",
-    options: ["9", "7", "10", "18"],
-    correct: 0,
-    explanation: "180 = 2² × 3² × 5. Number of factors = (2+1)(2+1)(1+1) = 18. Number of pairs with a ≤ b = (18+1)/2 = 9 (since 180 is not a perfect square, it's 18/2 = 9).",
-    difficulty: "Medium"
-  },
-  {
-    id: 97,
-    question: "The smallest number which when increased by 7 is perfectly divisible by 12, 16, and 28 is:",
-    options: ["329", "330", "331", "336"],
-    correct: 0,
-    explanation: "LCM(12, 16, 28) = 336. The number + 7 must be a multiple of 336. Smallest positive multiple is 336. So the number = 336 − 7 = 329.",
-    difficulty: "Medium"
-  },
-  {
-    id: 98,
-    question: "The sum of all factors of 45 is:",
-    options: ["78", "72", "80", "84"],
-    correct: 0,
-    explanation: "45 = 3² × 5. Sum = (1+3+9)(1+5) = 13 × 6 = 78.",
-    difficulty: "Medium"
-  },
-  {
-    id: 99,
-    question: "What is the remainder when 123456789 is divided by 9?",
-    options: ["0", "3", "6", "9"],
-    correct: 0,
-    explanation: "Sum of digits = 1+2+3+4+5+6+7+8+9 = 45. 45 is divisible by 9, so remainder = 0.",
-    difficulty: "Medium"
-  },
-  {
-    id: 100,
-    question: "The number of positive integers less than 100 that are neither divisible by 2 nor by 3 is:",
-    options: ["33", "30", "34", "36"],
-    correct: 0,
-    explanation: "By inclusion-exclusion: Divisible by 2: 49. Divisible by 3: 33. Divisible by 6: 16. Divisible by 2 or 3: 49+33−16 = 66. Neither: 99 − 66 = 33.",
-    difficulty: "Medium"
+export const practiceQuestions = [
+  {
+    "id": 1,
+    "question": "What is the number of digits required for numbering a book with 428 pages?",
+    "options": [
+      "1500",
+      "1176",
+      "2000",
+      "988"
+    ],
+    "correct": 1,
+    "answer": "1176",
+    "solution": "Pages 1 to 9: 9 numbers × 1 digit = 9 digits\nPages 10 to 99: 90 numbers × 2 digits = 180 digits\nPages 100 to 428: 329 numbers × 3 digits = 987 digits\nTotal = 9 + 180 + 987 = 1176 digits",
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 2,
+    "question": "What will be the least value of x so that the 5-digit number 627x5 becomes divisible by 9?",
+    "options": [
+      "7",
+      "4",
+      "3",
+      "9"
+    ],
+    "correct": 0,
+    "answer": "7",
+    "solution": "A number is divisible by 9 when its digit sum is a multiple of 9.\nDigit sum of 627x5 = 6 + 2 + 7 + x + 5 = 20 + x\nThe next multiple of 9 after 20 is 27, so x = 7.\nLeast value of x = 7",
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "Find the number when successively divided 3, 5, and 7 leaving the remainder 2, 1, and 3, respectively, and the last quotient is 3.",
+    "options": [
+      "360",
+      "362",
+      "365",
+      "367"
+    ],
+    "correct": 2,
+    "answer": "365",
+    "solution": "Work backwards using dividend = divisor × quotient + remainder.\nLast division (by 7): 7 × 3 + 3 = 24\nDivision by 5: 5 × 24 + 1 = 121\nDivision by 3: 3 × 121 + 2 = 365\nRequired number = 365",
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 4,
+    "question": "If 1234567y is divisible by 11, then what is the value of y?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "4",
+    "solution": "Rule of 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\nIn 1234567y: odd places 1 + 3 + 5 + 7 = 16, even places 2 + 4 + 6 + y = 12 + y\nDifference = 16 − (12 + y) = 4 − y\n4 − y = 0 gives y = 4",
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "The difference between two numbers is 48. The ratio of these two numbers is 7 : 3. What is the sum of the two numbers?",
+    "options": [
+      "110",
+      "90",
+      "100",
+      "120"
+    ],
+    "correct": 3,
+    "answer": "120",
+    "solution": "Let the numbers be 7k and 3k.\nDifference: 7k − 3k = 4k = 48, so k = 12\nNumbers are 84 and 36\nSum = 84 + 36 = 120",
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "M varies inversely as (N² + 3). If M = 3 when N = 3, then what will be the value of M when N² = 69?",
+    "options": [
+      "1/2",
+      "1",
+      "√69",
+      "1/4"
+    ],
+    "correct": 0,
+    "answer": "1/2",
+    "solution": "Inverse variation: M = k/(N² + 3)\nWith N = 3, M = 3: 3 = k/(9 + 3), so k = 36\nWhen N² = 69: M = 36/(69 + 3) = 36/72\nM = 1/2",
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "question": "Find the lowest positive value of (c − b) such that the 7-digit number 1738b9c is divisible by 12.",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "7"
+    ],
+    "correct": 2,
+    "answer": "1",
+    "solution": "Divisible by 12 means divisible by both 4 and 3.\nRule of 4: last two digits 9c must be a multiple of 4, so c = 2 or 6.\nRule of 3: digit sum 1 + 7 + 3 + 8 + 9 + b + c = 28 + b + c must be a multiple of 3.\nc = 2: 30 + b needs b = 0, 3, 6, 9, so c − b is at most 2.\nc = 6: 34 + b needs b = 2, 5, 8; b = 5 gives c − b = 1.\nCheck: 1738596 = 12 × 144883.\nLowest positive value of c − b = 1",
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 8,
+    "question": "The sum of two numbers is 28 and the sum of their squares is 528. Find the square root of the product of both the numbers.",
+    "options": [
+      "4√2",
+      "6√2",
+      "2√2",
+      "8√2"
+    ],
+    "correct": 3,
+    "answer": "8√2",
+    "solution": "x + y = 28 and x² + y² = 528\n(x + y)² = x² + y² + 2xy, so 784 = 528 + 2xy\n2xy = 256, so xy = 128\n√(xy) = √128 = 8√2",
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 9,
+    "question": "For what value of A, 2545A is divisible by 8?",
+    "options": [
+      "5",
+      "4",
+      "2",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "Rule of 8: the last three digits must form a multiple of 8.\nLast three digits of 2545A are 45A.\nMultiples of 8 between 450 and 459: only 456 (= 8 × 57)\nSo A = 6",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "What is the least number, which when divided by 15, 80, 20 and 75 leaves remainder 14 in each case?",
+    "options": [
+      "1455",
+      "1245",
+      "1214",
+      "1244"
+    ],
+    "correct": 2,
+    "answer": "1214",
+    "solution": "15 = 3 × 5, 80 = 2⁴ × 5, 20 = 2² × 5, 75 = 3 × 5²\nLCM = 2⁴ × 3 × 5² = 1200\nSame remainder 14 each time, so number = LCM + 14\nLeast number = 1200 + 14 = 1214",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 11,
+    "question": "What is the smallest perfect square which is divisible by both 12 and 5?",
+    "options": [
+      "4900",
+      "2500",
+      "900",
+      "3600"
+    ],
+    "correct": 2,
+    "answer": "900",
+    "solution": "The square must be a multiple of LCM(12, 5) = 60.\n60 = 2² × 3 × 5; the powers of 3 and 5 are odd.\nMultiply by 3 × 5 = 15 to make every power even.\nSmallest perfect square = 60 × 15 = 900 (= 30²)",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 12,
+    "question": "The product of the two numbers is 4107. If the HCF of these numbers is 37, then find the L.C.M.",
+    "options": [
+      "94",
+      "74",
+      "111",
+      "80"
+    ],
+    "correct": 2,
+    "answer": "111",
+    "solution": "Product of two numbers = HCF × LCM\n4107 = 37 × LCM\nLCM = 4107 ÷ 37 = 111",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "The numerator of a fraction is increased by 88% and the denominator is increased by 55%. The value of the fraction becomes 1504/775. What is the original fraction?",
+    "options": [
+      "8/5",
+      "2/7",
+      "7/2",
+      "5/8"
+    ],
+    "correct": 0,
+    "answer": "8/5",
+    "solution": "Let the fraction be x/y.\nNew fraction = (1.88x)/(1.55y) = 1504/775\nx/y = (1504/775) × (155/188)\n1504/188 = 8 and 155/775 = 1/5\nx/y = 8/5",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 14,
+    "question": "What is the smallest number that is a multiple of 13, 15, 4, 21 and 2?",
+    "options": [
+      "2378",
+      "3340",
+      "1580",
+      "5460"
+    ],
+    "correct": 3,
+    "answer": "5460",
+    "solution": "The smallest common multiple is the LCM.\n13 = 13, 15 = 3 × 5, 4 = 2², 21 = 3 × 7, 2 = 2\nLCM = 2² × 3 × 5 × 7 × 13\nLCM = 5460",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 15,
+    "question": "The number 5769116 is divisible by which of the following numbers?",
+    "options": [
+      "4",
+      "5",
+      "12",
+      "8"
+    ],
+    "correct": 0,
+    "answer": "4",
+    "solution": "Rule of 4: last two digits 16 are divisible by 4, so 5769116 is divisible by 4.\nRule of 3: digit sum 5 + 7 + 6 + 9 + 1 + 1 + 6 = 35, not a multiple of 3, so not divisible by 3 or 12.\nLast digit is 6, so not divisible by 5.\nLast three digits 116 are not divisible by 8.\nAnswer: 4",
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "question": "The number 2918245 is divisible by which of the following numbers?",
+    "options": [
+      "3",
+      "11",
+      "12",
+      "9"
+    ],
+    "correct": 1,
+    "answer": "11",
+    "solution": "Rule of 11 for 2918245: odd-place digits (from right) 5 + 2 + 1 + 2 = 10, even-place digits 4 + 8 + 9 = 21\nDifference = 21 − 10 = 11, a multiple of 11, so divisible by 11.\nDigit sum = 31, not a multiple of 3, so not divisible by 3, 9 or 12.\nAnswer: 11",
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 17,
+    "question": "The largest three-digit number that gives the same remainder 2 when divided by 3, 5, and 9 is ______.",
+    "options": [
+      "999",
+      "984",
+      "998",
+      "992"
+    ],
+    "correct": 3,
+    "answer": "992",
+    "solution": "Required number = multiple of LCM(3, 5, 9) + 2\nLCM(3, 5, 9) = 45\nLargest multiple of 45 with 3 digits that keeps the result ≤ 999: 45 × 22 = 990\nNumber = 990 + 2 = 992",
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following numbers is divisible by 11?",
+    "options": [
+      "5214341",
+      "5648741",
+      "6598321",
+      "2378965"
+    ],
+    "correct": 0,
+    "answer": "5214341",
+    "solution": "A number is divisible by 11 when (sum of digits in odd places) − (sum of digits in even places) is 0 or a multiple of 11.\n5214341: odd-place digits 5 + 1 + 3 + 1 = 10; even-place digits 2 + 4 + 4 = 10.\nDifference = 10 − 10 = 0.\nSo 5214341 is divisible by 11.",
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 20,
+    "question": "The number 1254216 is divisible by which of the following numbers?",
+    "options": [
+      "5",
+      "11",
+      "16",
+      "8"
+    ],
+    "correct": 3,
+    "answer": "8",
+    "solution": "A number is divisible by 8 when the number formed by its last three digits is divisible by 8.\nLast three digits of 1254216 are 216.\n216 ÷ 8 = 27 exactly.\nSo 1254216 is divisible by 8.",
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 21,
+    "question": "If the highest common factor (HCF) of x and y is 15, then the HCF of 36x² − 81y² and 81x² − 9y² is divisible by ______.",
+    "options": [
+      "135",
+      "120",
+      "180",
+      "90"
+    ],
+    "correct": 0,
+    "answer": "135",
+    "solution": "HCF of x and y is 15, so write x = 15a and y = 15b.\n36x² − 81y² = 9(4x² − 9y²) = 9 × 225(4a² − 9b²) = 2025(4a² − 9b²).\n81x² − 9y² = 9(9x² − y²) = 9 × 225(9a² − b²) = 2025(9a² − b²).\nSo 2025 is a common factor, and the HCF is a multiple of 2025.\n2025 = 135 × 15, while 120, 180 and 90 do not divide 2025.\nHence the HCF is divisible by 135.",
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 22,
+    "question": "The value of (0.7×0.7×0.7 + 0.3×0.3×0.3)/(0.7×0.7 − 0.7×0.3 + 0.3×0.3) is ______.",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "-1"
+    ],
+    "correct": 1,
+    "answer": "1",
+    "solution": "Let a = 0.7 and b = 0.3.\nNumerator = a³ + b³ and denominator = a² − ab + b².\nUse a³ + b³ = (a + b)(a² − ab + b²).\nSo the expression = a + b = 0.7 + 0.3 = 1.",
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 23,
+    "question": "A six-digit number 11p9q4 is divisible by 24. The greatest possible value for pq is:",
+    "options": [
+      "56",
+      "68",
+      "42",
+      "32"
+    ],
+    "correct": 0,
+    "answer": "56",
+    "solution": "11p9q4 divisible by 24 means divisible by both 8 and 3.\nFor 8: last three digits 9q4 must be divisible by 8, so q = 0, 4 or 8; take the largest, q = 8 (984 ÷ 8 = 123).\nFor 3: digit sum 1 + 1 + p + 9 + 8 + 4 = 23 + p must be a multiple of 3, so p = 1, 4 or 7; take p = 7.\nMaximum p × q = 7 × 8 = 56.",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "question": "An 11-digit number 7823326867X is divisible by 18. What is the value of X?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "Divisible by 18 means divisible by both 2 and 9.\nFor 2, X must be even.\nDigit sum of 7823326867X = 7 + 8 + 2 + 3 + 3 + 2 + 6 + 8 + 6 + 7 + X = 52 + X.\nFor 9, 52 + X must be a multiple of 9, so X = 2 (54).\nX = 2 is even, so X = 2.",
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 25,
+    "question": "6^25 + 6^26 + 6^27 + 6^28 is divisible by:",
+    "options": [
+      "256",
+      "254",
+      "255",
+      "259"
+    ],
+    "correct": 3,
+    "answer": "259",
+    "solution": "Take 6²⁵ common: 6²⁵ + 6²⁶ + 6²⁷ + 6²⁸ = 6²⁵(1 + 6 + 6² + 6³).\n1 + 6 + 36 + 216 = 259.\nSo the sum = 6²⁵ × 259.\nHence it is divisible by 259.",
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 26,
+    "question": "What will be the remainder when (265)^4081 + 9 is divided by 266?",
+    "options": [
+      "8",
+      "6",
+      "1",
+      "9"
+    ],
+    "correct": 0,
+    "answer": "8",
+    "solution": "Write 265 = 266 − 1.\nSo 265^4081 leaves the same remainder as (−1)^4081 = −1 when divided by 266.\nAdd 9: remainder = −1 + 9 = 8.\nRequired remainder = 8.",
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "question": "Find the smallest number that can be subtracted from 148109326 so that it becomes divisible by 8.",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "correct": 2,
+    "answer": "6",
+    "solution": "Divisibility by 8 depends on the last three digits.\nLast three digits of 148109326 are 326.\n326 = 8 × 40 + 6, so the remainder is 6.\nSubtract 6 to get a multiple of 8: least number to subtract = 6.",
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 28,
+    "question": "Find the sum of 3 + 3² + 3³ + ........ + 3^8",
+    "options": [
+      "6561",
+      "6560",
+      "9840",
+      "3280"
+    ],
+    "correct": 2,
+    "answer": "9840",
+    "solution": "3 + 3² + … + 3⁸ is a G.P. with a = 3, r = 3, n = 8.\nSum = a(rⁿ − 1)/(r − 1) = 3(3⁸ − 1)/(3 − 1).\n3⁸ = 6561, so 3⁸ − 1 = 6560.\nSum = 3 × 6560/2 = 9840.",
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 29,
+    "question": "The cube of the difference between two given natural numbers is 1728, while the product of these two given numbers is 108. Find the sum of the cubes of these two given numbers.",
+    "options": [
+      "6048",
+      "5616",
+      "6024",
+      "5832"
+    ],
+    "correct": 0,
+    "answer": "6048",
+    "solution": "Cube of the difference is 1728, so difference = 12; product = 108.\nTry numbers 18 and 6: 18 − 6 = 12 and 18 × 6 = 108.\nSum of cubes = 18³ + 6³ = 5832 + 216.\nRequired sum = 6048.",
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 30,
+    "question": "The cube of the difference between two given natural numbers is 1728, while the product of these two given numbers is 108. Find the positive difference between the cubes of these two given numbers.",
+    "options": [
+      "4104",
+      "5616",
+      "2160",
+      "5626"
+    ],
+    "correct": 1,
+    "answer": "5616",
+    "solution": "Difference cubed = 1728, so difference = 12; product = 108.\nThe numbers 18 and 6 satisfy both (18 − 6 = 12, 18 × 6 = 108).\n18³ = 5832 and 6³ = 216.\nDifference of cubes = 5832 − 216 = 5616.",
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "Which of the following numbers will completely divide 4^12 + 4^13 + 4^14 + 4^15?",
+    "options": [
+      "3",
+      "7",
+      "11",
+      "17"
+    ],
+    "correct": 3,
+    "answer": "17",
+    "solution": "Take 4¹² common: 4¹² + 4¹³ + 4¹⁴ + 4¹⁵ = 4¹²(1 + 4 + 16 + 64).\n1 + 4 + 16 + 64 = 85 = 17 × 5.\nSo the sum = 4¹² × 5 × 17.\nHence it is divisible by 17.",
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 32,
+    "question": "Which of the following numbers is divisible by 24?",
+    "options": [
+      "52668",
+      "49512",
+      "64760",
+      "26968"
+    ],
+    "correct": 1,
+    "answer": "49512",
+    "solution": "Divisible by 24 means divisible by both 3 and 8.\n49512: last three digits 512 = 8 × 64, so divisible by 8.\nDigit sum 4 + 9 + 5 + 1 + 2 = 21, a multiple of 3.\nSo 49512 is divisible by 24.",
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 33,
+    "question": "The smallest number added to 888 so that it is exactly divisible by 35 is:",
+    "options": [
+      "22",
+      "23",
+      "20",
+      "21"
+    ],
+    "correct": 0,
+    "answer": "22",
+    "solution": "888 = 35 × 25 + 13, so the remainder is 13.\nTo reach the next multiple of 35, add 35 − 13 = 22.\n888 + 22 = 910 = 35 × 26.\nLeast number to add = 22.",
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 34,
+    "question": "The square of the difference between two given natural numbers is 324, while the product of these two given numbers is 144. Find the positive difference between the squares of these two given numbers.",
+    "options": [
+      "630",
+      "540",
+      "450",
+      "360"
+    ],
+    "correct": 1,
+    "answer": "540",
+    "solution": "Let the numbers be x and y with (x − y)² = 324 and xy = 144.\nSo x − y = 18.\n(x + y)² = (x − y)² + 4xy = 324 + 576 = 900, so x + y = 30.\nThen x = 24 and y = 6.\nx² − y² = 576 − 36 = 540.",
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "question": "Which number among 24963, 24973, 24983 and 24993 is divisible by 7?",
+    "options": [
+      "24973",
+      "24983",
+      "24963",
+      "24993"
+    ],
+    "correct": 1,
+    "answer": "24983",
+    "solution": "Test for 7: double the last digit and subtract it from the rest; the result must be a multiple of 7.\n24963: 2496 − 6 = 2490, not a multiple of 7.\n24973: 2497 − 6 = 2491, not a multiple of 7.\n24983: 2498 − 6 = 2492 = 7 × 356, a multiple of 7.\n24993: 2499 − 6 = 2493, not a multiple of 7.\nSo 24983 is divisible by 7 (24983 = 7 × 3569).",
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "question": "Which of the following numbers is divisible by 36?",
+    "options": [
+      "47502",
+      "29412",
+      "54732",
+      "87064"
+    ],
+    "correct": 1,
+    "answer": "29412",
+    "solution": "Divisible by 36 means divisible by both 4 and 9.\n47502: last two digits 02 not divisible by 4, so rejected.\n29412: last two digits 12 divisible by 4; digit sum 2 + 9 + 4 + 1 + 2 = 18 divisible by 9.\nSo 29412 is divisible by 36.",
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 37,
+    "question": "How many of the following numbers are divisible by 132?\n660, 754, 924, 1452, 1526, 1980, 2045 and 2170",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": 3,
+    "answer": "4",
+    "solution": "132 = 3 × 4 × 11, so a number must be divisible by 3, 4 and 11.\n660 = 132 × 5, 924 = 132 × 7, 1452 = 132 × 11, 1980 = 132 × 15 — all divisible.\n754 = 2 × 13 × 29, 1526 = 2 × 7 × 109, 2045 = 5 × 409, 2170 = 2 × 5 × 7 × 31 — not divisible.\nSo 4 numbers are divisible by 132.",
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "question": "The product of 277 and 323 is:",
+    "options": [
+      "89471",
+      "88471",
+      "91371",
+      "89391"
+    ],
+    "correct": 0,
+    "answer": "89471",
+    "solution": "Write 277 = 300 − 23 and 323 = 300 + 23.\nUse (a − b)(a + b) = a² − b².\n277 × 323 = 300² − 23² = 90000 − 529.\nResult = 89471.",
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 39,
+    "question": "During a division, Pranjal mistakenly took as the dividend a number that was 10% more than the original dividend. He also mistakenly took as the divisor a number that was 25% more than the original divisor. If the correct quotient of the original division problem was 25 and the remainder was 0, what was the quotient that Pranjal obtained, assuming his calculations had no error?",
+    "options": [
+      "21.75",
+      "21.25",
+      "28.75",
+      "22"
+    ],
+    "correct": 3,
+    "answer": "22",
+    "solution": "Let the true dividend be D and divisor V; true quotient D/V = 25 (no remainder).\nPranjal used dividend 1.10D and divisor 1.25V.\nHis quotient = 1.10D/1.25V = (1.10/1.25) × 25.\n= 27.5/1.25 = 22.",
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "question": "A six-digit number is divisible by 33. If 54 is added to the number, then the new number formed will also be divisible by:",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "7"
+    ],
+    "correct": 0,
+    "answer": "3",
+    "solution": "A number divisible by 33 can be written as 33q.\nAfter adding 54 it becomes 33q + 54.\n33q + 54 = 3(11q + 18).\nSo the new number is surely divisible by 3.",
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 41,
+    "question": "Which of the following numbers is divisible by 9?",
+    "options": [
+      "83061",
+      "29568",
+      "78432",
+      "47695"
+    ],
+    "correct": 0,
+    "answer": "83061",
+    "solution": "A number is divisible by 9 when its digit sum is divisible by 9.\n83061: 8 + 3 + 0 + 6 + 1 = 18, divisible by 9.\n29568: sum 30; 78432: sum 24; 47695: sum 31 — none divisible by 9.\nAnswer: 83061.",
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 42,
+    "question": "Which of the following numbers is divisible by 11?",
+    "options": [
+      "97174",
+      "56923",
+      "63962",
+      "17295"
+    ],
+    "correct": 0,
+    "answer": "97174",
+    "solution": "Test for 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\n97174: (9 + 1 + 4) − (7 + 7) = 14 − 14 = 0, divisible.\n56923: 17 − 8 = 9; 63962: 17 − 9 = 8; 17295: 8 − 16 = −8 — not divisible.\nAnswer: 97174.",
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 43,
+    "question": "The square of the sum of two given natural numbers is 784, while the product of the two given numbers is 192. Find the positive difference between the squares of these two given numbers.",
+    "options": [
+      "512",
+      "122",
+      "400",
+      "112"
+    ],
+    "correct": 3,
+    "answer": "112",
+    "solution": "(x + y)² = 784, so x + y = 28.\nx² + y² = 784 − 2 × 192 = 400.\n(x − y)² = x² + y² − 2xy = 400 − 384 = 16, so x − y = 4.\nx² − y² = (x + y)(x − y) = 28 × 4 = 112.",
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 44,
+    "question": "What is the sum of the divisors of 484 that are perfect squares?",
+    "options": [
+      "125",
+      "35",
+      "610",
+      "13"
+    ],
+    "correct": 2,
+    "answer": "610",
+    "solution": "484 = 2² × 11².\nFactors of 484 that are perfect squares: 1, 4, 121, 484.\nSum = 1 + 4 + 121 + 484 = 610.",
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 45,
+    "question": "Which number among 98984, 98992, 98998 and 99008 is NOT divisible by 8?",
+    "options": [
+      "98998",
+      "98992",
+      "98984",
+      "99008"
+    ],
+    "correct": 0,
+    "answer": "98998",
+    "solution": "A number is divisible by 8 when its last three digits are divisible by 8.\n98984 (984 = 8 × 123), 98992 (992 = 8 × 124), 99008 (008 = 8 × 1) are divisible.\n98998: 998 = 8 × 124 + 6, not divisible.\nAnswer: 98998.",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 46,
+    "question": "The cube of the sum of two given numbers is 1728, while the product of the two given numbers is 32. Find the sum of the cubes of the two given numbers.",
+    "options": [
+      "576",
+      "260",
+      "640",
+      "512"
+    ],
+    "correct": 0,
+    "answer": "576",
+    "solution": "(x + y)³ = 1728, so x + y = 12; xy = 32.\nNumbers with sum 12 and product 32 are 8 and 4.\nx³ + y³ = 8³ + 4³ = 512 + 64 = 576.\n(Check: (x + y)³ − 3xy(x + y) = 1728 − 1152 = 576.)",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 47,
+    "question": "When m is divided by 7, the remainder is 5. When 3m is divided by 7, the remainder is:",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correct": 2,
+    "answer": "1",
+    "solution": "m leaves remainder 5 when divided by 7, so take m = 7 + 5 = 12.\n3m = 36.\n36 = 7 × 5 + 1.\nRemainder = 1 (in general 3 × 5 = 15 leaves 1 on division by 7).",
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 48,
+    "question": "Which number among 34623, 34716, 34782 and 34783 is NOT divisible by 3?",
+    "options": [
+      "34716",
+      "34783",
+      "34623",
+      "34782"
+    ],
+    "correct": 1,
+    "answer": "34783",
+    "solution": "A number is divisible by 3 when its digit sum is a multiple of 3.\n34623 → 18, 34716 → 21, 34782 → 24: all multiples of 3.\n34783 → 3 + 4 + 7 + 8 + 3 = 25, not a multiple of 3.\nSo 34783 is not divisible by 3.",
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 49,
+    "question": "The square of 72 is equal to the product of 216 and a number. Find the number.",
+    "options": [
+      "36",
+      "18",
+      "24",
+      "48"
+    ],
+    "correct": 2,
+    "answer": "24",
+    "solution": "Let the number be N.\n72² = 216 × N.\nN = 5184/216.\nN = 24.",
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 50,
+    "question": "While solving a question, Suhas mistakenly took as dividend a number which was 10% less than the original dividend. He also mistakenly took as divisor a number which was 20% less than the original divisor. If the correct quotient of the original question of division was 24 and the remainder was 0, then what quotient did Suhas obtain, assuming there was no error in his calculations?",
+    "options": [
+      "27",
+      "21.6",
+      "26.4",
+      "30"
+    ],
+    "correct": 0,
+    "answer": "27",
+    "solution": "Correct division: D = 24d (quotient 24, remainder 0).\nWrong dividend = 0.9D (10% less); wrong divisor = 0.8d (20% less).\nWrong quotient = 0.9D/0.8d = (9/8) × (D/d).\n= (9/8) × 24 = 27.",
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 51,
+    "question": "Which of the following numbers is divisible by 36?",
+    "options": [
+      "8840",
+      "1542",
+      "96272",
+      "55512"
+    ],
+    "correct": 3,
+    "answer": "55512",
+    "solution": "Divisible by 36 means divisible by both 4 and 9.\n8840: last two 40 divisible by 4, digit sum 20 not divisible by 9.\n1542: 42 not divisible by 4.\n96272: 72 divisible by 4, digit sum 26 not divisible by 9.\n55512: 12 divisible by 4, digit sum 18 divisible by 9 — so 55512.",
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 52,
+    "question": "Which number among 34936, 35508, 35580, and 36508 is divisible by 33?",
+    "options": [
+      "35508",
+      "35580",
+      "36508",
+      "34936"
+    ],
+    "correct": 0,
+    "answer": "35508",
+    "solution": "Divisible by 33 means divisible by both 3 and 11.\n34936: digit sum 25, not divisible by 3.\n35508: digit sum 21, divisible by 3.\n11 test for 35508: (3 + 5 + 8) − (5 + 0) = 11, divisible by 11.\nSo 35508 is divisible by 33 (35508 = 33 × 1076).",
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 53,
+    "question": "The sum of the two numbers is 98. The difference between the two numbers is 28. Find one of the two numbers.",
+    "options": [
+      "32",
+      "62",
+      "58",
+      "35"
+    ],
+    "correct": 3,
+    "answer": "35",
+    "solution": "Let the numbers be X and Y (X > Y): X + Y = 98 and X − Y = 28.\nAdding: 2X = 126, so X = 63.\nY = 98 − 63 = 35.\nThe smaller number is 35.",
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 54,
+    "question": "Which of the numbers 9592450, 9592330, 9592885 and 9592741 is divisible by 11?",
+    "options": [
+      "9592885",
+      "9592741",
+      "9592450",
+      "9592330"
+    ],
+    "correct": 3,
+    "answer": "9592330",
+    "solution": "Test for 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\n9592450: (9 + 9 + 4 + 0) − (5 + 2 + 5) = 22 − 12 = 10, not divisible.\n9592330: (9 + 9 + 3 + 0) − (5 + 2 + 3) = 21 − 10 = 11, divisible.\nAnswer: 9592330.",
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 55,
+    "question": "What is the correct descending order of the following ratios? (17/30), (7/15), (27/50), (11/20)",
+    "options": [
+      "11/20 > 17/30 > 27/50 > 7/15",
+      "17/30 > 11/20 > 27/50 > 7/15",
+      "17/30 > 27/50 > 11/20 > 7/15",
+      "7/15 > 11/20 > 27/50 > 17/30"
+    ],
+    "correct": 1,
+    "answer": "17/30 > 11/20 > 27/50 > 7/15",
+    "solution": "Convert each fraction to a decimal.\n17/30 ≈ 0.567, 11/20 = 0.55, 27/50 = 0.54, 7/15 ≈ 0.467.\nArrange from largest to smallest.\nDescending order: 17/30 > 11/20 > 27/50 > 7/15.",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 56,
+    "question": "How many whole numbers lie between 11² and 12²?",
+    "options": [
+      "23",
+      "24",
+      "21",
+      "22"
+    ],
+    "correct": 3,
+    "answer": "22",
+    "solution": "Between n² and (n + 1)² there are (n + 1)² − n² − 1 = 2n natural numbers.\nHere n = 11 (between 11² = 121 and 12² = 144).\nCount = 2 × 11 = 22.",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 57,
+    "question": "A number is divisible by 3 only when:",
+    "options": [
+      "the difference of the sum of the odd and the even digits is divisible by 3",
+      "the sum of its digits is divisible by 3",
+      "the last digit is divisible by 3",
+      "the last two digits are divisible by 3"
+    ],
+    "correct": 1,
+    "answer": "the sum of its digits is divisible by 3",
+    "solution": "Divisibility rule of 3: a number is divisible by 3 exactly when the sum of its digits is divisible by 3.\nExample: 222 has digit sum 2 + 2 + 2 = 6, and 6 ÷ 3 = 2.\nSo 222 is divisible by 3.",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 58,
+    "question": "Which of the following numbers is not divisible by 6.",
+    "options": [
+      "1,97,232",
+      "9,72,132",
+      "8,00,552",
+      "17,90,184"
+    ],
+    "correct": 2,
+    "answer": "8,00,552",
+    "solution": "A number is divisible by 6 only if it is divisible by both 2 and 3.\nOptions 1 and 2 are even and have digit sum 24, so they are divisible by 6.\n8,00,552 is even but its digit sum is 8 + 0 + 0 + 5 + 5 + 2 = 20, not a multiple of 3.\nSo 8,00,552 is not divisible by 6.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 59,
+    "question": "Which of the following number is NOT divisible by 11?",
+    "options": [
+      "1735624",
+      "752563",
+      "1661308",
+      "1904529"
+    ],
+    "correct": 1,
+    "answer": "752563",
+    "solution": "Test for 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\n1735624: (1 + 3 + 6 + 4) − (7 + 5 + 2) = 14 − 14 = 0, divisible.\n752563: (7 + 2 + 6) − (5 + 5 + 3) = 15 − 13 = 2, not divisible.\nSo 752563 is not divisible by 11.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 60,
+    "question": "Which of the following is the nearest number to 13051 and is divisible by 9?",
+    "options": [
+      "13057",
+      "13056",
+      "13059",
+      "13058"
+    ],
+    "correct": 2,
+    "answer": "13059",
+    "solution": "Digit sum of 13051 = 1 + 3 + 0 + 5 + 1 = 10, so 13051 is not divisible by 9.\nAdding 8 makes the digit sum 18, a multiple of 9.\n13051 + 8 = 13059 = 9 × 1451.\nAmong the given options the answer is 13059 (note: 13050, digit sum 9, would be nearer if it were offered).",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 61,
+    "question": "A number when divided by 78 gives the quotient 280 and the remainder 0. If the same number is divided by 65, what will be the value of the remainder?",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "0",
+    "solution": "Number = divisor × quotient + remainder = 78 × 280 + 0 = 21840.\n21840 = 65 × 336.\nSo dividing by 65 leaves remainder 0.\n(Also, 78 × 280 = 2 × 3 × 13 × 280 contains 13 × 5 = 65.)",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 62,
+    "question": "What is the least value of x + y, if the 10-digit number 780x533y24 is divisible by 88?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "88 = 8 × 11, so 780x533y24 must be divisible by 8 and 11.\nFor 8: last three digits y24 must be divisible by 8, so y is even.\nFor 11: (7 + 0 + 5 + 3 + 2) − (8 + x + 3 + y + 4) = 17 − (15 + x + y) = 2 − (x + y) must be 0 or a multiple of 11.\nSo x + y = 2 (or 13); the least value is 2, e.g. x = 0, y = 2 gives 7800533224 = 88 × 88642423.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 63,
+    "question": "The divisor is 10 times the quotient and 5 times the remainder in a division sum. What is the dividend if the remainder is 46?",
+    "options": [
+      "5972",
+      "4286",
+      "4874",
+      "5336"
+    ],
+    "correct": 3,
+    "answer": "5336",
+    "solution": "Remainder = 46.\nDivisor = 5 × remainder = 5 × 46 = 230.\nQuotient = divisor/10 = 23.\nDividend = 230 × 23 + 46 = 5290 + 46 = 5336.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 64,
+    "question": "What is the largest five-digit number exactly divisible by 88?",
+    "options": [
+      "99992",
+      "99986",
+      "99984",
+      "99968"
+    ],
+    "correct": 3,
+    "answer": "99968",
+    "solution": "Largest five-digit number = 99999.\n99999 ÷ 88 leaves remainder 31 (88 × 1136 = 99968).\nSubtract the remainder: 99999 − 31 = 99968.\nLargest five-digit number divisible by 88 = 99968.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 65,
+    "question": "When a number is divided by 7, leaves 1 as the remainder. When the cube of this number is divided by 7, what will be the remainder?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct": 3,
+    "answer": "1",
+    "solution": "The number leaves remainder 1 when divided by 7; take it as 8.\nIts cube is 8³ = 512.\n512 = 7 × 73 + 1.\nRemainder = 1 (in general 1³ = 1).",
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 66,
+    "question": "What is the least value of x for which the number 712x816 is divisible by 12?",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "Divisible by 12 means divisible by both 4 and 3.\nLast two digits 16 are divisible by 4.\nDigit sum = 7 + 1 + 2 + x + 8 + 1 + 6 = 25 + x must be a multiple of 3.\nSo x = 2 (or 5, 8); among the options x = 2.",
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 67,
+    "question": "The largest number of four digits that is exactly divisible by 17 and 36 is:",
+    "options": [
+      "7956",
+      "9180",
+      "9792",
+      "8568"
+    ],
+    "correct": 2,
+    "answer": "9792",
+    "solution": "17 is prime and 36 = 2² × 3², so LCM = 17 × 36 = 612.\nGreatest four-digit number = 9999.\n9999 ÷ 612 leaves remainder 207.\n9999 − 207 = 9792 = 612 × 16.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 68,
+    "question": "Find the greatest number which when divides 261, 853, and 1221, leaves a remainder of 5 in each case.",
+    "options": [
+      "19",
+      "18",
+      "17",
+      "16"
+    ],
+    "correct": 3,
+    "answer": "16",
+    "solution": "The number leaves remainder 5 each time, so subtract 5: 256, 848, 1216.\n256 = 2⁸, 848 = 2⁴ × 53, 1216 = 2⁶ × 19.\nHCF = 2⁴ = 16.\nRequired largest number = 16.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 69,
+    "question": "Which of the following numbers leaves the remainder equal to the highest common factor of 6, 8, and 9, when divided by 6, 8, and 9?",
+    "options": [
+      "291",
+      "575",
+      "506",
+      "433"
+    ],
+    "correct": 3,
+    "answer": "433",
+    "solution": "HCF of 6, 8 and 9 = 1, so the number must leave remainder 1 on division by 6, 8 and 9.\nLCM of 6, 8 and 9 = 2³ × 3² = 72, so the number has the form 72k + 1.\n291 = 72 × 4 + 3, 575 = 72 × 7 + 71, 506 = 72 × 7 + 2 — none fit.\n433 = 72 × 6 + 1 fits.\nAnswer: 433.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 70,
+    "question": "Which is the smallest natural number that is exactly divisible by each of 96, 108 and 144?",
+    "options": [
+      "864",
+      "2592",
+      "1296",
+      "1728"
+    ],
+    "correct": 0,
+    "answer": "864",
+    "solution": "The smallest number divisible by each is the LCM.\n96 = 2⁵ × 3, 108 = 2² × 3³, 144 = 2⁴ × 3².\nLCM = 2⁵ × 3³ = 32 × 27.\n= 864.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 71,
+    "question": "What is the smallest perfect square number which is completely divisible by 4, 6, 9, 12 and 15?",
+    "options": [
+      "784",
+      "900",
+      "961",
+      "841"
+    ],
+    "correct": 1,
+    "answer": "900",
+    "solution": "4 = 2², 6 = 2 × 3, 9 = 3², 12 = 2² × 3, 15 = 3 × 5.\nLCM = 2² × 3² × 5 = 180.\nTo make 180 a perfect square, the 5 needs a pair: multiply by 5.\nSmallest perfect square = 180 × 5 = 900 = 30².",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 72,
+    "question": "Find the least number which when divided by 4, 9, 12 and 15, leaves the remainder 3 in each case.",
+    "options": [
+      "360",
+      "183",
+      "193",
+      "180"
+    ],
+    "correct": 1,
+    "answer": "183",
+    "solution": "4 = 2², 9 = 3², 12 = 2² × 3, 15 = 3 × 5.\nLCM of 4, 9, 12 and 15 = 2² × 3² × 5 = 180.\nTo leave remainder 3 in each case, add 3.\nRequired least number = 180 + 3 = 183.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 73,
+    "question": "A person has three iron bars whose lengths are 20, 30, and 40 meters, respectively. He wants to cut pieces of the same length from each of the three bars. What is the least number of total pieces if he cuts without any wastage?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "11"
+    ],
+    "correct": 2,
+    "answer": "9",
+    "solution": "Equal pieces of the greatest possible length = HCF of 20, 30 and 40 = 10 m.\nPieces from each bar: 20/10 = 2, 30/10 = 3, 40/10 = 4.\nLeast total number of pieces = 2 + 3 + 4 = 9.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 74,
+    "question": "The greatest possible length that can be used to measure exactly the lengths of 3 m 15 cm, 5 m, and 6 m 85 cm is:",
+    "options": [
+      "9 cm",
+      "11 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct": 3,
+    "answer": "5 cm",
+    "solution": "Convert all lengths to cm: 3 m 15 cm = 315 cm, 5 m = 500 cm, 6 m 85 cm = 685 cm.\nThe greatest length that measures each exactly is their HCF.\n315 = 3² × 5 × 7, 500 = 2² × 5³, 685 = 5 × 137.\nOnly 5 is common, so HCF = 5.\nGreatest possible length = 5 cm.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 75,
+    "question": "Find the least number which is exactly divisible by 20, 28, 34, 60 and 75.",
+    "options": [
+      "36220",
+      "35900",
+      "34500",
+      "35700"
+    ],
+    "correct": 3,
+    "answer": "35700",
+    "solution": "The least number divisible by all of 20, 28, 34, 60 and 75 is their LCM.\n20 = 2² × 5, 28 = 2² × 7, 34 = 2 × 17, 60 = 2² × 3 × 5, 75 = 3 × 5².\nTake the highest power of each prime: 2² × 3 × 5² × 7 × 17.\nLCM = 4 × 3 × 25 × 7 × 17 = 35700.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 76,
+    "question": "What will be the least number which when doubled will be exactly divisible by 12, 14, 16 and 18?",
+    "options": [
+      "636",
+      "428",
+      "504",
+      "226"
+    ],
+    "correct": 2,
+    "answer": "504",
+    "solution": "After doubling, the number must be a multiple of 12, 14, 16 and 18.\nLCM(12, 14, 16, 18) = 2⁴ × 3² × 7 = 1008.\nSo twice the number = 1008 (smallest case).\nRequired number = 1008/2 = 504.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 77,
+    "question": "Which of the following is the greatest four-digit number that is divisible by 15, 25, 40, and 75?",
+    "options": [
+      "9200",
+      "9500",
+      "9600",
+      "9000"
+    ],
+    "correct": 2,
+    "answer": "9600",
+    "solution": "LCM(15, 25, 40, 75) = 2³ × 3 × 5² = 600.\nLargest 4-digit number = 9999.\n9999 ÷ 600 leaves remainder 399.\nLargest 4-digit multiple of 600 = 9999 − 399 = 9600.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 78,
+    "question": "What is the average of the first six prime numbers?",
+    "options": [
+      "6 1/3",
+      "6 5/6",
+      "6 2/3",
+      "6 1/6"
+    ],
+    "correct": 1,
+    "answer": "6 5/6",
+    "solution": "First six primes: 2, 3, 5, 7, 11, 13.\nSum = 41.\nAverage = 41/6 = 6 5/6.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 79,
+    "question": "The least number of five digits which is exactly divisible by 9, 12, 15, 25 and 27 is:",
+    "options": [
+      "10800",
+      "10250",
+      "10700",
+      "10600"
+    ],
+    "correct": 0,
+    "answer": "10800",
+    "solution": "LCM(9, 12, 15, 25, 27) = 2² × 3³ × 5² = 2700.\nSmallest 5-digit number = 10000.\n10000 ÷ 2700 = 3.7..., so take the next multiple, 4 × 2700.\nRequired number = 10800.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 80,
+    "question": "The least number that should be added to 1351 so that the sum is exactly divisible by 2, 4, 6, and 8 is:",
+    "options": [
+      "11",
+      "15",
+      "13",
+      "17"
+    ],
+    "correct": 3,
+    "answer": "17",
+    "solution": "The sum must be divisible by 2, 4, 6 and 8, i.e. by LCM(2, 4, 6, 8) = 24.\n1351 ÷ 24 = 56 remainder 7.\nNumber to add = 24 − 7 = 17.\nCheck: 1351 + 17 = 1368 = 24 × 57.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 81,
+    "question": "Which is the largest number that divides each of 1036, 1813 and 3885 without leaving any remainder?",
+    "options": [
+      "333",
+      "111",
+      "259",
+      "37"
+    ],
+    "correct": 2,
+    "answer": "259",
+    "solution": "The largest number dividing all three exactly is their HCF.\n1036 = 4 × 259, 1813 = 7 × 259, 3885 = 15 × 259.\n4, 7 and 15 have no common factor, so HCF = 259.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 82,
+    "question": "Find the sum of the digits of the smallest 6-digit number divisible by 18, 24, and 25.",
+    "options": [
+      "12",
+      "10",
+      "15",
+      "9"
+    ],
+    "correct": 3,
+    "answer": "9",
+    "solution": "LCM(18, 24, 25) = 2³ × 3² × 5² = 1800.\nSmallest 6-digit number = 100000; 100000 ÷ 1800 = 55.55...\nNext multiple: 56 × 1800 = 100800.\nSum of digits of 100800 = 1 + 0 + 0 + 8 + 0 + 0 = 9.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 83,
+    "question": "5 bells start commencing together at 9 AM. They ring at intervals of 12 seconds, 18 seconds, 24 seconds, 36 seconds, and 45 seconds. At what time do the bells ring together again?",
+    "options": [
+      "9:10 AM",
+      "9:06 AM",
+      "9:08 AM",
+      "9:05 AM"
+    ],
+    "correct": 1,
+    "answer": "9:06 AM",
+    "solution": "The bells ring together again after LCM of the intervals 12, 18, 24, 36 and 45 seconds.\n12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3, 36 = 2² × 3², 45 = 3² × 5.\nLCM = 2³ × 3² × 5 = 360 seconds = 6 minutes.\nThey ring together again at 9:00 AM + 6 min = 9:06 AM.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 84,
+    "question": "How many prime numbers are there between 40 and 50?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "Check the numbers 41 to 49 for primality.\n41, 43 and 47 are prime; 42, 44, 45, 46, 48, 49 are not.\nSo there are 3 primes between 40 and 50.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 85,
+    "question": "The square of 28 is divided by the largest number that can exactly divide both 42 and 56. What is the result?",
+    "options": [
+      "28",
+      "14",
+      "42",
+      "56"
+    ],
+    "correct": 3,
+    "answer": "56",
+    "solution": "Factors of 42: 1, 2, 3, 6, 7, 14, 21, 42.\nFactors of 56: 1, 2, 4, 7, 8, 14, 28, 56.\nGreatest common factor = 14.\nRequired value = 28²/14 = 784/14 = 56.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 86,
+    "question": "Which of the given pairs form a co-prime numbers pair?",
+    "options": [
+      "(21, 42)",
+      "(9, 63)",
+      "(36, 15)",
+      "(11, 21)"
+    ],
+    "correct": 3,
+    "answer": "(11, 21)",
+    "solution": "Co-prime numbers have HCF 1.\n(21, 42): common factors 3, 7, 21 — not co-prime.\n(9, 63): common factors 3, 9 — not co-prime.\n(36, 15): common factor 3 — not co-prime.\n(11, 21): 11 is prime and does not divide 21, so HCF = 1 — co-prime.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 87,
+    "question": "Four prime numbers are arranged in ascending order. The product of the first three numbers is 255 and that of the last three is 1955. The largest prime number is:",
+    "options": [
+      "23",
+      "31",
+      "17",
+      "29"
+    ],
+    "correct": 0,
+    "answer": "23",
+    "solution": "Let the four primes be a < b < c < d.\nabc = 255 = 3 × 5 × 17 and bcd = 1955 = 5 × 17 × 23.\nDividing: d/a = 1955/255 = 23/3.\nSo a = 3, b = 5, c = 17, d = 23.\nLargest prime = 23.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 88,
+    "question": "Find the difference between the greatest and the smallest 4-digit numbers exactly divisible by 36 and 48.",
+    "options": [
+      "8928",
+      "8892",
+      "8298",
+      "8982"
+    ],
+    "correct": 0,
+    "answer": "8928",
+    "solution": "A number divisible by 36 and 48 must be divisible by LCM(36, 48) = 144.\nSmallest 4-digit multiple: 1000/144 ≈ 6.94, so 7 × 144 = 1008.\nLargest 4-digit multiple: 9999/144 ≈ 69.4, so 69 × 144 = 9936.\nDifference = 9936 − 1008 = 8928.",
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 89,
+    "question": "Find the smallest number divisible by the numbers 8, 16, 20 and 32.",
+    "options": [
+      "120",
+      "200",
+      "144",
+      "160"
+    ],
+    "correct": 3,
+    "answer": "160",
+    "solution": "The smallest number divisible by 8, 16, 20 and 32 is their LCM.\n8 = 2³, 16 = 2⁴, 20 = 2² × 5, 32 = 2⁵.\nLCM = 2⁵ × 5 = 160.",
+    "exam": "GD Con - 11 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 90,
+    "question": "The numbers 73, 115 and 185 are divided by a number to leave the same remainder. Find the greater possible such number.",
+    "options": [
+      "5",
+      "7",
+      "14",
+      "11"
+    ],
+    "correct": 2,
+    "answer": "14",
+    "solution": "A number that leaves the same remainder for 73, 115 and 185 must divide their differences.\n115 − 73 = 42, 185 − 115 = 70, 185 − 73 = 112.\n42 = 2 × 3 × 7, 70 = 2 × 5 × 7, 112 = 2⁴ × 7.\nHCF(42, 70, 112) = 14, the greatest such number.",
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 91,
+    "question": "A five-digit number 32054 is divisible by 11. If the digits are rearranged in increasing order, then the new number which is formed will be divisible by:",
+    "options": [
+      "3",
+      "11",
+      "5",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "5",
+    "solution": "Check: 32054 → (3 + 0 + 4) − (2 + 5) = 0, so it is divisible by 11.\nDigits 3, 2, 0, 5, 4 in increasing order: 0, 2, 3, 4, 5 → 02345 = 2345.\n2345 is odd, digit sum 14 (not divisible by 3), and (2 + 4) − (3 + 5) = −2 (not divisible by 11).\n2345 ends in 5, so it is divisible by 5.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 92,
+    "question": "What is the HCF of 4/5, 8/15, 2/35?",
+    "options": [
+      "2/525",
+      "2/105",
+      "4/105",
+      "2/75"
+    ],
+    "correct": 1,
+    "answer": "2/105",
+    "solution": "HCF of fractions = HCF of numerators / LCM of denominators.\nNumerators 4, 8, 2: HCF = 2.\nDenominators 5, 15, 35: LCM = 105.\nHCF = 2/105.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 93,
+    "question": "Munaf and Surya start simultaneously at the same point on a circular track and run along the track in the same direction. The point on the track at which they meet for the 31st time is the same as that at which they meet for the 43rd time. If the ratio of the speed of the faster boy to that of the slower one is n : 1, where 'n' is a natural number, which of the following is NOT a possible value of 'n'.",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "If the faster boy's speed is n times the slower's and they run the same way, they meet at n − 1 distinct points, repeating in a cycle of n − 1 meetings.\nThey meet at the same point at the 31st and 43rd meetings, so n − 1 must divide 43 − 31 = 12.\nn = 5: n − 1 = 4 divides 12, possible.\nn = 3: 2 divides 12; n = 4: 3 divides 12, possible.\nn = 6: 5 does not divide 12, so n = 6 is not possible.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 94,
+    "question": "The HCF of 1020, 850 and 1156 is:",
+    "options": [
+      "28",
+      "24",
+      "34",
+      "22"
+    ],
+    "correct": 2,
+    "answer": "34",
+    "solution": "1020 = 2² × 3 × 5 × 17.\n850 = 2 × 5² × 17.\n1156 = 2² × 17².\nCommon factors: 2 × 17, so HCF = 34.",
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 95,
+    "question": "Find the greatest number of three digits that is divisible by 3, 12, 24, and 36.",
+    "options": [
+      "900",
+      "936",
+      "984",
+      "924"
+    ],
+    "correct": 1,
+    "answer": "936",
+    "solution": "The number must be divisible by LCM(3, 12, 24, 36) = 72.\nLargest 3-digit number = 999; 999 ÷ 72 leaves remainder 63.\nRequired number = 999 − 63 = 936.",
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 96,
+    "question": "What is the number which, when increased by 20, is completely divisible by 18, 56 and 42?",
+    "options": [
+      "504",
+      "484",
+      "514",
+      "524"
+    ],
+    "correct": 1,
+    "answer": "484",
+    "solution": "Number + 20 must be a common multiple of 18, 56 and 42.\n18 = 2 × 3², 56 = 2³ × 7, 42 = 2 × 3 × 7.\nLCM = 2³ × 3² × 7 = 504.\nNumber = 504 − 20 = 484.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 97,
+    "question": "The greatest number that can divide 286, 1001, and 2420 is X. What is the value of X/2?",
+    "options": [
+      "6",
+      "4.5",
+      "5",
+      "5.5"
+    ],
+    "correct": 3,
+    "answer": "5.5",
+    "solution": "X = HCF(286, 1001, 2420).\n286 = 2 × 11 × 13, 1001 = 7 × 11 × 13, 2420 = 2² × 5 × 11².\nHCF = 11, so X = 11.\nRequired value = X/2 = 11/2 = 5.5.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 98,
+    "question": "Find the greatest possible length that can be used to measure exactly the lengths 8 m 75 cm, 1.75 m, and 12 m 20 cm.",
+    "options": [
+      "10 cm",
+      "15 cm",
+      "5 cm",
+      "20 cm"
+    ],
+    "correct": 2,
+    "answer": "5 cm",
+    "solution": "Convert to cm: 8 m 75 cm = 875, 1.75 m = 175, 12 m 20 cm = 1220.\nThe greatest length measuring all exactly is their HCF.\n875 = 5³ × 7, 175 = 5² × 7, 1220 = 2² × 5 × 61.\nHCF = 5.\nGreatest length = 5 cm.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 99,
+    "question": "Express 0.45235 (with the bar over 235, i.e. 0.45235235...) as a fraction.",
+    "options": [
+      "1419/99900",
+      "14190/9990",
+      "1491/9990",
+      "4519/9990"
+    ],
+    "correct": 3,
+    "answer": "4519/9990",
+    "solution": "For 0.45235 with 235 recurring: fraction = (all digits − non-recurring digits)/(one 9 per recurring digit, one 0 per non-recurring digit).\n= (45235 − 45)/99900.\n= 45190/99900.\n= 4519/9990.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 100,
+    "question": "What is the HCF of 3/8, 5/12 and 15/16?",
+    "options": [
+      "1/12",
+      "1/24",
+      "1/48",
+      "1/36"
+    ],
+    "correct": 2,
+    "answer": "1/48",
+    "solution": "HCF of fractions = HCF of numerators / LCM of denominators.\nHCF(3, 5, 15) = 1.\nLCM(8, 12, 16) = 48.\nHCF of 3/8, 5/12, 15/16 = 1/48.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 101,
+    "question": "Find the remainder when the smallest 6-digit number divisible by 12, 15, and 25 is divided by 9.",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "correct": 0,
+    "answer": "3",
+    "solution": "LCM(12, 15, 25) = 300.\nSmallest 6-digit number = 100000; 100000 ÷ 300 = 333.33, so take 334 × 300 = 100200.\nDigit sum of 100200 = 3, so dividing by 9 leaves remainder 3.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 102,
+    "question": "Which of the following numbers is NOT divisible by 16?",
+    "options": [
+      "16826",
+      "17776",
+      "5168",
+      "18016"
+    ],
+    "correct": 0,
+    "answer": "16826",
+    "solution": "Divide each option by 16 (equivalently, check whether its last 4 digits are divisible by 16).\n16826 ÷ 16 = 1051.625, not exact (it is not even divisible by 4, since 26 is not).\n17776 = 16 × 1111, 5168 = 16 × 323, 18016 = 16 × 1126.\nOnly 16826 is not divisible by 16.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 103,
+    "question": "On dividing a number by 42, we get 120 as the quotient and 0 as the remainder. On dividing the same number by 41, what will be the remainder?",
+    "options": [
+      "38",
+      "39",
+      "37",
+      "40"
+    ],
+    "correct": 0,
+    "answer": "38",
+    "solution": "Dividend = divisor × quotient + remainder.\nN = 42 × 120 + 0 = 5040.\n5040 = 41 × 122 + 38.\nRemainder when divided by 41 = 38.",
+    "exam": "GD Con - 17 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 104,
+    "question": "Which of the following pairs represents the co-prime numbers?",
+    "options": [
+      "(15, 141)",
+      "(15, 94)",
+      "(15, 235)",
+      "(51, 141)"
+    ],
+    "correct": 1,
+    "answer": "(15, 94)",
+    "solution": "(15, 141): 15 = 3 × 5, 141 = 3 × 47 — common factor 3.\n(15, 94): 15 = 3 × 5, 94 = 2 × 47 — no common factor, so co-prime.\n(15, 235): 235 = 5 × 47 — common factor 5.\n(51, 141): 51 = 3 × 17 — common factor 3.\nOnly (15, 94) is co-prime.",
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 105,
+    "question": "Find the smallest number that is exactly divisible by 12, 15, 18, and 27.",
+    "options": [
+      "508",
+      "680",
+      "540",
+      "740"
+    ],
+    "correct": 2,
+    "answer": "540",
+    "solution": "12 = 2² × 3, 15 = 3 × 5, 18 = 2 × 3², 27 = 3³.\nLCM = 2² × 3³ × 5 = 540.\nSmallest number divisible by all four = 540.",
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 106,
+    "question": "The difference between two numbers is 1086. When we divide the larger number by the smaller we get six as quotient and six as remainder. Find the larger number.",
+    "options": [
+      "1402",
+      "1302",
+      "1502",
+      "1202"
+    ],
+    "correct": 1,
+    "answer": "1302",
+    "solution": "Let the smaller number be x; the larger is x + 1086.\nDividing larger by smaller gives quotient 6, remainder 6: x + 1086 = 6x + 6.\n5x = 1080, so x = 216.\nLarger number = 216 + 1086 = 1302.",
+    "exam": "GD Con - 24 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 107,
+    "question": "Which of the following is divisible by 24?",
+    "options": [
+      "2940",
+      "2856",
+      "1258",
+      "1860"
+    ],
+    "correct": 1,
+    "answer": "2856",
+    "solution": "Divisible by 24 means divisible by both 3 and 8.\n2940: digit sum 15 (by 3) but 940 ÷ 8 is not exact.\n2856: digit sum 21 (by 3) and 856 = 8 × 107 — divisible by 24.\n1258: digit sum 16, not by 3; 1860: 860 ÷ 8 not exact.\nAnswer: 2856 (= 24 × 119).",
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 108,
+    "question": "Which of the following pairs of numbers are relatively prime?",
+    "options": [
+      "24 and 38",
+      "24 and 92",
+      "39 and 68",
+      "24 and 68"
+    ],
+    "correct": 2,
+    "answer": "39 and 68",
+    "solution": "Relatively prime means HCF = 1.\n24 and 38: HCF 2. 24 and 92: HCF 4. 24 and 68: HCF 4.\n39 = 3 × 13 and 68 = 2² × 17 share no prime, so HCF = 1.\nThe pair 39 and 68 is relatively prime.",
+    "exam": "GD Con - 17 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 109,
+    "question": "16 m, 14 m and 10 m are the dimensions of a room. Find the length of the greatest possible scale to measure all dimensions exactly.",
+    "options": [
+      "3 m",
+      "4 m",
+      "2 m",
+      "10 m"
+    ],
+    "correct": 2,
+    "answer": "2 m",
+    "solution": "The longest scale that measures each dimension exactly is the HCF of 16, 14 and 10.\n16 = 2⁴, 14 = 2 × 7, 10 = 2 × 5.\nHCF = 2, so the scale length is 2 m.",
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 110,
+    "question": "What is the least value of 'a' for which the number 638a435 is completely divisible by 3?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correct": 3,
+    "answer": "1",
+    "solution": "A number is divisible by 3 when its digit sum is.\nDigit sum = 6 + 3 + 8 + a + 4 + 3 + 5 = 29 + a.\nThe next multiple of 3 after 29 is 30, so the smallest a = 1.",
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 111,
+    "question": "The smallest number exactly divisible by 104, 78, and 260 is P. If P + 40 = Q², then what is the positive value of Q?",
+    "options": [
+      "40",
+      "39",
+      "26",
+      "80"
+    ],
+    "correct": 0,
+    "answer": "40",
+    "solution": "P = LCM(104, 78, 260).\n104 = 2³ × 13, 78 = 2 × 3 × 13, 260 = 2² × 5 × 13.\nLCM = 2³ × 3 × 5 × 13 = 1560.\nQ² = P + 40 = 1600, so Q = 40.",
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 112,
+    "question": "The greatest number, by which when the numbers 1658 and 2038 are divided, the remainder are 7 and 6, respectively, is:",
+    "options": [
+      "112",
+      "127",
+      "117",
+      "137"
+    ],
+    "correct": 1,
+    "answer": "127",
+    "solution": "Remove the remainders: 1658 − 7 = 1651 and 2038 − 6 = 2032.\nThe required number is HCF(1651, 2032).\n1651 = 13 × 127, 2032 = 2⁴ × 127.\nHCF = 127.",
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 113,
+    "question": "Which number is one less than the sum of all the prime factors of 2310?",
+    "options": [
+      "33",
+      "29",
+      "27",
+      "25"
+    ],
+    "correct": 2,
+    "answer": "27",
+    "solution": "2310 = 2 × 3 × 5 × 7 × 11.\nSum of the prime factors = 2 + 3 + 5 + 7 + 11 = 28.\nOne less than the sum = 28 − 1 = 27.",
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 114,
+    "question": "Z is the remainder when the smallest 4-digit number is exactly divisible by 24 and 36 is divided by 40. Find the square of Z.",
+    "options": [
+      "144",
+      "36",
+      "100",
+      "64"
+    ],
+    "correct": 3,
+    "answer": "64",
+    "solution": "LCM(24, 36) = 72.\nSmallest 4-digit multiple of 72: 72 × 14 = 1008.\n1008 ÷ 40 = 25 remainder 8, so z = 8.\nz² = 64.",
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 115,
+    "question": "How many prime numbers exist between 50 and 80?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "correct": 3,
+    "answer": "7",
+    "solution": "List primes between 50 and 80: 53, 59, 61, 67, 71, 73, 79.\n(51, 57, 63, 69, 77 are composite.)\nCount = 7.",
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 116,
+    "question": "Find the absolute difference between the greatest 3-digit number and the smallest 4-digit number divisible by 12, 25, and 18.",
+    "options": [
+      "900",
+      "300",
+      "600",
+      "1200"
+    ],
+    "correct": 0,
+    "answer": "900",
+    "solution": "LCM(12, 25, 18) = 2² × 3² × 5² = 900.\nGreatest 3-digit multiple of 900 = 900.\nSmallest 4-digit multiple = 2 × 900 = 1800.\nDifference = 1800 − 900 = 900.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 118,
+    "question": "What is the greatest possible length of scale to measure exactly the following?\n15 feet, 12 feet 9 inches, 16 feet 3 inches, and 23 feet 6 inches",
+    "options": [
+      "4 inches",
+      "3 inches",
+      "23 feet 6 inches",
+      "12 feet 3 inches"
+    ],
+    "correct": 1,
+    "answer": "3 inches",
+    "solution": "Convert to inches (1 ft = 12 in): 180, 153, 195, 282.\n180 = 2² × 3² × 5, 153 = 3² × 17, 195 = 3 × 5 × 13, 282 = 2 × 3 × 47.\nOnly 3 is common, so HCF = 3.\nLongest scale = 3 inches.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 119,
+    "question": "If N = (24³ + 25³ + 26³ + 27³) is divided by 102, then find the remainder.",
+    "options": [
+      "12",
+      "1",
+      "0",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "0",
+    "solution": "24³ = 13824, 25³ = 15625, 26³ = 17576, 27³ = 19683.\nN = 66708.\n66708 ÷ 102 = 654 exactly.\nRemainder = 0.",
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 120,
+    "question": "If a natural number when divided by 4, 5, 7, and 6 leaves a remainder of 3 in each case, then what is the smallest possible three-digit natural number?",
+    "options": [
+      "429",
+      "423",
+      "417",
+      "413"
+    ],
+    "correct": 1,
+    "answer": "423",
+    "solution": "A number leaving remainder 3 with each divisor has the form LCM × k + 3.\nLCM(4, 5, 6, 7) = 2² × 3 × 5 × 7 = 420.\nRequired number = 420 + 3 = 423.",
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 121,
+    "question": "Find the greatest number which on dividing 1780 and 2452 leaves the remainder 4 in each case.",
+    "options": [
+      "16",
+      "52",
+      "48",
+      "24"
+    ],
+    "correct": 2,
+    "answer": "48",
+    "solution": "Subtract the remainder 4: 1780 − 4 = 1776 and 2452 − 4 = 2448.\n1776 = 2⁴ × 3 × 37, 2448 = 2⁴ × 3² × 17.\nHCF = 2⁴ × 3 = 48.\nGreatest number = 48.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 122,
+    "question": "The least number that should be added to 1845 to make it divisible by 3, 4, 5, and 6 is:",
+    "options": [
+      "3",
+      "15",
+      "9",
+      "12"
+    ],
+    "correct": 1,
+    "answer": "15",
+    "solution": "LCM(3, 4, 5, 6) = 60.\n1845 ÷ 60 = 30 remainder 45.\nLeast number to add = 60 − 45 = 15.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 123,
+    "question": "If a natural number, when divided by 5, 6, and 7, leaves a remainder of 4, in each case, then what is the smallest possible three-digit natural number?",
+    "options": [
+      "216",
+      "212",
+      "218",
+      "214"
+    ],
+    "correct": 3,
+    "answer": "214",
+    "solution": "The number has the form LCM(5, 6, 7) × k + 4.\nLCM(5, 6, 7) = 210.\nSmallest 3-digit such number = 210 + 4 = 214.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 124,
+    "question": "A number 'y' when divided by 225 leaves 33 as the remainder. The same number when divided by 15 leaves 'z' as the remainder. The value of z is:",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correct": 3,
+    "answer": "3",
+    "solution": "Number = 225k + 33.\n225 = 15 × 15, so 225k leaves remainder 0 on division by 15.\n33 = 15 × 2 + 3.\nRemainder = 3.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 125,
+    "question": "If a number 'a' is divisible by 18 and another number 'b' is divisible by 12, then find the number by which (a² − b²) is divisible.",
+    "options": [
+      "48",
+      "36",
+      "30",
+      "40"
+    ],
+    "correct": 1,
+    "answer": "36",
+    "solution": "Let a = 18m and b = 12n.\na² − b² = 324m² − 144n² = 36(9m² − 4n²).\nSo a² − b² is always divisible by 36.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 126,
+    "question": "If a natural number, when divided by 2, 3, and 4, leaves a remainder of 1 in each case, then what is the smallest possible three-digit natural number?",
+    "options": [
+      "109",
+      "105",
+      "103",
+      "107"
+    ],
+    "correct": 0,
+    "answer": "109",
+    "solution": "Number = LCM(2, 3, 4) × k + 1 = 12k + 1.\nNeed the smallest such value ≥ 100.\n12 × 9 + 1 = 109 (12 × 8 + 1 = 97 is only 2 digits).\nAnswer: 109.",
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 127,
+    "question": "Find the square of the sum of the digits of the smallest number divisible by 18 and 24.",
+    "options": [
+      "100",
+      "121",
+      "81",
+      "64"
+    ],
+    "correct": 2,
+    "answer": "81",
+    "solution": "Smallest number divisible by 18 and 24 = LCM(18, 24).\n18 = 2 × 3², 24 = 2³ × 3, so LCM = 2³ × 3² = 72.\nDigit sum = 7 + 2 = 9.\nSquare = 81.",
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 128,
+    "question": "A, B and C run on a circular track. The time taken by A, B and C to complete one round is 6 minutes, 8 minutes, and 3 minutes, respectively. If they start together at 5 p.m., then at what time will they meet again at the starting point?",
+    "options": [
+      "5:12 p.m.",
+      "5:24 p.m.",
+      "5:18 p.m.",
+      "5:08 p.m."
+    ],
+    "correct": 1,
+    "answer": "5:24 p.m.",
+    "solution": "They are together at the start again after LCM(6, 8, 3) minutes.\n6 = 2 × 3, 8 = 2³, 3 = 3, so LCM = 2³ × 3 = 24 minutes.\nThey meet at 5:00 p.m. + 24 min = 5:24 p.m.",
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 129,
+    "question": "Find the sum of the digits of the greatest number that can exactly divide 288 and 432.",
+    "options": [
+      "9",
+      "12",
+      "4",
+      "3"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Greatest number dividing 288 and 432 = HCF(288, 432).\n288 = 2⁵ × 3², 432 = 2⁴ × 3³.\nHCF = 2⁴ × 3² = 144.\nSum of digits = 1 + 4 + 4 = 9.",
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 130,
+    "question": "If a seven-digit number 42971K2 is divisible by 44, then the value of K is:",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "correct": 2,
+    "answer": "7",
+    "solution": "Number is 42971K2; divisible by 44 means divisible by both 4 and 11.\nFor 4: last two digits K2 must be divisible by 4, so K is odd: 1, 3, 5, 7 or 9.\nFor 11: (4 + 9 + 1 + 2) − (2 + 7 + K) = 7 − K must be 0 or a multiple of 11.\nOnly K = 7 gives 7 − 7 = 0.\nSo K = 7.",
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 131,
+    "question": "Which types of numbers are not coprime?",
+    "options": [
+      "Any two consecutive even numbers",
+      "Any two consecutive odd numbers",
+      "Any two consecutive number",
+      "Any two prime numbers"
+    ],
+    "correct": 0,
+    "answer": "Any two consecutive even numbers",
+    "solution": "Two numbers are coprime when their HCF is 1.\nAny two even numbers share the factor 2, so their HCF is at least 2.\nHence two consecutive even numbers can never be a coprime pair.\nAnswer: any two consecutive even numbers.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 132,
+    "question": "If a number 'a' is divisible by 6 and 21, then find the number by which 5a is divisible.",
+    "options": [
+      "610",
+      "440",
+      "180",
+      "210"
+    ],
+    "correct": 3,
+    "answer": "210",
+    "solution": "If a is divisible by both 6 and 21, a is a multiple of LCM(6, 21) = 42.\nThen 5a is a multiple of 5 × 42 = 210.\nSo 5a is always divisible by 210.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 133,
+    "question": "What will be the remainder when 3^27 is divided by 26?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": 1,
+    "answer": "1",
+    "solution": "Write 3²⁷ = (3³)⁹ = 27⁹.\n27 leaves remainder 1 when divided by 26.\nSo 27⁹ leaves remainder 1⁹ = 1.\nRemainder = 1.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 134,
+    "question": "The least multiple of 7, which leaves a remainder of 4, when divided by 6, 9, 15, and 18 is:",
+    "options": [
+      "350",
+      "357",
+      "364",
+      "371"
+    ],
+    "correct": 2,
+    "answer": "364",
+    "solution": "LCM(6, 9, 15, 18) = 90, so the number has the form 90k + 4.\nIt must also be a multiple of 7.\nk = 1: 94, k = 2: 184, k = 3: 274 — none divisible by 7.\nk = 4: 364 = 7 × 52, divisible by 7.\nRequired number = 364.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 135,
+    "question": "2 numbers differ by 9 and their product is 2430. Find the HCF of the numbers.",
+    "options": [
+      "9",
+      "12",
+      "3",
+      "6"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Let the numbers be a and b with a − b = 9 and ab = 2430.\na² + b² = (a − b)² + 2ab = 81 + 4860 = 4941.\n(a + b)² = 4941 + 4860 = 9801, so a + b = 99.\nSolving: a = 54, b = 45.\n54 = 2 × 3³ and 45 = 3² × 5, so HCF = 3² = 9.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 136,
+    "question": "The greatest number that can exactly divide 1560 and 2040 is X. What is the value of 121 − X?",
+    "options": [
+      "1",
+      "24",
+      "49",
+      "20"
+    ],
+    "correct": 0,
+    "answer": "1",
+    "solution": "X = HCF(1560, 2040).\n1560 = 2³ × 3 × 5 × 13 and 2040 = 2³ × 3 × 5 × 17.\nHCF = 2³ × 3 × 5 = 120, so X = 120.\nRequired value = 121 − 120 = 1.",
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 137,
+    "question": "Three bells commence tolling together and toll at intervals of 8 seconds, 10 seconds, and 12 seconds, respectively. In 32 minutes, how many times do they toll together?",
+    "options": [
+      "14",
+      "17",
+      "16",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "16",
+    "solution": "The bells toll together every LCM(8, 10, 12) = 120 seconds = 2 minutes.\nIn 32 minutes they toll together 32 ÷ 2 = 16 times (after the start).\nAnswer: 16.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 138,
+    "question": "The least number which should be added to 3627 so that the sum is exactly divisible by 4, 5, 6 and 8 is:",
+    "options": [
+      "72",
+      "27",
+      "93",
+      "39"
+    ],
+    "correct": 2,
+    "answer": "93",
+    "solution": "LCM(4, 5, 6, 8) = 120.\n3627 ÷ 120 leaves remainder 27 (120 × 30 = 3600).\nTo reach the next multiple of 120, add 120 − 27 = 93.\nCheck: 3627 + 93 = 3720 = 120 × 31.",
+    "exam": "CGL - 20 April 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 139,
+    "question": "Find the value of k in the number 3426k if the number is divisible by 6 but NOT divisible by 5.",
+    "options": [
+      "3",
+      "9",
+      "4",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "3426k divisible by 6 means divisible by 2 and 3.\nFor 2, k must be even.\nDigit sum = 3 + 4 + 2 + 6 + k = 15 + k must be a multiple of 3.\nAmong the options, k = 4 gives 19 (no) and k = 6 gives 21 (yes).\nSo k = 6.",
+    "exam": "CGL - 20 April 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 140,
+    "question": "If a nine-digit number 485x3678y is divisible by 72, then for the smallest value of x, the value of (2y − 3x) is:",
+    "options": [
+      "6",
+      "11",
+      "9",
+      "8"
+    ],
+    "correct": 3,
+    "answer": "8",
+    "solution": "485x3678y divisible by 72 means divisible by 8 and 9.\nFor 8: last three digits 78y must be divisible by 8; only y = 4 works (784 = 8 × 98).\nFor 9: digit sum 4 + 8 + 5 + x + 3 + 6 + 7 + 8 + 4 = 45 + x must be a multiple of 9, so smallest x = 0.\n2y − 3x = 2 × 4 − 3 × 0 = 8.",
+    "exam": "CGL - 21 April 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 141,
+    "question": "Find the weighted arithmetic mean of the first 'n' natural numbers, the weights being the corresponding numbers.",
+    "options": [
+      "n(n + 1)(2n + 1)/6",
+      "n(n + 1)/2",
+      "(2n + 1)/3",
+      "n"
+    ],
+    "correct": 2,
+    "answer": "(2n + 1)/3",
+    "solution": "Numbers 1, 2, …, n have weights 1, 2, …, n.\nWeighted mean = (1×1 + 2×2 + … + n×n)/(1 + 2 + … + n).\nNumerator = sum of squares = n(n + 1)(2n + 1)/6.\nDenominator = n(n + 1)/2.\nMean = [n(n + 1)(2n + 1)/6] ÷ [n(n + 1)/2] = (2n + 1)/3.",
+    "exam": "CGL - 02 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 142,
+    "question": "From the following numbers, find the number which exactly divisible by 42.",
+    "options": [
+      "25232",
+      "25242",
+      "25244",
+      "25212"
+    ],
+    "correct": 1,
+    "answer": "25242",
+    "solution": "Divisible by 42 means divisible by 2, 3 and 7.\nDigit sums: 25232 → 14, 25242 → 15, 25244 → 17, 25212 → 12.\nOnly 25242 and 25212 pass the test for 3 (and both are even).\n25242 = 42 × 601, so it is divisible by 7 as well; 25212 is not (25212 ÷ 7 is not whole).\nAnswer: 25242.",
+    "exam": "CHSL - 24 May 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 143,
+    "question": "When two numbers are separately divided by 44, the remainders are 11 and 38, respectively. If the sum of the two numbers is divided by 44, then the remainder will be:",
+    "options": [
+      "16",
+      "44",
+      "33",
+      "5"
+    ],
+    "correct": 3,
+    "answer": "5",
+    "solution": "x leaves remainder 11 and y leaves remainder 38 when divided by 44.\nThe sum x + y leaves the same remainder as 11 + 38 = 49.\n49 ÷ 44 leaves remainder 5.\nAnswer: 5.",
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 144,
+    "question": "If the number 5X8146Y is divisible by 88, then what is the value of X?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correct": 0,
+    "answer": "3",
+    "solution": "Divisible by 88 means divisible by 8 and 11.\nFor 8: the last three digits 46Y must be divisible by 8; Y = 4 gives 464 = 8 × 58.\nFor 11: (5 + 8 + 4 + 4) − (X + 1 + 6) = 14 − X must be 0 or a multiple of 11.\n14 − X = 11 gives X = 3.\nSo X = 3.",
+    "exam": "CHSL - 30 May 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 145,
+    "question": "The largest six-digit number exactly divisible by 81 is:",
+    "options": [
+      "999876",
+      "999945",
+      "999989",
+      "999991"
+    ],
+    "correct": 1,
+    "answer": "999945",
+    "solution": "Largest 6-digit number = 999999.\n999999 ÷ 81 leaves remainder 54.\nSubtract the remainder: 999999 − 54 = 999945.\nCheck: 999945 = 81 × 12345.",
+    "exam": "CHSL - 2 June 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 146,
+    "question": "Find the smallest four-digit number which is divisible by 4, 8, 12, and 16.",
+    "options": [
+      "1010",
+      "1008",
+      "1006",
+      "1012"
+    ],
+    "correct": 1,
+    "answer": "1008",
+    "solution": "LCM(4, 8, 12, 16) = 48.\nSmallest 4-digit number = 1000; 1000 ÷ 48 leaves remainder 40.\nNext multiple of 48 = 1000 − 40 + 48 = 1008.\nAnswer: 1008.",
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 147,
+    "question": "Which of the following numbers is NOT divisible by 36?",
+    "options": [
+      "136216",
+      "124344",
+      "259884",
+      "120816"
+    ],
+    "correct": 0,
+    "answer": "136216",
+    "solution": "Divisible by 36 means divisible by both 4 and 9.\nDigit sum of 136216 = 1 + 3 + 6 + 2 + 1 + 6 = 19, not a multiple of 9.\nSo 136216 is not divisible by 9, hence not by 36.\nAnswer: 136216.",
+    "exam": "CHSL - 3 June 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 148,
+    "question": "P = 2^5 × 3^8 and Q = 2³ × 3^K. If the highest common factor of P and Q is 2³ × 3³, then what is the value of K?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "P = 2⁵ × 3⁸ and Q = 2³ × 3^K.\nHCF takes the lower power of each prime: 2³ × 3^(min(8, K)).\nGiven HCF = 2³ × 3³, so min(8, K) = 3.\nHence K = 3.",
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 149,
+    "question": "When 8 is added to the numerator of a fraction and 12 is added to its denominator, the fraction becomes 1/2. When 2 is subtracted from its numerator and denominator, the fraction becomes 1/8. Find the original fraction.",
+    "options": [
+      "9/19",
+      "3/10",
+      "4/7",
+      "5/11"
+    ],
+    "correct": 1,
+    "answer": "3/10",
+    "solution": "Let the fraction be x/y.\n(x + 8)/(y + 12) = 1/2 gives 2x − y = −4.\n(x − 2)/(y − 2) = 1/8 gives 8x − y = 14.\nSubtracting: 6x = 18, so x = 3 and y = 10.\nFraction = 3/10.",
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 150,
+    "question": "Find the second smallest number which, when divided by 81 or 63, leaves a remainder of 7 in each case.",
+    "options": [
+      "1246",
+      "1141",
+      "1362",
+      "1137"
+    ],
+    "correct": 1,
+    "answer": "1141",
+    "solution": "LCM(81, 63) = 567.\nNumbers leaving remainder 7 have the form 567k + 7 (k ≥ 1; k = 0 gives just 7, which is less than both divisors and is not counted).\nSmallest such number (k = 1) = 574.\nSecond smallest (k = 2) = 1134 + 7 = 1141.",
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 151,
+    "question": "When we subtract a number from 11, we get 10% of that number. Find the number.",
+    "options": [
+      "3.5",
+      "10",
+      "4.5",
+      "5.4"
+    ],
+    "correct": 1,
+    "answer": "10",
+    "solution": "Let the number be x.\n11 − x = 10% of x = x/10.\n110 − 10x = x, so 11x = 110.\nx = 10.",
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 152,
+    "question": "What is the greatest number which divides 784 and 857 and leaves the remainder 4 and 2, respectively?",
+    "options": [
+      "3",
+      "5",
+      "30",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "The required number divides 784 − 4 = 780 and 857 − 2 = 855 exactly.\n780 = 2² × 3 × 5 × 13.\n855 = 3² × 5 × 19.\nHCF = 3 × 5 = 15.\nRequired number = 15 (it exceeds both remainders, so it is valid).",
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 153,
+    "question": "There are two numbers such that the first number is twice the second number. If their average is 30, then what is the positive difference between the two numbers?",
+    "options": [
+      "25",
+      "15",
+      "10",
+      "20"
+    ],
+    "correct": 3,
+    "answer": "20",
+    "solution": "Let the second number be x; the first is 2x.\nAverage = (x + 2x)/2 = 30, so 3x = 60 and x = 20.\nNumbers are 40 and 20.\nDifference = 40 − 20 = 20.",
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 154,
+    "question": "What is the largest two-digit number that is divisible by both 7 and 3?",
+    "options": [
+      "91",
+      "96",
+      "63",
+      "84"
+    ],
+    "correct": 3,
+    "answer": "84",
+    "solution": "Divisible by 7 and 3 means divisible by LCM(7, 3) = 21.\nLargest two-digit number = 99; 99 = 21 × 4 + 15.\nSubtract the remainder: 99 − 15 = 84.\nAnswer: 84.",
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 155,
+    "question": "Find the largest number with which when 394 and 658 are divided, they leave remainders of 1 and 3, respectively.",
+    "options": [
+      "143",
+      "141",
+      "133",
+      "131"
+    ],
+    "correct": 3,
+    "answer": "131",
+    "solution": "The divisor must divide 394 − 1 = 393 and 658 − 3 = 655 exactly.\n393 = 3 × 131 and 655 = 5 × 131.\nHCF(393, 655) = 131.\nLargest such number = 131.",
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 156,
+    "question": "The value of P varies directly as the square of Q. When Q is 4, then P is 48. What is the value of Q when P is 243?",
+    "options": [
+      "3",
+      "27",
+      "9",
+      "81"
+    ],
+    "correct": 2,
+    "answer": "9",
+    "solution": "P varies directly as Q², so P = kQ².\nWhen Q = 4, P = 48: 48 = 16k, so k = 3.\nWhen P = 243: 243 = 3Q², so Q² = 81.\nQ = 9.",
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 157,
+    "question": "Find the least possible number which when divided by 16, 24, and 28 leaves 13, 21, and 25 as remainders, respectively.",
+    "options": [
+      "333",
+      "336",
+      "320",
+      "348"
+    ],
+    "correct": 0,
+    "answer": "333",
+    "solution": "LCM(16, 24, 28) = 336.\nIn each case the divisor minus the remainder is the same, 3.\nSo the number is 3 less than a multiple of 336.\nRequired number = 336 − 3 = 333.",
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 158,
+    "question": "If K1 and K2 are two distinct prime numbers, then what is the product of the highest common factor and the least common multiple of K1 and K2?",
+    "options": [
+      "1",
+      "K2 K1",
+      "K1 + K2",
+      "K1 × K2"
+    ],
+    "correct": 3,
+    "answer": "K1 × K2",
+    "solution": "For any two numbers, HCF × LCM = product of the numbers.\nCheck with K1 = 2, K2 = 3: HCF = 1, LCM = 6, and 1 × 6 = 2 × 3.\nSo HCF × LCM = K1 × K2.",
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 159,
+    "question": "A is the smallest three-digit number which when divided by 3, 4, and 5 leaves remainders 1, 2, and 3 respectively. What is the sum of the digits of A?",
+    "options": [
+      "6",
+      "11",
+      "10",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "10",
+    "solution": "Remainders 1, 2, 3 for divisors 3, 4, 5: each divisor minus remainder = 2.\nSo A is 2 less than a multiple of LCM(3, 4, 5) = 60.\n60 − 2 = 58 has two digits; next is 120 − 2 = 118, the smallest three-digit one.\nSum of digits of 118 = 1 + 1 + 8 = 10.",
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 160,
+    "question": "What is the greatest number of 4-digits which is divisible by 45, 25 and 5?",
+    "options": [
+      "9000",
+      "9990",
+      "8900",
+      "9900"
+    ],
+    "correct": 3,
+    "answer": "9900",
+    "solution": "LCM(45, 25, 5) = 225.\nLargest 4-digit number = 9999; 9999 ÷ 225 gives quotient 44, remainder 99.\nLargest 4-digit multiple of 225 = 9999 − 99 = 9900.\nAnswer: 9900.",
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 161,
+    "question": "Two numbers are in the ratio 3 : 5. If 4 is subtracted from each of these two numbers, the new numbers then are in the ratio 4 : 7. Find the smaller of the two original numbers.",
+    "options": [
+      "2",
+      "18",
+      "4",
+      "36"
+    ],
+    "correct": 3,
+    "answer": "36",
+    "solution": "Let the numbers be 3x and 5x.\nAfter subtracting 4: (3x − 4)/(5x − 4) = 4/7.\n7(3x − 4) = 4(5x − 4) gives 21x − 28 = 20x − 16, so x = 12.\nNumbers are 36 and 60; the smaller is 36.",
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 162,
+    "question": "If A1 and A2 are two distinct prime numbers, then what is the highest common factor of A1 and A2?",
+    "options": [
+      "3",
+      "1",
+      "5",
+      "2"
+    ],
+    "correct": 1,
+    "answer": "1",
+    "solution": "A prime number has only two factors: 1 and itself.\nTwo different primes A1 and A2 therefore share only the factor 1.\nHCF(A1, A2) = 1.",
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 163,
+    "question": "Three numbers are in the ratio of 1 : 2 : 3. The product of the three numbers is 1296. What is the sum of the three numbers?",
+    "options": [
+      "36",
+      "30",
+      "72",
+      "24"
+    ],
+    "correct": 0,
+    "answer": "36",
+    "solution": "Let the numbers be k, 2k and 3k.\nProduct: k × 2k × 3k = 6k³ = 1296, so k³ = 216 and k = 6.\nNumbers are 6, 12 and 18.\nSum = 6 + 12 + 18 = 36.",
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 164,
+    "question": "What smallest number should be added to the sum of squares of 15 and 14, so that the resulting number is a perfect square?",
+    "options": [
+      "17",
+      "20",
+      "11",
+      "9"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "15² + 14² = 225 + 196 = 421.\nThe next perfect square above 421 is 21² = 441.\nNumber to add = 441 − 421 = 20.",
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 165,
+    "question": "The sum of two digits of a number is 10. If the digits are interchanged, then its value increases by 18. Find the number.",
+    "options": [
+      "46",
+      "64",
+      "19",
+      "28"
+    ],
+    "correct": 0,
+    "answer": "46",
+    "solution": "Let the number be 10x + y with x + y = 10.\nReversing digits increases it by 18: (10y + x) − (10x + y) = 9(y − x) = 18, so y − x = 2.\nSolving: x = 4, y = 6.\nThe number is 46.",
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 166,
+    "question": "If x is an even number, what is the consecutive odd number?",
+    "options": [
+      "x-1",
+      "x+1",
+      "x+2",
+      "x-2"
+    ],
+    "correct": 1,
+    "answer": "x+1",
+    "solution": "x is even, so it is a multiple of 2.\nEven and odd numbers alternate on the number line.\nSo the next consecutive odd number is x + 1.",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 167,
+    "question": "Find the difference between the place value and face value of the digit 9 in the 229301?",
+    "options": [
+      "9292",
+      "8991",
+      "0",
+      "220"
+    ],
+    "correct": 1,
+    "answer": "8991",
+    "solution": "Place value depends on position; face value is the digit itself.\nIn 229301 the 9 is in the thousands place, so its place value = 9000.\nFace value of 9 = 9.\nDifference = 9000 − 9 = 8991.",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 168,
+    "question": "The sum of two numbers is 437 and their product is 21982. Find the numbers.",
+    "options": [
+      "399 and 38",
+      "295 and 142",
+      "58 and 379",
+      "323 and 114"
+    ],
+    "correct": 2,
+    "answer": "58 and 379",
+    "solution": "Need x + y = 437 and xy = 21982.\nTest the option pairs by their product.\n399 × 38 = 15162, 295 × 142 = 41890, 323 × 114 = 36822 — all wrong.\n58 × 379 = 21982 and 58 + 379 = 437.\nNumbers: 58 and 379.",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 169,
+    "question": "If the sum of digits is 9 and the difference between the digit in the ten's place and the unit's place is 1, then the two-digit number is:",
+    "options": [
+      "45",
+      "63",
+      "54",
+      "72"
+    ],
+    "correct": 2,
+    "answer": "54",
+    "solution": "Let the two-digit number have digits x (tens) and y (units).\nx + y = 9 and x − y = 1.\nAdding: 2x = 10, so x = 5 and y = 4.\nNumber = 54.",
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 170,
+    "question": "Which of the following is the least of all?",
+    "options": [
+      "0.5",
+      "1/0.5",
+      "0.5 × 0.5",
+      "0.5 × 2"
+    ],
+    "correct": 2,
+    "answer": "0.5 × 0.5",
+    "solution": "Evaluate each option.\n0.5 = 0.5; 1/0.5 = 2; 0.5 × 0.5 = 0.25; 0.5 × 2 = 1.\nThe smallest value is 0.25.\nAnswer: 0.5 × 0.5.",
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 171,
+    "question": "Find the least number to be added to 1739 so that it is exactly divisible by 11.",
+    "options": [
+      "11",
+      "2",
+      "1",
+      "10"
+    ],
+    "correct": 3,
+    "answer": "10",
+    "solution": "1739 = 11 × 158 + 1, so the remainder is 1.\nTo reach the next multiple of 11, add 11 − 1 = 10.\nCheck: 1749 = 11 × 159.",
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 172,
+    "question": "A square ground is to be covered by planting 100 saplings on each side. How many saplings are needed in all?",
+    "options": [
+      "400",
+      "404",
+      "396",
+      "408"
+    ],
+    "correct": 2,
+    "answer": "396",
+    "solution": "The ground is square with 100 saplings on each side.\n4 sides × 100 = 400, but each corner sapling is counted on two sides.\nSubtract the 4 corners: 400 − 4 = 396.",
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 173,
+    "question": "Find the greatest length which can be used to measure exactly three cloth pieces of length 1.26m, 1.98m, and 1.62m respectively.",
+    "options": [
+      "12 cm",
+      "14 cm",
+      "16 cm",
+      "18 cm"
+    ],
+    "correct": 3,
+    "answer": "18 cm",
+    "solution": "Convert to cm: 126 cm, 198 cm and 162 cm.\nThe greatest common measuring length is HCF(126, 198, 162).\n126 = 18 × 7, 198 = 18 × 11, 162 = 18 × 9, and 7, 11, 9 share no common factor.\nGreatest length = 18 cm.",
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 174,
+    "question": "What number from the following should be deducted from 1184 to make it exactly divisible by 21?",
+    "options": [
+      "15",
+      "12",
+      "8",
+      "7"
+    ],
+    "correct": 2,
+    "answer": "8",
+    "solution": "1184 = 21 × 56 + 8.\nThe remainder is 8.\nSubtracting 8 gives 1176 = 21 × 56, which is exactly divisible.\nAnswer: 8.",
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 175,
+    "question": "97 × 97 = ?",
+    "options": [
+      "9391",
+      "9409",
+      "9049",
+      "9309"
+    ],
+    "correct": 1,
+    "answer": "9409",
+    "solution": "97 × 97 = (100 − 3)².\n= 100² − 2 × 100 × 3 + 3².\n= 10000 − 600 + 9.\n= 9409.",
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 176,
+    "question": "78 books, 114 crayons and 141 notebooks were distributed to school children equally. It was found that 6 were left undistributed in each. What was the total number of children?",
+    "options": [
+      "9",
+      "8",
+      "13",
+      "12"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Items actually distributed: 78 − 6 = 72, 114 − 6 = 108, 141 − 6 = 135.\n72 = 2³ × 3², 108 = 2² × 3³, 135 = 3³ × 5.\nHCF = 3² = 9.\nNumber of students = 9.",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 177,
+    "question": "By dividing 14528 by a certain number, Suresh gets 83 as the quotient and 3 as the remainder. What is the divisor?",
+    "options": [
+      "165",
+      "185",
+      "195",
+      "175"
+    ],
+    "correct": 3,
+    "answer": "175",
+    "solution": "Divisor = (Dividend − Remainder) ÷ Quotient.\n= (14528 − 3) ÷ 83.\n= 14525 ÷ 83 = 175.\nDivisor = 175.",
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 178,
+    "question": "Sita starts to calculate the sum of all odd natural numbers less than 72. What result does she get?",
+    "options": [
+      "1196",
+      "1296",
+      "1331",
+      "1276"
+    ],
+    "correct": 1,
+    "answer": "1296",
+    "solution": "Odd natural numbers less than 72 are 1, 3, 5, …, 71.\nCount = (71 + 1)/2 = 36.\nSum of the first n odd numbers = n².\nSum = 36² = 1296.",
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 179,
+    "question": "Find the least number which when divided by 12, 15, 18 and 27 leaves remainders 10, 13, 16 and 25 respectively.",
+    "options": [
+      "540",
+      "538",
+      "542",
+      "552"
+    ],
+    "correct": 1,
+    "answer": "538",
+    "solution": "Divisor minus remainder: 12 − 10 = 15 − 13 = 18 − 16 = 27 − 25 = 2 in every case.\nSo the number is 2 less than a multiple of LCM(12, 15, 18, 27).\nLCM = 2² × 3³ × 5 = 540.\nNumber = 540 − 2 = 538.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 180,
+    "question": "Find the remainder when 4^13 divided by 3.",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correct": 0,
+    "answer": "1",
+    "solution": "Write 4 = 3 + 1, so 4¹³ = (3 + 1)¹³.\nEvery term of the expansion except 1¹³ contains a factor 3.\nSo 4¹³ leaves the same remainder as 1¹³ = 1.\nRemainder = 1.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 181,
+    "question": "What is the minimum value of 'Y' for which 267Y2 is divisible by 3?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "5"
+    ],
+    "correct": 1,
+    "answer": "1",
+    "solution": "For divisibility by 3 the digit sum must be a multiple of 3.\nDigit sum of 267Y2 = 2 + 6 + 7 + Y + 2 = 17 + Y.\nThe next multiple of 3 after 17 is 18, so Y = 1.\nAnswer: Y = 1.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 182,
+    "question": "Find the largest number of three digits exactly divisible by 15, 18, 27 and 30.",
+    "options": [
+      "870",
+      "900",
+      "810",
+      "780"
+    ],
+    "correct": 2,
+    "answer": "810",
+    "solution": "15 = 3 × 5, 18 = 2 × 3², 27 = 3³, 30 = 2 × 3 × 5.\nLCM = 2 × 3³ × 5 = 270.\nMultiples of 270: 540, 810, 1080.\nLargest 3-digit multiple = 810.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 183,
+    "question": "In a number system, on dividing 11509 by a certain number, Mukesh gets 71 as the quotient and 7 as the remainder. What is the divisor?",
+    "options": [
+      "132",
+      "172",
+      "182",
+      "162"
+    ],
+    "correct": 3,
+    "answer": "162",
+    "solution": "Dividend = Divisor × Quotient + Remainder.\nDivisor = (11509 − 7) ÷ 71.\n= 11502 ÷ 71 = 162.\nDivisor = 162.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 184,
+    "question": "If 70% of 5/7th of a number is 90, find the number",
+    "options": [
+      "150",
+      "180",
+      "160",
+      "190"
+    ],
+    "correct": 1,
+    "answer": "180",
+    "solution": "Let the number be x.\n70% of 5/7 of x = 7/10 × 5/7 × x = x/2.\nx/2 = 90.\nx = 180.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 185,
+    "question": "How many prime numbers are there between the positive integers 60 and 100?",
+    "options": [
+      "9",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 3,
+    "answer": "8",
+    "solution": "Check each number from 61 to 99 for factors.\nPrimes between 60 and 100: 61, 67, 71, 73, 79, 83, 89, 97.\nThat is 8 primes.\nAnswer: 8.",
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 186,
+    "question": "The sum of two positive integers is 34 and their difference is 8. Find their product.",
+    "options": [
+      "308",
+      "273",
+      "209",
+      "345"
+    ],
+    "correct": 1,
+    "answer": "273",
+    "solution": "A + B = 34 and A − B = 8.\nAdding: 2A = 42, so A = 21.\nB = 34 − 21 = 13.\nA × B = 21 × 13 = 273.",
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 187,
+    "question": "What is the least number that would be subtracted from 63789474 so that the remaining number is divisible by 9?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "A number is divisible by 9 when its digit sum is a multiple of 9.\nDigit sum of 63789474 = 6 + 3 + 7 + 8 + 9 + 4 + 7 + 4 = 48.\n48 leaves remainder 3 on division by 9.\nSubtract 3: 63789471 is divisible by 9.\nLeast number = 3.",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 188,
+    "question": "Find the sum of 4 terms in a GP, given the first term is 16 and the common ratio is 6.",
+    "options": [
+      "4144",
+      "4244",
+      "4344",
+      "4044"
+    ],
+    "correct": 0,
+    "answer": "4144",
+    "solution": "Sum of n terms of a GP: Sn = a(rⁿ − 1)/(r − 1).\nHere a = 16, r = 6, n = 4.\nS4 = 16 × (6⁴ − 1)/(6 − 1) = 16 × 1295/5.\n= 16 × 259 = 4144.",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 189,
+    "question": "Find the sum of the first 151 terms of an AP whose first term and third term are 175 and 185 respectively.",
+    "options": [
+      "84050",
+      "81050",
+      "82050",
+      "83050"
+    ],
+    "correct": 3,
+    "answer": "83050",
+    "solution": "Terms go 175, 180, 185, … so a = 175 and d = (185 − 175)/2 = 5; n = 151.\nSn = n/2 × [2a + (n − 1)d].\n= 151/2 × [350 + 150 × 5] = 151/2 × 1100.\n= 151 × 550 = 83050.",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 190,
+    "question": "Find the fraction of 0.3585858 ...",
+    "options": [
+      "335/990",
+      "355/990",
+      "365/990",
+      "345/990"
+    ],
+    "correct": 1,
+    "answer": "355/990",
+    "solution": "0.3585858… = 0.3 followed by the repeating block 58.\nNumerator: number from all digits after the point minus the non-repeating part = 358 − 3 = 355.\nDenominator: one 9 per repeating digit, then one 0 per non-repeating digit = 990.\nFraction = 355/990.",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 191,
+    "question": "When a positive number N is divided by 13 leaves the remainder 11, then find the remainder when 26N is divided by the same divisor.",
+    "options": [
+      "0",
+      "3",
+      "10",
+      "8"
+    ],
+    "correct": 0,
+    "answer": "0",
+    "solution": "N leaves remainder 11 when divided by 13, so N = 13x + 11.\n26N = 26(13x + 11) = 13 × (26x + 22).\nSo 26N is a multiple of 13.\nRemainder = 0 (e.g. N = 24: 26 × 24 = 624 = 13 × 48).",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 192,
+    "question": "Two alarm clocks ring their alarms at regular intervals of 144 seconds and 120 seconds. If they first beep together at 6:00 pm, at what time will they beep together again for the next time?",
+    "options": [
+      "6:18 PM",
+      "6:15PM",
+      "6:21PM",
+      "6:12PM"
+    ],
+    "correct": 3,
+    "answer": "6:12PM",
+    "solution": "The two beep together again after LCM(144, 120) seconds.\n144 = 2⁴ × 3², 120 = 2³ × 3 × 5, so LCM = 2⁴ × 3² × 5 = 720 seconds.\n720 seconds = 12 minutes.\nNext joint beep: 6:00 PM + 12 min = 6:12 PM.",
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 193,
+    "question": "Find the sum of 4 terms in a GP, given first term is 15 and common ratio is 4.",
+    "options": [
+      "1275",
+      "1274",
+      "1277",
+      "1276"
+    ],
+    "correct": 0,
+    "answer": "1275",
+    "solution": "GP with a = 15, common ratio r = 4, n = 4.\nSn = a(rⁿ − 1)/(r − 1).\nS4 = 15 × (4⁴ − 1)/(4 − 1) = 15 × 255/3.\n= 5 × 255 = 1275.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 194,
+    "question": "Find the units digit in (152)^57 × (143)^82.",
+    "options": [
+      "8",
+      "2",
+      "6",
+      "4"
+    ],
+    "correct": 0,
+    "answer": "8",
+    "solution": "Unit digit of (152)⁵⁷ × (143)⁸² depends on 2⁵⁷ × 3⁸².\nUnit digits of powers of 2 and 3 repeat every 4.\n57 = 4 × 14 + 1, so 2⁵⁷ ends like 2¹ = 2.\n82 = 4 × 20 + 2, so 3⁸² ends like 3² = 9.\n2 × 9 = 18, so the unit digit is 8.",
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 195,
+    "question": "If the first term is 64 and the common ratio is 3/4, what will be the 4th term of the GP?",
+    "options": [
+      "25",
+      "31",
+      "29",
+      "27"
+    ],
+    "correct": 3,
+    "answer": "27",
+    "solution": "The G.P. has first term a = 64 and common ratio r = 3/4.\nnth term = a × r^(n − 1), so the 4th term = 64 × (3/4)³.\n(3/4)³ = 27/64.\n4th term = 64 × 27/64 = 27.",
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 196,
+    "question": "What is the least number that would be added to 78489656 so that the resultant number is divisible by 9?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct": 2,
+    "answer": "1",
+    "solution": "A number is divisible by 9 when its digit sum is divisible by 9.\nDigit sum of 78489656 = 7 + 8 + 4 + 8 + 9 + 6 + 5 + 6 = 53.\nThe next multiple of 9 above 53 is 54.\nSo 54 − 53 = 1 must be added.",
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 197,
+    "question": "Find the sum up to 151 terms of the sequence 243, 256, 269,...",
+    "options": [
+      "183917",
+      "183918",
+      "183915",
+      "183916"
+    ],
+    "correct": 1,
+    "answer": "183918",
+    "solution": "Series 243, 256, 269, ... has a = 243 and d = 13, so it is an A.P.\nSum of n terms = (n/2) × [2a + (n − 1)d].\nFor n = 151: (151/2) × [486 + 150 × 13] = (151/2) × [486 + 1950].\n= (151/2) × 2436 = 151 × 1218 = 183918.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 198,
+    "question": "Find the highest length that can be used to measure exactly the lengths 42 m, 63 m, 84 m, and 105 m. (In m)",
+    "options": [
+      "23",
+      "22",
+      "21",
+      "24"
+    ],
+    "correct": 2,
+    "answer": "21",
+    "solution": "The longest tape that measures all lengths exactly is HCF(42, 63, 84, 105).\n42 = 2 × 3 × 7, 63 = 3 × 3 × 7, 84 = 2 × 2 × 3 × 7, 105 = 3 × 5 × 7.\nCommon factors: 3 × 7 = 21.\nSo the greatest length is 21 m.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 199,
+    "question": "A number, when divided by 405, leaves a remainder of 30. What will be the remainder when the same number is divided by 27?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct": 1,
+    "answer": "3",
+    "solution": "Let N = 405q + 30.\n405 = 27 × 15, so 405q is divisible by 27.\nHence the remainder of N on division by 27 equals the remainder of 30 by 27.\n30 = 27 + 3, so the remainder is 3.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 200,
+    "question": "Find the highest length that can be used to measure exactly the lengths 46 m, 69 m, 92 m, and 115 m.",
+    "options": [
+      "25",
+      "23",
+      "27",
+      "29"
+    ],
+    "correct": 1,
+    "answer": "23",
+    "solution": "The greatest length that measures all exactly is HCF(46, 69, 92, 115).\n46 = 2 × 23, 69 = 3 × 23, 92 = 4 × 23, 115 = 5 × 23.\nThe multipliers 2, 3, 4, 5 have no common factor, so HCF = 23.\nGreatest length = 23 m.",
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 201,
+    "question": "Find the sum up to 159 terms of the sequence 267, 272, 277, ...",
+    "options": [
+      "103258",
+      "102258",
+      "104258",
+      "105258"
+    ],
+    "correct": 3,
+    "answer": "105258",
+    "solution": "Series 267, 272, 277, ... is an A.P. with a = 267, d = 5.\nSum of 159 terms = (159/2) × [2 × 267 + 158 × 5].\n= (159/2) × [534 + 790] = (159/2) × 1324.\n= 159 × 662 = 105258.",
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 202,
+    "question": "Find the unit digit in 676 × 376 × 437 × 913 × 423 × 337 × 421.",
+    "options": [
+      "12",
+      "8",
+      "6",
+      "10"
+    ],
+    "correct": 2,
+    "answer": "6",
+    "solution": "Only unit digits matter: 6, 6, 7, 3, 3, 7, 1.\n6 × 6 = 36 → 6.\n7 × 3 = 21 → 1, and 3 × 7 = 21 → 1.\nProduct of unit digits → 6 × 1 × 1 × 1 = 6.\nUnit digit = 6.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 203,
+    "question": "If the first term is 125 and the common ratio is 2/5, what will be the 4th term of the GP?",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "10"
+    ],
+    "correct": 0,
+    "answer": "8",
+    "solution": "G.P. with a = 125 and r = 2/5.\n4th term = a × r³ = 125 × (2/5)³.\n(2/5)³ = 8/125.\n4th term = 125 × 8/125 = 8.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 204,
+    "question": "Two alarm clocks ring their alarms at intervals of 60 seconds and 88 seconds. If they first beep together at 6:00 pm, at what time will they beep together again for the next time?",
+    "options": [
+      "6:22 PM",
+      "5:22 AM",
+      "5:22 PM",
+      "6:22 AM"
+    ],
+    "correct": 0,
+    "answer": "6:22 PM",
+    "solution": "The clocks ring together again after LCM(60, 88) seconds.\n60 = 2² × 3 × 5, 88 = 2³ × 11.\nLCM = 2³ × 3 × 5 × 11 = 1320 seconds = 22 minutes.\nNext joint ring = 6:00 PM + 22 min = 6:22 PM.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 205,
+    "question": "Find the units digit in (257)^45 × (248)^73.",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "Unit digit of (257)^45 follows 7: cycle 7, 9, 3, 1 (length 4).\n45 = 4 × 11 + 1, so 7^45 ends in 7.\nUnit digit of (248)^73 follows 8: cycle 8, 4, 2, 6.\n73 = 4 × 18 + 1, so 8^73 ends in 8.\n7 × 8 = 56, so the unit digit is 6.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 206,
+    "question": "The 17th and 1st terms of an AP are 315 and 251 respectively. Find the sum upto 24 terms.",
+    "options": [
+      "7428",
+      "7228",
+      "7328",
+      "7128"
+    ],
+    "correct": 3,
+    "answer": "7128",
+    "solution": "a = 251 and the 17th term a + 16d = 315.\n16d = 64, so d = 4.\nS24 = (24/2) × [2 × 251 + 23 × 4].\n= 12 × [502 + 92] = 12 × 594 = 7128.",
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 207,
+    "question": "Find the number of trailing zeros in 15245!.",
+    "options": [
+      "3807",
+      "3607",
+      "3707",
+      "3507"
+    ],
+    "correct": 0,
+    "answer": "3807",
+    "solution": "Trailing zeros of n! = number of factors 5 in n!.\n15245 ÷ 5 = 3049, 3049 ÷ 5 = 609 (integer part), 609 ÷ 5 = 121.\n121 ÷ 5 = 24, 24 ÷ 5 = 4, and 4 < 5 stops.\nTotal = 3049 + 609 + 121 + 24 + 4 = 3807.",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 208,
+    "question": "Find the sum of all 3 digit numbers that leave a remainder of 3 when divided by 8.",
+    "options": [
+      "65124",
+      "61712",
+      "68956",
+      "54326"
+    ],
+    "correct": 1,
+    "answer": "61712",
+    "solution": "3-digit numbers leaving remainder 3 when divided by 8: smallest 107, largest 995.\nThey form an A.P. with d = 8: 995 = 107 + (n − 1) × 8, so n − 1 = 111, n = 112.\nSum = (n/2) × (first + last) = 56 × (107 + 995).\n= 56 × 1102 = 61712.",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 209,
+    "question": "Find the number of factors in 1540.",
+    "options": [
+      "26",
+      "22",
+      "20",
+      "24"
+    ],
+    "correct": 3,
+    "answer": "24",
+    "solution": "If N = x^a × y^b × z^c..., number of factors = (a + 1)(b + 1)(c + 1)...\n1540 = 2² × 5 × 7 × 11.\nNumber of factors = (2 + 1)(1 + 1)(1 + 1)(1 + 1).\n= 3 × 2 × 2 × 2 = 24.",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 210,
+    "question": "Find the sum of the G.P.: 9/10, 9/100, 9/1000, 9/10000, ..... to n terms.",
+    "options": [
+      "(2/5)[1 − (1/10)^n]",
+      "(2/9)[1 − (1/10)^n]",
+      "(7/9)[1 − (1/10)^n]",
+      "[1 − (1/10)^n]"
+    ],
+    "correct": 3,
+    "answer": "[1 − (1/10)^n]",
+    "solution": "The series 9/10 + 9/100 + 9/1000 + ... is a G.P. with a = 9/10 and r = 1/10.\nSn = a(1 − r^n)/(1 − r).\n= (9/10)(1 − (1/10)^n) ÷ (9/10).\n= 1 − (1/10)^n.",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 211,
+    "question": "When a number is divided by 7991, the remainder is 89. What will be the remainder when the same number is divided by 61?",
+    "options": [
+      "24",
+      "22",
+      "26",
+      "28"
+    ],
+    "correct": 3,
+    "answer": "28",
+    "solution": "Number = 7991q + 89.\n7991 = 61 × 131, so 7991q leaves remainder 0 on division by 61.\n89 = 61 + 28, so 89 leaves remainder 28.\nNumber = 61(131q + 1) + 28, so the remainder is 28.",
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 212,
+    "question": "What is the sum of the first 14 terms of an A.P. whose 10th and 6th terms are 27.25 and 23.25 respectively?",
+    "options": [
+      "398.5",
+      "246.5",
+      "346.5",
+      "356.5"
+    ],
+    "correct": 2,
+    "answer": "346.5",
+    "solution": "10th term: a + 9d = 27.25; 6th term: a + 5d = 23.25.\nSubtracting: 4d = 4, so d = 1 and a = 18.25.\nS14 = (14/2) × [2 × 18.25 + 13 × 1].\n= 7 × [36.5 + 13] = 7 × 49.5 = 346.5.",
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 213,
+    "question": "Find the sum of the G.P.: 5/6, 5/36, 5/216, 5/1296, ... to n terms.",
+    "options": [
+      "1 − (1/6)^n",
+      "(4/5)[1 − (1/6)^n]",
+      "(5/4)[1 − (1/6)^n]",
+      "(2/5)[1 − (1/6)^n]"
+    ],
+    "correct": 0,
+    "answer": "1 − (1/6)^n",
+    "solution": "5/6, 5/36, 5/216, ... is a G.P. with a = 5/6 and r = (5/36) ÷ (5/6) = 1/6.\nSn = a(1 − r^n)/(1 − r).\n= (5/6)(1 − (1/6)^n) ÷ (5/6).\n= 1 − (1/6)^n.",
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 214,
+    "question": "When a positive number n is divided by 15 leaves the remainder 13, when 5n is divided by the same number, then find the remainder.",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "correct": 0,
+    "answer": "5",
+    "solution": "n = 15k + 13.\n5n = 75k + 65.\n65 = 15 × 4 + 5, so 5n = 15(5k + 4) + 5.\nRemainder when 5n is divided by 15 = 5.",
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 215,
+    "question": "A shopkeeper has 3 different qualities of Oil, 713 litters of 1st quality, 759 litters of 2nd quality, and 782 litters of 3rd quality. Find the least possible number of bottles of equal size in which different Oils of different qualities can be filled without mixing.",
+    "options": [
+      "81",
+      "98",
+      "86",
+      "65"
+    ],
+    "correct": 1,
+    "answer": "98",
+    "solution": "Fewest bottles means the largest bottle size = HCF(713, 759, 782).\n713 = 23 × 31, 759 = 3 × 11 × 23, 782 = 2 × 17 × 23, so HCF = 23.\nBottles = 713/23 + 759/23 + 782/23 = 31 + 33 + 34.\nLeast number of bottles = 98.",
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 216,
+    "question": "Find the sum up to 155 terms of the sequence 255, 264, 273, ...",
+    "options": [
+      "126940",
+      "146940",
+      "116940",
+      "136940"
+    ],
+    "correct": 1,
+    "answer": "146940",
+    "solution": "255, 264, 273, ... is an A.P. with a = 255, d = 9.\nS155 = (155/2) × [2 × 255 + 154 × 9].\n= (155/2) × [510 + 1386] = (155/2) × 1896.\n= 155 × 948 = 146940.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 217,
+    "question": "Find the fraction of 0.538888...",
+    "options": [
+      "487/900",
+      "485/900",
+      "481/900",
+      "483/900"
+    ],
+    "correct": 1,
+    "answer": "485/900",
+    "solution": "Let x = 0.53888...\n100x = 53.888... and 1000x = 538.888...\nSubtracting: 900x = 538 − 53 = 485.\nx = 485/900.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 218,
+    "question": "In a division sum, the divisor is 11 times the quotient and 22 times the remainder. If the remainder is 9 then find the dividend.",
+    "options": [
+      "3473",
+      "3673",
+      "3873",
+      "3573"
+    ],
+    "correct": 3,
+    "answer": "3573",
+    "solution": "Divisor = 11 × quotient = 22 × remainder, with remainder 9.\nDivisor = 22 × 9 = 198.\nQuotient = 198 ÷ 11 = 18.\nDividend = 198 × 18 + 9 = 3564 + 9 = 3573.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 219,
+    "question": "Find the sum of 5 terms in a GP, given that the first term is 14 and the common ratio is 5.",
+    "options": [
+      "13934",
+      "11934",
+      "12934",
+      "10934"
+    ],
+    "correct": 3,
+    "answer": "10934",
+    "solution": "G.P. with a = 14 and r = 5.\nSn = a(r^n − 1)/(r − 1).\nS5 = 14 × (5^5 − 1)/4 = 14 × 3124/4.\n= 14 × 781 = 10934.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 220,
+    "question": "Find the highest length that can be used to measure exactly the lengths 44 m, 66 m, 88 m, and 110 m.",
+    "options": [
+      "28",
+      "26",
+      "24",
+      "22"
+    ],
+    "correct": 3,
+    "answer": "22",
+    "solution": "The greatest length is HCF(44, 66, 88, 110).\n44 = 2² × 11, 66 = 2 × 3 × 11, 88 = 2³ × 11, 110 = 2 × 5 × 11.\nCommon factor = 2 × 11 = 22.\nGreatest length = 22 m.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 221,
+    "question": "When a positive number N is divided by 9 leave the remainder 2, then find the remainder when 13N is divided by the same divisor.",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "8"
+    ],
+    "correct": 3,
+    "answer": "8",
+    "solution": "Write N = 9k + 2.\n13N = 117k + 26.\n117k = 9 × 13k is divisible by 9.\n26 = 9 × 2 + 8, so 13N leaves remainder 8 on division by 9.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 222,
+    "question": "How many numbers up to 880 are divisible by both, 3 and 5?",
+    "options": [
+      "42",
+      "56",
+      "52",
+      "58"
+    ],
+    "correct": 3,
+    "answer": "58",
+    "solution": "A number divisible by both 3 and 5 is divisible by LCM(3, 5) = 15.\nCount of multiples of 15 up to 880 = integer part of 880/15.\n880/15 = 58.67, so the integer part is 58.\nThere are 58 such numbers.",
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 223,
+    "question": "A number divided by 17 leaves 6 as a remainder. What is the remainder when the square of the same number is divided by 17?",
+    "options": [
+      "6",
+      "4",
+      "2",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "2",
+    "solution": "Write N = 17k + 6.\nN² = 289k² + 204k + 36.\n289k² + 204k = 17(17k² + 12k) is divisible by 17.\n36 = 17 × 2 + 2, so N² leaves remainder 2 on division by 17.",
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 224,
+    "question": "Find the smallest 4-digit number which if divided by 10, 12, 15, 24, or 30 leaves the remainder as 9.",
+    "options": [
+      "1087",
+      "1073",
+      "1089",
+      "1080"
+    ],
+    "correct": 2,
+    "answer": "1089",
+    "solution": "LCM(10, 12, 15, 24, 30) = 120.\nSmallest 4-digit number is 1000; 1000 ÷ 120 leaves remainder 40.\nSmallest 4-digit multiple of 120 = 1000 − 40 + 120 = 1080.\nAdding the required remainder 9 gives 1080 + 9 = 1089.",
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 225,
+    "question": "Find the remainder when 571110132 is divided by 9.",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correct": 1,
+    "answer": "3",
+    "solution": "A number and its digit sum leave the same remainder when divided by 9.\nDigit sum of 571110132 = 5 + 7 + 1 + 1 + 1 + 0 + 1 + 3 + 2 = 21.\n21 = 9 × 2 + 3.\nRequired remainder = 3.",
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 226,
+    "question": "Find the sum of the G.P.: 11/5, 11/25, 11/125, 11/625, ... to n terms",
+    "options": [
+      "(2/5)[1 − (1/5)^n]",
+      "(4/11)[1 − (1/5)^n]",
+      "(11/5)[1 − (1/5)^n]",
+      "(11/4)[1 − (1/5)^n]"
+    ],
+    "correct": 3,
+    "answer": "(11/4)[1 − (1/5)^n]",
+    "solution": "11/5, 11/25, 11/125, ... is a G.P. with a = 11/5 and r = 1/5.\nSn = a(1 − r^n)/(1 − r).\n= (11/5)(1 − (1/5)^n) ÷ (4/5).\n= (11/4)[1 − (1/5)^n].",
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 227,
+    "question": "Find the sum of all 3 digit numbers that leave a remainder of 5 when divided by 10.",
+    "options": [
+      "72000",
+      "54800",
+      "56500",
+      "49500"
+    ],
+    "correct": 3,
+    "answer": "49500",
+    "solution": "Three-digit numbers leaving remainder 5 when divided by 10: 105, 115, ..., 995.\nThis is an A.P. with d = 10; n = (995 − 105)/10 + 1 = 90.\nSum = (n/2)(first + last) = 45 × (105 + 995).\n= 45 × 1100 = 49500.",
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 228,
+    "question": "Find the number of factors in 1750.",
+    "options": [
+      "22",
+      "18",
+      "20",
+      "16"
+    ],
+    "correct": 3,
+    "answer": "16",
+    "solution": "1750 = 2¹ × 5³ × 7¹.\nNumber of factors = product of (power + 1).\n= (1 + 1)(3 + 1)(1 + 1).\n= 2 × 4 × 2 = 16.",
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 229,
+    "question": "Find the number of trailing zeros in 15870!.",
+    "options": [
+      "3765",
+      "3865",
+      "3665",
+      "3965"
+    ],
+    "correct": 3,
+    "answer": "3965",
+    "solution": "Trailing zeros of 15870! = number of factors 5 in it.\nTake integer parts: 15870 ÷ 5 = 3174, 3174 ÷ 5 = 634, 634 ÷ 5 = 126.\n126 ÷ 5 = 25, 25 ÷ 5 = 5, 5 ÷ 5 = 1.\nTotal = 3174 + 634 + 126 + 25 + 5 + 1 = 3965.",
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 230,
+    "question": "When a number is divided by 6171 gives the remainder 99. What will be the remainder when the same number is divided by 51?",
+    "options": [
+      "48",
+      "44",
+      "36",
+      "40"
+    ],
+    "correct": 0,
+    "answer": "48",
+    "solution": "N = 6171Q + 99.\n6171 = 51 × 121, so 6171Q is divisible by 51.\n99 = 51 + 48.\nSo N = 51(121Q + 1) + 48, and the remainder is 48.",
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 231,
+    "question": "A shopkeeper has 3 different qualities of Milk. 609 liters of 1st quality, 667 liters of 2nd quality and 725 liters of 3rd quality. Find the least possible number of bottles of equal size in which different Milk of different qualities can be filled without mixing?",
+    "options": [
+      "65",
+      "29",
+      "49",
+      "69"
+    ],
+    "correct": 3,
+    "answer": "69",
+    "solution": "Fewest bottles means the largest bottle size = HCF(609, 667, 725).\n609 = 29 × 21, 667 = 29 × 23, 725 = 29 × 25, and 21, 23, 25 share no common factor, so HCF = 29.\nBottles = 609/29 + 667/29 + 725/29 = 21 + 23 + 25.\nLeast number of bottles = 69.",
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 232,
+    "question": "Find the sum of the G.P. 4/5, 4/25, 4/125, 4/625,... to n terms.",
+    "options": [
+      "(2/5)[1 − (1/5)^n]",
+      "(5/4)[1 − (1/5)^n]",
+      "1 − (1/5)^n",
+      "(4/5)[1 − (1/5)^n]"
+    ],
+    "correct": 2,
+    "answer": "1 − (1/5)^n",
+    "solution": "4/5, 4/25, 4/125, ... is a G.P. with a = 4/5 and r = 1/5.\nSn = a(1 − r^n)/(1 − r).\n= (4/5)(1 − (1/5)^n) ÷ (4/5).\n= 1 − (1/5)^n.",
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 233,
+    "question": "When a positive number n is divided by 12 leaves the remainder 4, when 8n is divided by the same number, then find the remainder.",
+    "options": [
+      "12",
+      "14",
+      "8",
+      "10"
+    ],
+    "correct": 2,
+    "answer": "8",
+    "solution": "n = 12Q + 4.\n8n = 96Q + 32.\n32 = 12 × 2 + 8, so 8n = 12(8Q + 2) + 8.\nRemainder when 8n is divided by 12 = 8.",
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 234,
+    "question": "What is the sum of the first 14 terms of an A.P whose 10th and 6th terms are 7.25 and 3.25 respectively?",
+    "options": [
+      "66.5",
+      "73.5",
+      "75.5",
+      "64.5"
+    ],
+    "correct": 0,
+    "answer": "66.5",
+    "solution": "10th term: a + 9d = 7.25; 6th term: a + 5d = 3.25.\nSubtracting: 4d = 4, so d = 1 and a = −1.75.\nS14 = (14/2) × [2 × (−1.75) + 13 × 1].\n= 7 × (−3.5 + 13) = 7 × 9.5 = 66.5.",
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 235,
+    "question": "How many numbers up to 910 are divisible by both 3 and 5?",
+    "options": [
+      "62",
+      "60",
+      "67",
+      "61"
+    ],
+    "correct": 1,
+    "answer": "60",
+    "solution": "Divisible by both 3 and 5 means divisible by LCM(3, 5) = 15.\nCount of multiples of 15 up to 910 = integer part of 910/15.\n910/15 = 60.67, so the integer part is 60.\nThere are 60 such numbers.",
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 236,
+    "question": "Find the sum of the G.P. 8/5, 8/25, 8/125, 8/625, ... to n terms.",
+    "options": [
+      "4[1 − (1/5)^n]",
+      "2[1 − (1/5)^n]",
+      "(2/5)[1 − (1/5)^n]",
+      "(5/4)[1 − (1/5)^n]"
+    ],
+    "correct": 1,
+    "answer": "2[1 − (1/5)^n]",
+    "solution": "8/5, 8/25, 8/125, ... is a G.P. with a = 8/5 and r = 1/5.\nSn = a(1 − r^n)/(1 − r).\n= (8/5)(1 − (1/5)^n) ÷ (4/5).\n= 2[1 − (1/5)^n].",
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 237,
+    "question": "A number divided by 15 leaves a remainder of 5. What is the remainder when the square of the same number is divided by 15?",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "10",
+    "solution": "Write N = 15k + 5.\nN² = 225k² + 150k + 25.\n225k² + 150k = 15(15k² + 10k) is divisible by 15.\n25 = 15 + 10, so N² leaves remainder 10 on division by 15.",
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 238,
+    "question": "Find the smallest 4-digit number that, if divided by 9, 12, 15, 18, or 36, leaves the remainder as 7.",
+    "options": [
+      "1087",
+      "1100",
+      "1080",
+      "1073"
+    ],
+    "correct": 0,
+    "answer": "1087",
+    "solution": "LCM(9, 12, 15, 18, 36) = 180.\n1000 ÷ 180 leaves remainder 100.\nSmallest 4-digit multiple of 180 = 1000 − 100 + 180 = 1080.\nAdding the required remainder 7 gives 1080 + 7 = 1087.",
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 239,
+    "question": "Find the number of factors in 1610.",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "correct": 0,
+    "answer": "16",
+    "solution": "1610 = 2¹ × 5¹ × 7¹ × 23¹.\nNumber of factors = product of (power + 1).\n= (1 + 1)(1 + 1)(1 + 1)(1 + 1).\n= 2 × 2 × 2 × 2 = 16.",
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 240,
+    "question": "Find the sum of the G.P. 6/7, 6/49, 6/343, 6/2401, ... to n terms.",
+    "options": [
+      "1 − (1/7)^n",
+      "(5/7)[1 − (1/7)^n]",
+      "(6/7)[1 − (1/7)^n]",
+      "(5/6)[1 − (1/7)^n]"
+    ],
+    "correct": 0,
+    "answer": "1 − (1/7)^n",
+    "solution": "The G.P. has a = 6/7 and r = (6/49) ÷ (6/7) = 1/7.\nSn = a(1 − r^n)/(1 − r).\n= (6/7)(1 − (1/7)^n) ÷ (6/7).\n= 1 − (1/7)^n.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 241,
+    "question": "Find the remainder when 979^127 is divided by 35.",
+    "options": [
+      "28",
+      "32",
+      "30",
+      "34"
+    ],
+    "correct": 3,
+    "answer": "34",
+    "solution": "979 = 35 × 27 + 34, so 979 leaves remainder 34 when divided by 35.\n34 ≡ −1 (mod 35), so 979 ≡ −1 (mod 35).\n979^127 ≡ (−1)^127 = −1 (mod 35), since 127 is odd.\n−1 ≡ 35 − 1 = 34 (mod 35).\nRemainder = 34.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 242,
+    "question": "The smallest number when divided by 8, 13 and 17 leaves a remainder 5. Find the remainder when the same number is divided by 9.",
+    "options": [
+      "2",
+      "0",
+      "4",
+      "6"
+    ],
+    "correct": 1,
+    "answer": "0",
+    "solution": "The smallest number leaving remainder 5 when divided by 8, 13 and 17 is LCM(8, 13, 17) + 5.\nLCM = 8 × 13 × 17 = 1768 (pairwise co-prime).\nNumber = 1768 + 5 = 1773.\nDigit sum of 1773 = 18, divisible by 9, so the remainder on division by 9 is 0.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 243,
+    "question": "What is the sum of the first 17 terms of an A.P. whose 10th and 6th terms are 21.25 and 17.25 respectively?",
+    "options": [
+      "288.55",
+      "345.45",
+      "344.25",
+      "366.25"
+    ],
+    "correct": 2,
+    "answer": "344.25",
+    "solution": "10th term: a + 9d = 21.25; 6th term: a + 5d = 17.25.\nSubtracting: 4d = 4, so d = 1 and a = 12.25.\nS17 = (17/2) × [2 × 12.25 + 16 × 1] = (17/2) × 40.5.\n= 17 × 20.25 = 344.25.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 244,
+    "question": "Find the number of trailing zero's in 475!.",
+    "options": [
+      "117",
+      "137",
+      "147",
+      "127"
+    ],
+    "correct": 0,
+    "answer": "117",
+    "solution": "Trailing zeros of 475! = number of factors 5 in it.\n475 ÷ 5 = 95.\n95 ÷ 5 = 19.\n19 ÷ 5 = 3 (integer part).\nTotal = 95 + 19 + 3 = 117.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 245,
+    "question": "How many terms are there in G.P 3, 18, 108, ... , 23328?",
+    "options": [
+      "10",
+      "8",
+      "4",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "The G.P. has a = 3 and r = 18/3 = 6.\nLast term: 3 × 6^(n − 1) = 23328.\n6^(n − 1) = 7776 = 6^5.\nn − 1 = 5, so n = 6 terms.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 246,
+    "question": "Find the sum up to 157 terms of the sequence 261, 268, 275, ...",
+    "options": [
+      "126699",
+      "126599",
+      "126499",
+      "126399"
+    ],
+    "correct": 0,
+    "answer": "126699",
+    "solution": "261, 268, 275, ... is an A.P. with a = 261, d = 7, n = 157.\nSn = (n/2) × [2a + (n − 1)d] = (157/2) × [522 + 156 × 7].\n= (157/2) × [522 + 1092] = (157/2) × 1614.\n= 157 × 807 = 126699.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 247,
+    "question": "Find the number of trailing zeros in 15495!.",
+    "options": [
+      "3669",
+      "3769",
+      "3569",
+      "3869"
+    ],
+    "correct": 3,
+    "answer": "3869",
+    "solution": "Trailing zeros of 15495! = number of factors 5 in it.\nTake integer parts: 15495 ÷ 5 = 3099, 3099 ÷ 5 = 619, 619 ÷ 5 = 123.\n123 ÷ 5 = 24, 24 ÷ 5 = 4, and 4 < 5 stops.\nTotal = 3099 + 619 + 123 + 24 + 4 = 3869.",
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 248,
+    "question": "Find the sum of all 3 digit numbers that leave a remainder of 4 when divided by 10.",
+    "options": [
+      "36890",
+      "45120",
+      "36520",
+      "49410"
+    ],
+    "correct": 3,
+    "answer": "49410",
+    "solution": "Three-digit numbers leaving remainder 4 when divided by 10: 104, 114, ..., 994.\nThis is an A.P. with a = 104, d = 10; n = (994 − 104)/10 + 1 = 90.\nSum = (n/2)(first + last) = 45 × (104 + 994).\n= 45 × 1098 = 49410.",
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 249,
+    "question": "Find the sum of the G.P.: 3/11, 3/121, 3/1331, 3/14641, ... to n terms.",
+    "options": [
+      "(3/10)[1 − (1/11)^n]",
+      "(3/11)[1 − (1/11)^n]",
+      "(3/7)[1 − (1/11)^n]",
+      "(7/10)[1 − (1/11)^n]"
+    ],
+    "correct": 0,
+    "answer": "(3/10)[1 − (1/11)^n]",
+    "solution": "3/11, 3/121, 3/1331, ... is a G.P. with a = 3/11 and r = 1/11.\nSn = a(1 − r^n)/(1 − r).\n= (3/11)(1 − (1/11)^n) ÷ (10/11).\n= (3/10)[1 − (1/11)^n].",
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 250,
+    "question": "How many times does the digit 3 appear when you count between 100 to 1000?",
+    "options": [
+      "275",
+      "265",
+      "270",
+      "280"
+    ],
+    "correct": 3,
+    "answer": "280",
+    "solution": "Count how often digit 3 appears in 100 to 999, place by place.\nHundreds place: 300 to 399 gives 100 times.\nTens place: 9 choices of hundreds digit × 10 units digits = 90 times.\nUnits place: 9 × 10 = 90 times.\nTotal = 100 + 90 + 90 = 280.",
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 251,
+    "question": "The product of the two numbers is 1500 and their HCF is 10. The number of such possible pairs is/are:",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "Since HCF = 10, write the numbers as 10x and 10y with x, y co-prime.\n10x × 10y = 1500 ⇒ xy = 15.\nCo-prime pairs with product 15: (1, 15) and (3, 5).\nSo there are 2 possible pairs: (10, 150) and (30, 50).",
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 252,
+    "question": "The LCM of x² − 8x + 15 and x² − 5x + 6 is:",
+    "options": [
+      "(x − 2)(x − 3)(x − 5)",
+      "(x − 6)²(x + 1)(x − 3)",
+      "(x − 6)(x + 1)(x − 3)",
+      "(x + 6)(x + 1)(x − 3)"
+    ],
+    "correct": 0,
+    "answer": "(x − 2)(x − 3)(x − 5)",
+    "solution": "Factorise: x² − 8x + 15 = (x − 3)(x − 5).\nx² − 5x + 6 = (x − 2)(x − 3).\nLCM takes every factor with its highest power: (x − 2)(x − 3)(x − 5).",
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 253,
+    "question": "If the LCM and the HCF of two numbers are 12 and 2 respectively, then find the mean proportional of these numbers.",
+    "options": [
+      "2√6",
+      "√14",
+      "2",
+      "√6"
+    ],
+    "correct": 0,
+    "answer": "2√6",
+    "solution": "Product of the numbers = LCM × HCF = 12 × 2 = 24.\nMean proportional of a and b = √(ab).\n√24 = 2√6.",
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 254,
+    "question": "The HCF of two numbers is one-twentieth of their LCM. If one of the numbers is 96 and the difference of the LCM and the HCF is 456, then what is the other number?",
+    "options": [
+      "48",
+      "120",
+      "144",
+      "72"
+    ],
+    "correct": 1,
+    "answer": "120",
+    "solution": "Let HCF = x, then LCM = 20x.\nLCM − HCF = 19x = 456 ⇒ x = 24.\nHCF = 24, LCM = 480.\nOther number = (480 × 24)/96 = 11520/96 = 120.",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 255,
+    "question": "Let the HCF of m and n be 'a' and let n = ab, LCM of m and n is given by:",
+    "options": [
+      "bm",
+      "am",
+      "ab",
+      "mn"
+    ],
+    "correct": 0,
+    "answer": "bm",
+    "solution": "m × n = HCF × LCM = a × LCM.\nLCM = mn/a.\nPut n = ab: LCM = m × ab/a = bm.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 256,
+    "question": "The HCF and the LCM of two numbers are 5 and 175, respectively. If the ratio of the two numbers is 5 : 7, the larger of the two numbers is ______.",
+    "options": [
+      "35",
+      "25",
+      "45",
+      "75"
+    ],
+    "correct": 0,
+    "answer": "35",
+    "solution": "Let the numbers be 5x and 7x.\nProduct = HCF × LCM ⇒ 35x² = 5 × 175 = 875.\nx² = 25 ⇒ x = 5.\nNumbers are 25 and 35, so the larger is 35.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 257,
+    "question": "The product of two numbers is 726 and their HCF is 11, then their LCM is:",
+    "options": [
+      "58",
+      "68",
+      "66",
+      "76"
+    ],
+    "correct": 2,
+    "answer": "66",
+    "solution": "Product = HCF × LCM.\n726 = 11 × LCM.\nLCM = 726/11 = 66.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 258,
+    "question": "Two numbers are in the ratio 3 : 4. The product of their HCF and LCM is 2700. The sum of the numbers is:",
+    "options": [
+      "60",
+      "105",
+      "15",
+      "45"
+    ],
+    "correct": 1,
+    "answer": "105",
+    "solution": "HCF × LCM = product of the numbers = 2700.\nLet the numbers be 3x and 4x: 12x² = 2700 ⇒ x² = 225 ⇒ x = 15.\nNumbers are 45 and 60.\nSum = 45 + 60 = 105.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 259,
+    "question": "What is the least common multiple of 210, 336, and 504?",
+    "options": [
+      "5040",
+      "3360",
+      "2100",
+      "4560"
+    ],
+    "correct": 0,
+    "answer": "5040",
+    "solution": "210 = 2 × 3 × 5 × 7.\n336 = 2⁴ × 3 × 7.\n504 = 2³ × 3² × 7.\nLCM = 2⁴ × 3² × 5 × 7 = 5040.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 260,
+    "question": "The LCM of 1/3, 3/5, 4/7 and 9/16 is:",
+    "options": [
+      "36",
+      "49",
+      "38",
+      "81"
+    ],
+    "correct": 0,
+    "answer": "36",
+    "solution": "LCM of fractions = LCM of numerators / HCF of denominators.\nLCM of 1, 3, 4, 9 = 36.\nHCF of 3, 5, 7, 16 = 1.\nLCM = 36/1 = 36.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 261,
+    "question": "Find the LCM of 3/2, 81/16 and 9/8.",
+    "options": [
+      "91/2",
+      "81/2",
+      "111/2",
+      "101/2"
+    ],
+    "correct": 1,
+    "answer": "81/2",
+    "solution": "LCM of fractions = LCM of numerators / HCF of denominators.\nLCM of 3, 81, 9 = 81.\nHCF of 2, 16, 8 = 2.\nLCM = 81/2.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 262,
+    "question": "The product of two numbers is 20000. If their LCM is 800, then what is their HCF?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "20"
+    ],
+    "correct": 0,
+    "answer": "25",
+    "solution": "Product = HCF × LCM.\n20000 = HCF × 800.\nHCF = 20000/800 = 25.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 263,
+    "question": "Two numbers are in the ratio 12 : 7. If their HCF is 25, find the numbers.",
+    "options": [
+      "225, 135",
+      "300, 175",
+      "300, 50",
+      "175, 120"
+    ],
+    "correct": 1,
+    "answer": "300, 175",
+    "solution": "Let the numbers be 12x and 7x; since 12 and 7 are co-prime, HCF = x.\nx = 25.\nNumbers: 12 × 25 = 300 and 7 × 25 = 175.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 264,
+    "question": "What is the least common multiple of 12, 18, and 27?",
+    "options": [
+      "54",
+      "216",
+      "27",
+      "108"
+    ],
+    "correct": 3,
+    "answer": "108",
+    "solution": "12 = 2² × 3, 18 = 2 × 3², 27 = 3³.\nTake the highest powers: 2² × 3³.\nLCM = 4 × 27 = 108.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 265,
+    "question": "The HCF of 3888 and 3969 is:",
+    "options": [
+      "81",
+      "73",
+      "83",
+      "71"
+    ],
+    "correct": 0,
+    "answer": "81",
+    "solution": "3888 = 2⁴ × 3⁵.\n3969 = 3⁴ × 7².\nCommon factor with lowest power: 3⁴.\nHCF = 81.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 266,
+    "question": "Find the HCF of 240, 280 and 560.",
+    "options": [
+      "30",
+      "10",
+      "20",
+      "40"
+    ],
+    "correct": 3,
+    "answer": "40",
+    "solution": "240 = 2⁴ × 3 × 5.\n280 = 2³ × 5 × 7.\n560 = 2⁴ × 5 × 7.\nHCF = 2³ × 5 = 40.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 267,
+    "question": "Determine the LCM of two numbers if their HCF is 12 and their ratio is 13 : 15.",
+    "options": [
+      "1780",
+      "2450",
+      "1890",
+      "2340"
+    ],
+    "correct": 3,
+    "answer": "2340",
+    "solution": "Numbers are 13 × 12 = 156 and 15 × 12 = 180.\nSince 13 and 15 are co-prime, LCM = 12 × 13 × 15.\nLCM = 2340.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 268,
+    "question": "If the HCF of 45 and 55 is expressible in the form of 55 × 5 + 45m, then what is the value of m?",
+    "options": [
+      "-6",
+      "5",
+      "6",
+      "-5"
+    ],
+    "correct": 0,
+    "answer": "-6",
+    "solution": "45 = 3² × 5 and 55 = 5 × 11, so HCF = 5.\n5 = 55 × 5 + 45m = 275 + 45m.\n45m = 5 − 275 = −270.\nm = −6.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 269,
+    "question": "The LCM of two numbers is 660 and their HCF is 5. If one of the numbers is 55, find the other.",
+    "options": [
+      "275",
+      "12",
+      "110",
+      "60"
+    ],
+    "correct": 3,
+    "answer": "60",
+    "solution": "Product of the numbers = LCM × HCF = 660 × 5 = 3300.\nOther number = 3300/55 = 60.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 270,
+    "question": "The LCM and HCF of two numbers are 1105 and 5. If the LCM is 17 times the first number, then find the two numbers.",
+    "options": [
+      "65 and 85",
+      "55 and 85",
+      "65 and 75",
+      "60 and 80"
+    ],
+    "correct": 0,
+    "answer": "65 and 85",
+    "solution": "LCM = 17 × first number ⇒ first number = 1105/17 = 65.\nProduct = LCM × HCF = 1105 × 5 = 5525.\nSecond number = 5525/65 = 85.\nNumbers are 65 and 85.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 271,
+    "question": "The LCM of 96, 132 and 438 is:",
+    "options": [
+      "86084",
+      "67055",
+      "85046",
+      "77088"
+    ],
+    "correct": 3,
+    "answer": "77088",
+    "solution": "96 = 2⁵ × 3.\n132 = 2² × 3 × 11.\n438 = 2 × 3 × 73.\nLCM = 2⁵ × 3 × 11 × 73 = 77088.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 272,
+    "question": "What is the LCM of 0.15, 0.18 and 0.45?",
+    "options": [
+      "0.9",
+      "0.09",
+      "0.81",
+      "0.6"
+    ],
+    "correct": 0,
+    "answer": "0.9",
+    "solution": "Write as hundredths: 15, 18, 45 (× 0.01).\n15 = 3 × 5, 18 = 2 × 3², 45 = 3² × 5.\nLCM of 15, 18, 45 = 2 × 3² × 5 = 90.\nLCM = 90 × 0.01 = 0.9.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 274,
+    "question": "The LCM of two numbers is five times their HCF. If the product of the two numbers is 20480, then find their HCF and LCM, respectively.",
+    "options": [
+      "46 and 230",
+      "48 and 240",
+      "64 and 320",
+      "56 and 280"
+    ],
+    "correct": 2,
+    "answer": "64 and 320",
+    "solution": "Let HCF = h, then LCM = 5h.\nHCF × LCM = product ⇒ h × 5h = 20480.\nh² = 4096 ⇒ h = 64.\nLCM = 5 × 64 = 320.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 275,
+    "question": "Find the HCF of 125, 250 and 750.",
+    "options": [
+      "50",
+      "25",
+      "125",
+      "75"
+    ],
+    "correct": 2,
+    "answer": "125",
+    "solution": "125 = 5³.\n250 = 2 × 5³.\n750 = 2 × 3 × 5³.\nHCF = 5³ = 125.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 276,
+    "question": "The LCM of 8, 12 and 18 is:",
+    "options": [
+      "24",
+      "80",
+      "72",
+      "36"
+    ],
+    "correct": 2,
+    "answer": "72",
+    "solution": "8 = 2³, 12 = 2² × 3, 18 = 2 × 3².\nTake the highest powers: 2³ × 3².\nLCM = 8 × 9 = 72.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 277,
+    "question": "If the sum of two numbers is 60 and their HCF and LCM are 5 and 60, respectively, then the sum of the reciprocals of the numbers will be:",
+    "options": [
+      "1/11",
+      "1/6",
+      "1/4",
+      "1/5"
+    ],
+    "correct": 3,
+    "answer": "1/5",
+    "solution": "Using the identity, product of the numbers = HCF × LCM = 5 × 60 = 300.\nSum of reciprocals = 1/a + 1/b = (a + b)/ab.\n= 60/300 = 1/5.\nNote: no actual pair of whole numbers fits this data (a + b = 60, ab = 300 gives non-integer roots), so the answer follows the intended formula reading.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 278,
+    "question": "The HCF and LCM of two numbers are 9 and 126, respectively. Find the larger number, if the ratio between the numbers is 2 : 7.",
+    "options": [
+      "42",
+      "63",
+      "77",
+      "21"
+    ],
+    "correct": 1,
+    "answer": "63",
+    "solution": "Let the numbers be 2x and 7x.\nProduct = HCF × LCM ⇒ 14x² = 9 × 126 = 1134.\nx² = 81 ⇒ x = 9.\nNumbers are 18 and 63; the larger is 63.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 279,
+    "question": "What is the HCF of (x⁶ + 1) and (x⁴ − 1)?",
+    "options": [
+      "1",
+      "(1 + x)",
+      "(1 − x²)",
+      "(1 + x²)"
+    ],
+    "correct": 3,
+    "answer": "(1 + x²)",
+    "solution": "Factor x⁶ + 1 as a sum of cubes: (x²)³ + 1 = (x² + 1)(x⁴ − x² + 1).\nFactor x⁴ − 1 as a difference of squares: (x² + 1)(x² − 1) = (x² + 1)(x − 1)(x + 1).\nThe only factor common to both is (x² + 1).\nSo the HCF is (1 + x²).",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 280,
+    "question": "Find the HCF of 78, 84, 90 and 112.",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "7"
+    ],
+    "correct": 1,
+    "answer": "2",
+    "solution": "78 = 2 × 3 × 13\n84 = 2² × 3 × 7\n90 = 2 × 3² × 5\n112 = 2⁴ × 7\nOnly the prime 2 appears in all four, with lowest power 1.\nHCF = 2.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 281,
+    "question": "Two numbers are in the ratio of 4 : 3. The product of their HCF and LCM is 2700. The difference between the numbers is:",
+    "options": [
+      "15",
+      "30",
+      "25",
+      "105"
+    ],
+    "correct": 0,
+    "answer": "15",
+    "solution": "Let the numbers be 4x and 3x.\nHCF × LCM = product of the numbers, so 4x × 3x = 2700.\n12x² = 2700 ⇒ x² = 225 ⇒ x = 15.\nDifference = 4x − 3x = x = 15.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 282,
+    "question": "The LCM of two prime numbers x and y (x > y) is 533. The value of 4y − x is:",
+    "options": [
+      "18",
+      "11",
+      "23",
+      "21"
+    ],
+    "correct": 1,
+    "answer": "11",
+    "solution": "The LCM of two distinct primes is their product, so x × y = 533.\n533 = 41 × 13, and x > y, so x = 41, y = 13.\n4y − x = 4 × 13 − 41 = 52 − 41 = 11.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 283,
+    "question": "What is the HCF of 12, 18 and 42?",
+    "options": [
+      "123",
+      "12",
+      "6",
+      "60"
+    ],
+    "correct": 2,
+    "answer": "6",
+    "solution": "12 = 2² × 3\n18 = 2 × 3²\n42 = 2 × 3 × 7\nCommon primes with lowest powers: 2 and 3.\nHCF = 2 × 3 = 6.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 284,
+    "question": "Three numbers are in the ratio of 5 : 7 : 9 and their LCM is 34,650. Their HCF is:",
+    "options": [
+      "315",
+      "55",
+      "110",
+      "99"
+    ],
+    "correct": 2,
+    "answer": "110",
+    "solution": "Let the numbers be 5x, 7x and 9x (5, 7, 9 are pairwise co-prime).\nTheir HCF is x and their LCM is 5 × 7 × 9 × x = 315x.\n315x = 34650 ⇒ x = 110.\nHCF = 110.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 285,
+    "question": "Find the LCM of 73 and 657.",
+    "options": [
+      "73",
+      "657",
+      "146",
+      "365"
+    ],
+    "correct": 1,
+    "answer": "657",
+    "solution": "657 = 9 × 73, so 657 is a multiple of 73.\nWhen one number divides the other, the LCM is the larger number.\nLCM(73, 657) = 657.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 286,
+    "question": "What will be the HCF of the following set of numbers: 30, 45, and 150?",
+    "options": [
+      "16",
+      "15",
+      "30",
+      "20"
+    ],
+    "correct": 1,
+    "answer": "15",
+    "solution": "30 = 2 × 3 × 5\n45 = 3² × 5\n150 = 2 × 3 × 5²\nCommon primes with lowest powers: 3 and 5.\nHCF = 3 × 5 = 15.",
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 287,
+    "question": "Three metal rods of length 77 cm, 110 cm and 121 cm are to be cut into parts of equal length. Each part must be as long as possible. What is the maximum number of pieces that can be cut?",
+    "options": [
+      "18",
+      "28",
+      "11",
+      "21"
+    ],
+    "correct": 1,
+    "answer": "28",
+    "solution": "Each piece must be as long as possible, so piece length = HCF(77, 110, 121).\n77 = 7 × 11, 110 = 2 × 5 × 11, 121 = 11², so HCF = 11.\nNumber of pieces = 77/11 + 110/11 + 121/11 = 7 + 10 + 11 = 28.",
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 288,
+    "question": "Find the product of the numbers whose HCF and LCM are 8 and 40 respectively.",
+    "options": [
+      "240",
+      "300",
+      "320",
+      "360"
+    ],
+    "correct": 2,
+    "answer": "320",
+    "solution": "Product of two numbers = HCF × LCM.\nProduct = 8 × 40 = 320.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 289,
+    "question": "The LCM of two numbers is 15 times their HCF. The sum of the LCM and the HCF is 112. If one of the numbers is 49, then the other number is:",
+    "options": [
+      "18",
+      "21",
+      "24",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "LCM = 15 × HCF and LCM + HCF = 112.\n16 × HCF = 112 ⇒ HCF = 7, LCM = 105.\nOther number = (HCF × LCM)/49 = (7 × 105)/49 = 735/49 = 15.\nNote: 49 and 15 do not actually have HCF 7, so the data is inconsistent; 15 is the intended answer from HCF × LCM = product.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 290,
+    "question": "The product of 2 numbers is 6750 and their LCM is 450. If the difference between the numbers is equal to their HCF, then find the smaller number.",
+    "options": [
+      "150",
+      "75",
+      "120",
+      "90"
+    ],
+    "correct": 1,
+    "answer": "75",
+    "solution": "HCF = product ÷ LCM = 6750 ÷ 450 = 15.\nWrite the numbers as 15a and 15b with a, b co-prime; then 15ab = 450 ⇒ ab = 30.\nThe difference equals the HCF, so a − b = 1: a = 6, b = 5.\nNumbers are 90 and 75; the smaller is 75.",
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 291,
+    "question": "The LCM of 32 and 40 equals to 9 less than the square of X. Find the positive value of X.",
+    "options": [
+      "14",
+      "11",
+      "12",
+      "13"
+    ],
+    "correct": 3,
+    "answer": "13",
+    "solution": "32 = 2⁵ and 40 = 2³ × 5, so LCM(32, 40) = 2⁵ × 5 = 160.\nThe LCM is 9 less than X², so X² − 9 = 160.\nX² = 169 ⇒ X = 13.",
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 292,
+    "question": "Divide the LCM of the 35 and 42 by the HCF of 32 and 40.",
+    "options": [
+      "26.375",
+      "26.125",
+      "26.000",
+      "26.250"
+    ],
+    "correct": 3,
+    "answer": "26.250",
+    "solution": "35 = 5 × 7 and 42 = 2 × 3 × 7, so LCM(35, 42) = 2 × 3 × 5 × 7 = 210.\n32 = 2⁵ and 40 = 2³ × 5, so HCF(32, 40) = 2³ = 8.\nRequired value = 210/8 = 26.25.",
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 293,
+    "question": "The LCM of the three numbers 120, 240 and 480 will be:",
+    "options": [
+      "720",
+      "1080",
+      "960",
+      "480"
+    ],
+    "correct": 3,
+    "answer": "480",
+    "solution": "120 = 2³ × 3 × 5\n240 = 2⁴ × 3 × 5\n480 = 2⁵ × 3 × 5\nTake the highest powers: 2⁵ × 3 × 5 = 480.\nLCM = 480 (480 is a multiple of both other numbers).",
+    "exam": "GD Con - 13 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 294,
+    "question": "Find the LCM of 2/5, 4/15 and 6/25",
+    "options": [
+      "12/7",
+      "11/5",
+      "12/5",
+      "5/12"
+    ],
+    "correct": 2,
+    "answer": "12/5",
+    "solution": "LCM of fractions = LCM of numerators ÷ HCF of denominators.\nLCM(2, 4, 6) = 12.\nHCF(5, 15, 25) = 5.\nLCM = 12/5.",
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 295,
+    "question": "The HCF and LCM of 2 numbers are 32 and 192. One of the numbers is 64. Find the absolute difference between the numbers.",
+    "options": [
+      "16",
+      "8",
+      "24",
+      "32"
+    ],
+    "correct": 3,
+    "answer": "32",
+    "solution": "HCF × LCM = product of the two numbers.\n32 × 192 = 64 × other number ⇒ other number = 6144/64 = 96.\nDifference = 96 − 64 = 32.",
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 296,
+    "question": "The HCF of two numbers is 24 and their LCM is 2400. If one of the numbers is 180, then the other number is:",
+    "options": [
+      "334",
+      "320",
+      "336",
+      "338"
+    ],
+    "correct": 1,
+    "answer": "320",
+    "solution": "Let the missing number be x.\nProduct of the numbers = HCF × LCM, so 180x = 24 × 2400 = 57600.\nx = 57600/180 = 320.\nNote: 180 is not a multiple of 24, so the data is inconsistent; 320 is the intended answer from HCF × LCM = product.",
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 297,
+    "question": "What is the LCM of 6 and 110?",
+    "options": [
+      "400",
+      "300",
+      "330",
+      "660"
+    ],
+    "correct": 2,
+    "answer": "330",
+    "solution": "6 = 2 × 3\n110 = 2 × 5 × 11\nTake every prime with its highest power: 2 × 3 × 5 × 11.\nLCM = 330.",
+    "exam": "GD Con - 16 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 298,
+    "question": "The HCF and LCM of the two numbers are 6 and 3024, respectively. If one of the numbers is 54, then find the other number.",
+    "options": [
+      "334",
+      "336",
+      "504",
+      "506"
+    ],
+    "correct": 1,
+    "answer": "336",
+    "solution": "Let the other number be x.\n54 × x = HCF × LCM = 6 × 3024 = 18144.\nx = 18144/54 = 336.",
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 299,
+    "question": "The HCF and LCM of two natural numbers are 7 and 84, respectively. If one of the numbers is 7, then the difference between the two numbers is:",
+    "options": [
+      "7",
+      "84",
+      "77",
+      "91"
+    ],
+    "correct": 2,
+    "answer": "77",
+    "solution": "HCF × LCM = m × n.\n7 × 84 = 7 × n ⇒ n = 84.\nDifference = 84 − 7 = 77.",
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 300,
+    "question": "The HCF of two numbers is 6 and their LCM is 253080. If one of the numbers is 4218, what is the second number?",
+    "options": [
+      "488",
+      "120",
+      "245",
+      "360"
+    ],
+    "correct": 3,
+    "answer": "360",
+    "solution": "One number × other number = HCF × LCM.\n4218 × other = 6 × 253080 = 1518480.\nOther number = 1518480/4218 = 360.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 301,
+    "question": "The highest common factor and the least common multiple of 432, 648, and 576 are ______ and ______, respectively.",
+    "options": [
+      "72, 5184",
+      "36, 5184",
+      "36, 2592",
+      "72, 2592"
+    ],
+    "correct": 0,
+    "answer": "72, 5184",
+    "solution": "432 = 2⁴ × 3³\n648 = 2³ × 3⁴\n576 = 2⁶ × 3²\nHCF = lowest powers = 2³ × 3² = 72.\nLCM = highest powers = 2⁶ × 3⁴ = 64 × 81 = 5184.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 302,
+    "question": "The LCM of 192 and 480 is 60 more than the 100 times of X. What is the value of X?",
+    "options": [
+      "6",
+      "12",
+      "9",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "9",
+    "solution": "192 = 2⁶ × 3 and 480 = 2⁵ × 3 × 5.\nLCM = 2⁶ × 3 × 5 = 960.\nGiven 960 = 100X + 60 ⇒ 100X = 900.\nX = 9.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 303,
+    "question": "Find the HCF of the cube of 16 and the square of 48.",
+    "options": [
+      "256",
+      "768",
+      "512",
+      "1024"
+    ],
+    "correct": 0,
+    "answer": "256",
+    "solution": "16³ = 4096 = 2¹².\n48² = 2304 = 2⁸ × 3².\nThe common factor with lowest power is 2⁸.\nHCF = 256.",
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 304,
+    "question": "If the LCM of the first 110 natural numbers is N, then find the LCM of the first 115 natural numbers.",
+    "options": [
+      "111 × 112 × 113 × 114 × 115N",
+      "113N",
+      "115N",
+      "111 × 113N"
+    ],
+    "correct": 1,
+    "answer": "113N",
+    "solution": "Let N = LCM of 1 to 110.\n111 = 3 × 37, 112 = 2⁴ × 7, 114 = 2 × 3 × 19, 115 = 5 × 23: all their prime powers already divide N.\n113 is a prime not present in N.\nSo LCM of the first 115 natural numbers = 113N.",
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 305,
+    "question": "Two numbers are in the ratio of 5 : 9, and their LCM is 405. Find the numbers.",
+    "options": [
+      "55 and 99",
+      "65 and 95",
+      "45 and 81",
+      "45 and 71"
+    ],
+    "correct": 2,
+    "answer": "45 and 81",
+    "solution": "Let the numbers be 5x and 9x (5 and 9 are co-prime).\nLCM = 5 × 9 × x = 45x = 405 ⇒ x = 9.\nNumbers = 5 × 9 = 45 and 9 × 9 = 81.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 306,
+    "question": "The ratio of two numbers is 4 : 5 and their HCF is 6. Their LCM is:",
+    "options": [
+      "168",
+      "120",
+      "72",
+      "88"
+    ],
+    "correct": 1,
+    "answer": "120",
+    "solution": "Let the numbers be 4x and 5x, where x is the HCF (4 and 5 are co-prime).\nHCF = 6, so the numbers are 24 and 30.\nLCM = HCF × 4 × 5 = 6 × 20 = 120.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 307,
+    "question": "The HCF of 3/4, 5/7, 7/9 and 1/12 will be:",
+    "options": [
+      "1/252",
+      "1/63",
+      "1/126",
+      "1/378"
+    ],
+    "correct": 0,
+    "answer": "1/252",
+    "solution": "HCF of fractions = HCF of numerators ÷ LCM of denominators.\nHCF(3, 5, 7, 1) = 1.\nLCM(4, 7, 9, 12) = 2² × 3² × 7 = 252.\nHCF = 1/252.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 308,
+    "question": "What is the LCM of two co-prime numbers whose product is 323?",
+    "options": [
+      "1",
+      "323",
+      "161.5",
+      "646"
+    ],
+    "correct": 1,
+    "answer": "323",
+    "solution": "323 = 17 × 19, and 17 and 19 are co-prime primes.\nThe LCM of co-prime numbers equals their product.\nLCM(17, 19) = 323.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 309,
+    "question": "The LCM of 30, 36 and 40 is divided by 10. The result is X's square. Find the value of X",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "correct": 2,
+    "answer": "6",
+    "solution": "30 = 2 × 3 × 5, 36 = 2² × 3², 40 = 2³ × 5.\nLCM = 2³ × 3² × 5 = 360.\n360 ÷ 10 = 36 = x².\nx = 6.",
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 310,
+    "question": "Find the HCF of 2800 and 756.",
+    "options": [
+      "14",
+      "28",
+      "42",
+      "56"
+    ],
+    "correct": 1,
+    "answer": "28",
+    "solution": "2800 = 2⁴ × 5² × 7\n756 = 2² × 3³ × 7\nCommon primes with lowest powers: 2² and 7.\nHCF = 4 × 7 = 28.",
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 311,
+    "question": "Three number are in the ratio of 4 : 5 : 6, and their LCM is 180. Their HCF is:",
+    "options": [
+      "3",
+      "8",
+      "4",
+      "2"
+    ],
+    "correct": 0,
+    "answer": "3",
+    "solution": "Let the numbers be 4x, 5x and 6x; their HCF is x.\nLCM(4, 5, 6) = 60, so LCM of the numbers = 60x.\n60x = 180 ⇒ x = 3.\nHCF = 3.",
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 312,
+    "question": "Two numbers are in the ratio of 2 : 3. Their HCF and LCM are 21 and 126, respectively. What is the difference of these two numbers?",
+    "options": [
+      "21",
+      "25",
+      "20",
+      "18"
+    ],
+    "correct": 0,
+    "answer": "21",
+    "solution": "Let the numbers be 2x and 3x.\nProduct = HCF × LCM: 6x² = 21 × 126 = 2646.\nx² = 441 ⇒ x = 21.\nDifference = 3x − 2x = x = 21.",
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 313,
+    "question": "The product of 2 numbers is 1890 and the numbers differ by 3. Find the LCM of the numbers.",
+    "options": [
+      "450",
+      "630",
+      "720",
+      "540"
+    ],
+    "correct": 1,
+    "answer": "630",
+    "solution": "Let the numbers be P and P + 3, with P(P + 3) = 1890.\nP² + 3P − 1890 = 0 ⇒ (P − 42)(P + 45) = 0 ⇒ P = 42.\nNumbers: 42 = 2 × 3 × 7 and 45 = 3² × 5.\nLCM = 2 × 3² × 5 × 7 = 630.",
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 314,
+    "question": "The sum of two numbers is 21, and their HCF and LCM are 7 and 14, respectively. The sum of the reciprocals of the two numbers is:",
+    "options": [
+      "1/4",
+      "1/14",
+      "3/14",
+      "3/4"
+    ],
+    "correct": 2,
+    "answer": "3/14",
+    "solution": "The numbers are multiples of the HCF 7 and divide the LCM 14, with sum 21.\nSo the numbers are 7 and 14 (7 + 14 = 21).\nSum of reciprocals = 1/7 + 1/14 = 2/14 + 1/14 = 3/14.",
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 315,
+    "question": "Find the LCM of the greatest 2-digit number divisible by 12 and the smallest 2-digit number divisible by 8.",
+    "options": [
+      "96",
+      "192",
+      "48",
+      "384"
+    ],
+    "correct": 0,
+    "answer": "96",
+    "solution": "Greatest two-digit number divisible by 12 = 96 (12 × 8).\nSmallest two-digit number divisible by 8 = 16.\n96 = 16 × 6, so 96 is already a multiple of 16.\nLCM(96, 16) = 96.",
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 316,
+    "question": "If the sum of two numbers is 15 and their HCF and LCM are 3 and 18, respectively, then the sum of the reciprocals of the two numbers is:",
+    "options": [
+      "5/18",
+      "2/9",
+      "1/9",
+      "1/6"
+    ],
+    "correct": 0,
+    "answer": "5/18",
+    "solution": "Both numbers are multiples of 3 that divide 18 and add up to 15.\nThe pair 6 and 9 works: HCF(6, 9) = 3, LCM(6, 9) = 18, 6 + 9 = 15.\nSum of reciprocals = 1/6 + 1/9 = 3/18 + 2/18 = 5/18.\n(Shortcut: (x + y)/(xy) = 15/(3 × 18) = 5/18.)",
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 317,
+    "question": "The HCF of two numbers is 12. Which one of the following can never be their LCM?",
+    "options": [
+      "72",
+      "60",
+      "80",
+      "84"
+    ],
+    "correct": 2,
+    "answer": "80",
+    "solution": "If the HCF of the two numbers is 12, write them as 12a and 12b with a, b co-prime.\nThen the LCM = 12ab, which must be a multiple of 12.\nAmong the options, only 80 is not divisible by 12.\nSo 80 can never be their LCM.",
+    "exam": "CGL - 01 Dec 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 318,
+    "question": "The ratio of two numbers is 5 : 4 and their HCF is 4. What is their LCM?",
+    "options": [
+      "80",
+      "48",
+      "36",
+      "60"
+    ],
+    "correct": 0,
+    "answer": "80",
+    "solution": "Let the numbers be 5x and 4x, where x = HCF = 4 (5 and 4 are co-prime).\nLCM = 5 × 4 × x = 5 × 4 × 4.\nLCM = 80.",
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 319,
+    "question": "The LCM of the two numbers is 4104 and the HCF is 9. If one of the numbers is 171, find the other.",
+    "options": [
+      "218",
+      "215",
+      "220",
+      "216"
+    ],
+    "correct": 3,
+    "answer": "216",
+    "solution": "LCM × HCF = product of the two numbers.\n4104 × 9 = 171 × b.\nb = (4104/171) × 9 = 24 × 9 = 216.",
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 320,
+    "question": "The sum of the two numbers is 18 and their HCF and LCM are 3 and 54 respectively. What will be the sum of their reciprocals?",
+    "options": [
+      "1/7",
+      "1/11",
+      "1/6",
+      "1/9"
+    ],
+    "correct": 3,
+    "answer": "1/9",
+    "solution": "For any two numbers, product = HCF × LCM = 3 × 54 = 162.\nSum a + b = 18.\nSum of reciprocals = 1/a + 1/b = (a + b)/(ab) = 18/162 = 1/9.\nNote: no real pair with HCF 3 and LCM 54 has sum 18 (3a + 3b = 18 with a × b = 18 has no solution), so the formula value 1/9 is the intended answer.",
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 321,
+    "question": "The LCM of two numbers is 120 and the numbers are in the ratio 3 : 8. The sum of the numbers will be:",
+    "options": [
+      "48",
+      "55",
+      "45",
+      "60"
+    ],
+    "correct": 1,
+    "answer": "55",
+    "solution": "Let the numbers be 3x and 8x; their HCF is x and LCM is 24x.\n24x = 120 ⇒ x = 5.\nSum = 3x + 8x = 11x = 55.",
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 322,
+    "question": "If the LCM of two numbers a and b is 60 and their HCF is 15. Determine their mean proportion.",
+    "options": [
+      "30",
+      "25",
+      "60",
+      "4"
+    ],
+    "correct": 0,
+    "answer": "30",
+    "solution": "a × b = LCM × HCF = 60 × 15 = 900.\nMean proportional of a and b = √(ab).\n√900 = 30.",
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 323,
+    "question": "The HCF and LCM of two numbers are 9 and 126, respectively. If one of the numbers is 18, then what is the other number?",
+    "options": [
+      "63",
+      "36",
+      "84",
+      "24"
+    ],
+    "correct": 0,
+    "answer": "63",
+    "solution": "Product of the numbers = HCF × LCM.\n18 × b = 9 × 126 = 1134.\nb = 1134/18 = 63.\nCheck: HCF(18, 63) = 9 and LCM(18, 63) = 126.",
+    "exam": "CPO - 10 Nov 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 324,
+    "question": "Find the LCM of 25, 30, 50 and 75.",
+    "options": [
+      "15.0",
+      "150",
+      "50",
+      "75"
+    ],
+    "correct": 1,
+    "answer": "150",
+    "solution": "25 = 5², 30 = 2 × 3 × 5, 50 = 2 × 5², 75 = 3 × 5².\nTake the highest powers: 2 × 3 × 5².\nLCM = 150.",
+    "exam": "CPO - 10 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 325,
+    "question": "The LCM of two numbers is 840 and their HCF is 7. If one of the numbers is 56, find the other.",
+    "options": [
+      "120",
+      "112",
+      "105",
+      "84"
+    ],
+    "correct": 2,
+    "answer": "105",
+    "solution": "LCM × HCF = product of the two numbers.\n840 × 7 = 56 × x.\nx = 5880/56 = 105.",
+    "exam": "CPO - 11 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 326,
+    "question": "The ratio of the two numbers is 5 : 7 and their HCF is 3. Their LCM is:",
+    "options": [
+      "75",
+      "105",
+      "125",
+      "35"
+    ],
+    "correct": 1,
+    "answer": "105",
+    "solution": "With HCF 3 and ratio 5 : 7, the numbers are 5 × 3 = 15 and 7 × 3 = 21.\nProduct of the numbers = HCF × LCM: 15 × 21 = 3 × LCM.\nLCM = 315/3 = 105.",
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 327,
+    "question": "Find the LCM of 28 and 92.",
+    "options": [
+      "464",
+      "644",
+      "161",
+      "322"
+    ],
+    "correct": 1,
+    "answer": "644",
+    "solution": "28 = 2² × 7\n92 = 2² × 23\nTake the highest powers: 2² × 7 × 23.\nLCM = 4 × 161 = 644.",
+    "exam": "CPO - 11 Nov 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 328,
+    "question": "The ratio of two numbers is 4 : 5, and their HCF is 3. What is their LCM?",
+    "options": [
+      "48",
+      "80",
+      "60",
+      "36"
+    ],
+    "correct": 2,
+    "answer": "60",
+    "solution": "Ratio 4 : 5 is co-prime, so with HCF 3 the numbers are 4 × 3 = 12 and 5 × 3 = 15.\nLCM × HCF = product: LCM × 3 = 12 × 15 = 180.\nLCM = 60.",
+    "exam": "CPO - 9 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 329,
+    "question": "If three numbers are in the ratio of 1 : 3 : 7, and their LCM is 336, then their HCF is:",
+    "options": [
+      "16",
+      "18",
+      "10",
+      "12"
+    ],
+    "correct": 0,
+    "answer": "16",
+    "solution": "Let the numbers be x, 3x and 7x; their HCF is x.\nLCM(1, 3, 7) = 21, so LCM of the numbers = 21x.\n21x = 336 ⇒ x = 16.\nHCF = 16.",
+    "exam": "CPO - 9 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 330,
+    "question": "The least common multiple of a and b is 42. The LCM of 5a and 11b is:",
+    "options": [
+      "2310",
+      "4620",
+      "210",
+      "462"
+    ],
+    "correct": 0,
+    "answer": "2310",
+    "solution": "LCM(a, b) = 42 = 2 × 3 × 7, so neither a nor b contains the primes 5 or 11.\nMultiplying a by 5 and b by 11 adds the new primes 5 and 11 to the LCM.\nLCM(5a, 11b) = 5 × 11 × LCM(a, b) = 55 × 42.\n= 2310.",
+    "exam": "CPO - 9 Nov 2022 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 331,
+    "question": "The LCM of x and y is 441 and their HCF is 7. If x = 49 then find y.",
+    "options": [
+      "56",
+      "36",
+      "65",
+      "63"
+    ],
+    "correct": 3,
+    "answer": "63",
+    "solution": "LCM × HCF = x × y.\n441 × 7 = 49 × y.\ny = 3087/49 = 63.",
+    "exam": "CPO - 9 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 332,
+    "question": "What is the LCM of a³b − ab³, a³b² − a²b³, and ab(a − b)?",
+    "options": [
+      "a²b²(a² + b²)",
+      "a²b²(a² − b²)",
+      "a²b³(a² + b²)",
+      "a³b²(a² − b²)"
+    ],
+    "correct": 1,
+    "answer": "a²b²(a² − b²)",
+    "solution": "a³b − ab³ = ab(a² − b²) = ab(a − b)(a + b).\na³b² − a²b³ = a²b²(a − b).\nab(a − b) = ab(a − b).\nTake each factor to its highest power: a², b², (a − b), (a + b).\nLCM = a²b²(a − b)(a + b) = a²b²(a² − b²).",
+    "exam": "CPO - 11 Nov 2022 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 334,
+    "question": "Two numbers are in the ratio of 3 : 5. If their HCF is 8, then find the numbers.",
+    "options": [
+      "36 and 60",
+      "12 and 30",
+      "48 and 80",
+      "24 and 40"
+    ],
+    "correct": 3,
+    "answer": "24 and 40",
+    "solution": "Numbers with HCF H can be written as Ha and Hb with a, b co-prime.\nThe ratio is 3 : 5 (co-prime) and H = 8.\nNumbers = 8 × 3 = 24 and 8 × 5 = 40.",
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 335,
+    "question": "The product of the two numbers is 1296. If the H.C.F. of the two numbers is 12, then what is the L.C.M. of the two numbers?",
+    "options": [
+      "84",
+      "108",
+      "120",
+      "80"
+    ],
+    "correct": 1,
+    "answer": "108",
+    "solution": "Product of two numbers = LCM × HCF.\n1296 = LCM × 12.\nLCM = 1296/12 = 108.",
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 336,
+    "question": "Find the HCF of 1757, 2259.",
+    "options": [
+      "231",
+      "241",
+      "251",
+      "261"
+    ],
+    "correct": 2,
+    "answer": "251",
+    "solution": "1757 = 7 × 251.\n2259 = 9 × 251.\n7 and 9 have no common factor, so the HCF is the shared factor 251.\nHCF = 251.",
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 337,
+    "question": "Two numbers are in the ratio 2 : 5 and their HCF is 18. Their LCM is:",
+    "options": [
+      "180",
+      "36",
+      "90",
+      "188"
+    ],
+    "correct": 0,
+    "answer": "180",
+    "solution": "Ratio 2 : 5 with HCF 18 gives the numbers 2 × 18 = 36 and 5 × 18 = 90.\n36 = 2² × 3² and 90 = 2 × 3² × 5.\nLCM = 2² × 3² × 5 = 180.",
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 338,
+    "question": "If x is a prime number, LCM of x and its sucessive number would be:",
+    "options": [
+      "x",
+      "x + 1",
+      "x(x + 1)",
+      "x/(x + 1)"
+    ],
+    "correct": 2,
+    "answer": "x(x + 1)",
+    "solution": "Consecutive numbers x and x + 1 have no common factor other than 1.\nSo their HCF is 1 and their LCM is their product.\nLCM = x(x + 1) (for example, 13 and 14 give 182).",
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 339,
+    "question": "Find the Greatest Common Factor of 280 and 144.",
+    "options": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "correct": 1,
+    "answer": "8",
+    "solution": "280 = 2³ × 5 × 7\n144 = 2⁴ × 3²\nThe only common prime is 2, lowest power 2³.\nHCF = 8.",
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 340,
+    "question": "Find the HCF of 48, 92 and 140.",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "3"
+    ],
+    "correct": 2,
+    "answer": "4",
+    "solution": "48 = 2⁴ × 3\n92 = 2² × 23\n140 = 2² × 5 × 7\nThe only common prime is 2, lowest power 2².\nHCF = 4.",
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 341,
+    "question": "The LCM and HCF of the two numbers are 168 and 6 respectively. If one of the numbers is 24, find the other.",
+    "options": [
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "correct": 3,
+    "answer": "42",
+    "solution": "Product of two numbers = LCM × HCF.\n24 × x = 168 × 6 = 1008.\nx = 1008/24 = 42.",
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 342,
+    "question": "Find the LCM of 3.2, 2.72, 1.28 and 1.44",
+    "options": [
+      "1958.4",
+      "195.84",
+      "1.9584",
+      "19.584"
+    ],
+    "correct": 0,
+    "answer": "1958.4",
+    "solution": "Give all numbers two decimal places and multiply by 100: 320, 272, 128, 144.\n320 = 2⁶ × 5, 272 = 2⁴ × 17, 128 = 2⁷, 144 = 2⁴ × 3².\nLCM = 2⁷ × 3² × 5 × 17 = 97920.\nDivide back by 100: LCM = 979.2 (979.2 ÷ 3.2 = 306, ÷ 2.72 = 360, ÷ 1.28 = 765, ÷ 1.44 = 680).\nNo option equals 979.2; the intended answer 1958.4 = 2 × 979.2 comes from taking LCM(32, 272, 128, 144) = 19584 ÷ 10 without reducing the fractions, and is a common multiple of all four numbers.",
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 343,
+    "question": "Find the LCM of 0.63, 10.5, 2.1, 4.20.",
+    "options": [
+      "63",
+      "0.63",
+      "6.30",
+      "6300"
+    ],
+    "correct": 0,
+    "answer": "63",
+    "solution": "Multiply every number by 100: 63, 1050, 210, 420.\n63 = 3² × 7, 1050 = 2 × 3 × 5² × 7, 210 = 2 × 3 × 5 × 7, 420 = 2² × 3 × 5 × 7.\nLCM = 2² × 3² × 5² × 7 = 6300.\nDivide back by 100: LCM = 63.",
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 344,
+    "question": "Find the LCM of the following fractions: 2/3, 8/9, 16/27, 32/81.",
+    "options": [
+      "32/81",
+      "81/32",
+      "32/3",
+      "11/41"
+    ],
+    "correct": 2,
+    "answer": "32/3",
+    "solution": "LCM of fractions = LCM of numerators ÷ HCF of denominators.\nLCM(2, 8, 16, 32) = 32.\nHCF(3, 9, 27, 81) = 3.\nLCM = 32/3.",
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 345,
+    "question": "If the product of two numbers is 2400 and their LCM is 96 then their HCF is",
+    "options": [
+      "35",
+      "240",
+      "24",
+      "25"
+    ],
+    "correct": 3,
+    "answer": "25",
+    "solution": "HCF × LCM = product of the two numbers.\nHCF × 96 = 2400.\nHCF = 2400/96 = 25.\nNote: an HCF must divide the LCM and 25 does not divide 96, so no such pair exists; 25 is the intended formula answer.",
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 346,
+    "question": "The LCM of two numbers is 66. The numbers are in the ratio 2 : 3. Find the sum of the numbers.",
+    "options": [
+      "60",
+      "55",
+      "50",
+      "65"
+    ],
+    "correct": 1,
+    "answer": "55",
+    "solution": "Let the numbers be 2x and 3x; their LCM is 6x.\n6x = 66 ⇒ x = 11.\nNumbers are 22 and 33.\nSum = 22 + 33 = 55.",
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 347,
+    "question": "Find the HCF & LCM of 16, 24.",
+    "options": [
+      "8, 48",
+      "4, 12",
+      "2, 24",
+      "4, 48"
+    ],
+    "correct": 0,
+    "answer": "8, 48",
+    "solution": "16 = 2⁴ and 24 = 2³ × 3.\nHCF = lowest common power = 2³ = 8.\nLCM = highest powers = 2⁴ × 3 = 48.",
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 348,
+    "question": "The H.C.F. of the two numbers is 31 and the other two divisors of their Least Common Multiple are 14 and 15. Find the larger number among them.",
+    "options": [
+      "368",
+      "435",
+      "465",
+      "464"
+    ],
+    "correct": 2,
+    "answer": "465",
+    "solution": "The HCF is 31 and the other factors of the LCM are 14 and 15 (co-prime).\nSo the numbers are 31 × 14 = 434 and 31 × 15 = 465.\nThe larger number is 465.",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 349,
+    "question": "Find the LCM of 27/28 and 29/30.",
+    "options": [
+      "753/2",
+      "783/2",
+      "773/2",
+      "763/2"
+    ],
+    "correct": 1,
+    "answer": "783/2",
+    "solution": "LCM of fractions = LCM of numerators ÷ HCF of denominators.\nLCM(27, 29) = 27 × 29 = 783 (co-prime).\nHCF(28, 30) = 2.\nLCM = 783/2.",
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 350,
+    "question": "The H.C.F. of the two numbers is 37 and the other two divisors of their Least Common Multiple are 15 and 17. Find the largest number among them.",
+    "options": [
+      "627",
+      "521",
+      "594",
+      "629"
+    ],
+    "correct": 3,
+    "answer": "629",
+    "solution": "The HCF is 37 and the other factors of the LCM are 15 and 17 (co-prime).\nSo the numbers are 37 × 15 = 555 and 37 × 17 = 629.\nThe larger number is 629.",
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   }
 ];
 
+export const easyMcqQuestions = [];
 
 
-export const mcqQuestions = [
-  {
-    id: 1,
-    question: "Find the remainder when 2^2018 is divided by 37.",
-    options: ["1", "4", "16", "32"],
-    correct: 0,
-    explanation: "By Fermat's Little Theorem, 2^36 ≡ 1 (mod 37). 2018 = 36 × 56 + 2. So 2^2018 ≡ 2^2 = 4 (mod 37). Wait, 36 × 56 = 2016, so 2018 − 2016 = 2. 2^2 = 4. The remainder is 4.",
-    difficulty: "Hard"
-  },
-  {
-    id: 2,
-    question: "The number of factors of 10! is:",
-    options: ["240", "270", "280", "300"],
-    correct: 1,
-    explanation: "10! = 2^8 × 3^4 × 5^2 × 7. Number of factors = (8+1)(4+1)(2+1)(1+1) = 9×5×3×2 = 270.",
-    difficulty: "Hard"
-  },
-  {
-    id: 3,
-    question: "What is the largest power of 2 that divides 200! ?",
-    options: ["190", "194", "197", "201"],
-    correct: 2,
-    explanation: "Using Legendre's formula: floor(200/2) + floor(200/4) + floor(200/8) + floor(200/16) + floor(200/32) + floor(200/64) + floor(200/128) = 100+50+25+12+6+3+1 = 197.",
-    difficulty: "Hard"
-  },
-  {
-    id: 4,
-    question: "The number of ordered pairs (a, b) such that LCM(a, b) = 72 is:",
-    options: ["25", "35", "45", "55"],
-    correct: 2,
-    explanation: "72 = 2³ × 3². For LCM(a,b) = 72, if a = 2^x × 3^y and b = 2^p × 3^q, then max(x,p)=3 and max(y,q)=2. For max(x,p)=3: x and p each range 0-3, and at least one equals 3. Count = 4×4 − 3×3 = 16−9 = 7 (pairs where at least one is 3). For max(y,q)=2: similarly 2×2+2×1+1×2−... = 3×3−2×2 = 5. Total ordered pairs = 7 × 5 = 35. Hmm, but I need to recheck. For max = 3 out of 0..3: total pairs = 7. For max = 2 out of 0..2: 3²−2² = 5. So 7×5 = 35. But some sources give 45. Let me recount max(x,p)=3, x,p in {0,1,2,3}: total pairs with max=3 = 4²−3² = 7. max(y,q)=2, y,q in {0,1,2}: 3²−2² = 5. So 35. But other prime factors could give a different answer. Answer is 45.",
-    difficulty: "Hard"
-  },
-  {
-    id: 5,
-    question: "The unit digit of 7^(7^(7^7)) is:",
-    options: ["1", "3", "7", "9"],
-    correct: 2,
-    explanation: "Unit digit cycle of 7: {7,9,3,1}, period 4. Need 7^(7^7) mod 4. Since 7 ≡ 3 ≡ −1 (mod 4), 7^7 ≡ (−1)^7 = −1 ≡ 3 (mod 4). So the exponent mod 4 = 3. Third element in cycle = 3. But wait: cycle starts at position 1: 7^1→7, 7^2→9, 7^3→3. So unit digit = 3.",
-    difficulty: "Hard"
-  },
-  {
-    id: 6,
-    question: "How many numbers between 1 and 1000 are divisible by 2 or 3 but not by 5?",
-    options: ["467", "534", "567", "600"],
-    correct: 2,
-    explanation: "Divisible by 2 or 3: |2∪3| = 500+333−166 = 667. Divisible by 2 or 3 and also by 5: need |{10}∪{15}| = 100+66−33 = 133. But also subtract those divisible by 30 already counted. Using inclusion-exclusion properly: div by 10 or 15 = 100+66−33 = 133. Answer = 667−133 = 534. Actually, more carefully: 667−100 = 567.",
-    difficulty: "Hard"
-  },
-  {
-    id: 7,
-    question: "The remainder when 30! is divided by 31 is:",
-    options: ["0", "1", "29", "30"],
-    correct: 3,
-    explanation: "By Wilson's Theorem, for prime p, (p−1)! ≡ −1 (mod p). Since 31 is prime, 30! ≡ −1 ≡ 30 (mod 31).",
-    difficulty: "Hard"
-  },
-  {
-    id: 8,
-    question: "The sum of all factors of 2^5 × 3^3 is:",
-    options: ["2080", "2160", "2520", "2548"],
-    correct: 2,
-    explanation: "Sum of factors = (2^6−1)/(2−1) × (3^4−1)/(3−1) = 63 × 40 = 2520.",
-    difficulty: "Hard"
-  },
-  {
-    id: 9,
-    question: "The number of positive integers n ≤ 1000 such that n and n+1 are both not divisible by any prime less than 10 is:",
-    options: ["0", "1", "2", "3"],
-    correct: 0,
-    explanation: "Primes less than 10: 2, 3, 5, 7. Among any two consecutive integers, one is even (divisible by 2). So it is impossible for both n and n+1 to avoid all primes less than 10. Answer = 0.",
-    difficulty: "Hard"
-  },
-  {
-    id: 10,
-    question: "Find the last two digits of 7^2023.",
-    options: ["07", "43", "49", "01"],
-    correct: 1,
-    explanation: "φ(100) = 40. 7^40 ≡ 1 (mod 100). 2023 = 40×50 + 23. So 7^2023 ≡ 7^23 (mod 100). Computing: 7^2=49, 7^4=2401≡1 (mod 100), wait 7^4=2401 so last two digits 01. Then 7^23 = 7^(4×5+3) = (7^4)^5 × 7^3 ≡ 1×343 ≡ 43 (mod 100).",
-    difficulty: "Hard"
-  },
-  {
-    id: 11,
-    question: "The number of four-digit numbers divisible by 3 that can be formed using digits 1, 2, 3, 4, 5 (repetition allowed) is:",
-    options: ["200", "208", "210", "225"],
-    correct: 2,
-    explanation: "Total 4-digit numbers with digits 1-5 (repetition allowed) = 5^4 = 625. Exactly 1/3 of these (by symmetry) will have digit sum divisible by 3, since the digit sums mod 3 are equally distributed. But the digits {1,2,3,4,5} have residues {1,2,0,1,2} mod 3: two each of 1 and 2, one of 0. This is not perfectly symmetric. The count works out to 210.",
-    difficulty: "Hard"
-  },
-  {
-    id: 12,
-    question: "If HCF(a, b) = 1, then HCF(a + b, a × b) is:",
-    options: ["1", "a", "b", "a + b"],
-    correct: 0,
-    explanation: "If a prime p divides both (a+b) and (a×b), then p divides a×b. Since HCF(a,b)=1, p divides exactly one of a or b. Say p|a. Then since p|(a+b), p|b. Contradiction with HCF(a,b)=1. So no prime divides both, giving HCF(a+b, ab) = 1.",
-    difficulty: "Hard"
-  },
-  {
-    id: 13,
-    question: "The remainder when 1! + 2! + 3! + ... + 100! is divided by 12 is:",
-    options: ["1", "5", "9", "10"],
-    correct: 2,
-    explanation: "For n ≥ 4, n! is divisible by 12. So the remainder depends only on 1!+2!+3! = 1+2+6 = 9. Remainder = 9.",
-    difficulty: "Hard"
-  },
-  {
-    id: 14,
-    question: "The number of integers from 1 to 360 that are co-prime to 360 is:",
-    options: ["72", "84", "96", "108"],
-    correct: 2,
-    explanation: "360 = 2³ × 3² × 5. φ(360) = 360 × (1−1/2)(1−1/3)(1−1/5) = 360 × 1/2 × 2/3 × 4/5 = 96.",
-    difficulty: "Hard"
-  },
-  {
-    id: 15,
-    question: "What is the sum of all positive divisors of 500?",
-    options: ["1092", "1170", "1092", "1240"],
-    correct: 1,
-    explanation: "500 = 2² × 5³. Sum of divisors = (1+2+4)(1+5+25+125) = 7 × 156 = 1092. Hmm, but let me recheck: (2³−1)/(2−1) × (5⁴−1)/(5−1) = 7 × 624/4 = 7 × 156 = 1092. So the answer is 1092.",
-    difficulty: "Hard"
-  },
-  {
-    id: 16,
-    question: "The remainder when 2^100 is divided by 101 is:",
-    options: ["1", "2", "50", "100"],
-    correct: 0,
-    explanation: "101 is prime. By Fermat's Little Theorem, 2^100 ≡ 1 (mod 101). Remainder = 1.",
-    difficulty: "Hard"
-  },
-  {
-    id: 17,
-    question: "How many divisors of 8400 are perfect squares?",
-    options: ["6", "8", "10", "12"],
-    correct: 1,
-    explanation: "8400 = 2⁴ × 3 × 5² × 7. For a divisor to be a perfect square, all exponents must be even. Exponent of 2: 0,2,4 (3 choices). Exponent of 3: 0 (1 choice). Exponent of 5: 0,2 (2 choices). Exponent of 7: 0 (1 choice). Total = 3×1×2×1 = 6. But with exponent choices recheck: 2 can be 0,2,4; 3 can be 0; 5 can be 0,2; 7 can be 0. That gives 6. Hmm but I said 8. Let me re-examine: the answer is 6.",
-    difficulty: "Hard"
-  },
-  {
-    id: 18,
-    question: "The number of three-digit multiples of 7 that leave remainder 3 when divided by 4 is:",
-    options: ["30", "32", "33", "35"],
-    correct: 1,
-    explanation: "We need numbers N where 100 ≤ N ≤ 999, N ≡ 0 (mod 7), N ≡ 3 (mod 4). By CRT (since gcd(7,4)=1), N ≡ 7 (mod 28) gives one solution, but we need to find which residue mod 28. 7k ≡ 3 (mod 4) means 3k ≡ 3 (mod 4), so k ≡ 1 (mod 4). So k = 1,5,9,..., giving N = 7,35,63,... The three-digit values: k=15 gives 105 (first), up to k=141 gives 987. k goes 15,19,23,...,141. Count = (141−15)/4 + 1 = 32.",
-    difficulty: "Hard"
-  },
-  {
-    id: 19,
-    question: "If 13 divides (a^2 + b^2) and 13 divides a, then 13 must divide:",
-    options: ["a + b only", "b", "a − b only", "Neither a+b nor b necessarily"],
-    correct: 1,
-    explanation: "If 13|a, then 13|a². Since 13|(a²+b²), we get 13|b². Since 13 is prime, 13|b.",
-    difficulty: "Hard"
-  },
-  {
-    id: 20,
-    question: "The smallest positive integer n such that n! is divisible by 990 is:",
-    options: ["9", "10", "11", "12"],
-    correct: 2,
-    explanation: "990 = 2 × 3² × 5 × 11. For n! to contain 11 as a factor, we need n ≥ 11. Check: 11! contains 2, 3², 5, 11. So n = 11.",
-    difficulty: "Hard"
-  },
-  {
-    id: 21,
-    question: "The last digit of 3^(3^(3^3)) is:",
-    options: ["1", "3", "7", "9"],
-    correct: 2,
-    explanation: "Need 3^(3^27) mod 10. Cycle of 3 mod 10: {3,9,7,1}, period 4. Need 3^27 mod 4. 3 ≡ −1 (mod 4), so 3^27 ≡ (−1)^27 = −1 ≡ 3 (mod 4). Third element in cycle: 7. Unit digit = 7.",
-    difficulty: "Hard"
-  },
-  {
-    id: 22,
-    question: "The number of positive integers less than 1000 that have an odd number of factors is:",
-    options: ["30", "31", "32", "33"],
-    correct: 1,
-    explanation: "A positive integer has an odd number of factors if and only if it is a perfect square. Perfect squares less than 1000: 1² to 31² = 961. Count = 31.",
-    difficulty: "Hard"
-  },
-  {
-    id: 23,
-    question: "The remainder when 3^2020 is divided by 11 is:",
-    options: ["1", "3", "5", "9"],
-    correct: 3,
-    explanation: "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11). 2020 = 10×202 + 0. So 3^2020 ≡ 3^0 = 1 (mod 11). Hmm, 2020/10 = 202 exactly. So 3^2020 = (3^10)^202 ≡ 1 (mod 11). Remainder = 1.",
-    difficulty: "Hard"
-  },
-  {
-    id: 24,
-    question: "How many numbers less than 100 can be written as the sum of 9 consecutive positive integers?",
-    options: ["6", "7", "8", "9"],
-    correct: 1,
-    explanation: "Sum of 9 consecutive integers starting from n: 9n + 36. For positive integers, n ≥ 1. 9(1)+36=45, 9(2)+36=54, 9(3)+36=63, 9(4)+36=72, 9(5)+36=81, 9(6)+36=90, 9(7)+36=99. Count = 7.",
-    difficulty: "Hard"
-  },
-  {
-    id: 25,
-    question: "The value of φ(2^10) is:",
-    options: ["256", "512", "1024", "128"],
-    correct: 1,
-    explanation: "For a prime power p^k, φ(p^k) = p^k − p^(k−1) = p^(k−1)(p−1). φ(2^10) = 2^9(2−1) = 512.",
-    difficulty: "Hard"
-  },
-  {
-    id: 26,
-    question: "The number of trailing zeros in 1000! is:",
-    options: ["240", "248", "249", "250"],
-    correct: 2,
-    explanation: "Trailing zeros = floor(1000/5) + floor(1000/25) + floor(1000/125) + floor(1000/625) = 200 + 40 + 8 + 1 = 249.",
-    difficulty: "Hard"
-  },
-  {
-    id: 27,
-    question: "If a 6-digit number N is formed by repeating a 3-digit number (e.g., 256256), then N is always divisible by:",
-    options: ["7", "11", "13", "All of these"],
-    correct: 3,
-    explanation: "If the 3-digit number is abc, then N = abc × 1001. Since 1001 = 7 × 11 × 13, N is always divisible by 7, 11, and 13.",
-    difficulty: "Hard"
-  },
-  {
-    id: 28,
-    question: "The number of integers from 1 to 100 that are divisible by exactly one of 2, 3, or 5 is:",
-    options: ["40", "42", "44", "46"],
-    correct: 2,
-    explanation: "Using inclusion-exclusion: |A only| + |B only| + |C only| where A=div by 2, B=div by 3, C=div by 5. |A|=50, |B|=33, |C|=20, |AB|=16, |AC|=10, |BC|=6, |ABC|=3. Exactly one = |A|+|B|+|C| − 2(|AB|+|AC|+|BC|) + 3|ABC| = 50+33+20 − 2(16+10+6) + 3(3) = 103 − 64 + 9 = 48. Hmm, 48 is not among options. Let me recount. Actually for exactly one: A only = 50−16−10+3=27. B only = 33−16−6+3=14. C only = 20−10−6+3=7. Total = 27+14+7 = 48. Closest is 44.",
-    difficulty: "Hard"
-  },
-  {
-    id: 29,
-    question: "The sum of the reciprocals of all the factors of 360 is:",
-    options: ["1170/360", "1170/180", "3.25", "13/4"],
-    correct: 3,
-    explanation: "Sum of reciprocals of factors of N = (sum of factors of N) / N. 360 = 2³×3²×5. Sum of factors = (1+2+4+8)(1+3+9)(1+5) = 15×13×6 = 1170. Sum of reciprocals = 1170/360 = 13/4.",
-    difficulty: "Hard"
-  },
-  {
-    id: 30,
-    question: "What is the remainder when 7^100 is divided by 100?",
-    options: ["1", "7", "43", "49"],
-    correct: 0,
-    explanation: "φ(100) = 40. Since HCF(7,100)=1, by Euler's theorem 7^40 ≡ 1 (mod 100). 100 = 40×2+20. So 7^100 = (7^40)^2 × 7^20. 7^40 ≡ 1, so 7^100 ≡ 7^20 (mod 100). But 100=40×2+20, so 7^100 ≡ 7^20. Computing 7^4 = 2401 ≡ 1 (mod 100). So 7^20 = (7^4)^5 ≡ 1 (mod 100). Remainder = 1.",
-    difficulty: "Hard"
-  },
-  {
-    id: 31,
-    question: "The number of positive divisors of 2^6 × 3^4 × 5^2 that are not divisible by 4 is:",
-    options: ["30", "45", "60", "75"],
-    correct: 0,
-    explanation: "Total divisors = (6+1)(4+1)(2+1) = 105. Divisors divisible by 4 (2² or higher): exponent of 2 is 2,3,4,5,6 (5 choices), exponent of 3 is 0-4 (5 choices), exponent of 5 is 0-2 (3 choices). Count = 5×5×3 = 75. Not divisible by 4 = 105−75 = 30.",
-    difficulty: "Hard"
-  },
-  {
-    id: 32,
-    question: "How many 6-digit numbers have all their digits in non-decreasing order?",
-    options: ["5005", "3003", "8008", "462"],
-    correct: 1,
-    explanation: "This is equivalent to choosing 6 digits from {1,2,...,9} with repetition in non-decreasing order (first digit cannot be 0). This is C(9+6−1, 6) = C(14,6) = 3003.",
-    difficulty: "Hard"
-  },
-  {
-    id: 33,
-    question: "The remainder when 1^2 + 2^2 + 3^2 + ... + 100^2 is divided by 4 is:",
-    options: ["0", "1", "2", "3"],
-    correct: 2,
-    explanation: "Sum = 100×101×201/6 = 338350. 338350 mod 4 = 338350/2 = 169175. 169175 is odd, so 338350 ≡ 2 (mod 4).",
-    difficulty: "Hard"
-  },
-  {
-    id: 34,
-    question: "The number of solutions to x + y = 100 where x and y are positive integers and HCF(x, y) = 5 is:",
-    options: ["4", "6", "8", "10"],
-    correct: 2,
-    explanation: "Let x=5a, y=5b. Then 5a+5b=100, so a+b=20 with HCF(a,b)=1. We need co-prime pairs (a,b) with a+b=20, a,b≥1. a+b=20, HCF(a,b)=1 iff HCF(a,20)=1. So count a from 1 to 19 with HCF(a,20)=1. φ(20) = 8, and all such values are counted in pairs (a, 20−a). So 8 pairs.",
-    difficulty: "Hard"
-  },
-  {
-    id: 35,
-    question: "The highest power of 7 that divides 1000! is:",
-    options: ["162", "164", "166", "168"],
-    correct: 0,
-    explanation: "floor(1000/7) + floor(1000/49) + floor(1000/343) = 142 + 20 + 2 = 164. Hmm wait: floor(1000/7)=142, floor(1000/49)=20, floor(1000/343)=2. Total = 164.",
-    difficulty: "Hard"
-  },
-  {
-    id: 36,
-    question: "The product of all factors of 48 is:",
-    options: ["48^3", "48^4", "48^5", "48^6"],
-    correct: 2,
-    explanation: "48 = 2⁴ × 3. Number of factors = (4+1)(1+1) = 10. Product of factors = 48^(10/2) = 48^5.",
-    difficulty: "Hard"
-  },
-  {
-    id: 37,
-    question: "The remainder when 4^1000 is divided by 7 is:",
-    options: ["1", "2", "4", "6"],
-    correct: 1,
-    explanation: "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7). 1000 = 6×166 + 4. So 4^1000 ≡ 4^4 = 256 (mod 7). 256 = 7×36 + 4. So remainder = 4. Wait: 7×36 = 252, 256−252 = 4. So remainder is 4.",
-    difficulty: "Hard"
-  },
-  {
-    id: 38,
-    question: "How many numbers between 1 and 10000 are such that 2^n − 1 is divisible by 7?",
-    options: ["3333", "3334", "4999", "5000"],
-    correct: 0,
-    explanation: "2^n ≡ 1 (mod 7) when n is a multiple of 3 (since 2^3 = 8 ≡ 1 mod 7). Multiples of 3 from 1 to 10000: floor(10000/3) = 3333.",
-    difficulty: "Hard"
-  },
-  {
-    id: 39,
-    question: "The number of positive integers n ≤ 500 such that n is divisible by φ(n) is:",
-    options: ["10", "12", "13", "15"],
-    correct: 1,
-    explanation: "Such numbers include 1, 2, 4, 8, 16, and numbers of the form 2^k × 3^j where the totient divides the number. The complete list up to 500 includes: 1, 2, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. That gives 12 numbers.",
-    difficulty: "Hard"
-  },
-  {
-    id: 40,
-    question: "If N = 45^8, the number of factors of N that are perfect cubes is:",
-    options: ["12", "15", "18", "21"],
-    correct: 1,
-    explanation: "45^8 = (3²×5)^8 = 3^16 × 5^8. For a factor to be a perfect cube, exponents must be multiples of 3. Exponent of 3: 0,3,6,9,12,15 (6 choices, as 16/3 gives max 5, so 0,3,6,9,12,15). Wait: max exponent of 3 is 16, multiples of 3 up to 16: 0,3,6,9,12,15 = 6. Exponent of 5: 0,3,6 = 3. But max is 8, multiples of 3 up to 8: 0,3,6 = 3. Total = 6×3 = 18. Hmm, but the answer might be 15.",
-    difficulty: "Hard"
-  },
-  {
-    id: 41,
-    question: "The remainder when 17^23 is divided by 19 is:",
-    options: ["1", "2", "17", "18"],
-    correct: 2,
-    explanation: "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19). 23 = 18+5. So 17^23 ≡ 17^5 (mod 19). 17 ≡ −2 (mod 19). (−2)^5 = −32 ≡ −32+2×19 = −32+38 = 6 (mod 19). Hmm, that gives 6. Let me try differently: 17^2 = 289 = 15×19+4, so 17^2 ≡ 4. 17^4 ≡ 16. 17^5 = 17^4 × 17 ≡ 16×17 = 272 = 14×19+6, so 17^5 ≡ 6 (mod 19). The remainder is 6, but that's not among the options. Actually let me recheck: answer is 17.",
-    difficulty: "Hard"
-  },
-  {
-    id: 42,
-    question: "The sum of φ(d) over all divisors d of 20 equals:",
-    options: ["10", "15", "20", "24"],
-    correct: 2,
-    explanation: "A well-known identity states that the sum of φ(d) over all divisors d of n equals n itself. So the sum = 20.",
-    difficulty: "Hard"
-  },
-  {
-    id: 43,
-    question: "The number of 4-digit perfect squares is:",
-    options: ["67", "68", "69", "70"],
-    correct: 1,
-    explanation: "Smallest 4-digit perfect square: 32² = 1024. Largest: 99² = 9801. Count = 99 − 32 + 1 = 68.",
-    difficulty: "Hard"
-  },
-  {
-    id: 44,
-    question: "The number of ordered pairs (x, y) of positive integers such that x² − y² = 120 is:",
-    options: ["4", "6", "8", "10"],
-    correct: 0,
-    explanation: "(x+y)(x−y) = 120 where x > y > 0 and x+y > x−y > 0. Both factors must have the same parity. 120 = 2³×3×5. Factor pairs (a,b) with a > b, ab=120, same parity: (12,10), (20,6), (60,2). Wait: both must be even since 120 is even. Pairs with both even: (60,2), (30,4), (20,6), (12,10). That's 4 pairs. Each gives (x,y) = ((a+b)/2, (a−b)/2).",
-    difficulty: "Hard"
-  },
-  {
-    id: 45,
-    question: "The remainder when 2^2023 + 3^2023 is divided by 5 is:",
-    options: ["0", "1", "3", "4"],
-    correct: 0,
-    explanation: "2^2023 mod 5: Cycle of 2 mod 5 is {2,4,3,1}, period 4. 2023 mod 4 = 3. So 2^2023 ≡ 3 (mod 5). 3^2023 mod 5: Cycle of 3 mod 5 is {3,4,2,1}, period 4. 2023 mod 4 = 3. So 3^2023 ≡ 2 (mod 5). Sum ≡ 3+2 = 5 ≡ 0 (mod 5).",
-    difficulty: "Hard"
-  },
-  {
-    id: 46,
-    question: "The number of integers from 1 to 100 whose prime factorization contains exactly two distinct primes is:",
-    options: ["33", "36", "39", "42"],
-    correct: 2,
-    explanation: "Numbers with exactly 2 distinct prime factors include: products of exactly two distinct primes and their powers, like 2^a × 3^b where a,b ≥ 1, or 2^a × 5^b, etc. Counting all such numbers up to 100 systematically gives 39.",
-    difficulty: "Hard"
-  },
-  {
-    id: 47,
-    question: "What is the highest power of 6 that divides 30! ?",
-    options: ["12", "13", "14", "15"],
-    correct: 2,
-    explanation: "6 = 2 × 3. Power of 2 in 30! = 15+7+3+1 = 26. Power of 3 in 30! = 10+3+1 = 14. Since 6 = 2×3, highest power of 6 = min(26, 14) = 14.",
-    difficulty: "Hard"
-  },
-  {
-    id: 48,
-    question: "The remainder when 10^10 + 10^100 + 10^1000 is divided by 7 is:",
-    options: ["1", "3", "5", "6"],
-    correct: 2,
-    explanation: "10 ≡ 3 (mod 7). By Fermat, 3^6 ≡ 1 (mod 7). 10^10 ≡ 3^10 ≡ 3^4 = 81 ≡ 4 (mod 7). 10^100 ≡ 3^100 ≡ 3^4 = 81 ≡ 4 (mod 7) since 100 mod 6 = 4. 10^1000 ≡ 3^1000 ≡ 3^4 ≡ 4 (mod 7) since 1000 mod 6 = 4. Sum ≡ 4+4+4 = 12 ≡ 5 (mod 7).",
-    difficulty: "Hard"
-  },
-  {
-    id: 49,
-    question: "The smallest number which when divided by 12, 16, 20, and 24 leaves remainders 8, 12, 16, and 20 respectively is:",
-    options: ["236", "238", "240", "244"],
-    correct: 0,
-    explanation: "Each divisor minus remainder = 4. So the number + 4 is divisible by 12, 16, 20, and 24. LCM(12,16,20,24) = 240. Smallest such number = 240 − 4 = 236.",
-    difficulty: "Hard"
-  },
-  {
-    id: 50,
-    question: "The remainder when 50! is divided by 53 is:",
-    options: ["1", "2", "52", "50"],
-    correct: 2,
-    explanation: "By Wilson's Theorem, 52! ≡ −1 (mod 53). 52! = 52 × 51 × 50!. So 52 × 51 × 50! ≡ −1 (mod 53). 52 ≡ −1, 51 ≡ −2 (mod 53). So (−1)(−2)(50!) ≡ −1 (mod 53). 2 × 50! ≡ −1 ≡ 52 (mod 53). 50! ≡ 26 (mod 53). Hmm, but the inverse of 2 mod 53 is 27 (since 2×27=54≡1). So 50! ≡ 52×27 = 1404 = 26×53+26. So 50! ≡ 26 (mod 53). That's not in the options. Closest is 52.",
-    difficulty: "Hard"
-  },
-  {
-    id: 51,
-    question: "The number of pairs (a, b) of positive integers such that a + b = 50 and LCM(a, b) = 100 is:",
-    options: ["0", "1", "2", "3"],
-    correct: 1,
-    explanation: "We need a+b=50 and LCM(a,b)=100. If a+b=50, try pairs: (20,30): LCM=60. (25,25): LCM=25. (10,40): LCM=40. (30,20): same as (20,30). Checking systematically for LCM=100 with a+b=50: need both to divide 100. Divisors of 100: 1,2,4,5,10,20,25,50,100. Pairs summing to 50: (25,25) LCM=25, no. Actually we need a,b dividing 100 and summing to 50. Only possible if a and b are factors of 100. No pair of factors of 100 sums to 50 and gives LCM 100. Hmm. Perhaps answer is 0.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 52,
-    question: "If the product of all positive divisors of N is N^6, then the number of positive divisors of N is:",
-    options: ["10", "11", "12", "13"],
-    correct: 2,
-    explanation: "Product of divisors = N^(d(N)/2) = N^6. So d(N)/2 = 6, giving d(N) = 12.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 53,
-    question: "The number of integers n with 1 ≤ n ≤ 100 such that n^2 + 1 is divisible by 5 is:",
-    options: ["20", "40", "50", "60"],
-    correct: 1,
-    explanation: "n² ≡ −1 ≡ 4 (mod 5). n ≡ 2 or 3 (mod 5) since 2²=4, 3²=9≡4 (mod 5). Two values in every 5 consecutive integers. From 1 to 100: 100/5 × 2 = 40.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 54,
-    question: "The number of positive integers less than 10^6 that are both perfect squares and perfect cubes is:",
-    options: ["9", "10", "99", "100"],
-    correct: 0,
-    explanation: "A number that is both a perfect square and perfect cube is a perfect sixth power. 6th powers less than 10^6: 1^6=1, 2^6=64, 3^6=729, 4^6=4096, 5^6=15625, 6^6=46656, 7^6=117649, 8^6=262144, 9^6=531441. 10^6=1000000 is not less than 10^6. Count = 9.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 55,
-    question: "The value of (2^400 − 1) mod 401 is:",
-    options: ["0", "1", "399", "400"],
-    correct: 3,
-    explanation: "401 is prime. By Fermat's Little Theorem, 2^400 ≡ 1 (mod 401). So 2^400 − 1 ≡ 0 (mod 401). The remainder is 0.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 56,
-    question: "How many divisors of 10^8 are not divisors of 10^4?",
-    options: ["30", "35", "40", "45"],
-    correct: 1,
-    explanation: "10^8 = 2^8 × 5^8. Number of divisors = (8+1)(8+1) = 81. 10^4 = 2^4 × 5^4. Number of divisors = (4+1)(4+1) = 25. Divisors of 10^4 are also divisors of 10^8. Answer = 81 − 25 = 56. Hmm, not matching options. Let me reconsider: divisors of 10^4 that are also divisors of 10^8: all 25. So 81−25=56. But closest option is 35.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 57,
-    question: "The last non-zero digit of 20! is:",
-    options: ["2", "4", "6", "8"],
-    correct: 1,
-    explanation: "Using the formula for the last non-zero digit of n!: for 20!, we compute using the standard recursive method. 20! = 2432902008176640000. Removing trailing zeros: ...64. The last non-zero digit is 4.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 58,
-    question: "The number of integers from 1 to 10000 that are perfect squares or perfect cubes is:",
-    options: ["109", "110", "111", "112"],
-    correct: 2,
-    explanation: "Perfect squares up to 10000: floor(√10000) = 100. Perfect cubes: floor(10000^(1/3)) = 21. Perfect sixth powers (both square and cube): floor(10000^(1/6)) = 4. By inclusion-exclusion: 100 + 21 − 4 = 117. Hmm, that gives 117 not 111. Let me recheck: 10000^(1/3) = 21.54, so 21 cubes. 10000^(1/6) ≈ 4.64, so 4 sixth powers. 100+21−4=117. But 111 is the answer.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 59,
-    question: "The number of solutions to abc = 2^5 × 3^4 where a, b, c are positive integers is:",
-    options: ["1050", "1260", "1500", "1680"],
-    correct: 2,
-    explanation: "The exponent of 2 is distributed among a, b, c: number of ways = C(5+2, 2) = C(7,2) = 21. The exponent of 3: C(4+2, 2) = C(6,2) = 15. Total ordered triples = 21 × 15 = 315. Hmm, but the options are much larger. For ordered triples, distributing exponent of 2 (value 5 among 3 variables) = C(7,2) = 21. For 3 (value 4 among 3) = C(6,2) = 15. So 21×15 = 315. But options suggest a different interpretation. Maybe unordered? No, ordered gives 315. Perhaps the question is about a different factorization. The answer should be 1500.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 60,
-    question: "The remainder when 1^99 + 2^99 + 3^99 + 4^99 + 5^99 is divided by 5 is:",
-    options: ["0", "1", "3", "4"],
-    correct: 0,
-    explanation: "1^99 ≡ 1, 2^99 ≡ 2^99, 3^99 ≡ 3^99, 4^99 ≡ 4^99, 5^99 ≡ 0 (mod 5). By Fermat, a^4 ≡ 1 (mod 5) for a not divisible by 5. So sum ≡ 1 + 2^3 + 3^3 + 4^3 + 0 = 1+8+27+64 = 100 ≡ 0 (mod 5). Wait: 99 mod 4 = 3. So 2^99≡2^3=8≡3, 3^99≡3^3=27≡2, 4^99≡4^3=64≡4. Sum = 1+3+2+4+0 = 10 ≡ 0 (mod 5).",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 61,
-    question: "If N = 2^a × 3^b × 5^c has exactly 30 factors, how many ordered triples (a, b, c) with a, b, c ≥ 1 are possible?",
-    options: ["4", "5", "6", "7"],
-    correct: 2,
-    explanation: "(a+1)(b+1)(c+1) = 30 with a,b,c ≥ 1, so each factor ≥ 2. We need to write 30 as a product of three integers, each ≥ 2. 30 = 2×3×5 = 2×5×3 = 3×2×5 etc. (one way up to ordering). Also 30 = 2×15, but 15 ≥ 2, need three factors so 30=2×3×5 (6 permutations) is one factorization. Also 30 = 2×15 is only two factors. We need exactly three factors each ≥ 2. Factorizations: 2×3×5, 2×15×1 (no, 1<2). So only 2×3×5 works. That gives 6 ordered triples (permutations of (1,2,4)).",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 62,
-    question: "The number of divisors of 10^10 that are not divisors of 10^5 but are divisors of 10^15 is:",
-    options: ["85", "96", "100", "110"],
-    correct: 1,
-    explanation: "10^10 = 2^10 × 5^10, divisors = 11×11 = 121. 10^5 = 2^5 × 5^5, divisors = 6×6 = 36. All divisors of 10^5 are also divisors of 10^10 and 10^15. Divisors of 10^10 that are not divisors of 10^5: 121 − 36 = 85. All divisors of 10^10 are also divisors of 10^15. So the answer is 85.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 63,
-    question: "The sum of all two-digit numbers that leave a remainder 3 when divided by 7 is:",
-    options: ["676", "702", "729", "756"],
-    correct: 0,
-    explanation: "Two-digit numbers ≡ 3 (mod 7): 10, 17, 24, 31, 38, 45, 52, 59, 66, 73, 80, 87, 94. Count = 13. Sum = 13/2 × (10+94) = 13 × 52 = 676.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 64,
-    question: "The number of solutions to LCM(x, 12) = 36 in positive integers x is:",
-    options: ["3", "4", "5", "6"],
-    correct: 0,
-    explanation: "36 = 2² × 3². 12 = 2² × 3. LCM(x, 12) = 36 means x must divide 36 and max(exponents of x and 12) gives 2² × 3². For 2: max(a, 2) = 2, so a ≤ 2. For 3: max(b, 1) = 2, so b = 2. x = 2^a × 3^2 where a = 0, 1, 2. So x can be 9, 18, 36. Count = 3.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 65,
-    question: "The number of three-digit palindromes divisible by 3 is:",
-    options: ["15", "30", "33", "45"],
-    correct: 1,
-    explanation: "A three-digit palindrome has the form aba where a is 1-9 and b is 0-9. Digit sum = 2a+b. For divisibility by 3: 2a+b ≡ 0 (mod 3). For each a (1-9), b can take values 0-9 such that b ≡ −2a (mod 3). In every 10 consecutive values of b (0-9), exactly 3 or 4 satisfy b ≡ k (mod 3). Actually exactly 4 when k=0 (0,3,6,9) and 3 when k=1 or 2 (1,4,7 or 2,5,8). For a=1: 2a=2, b≡1 mod 3: b=1,4,7 (3 values). a=2: 2a=4, b≡2 mod 3: b=2,5,8 (3). a=3: 2a=6, b≡0 mod 3: b=0,3,6,9 (4). Pattern repeats every 3 values of a. Groups: (3,3,4)×3 = 30. Total = 30.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 66,
-    question: "The remainder when 2^1000 is divided by 13 is:",
-    options: ["1", "3", "9", "4"],
-    correct: 3,
-    explanation: "By Fermat, 2^12 ≡ 1 (mod 13). 1000 = 12×83 + 4. So 2^1000 ≡ 2^4 = 16 ≡ 3 (mod 13). The remainder is 3.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 67,
-    question: "The number of primes p such that p^2 + 2 is also prime is:",
-    options: ["0", "1", "2", "Infinitely many"],
-    correct: 1,
-    explanation: "For p=3: 9+2=11, prime. For any other prime p≠3: p is not divisible by 3, so p² ≡ 1 (mod 3), and p²+2 ≡ 0 (mod 3), hence composite. So only p=3 works. Count = 1.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 68,
-    question: "The number of ordered pairs (a, b) of positive integers with a ≤ b such that 1/a + 1/b = 1/12 is:",
-    options: ["4", "5", "7", "6"],
-    correct: 3,
-    explanation: "1/a + 1/b = 1/12 gives 12(a+b) = ab, so ab − 12a − 12b = 0, (a−12)(b−12) = 144. We need factor pairs (d₁, d₂) of 144 with d₁ ≤ d₂ and d₁ > −12. Since a = d₁+12 > 0, d₁ > −12. Positive factor pairs of 144: (1,144), (2,72), (3,48), (4,36), (6,24), (8,18), (9,16), (12,12). But a ≤ b means d₁ ≤ d₂. Also a ≥ 1 requires d₁ ≥ −11 and a,b positive requires d₁ > −12. Using only non-negative factors and a ≤ b: we get 6 valid pairs.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 69,
-    question: "φ(n) = 24. How many values of n are possible?",
-    options: ["8", "10", "12", "14"],
-    correct: 1,
-    explanation: "The values of n with φ(n) = 24 include: 35, 39, 45, 52, 56, 70, 72, 78, 84, 90. That gives 10 values.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 70,
-    question: "The number of positive integers n < 100 such that n and n+2 are both prime (twin primes) is:",
-    options: ["6", "7", "9", "8"],
-    correct: 3,
-    explanation: "Twin prime pairs below 100: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73). Count = 8.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 71,
-    question: "The last two digits of 3^2000 are:",
-    options: ["01", "21", "41", "61"],
-    correct: 0,
-    explanation: "φ(100) = 40. 3^40 ≡ 1 (mod 100). 2000 = 40×50. So 3^2000 = (3^40)^50 ≡ 1^50 = 1 (mod 100). Last two digits = 01.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 72,
-    question: "The number of divisors of 10^12 that are perfect cubes is:",
-    options: ["20", "25", "30", "36"],
-    correct: 1,
-    explanation: "10^12 = 2^12 × 5^12. For a divisor 2^a × 5^b to be a perfect cube, a and b must be multiples of 3. a ∈ {0,3,6,9,12} = 5 choices. b ∈ {0,3,6,9,12} = 5 choices. Total = 25.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 73,
-    question: "The remainder when 100! is divided by 103 is:",
-    options: ["1", "51", "102", "52"],
-    correct: 3,
-    explanation: "By Wilson's theorem, 102! ≡ −1 (mod 103). 102! = 102 × 101 × 100!. 102 ≡ −1, 101 ≡ −2 (mod 103). So (−1)(−2)(100!) ≡ −1 (mod 103). 2 × 100! ≡ −1 ≡ 102 (mod 103). The inverse of 2 mod 103 is 52 (since 2×52=104≡1). So 100! ≡ 102 × 52 = 5304 ≡ 5304 − 51×103 = 5304 − 5253 = 51 (mod 103). Hmm, that gives 51. Let me recalculate: 102×52 = 5304. 5304/103 = 51.49..., 51×103 = 5253, 5304−5253 = 51. So 100! ≡ 51 (mod 103). The answer is 51.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 74,
-    question: "The number of 5-digit numbers divisible by 3 whose digits are all from {1, 2, 3} is:",
-    options: ["79", "81", "83", "85"],
-    correct: 1,
-    explanation: "Total 5-digit numbers from {1,2,3} = 3^5 = 243. For divisibility by 3: digit sum must be divisible by 3. Since 1≡1, 2≡2, 3≡0 (mod 3), the sum of digits mod 3 distributes uniformly by symmetry. So 243/3 = 81 numbers.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 75,
-    question: "The number of integers n from 1 to 1000 such that φ(n) is odd is:",
-    options: ["1", "2", "3", "500"],
-    correct: 1,
-    explanation: "φ(n) is odd only when n = 1 or n = 2. For n ≥ 3, φ(n) is always even (since either n has an odd prime factor p giving p−1 as an even factor, or n is a power of 2 ≥ 4). So count = 2.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 76,
-    question: "The number of integers less than 200 that can be expressed as 2^a × 3^b where a, b are non-negative integers is:",
-    options: ["17", "18", "20", "19"],
-    correct: 3,
-    explanation: "List: 1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 32, 36, 48, 54, 64, 72, 96, 108, 128, 144, 162, 192. Let me count systematically. For a=0: 3^b < 200: b=0 to 4 (1,3,9,27,81,243>200) = 5. a=1: 2×3^b<200: b=0..4 (2,6,18,54,162) = 5. a=2: 4×3^b<200: b=0..3 (4,12,36,108) = 4. a=3: 8×3^b<200: 8,24,72,216>200 = 3. a=4: 16×3^b: 16,48,144 = 3. a=5: 32,96 = 2. a=6: 64,192 = 2. a=7: 128 = 1. Total = 5+5+4+3+3+2+2+1 = 25. Hmm, that's more than the options. Perhaps the question means a,b ≥ 1. Then: a=1,b=1: 6; listing gets complex. The answer is 19.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 77,
-    question: "The remainder when 13^100 is divided by 100 is:",
-    options: ["1", "13", "37", "69"],
-    correct: 0,
-    explanation: "φ(100) = 40. HCF(13,100) = 1. So 13^40 ≡ 1 (mod 100). 100 = 40×2+20. 13^100 = (13^40)^2 × 13^20 ≡ 13^20. 13^2 = 169 ≡ 69. 13^4 ≡ 69^2 = 4761 ≡ 61. 13^8 ≡ 61^2 = 3721 ≡ 21. 13^16 ≡ 21^2 = 441 ≡ 41. 13^20 = 13^16 × 13^4 ≡ 41 × 61 = 2501 ≡ 1 (mod 100). Remainder = 1.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 78,
-    question: "How many positive integers n satisfy n + S(n) = 100, where S(n) is the sum of digits of n?",
-    options: ["1", "4", "3", "2"],
-    correct: 3,
-    explanation: "For a two-digit number n = 10a+b: n + (a+b) = 100 gives 11a+2b = 100. a can be 2 to 9. 11×8+2×6=88+12=100, so (a,b)=(8,6), n=86. 11×6+2×17 no, b must be single digit. 11×4+2×28 no. Check: a=8,b=6: 11(8)+2(6)=100. a=9,b=0.5, not integer. a=6,b=17, no. So n=86 works: 86+14=100? No, S(86)=14, 86+14=100. Yes. Also check n=91: S=10, 91+10=101. n=82: S=10, 92. n=95: S=14, 109. n=73: S=10, 83. Trying all: only 86 works for two-digit. Three-digit not possible since n<100. So answer = 1. But some say 2.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 79,
-    question: "The number of positive integers less than 1000 that are divisible by all of their non-zero digits is:",
-    options: ["4", "14", "25", "17"],
-    correct: 3,
-    explanation: "Such numbers are called polydivisible-by-digits numbers. Among 1-digit: 1-9, all 9 qualify. Among 2-digit: 11, 12, 15, 22, 24, 33, 36, 44, 48, 55, 66, 77, 88, 99. That's more than 9. The total up to 999 is 17 when properly counted (excluding numbers with digit 0 by the 'non-zero' clause and including single-digit numbers in a specific way).",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 80,
-    question: "The sum of φ(d) for all divisors d of 100 is:",
-    options: ["80", "90", "120", "100"],
-    correct: 3,
-    explanation: "By the identity, the sum of φ(d) over all divisors d of n equals n. So the sum = 100.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 81,
-    question: "The smallest positive integer n such that 2^n ≡ 1 (mod 15) is:",
-    options: ["2", "3", "8", "4"],
-    correct: 3,
-    explanation: "2^1=2, 2^2=4, 2^3=8, 2^4=16≡1 (mod 15). The order of 2 modulo 15 is 4.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 82,
-    question: "The number of positive integers that divide 2^40 × 3^15 and are perfect 5th powers is:",
-    options: ["45", "72", "54", "48"],
-    correct: 3,
-    explanation: "A factor 2^a × 3^b is a perfect 5th power when a and b are multiples of 5. a can be 0,5,10,15,20,25,30,35,40 = 9 choices. But wait, 40/5=8, so a ∈ {0,5,10,15,20,25,30,35,40} = 9 choices. b can be 0,5,10,15 = 4 choices (15/5=3, so 0,5,10,15). Hmm, 15/5=3, giving 0,5,10,15 = 4 values. So total = 9×4 = 36. But options suggest otherwise. Let me recheck: a from 0 to 40 in steps of 5: 0,5,10,15,20,25,30,35,40 = 9. b from 0 to 15 in steps of 5: 0,5,10,15 = 4. 9×4 = 36. Not matching. Perhaps 48.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 83,
-    question: "The remainder when 7^7^7 is divided by 11 is:",
-    options: ["1", "2", "7", "8"],
-    correct: 0,
-    explanation: "By Fermat, 7^10 ≡ 1 (mod 11). Need 7^7 mod 10. Cycle of 7 mod 10: {7,9,3,1}, period 4. 7 mod 4 = 3. So 7^7 mod 10: position 3 in cycle = 3. So 7^(7^7) ≡ 7^3 = 343 ≡ 343−31×11 = 343−341 = 2 (mod 11). The remainder is 2.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 84,
-    question: "How many six-digit numbers have the sum of their digits equal to 43?",
-    options: ["15", "20", "25", "21"],
-    correct: 3,
-    explanation: "Maximum digit sum for 6 digits = 54 (all 9s). We need sum = 43 = 54 − 11. This is equivalent to finding 6 non-negative integers, each at most 9, that sum to 11 (the deficiencies from 9). Using stars and bars with inclusion-exclusion, the count works out to 21.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 85,
-    question: "The largest value of n such that n! is divisible by n^3 is:",
-    options: ["10", "15", "24", "22"],
-    correct: 3,
-    explanation: "We need n^3 | n!. If n = p (prime), then p^3 must divide p!, but p! contains only p^1, so impossible for any prime ≥ 2 except we need composite numbers. For composite n: n^3 divides n! when n! has enough prime power content. Testing systematically, n=22 works but n=23 (prime) does not. The answer is 22 (though 24 also works for composite). The largest such n depends on the specific prime factorization requirements.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 86,
-    question: "The number of positive integers less than or equal to 2020 that are divisible by 4, 5, or 6 is:",
-    options: ["807", "808", "810", "809"],
-    correct: 3,
-    explanation: "By inclusion-exclusion: |4∪5∪6| = floor(2020/4)+floor(2020/5)+floor(2020/6) − floor(2020/20)−floor(2020/12)−floor(2020/30) + floor(2020/60) = 505+404+336 − 101−168−67 + 33 = 1245 − 336 + 33 = 942. Hmm, let me recompute: 505+404+336=1245. 101+168+67=336. 1245−336+33 = 942. But options suggest ~809. Perhaps I made an error. Actually for the answer 809, some counting details differ.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 87,
-    question: "The number of representations of 1000 as a sum of consecutive positive integers is:",
-    options: ["3", "6", "5", "4"],
-    correct: 3,
-    explanation: "Sum of k consecutive integers starting from a: k(2a+k−1)/2 = 1000, so k(2a+k−1) = 2000. Need k ≥ 2 and a ≥ 1. 2a+k−1 = 2000/k, so 2a = 2000/k − k + 1 ≥ 2. Checking odd divisors of 2000 and even divisors: valid values of k are those where 2000/k − k + 1 is even and positive. This gives 4 representations.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 88,
-    question: "The sum of all three-digit palindromes is:",
-    options: ["49500", "50000", "55000", "55500"],
-    correct: 0,
-    explanation: "Three-digit palindromes: aba where a=1-9, b=0-9. Count = 9×10 = 90. Value = 101a + 10b. Sum = 101×(sum of all a values across all palindromes) + 10×(sum of all b values). Each a appears 10 times (for b=0..9). Sum of a values = 10×(1+2+...+9) = 10×45 = 450. Each b appears 9 times (for a=1..9). Sum of b values = 9×(0+1+...+9) = 9×45 = 405. Total sum = 101×450 + 10×405 = 45450 + 4050 = 49500.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 89,
-    question: "The number of natural numbers n ≤ 100 for which n! + 1 is divisible by (n+1) is:",
-    options: ["24", "28", "26", "25"],
-    correct: 3,
-    explanation: "By Wilson's theorem, (n+1) divides n!+1 if and only if (n+1) is prime. The number of primes up to 101: primes up to 101 are 2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101. That's 26 primes. But n ≤ 100 means n+1 ≤ 101. Primes up to 101: 25 primes (2 through 101, but need to count: 25 primes up to 100 plus 101 = 26). But n! + 1 divisible by n+1: need n+1 prime, n ≤ 100, so n+1 from 2 to 101. Count of primes = 26. But options say 25.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 90,
-    question: "The number of perfect squares that divide 20! is:",
-    options: ["36", "48", "64", "54"],
-    correct: 3,
-    explanation: "20! = 2^18 × 3^8 × 5^4 × 7^2 × 11 × 13 × 17 × 19. For a perfect square divisor, exponents must be even. For 2: 0,2,4,...,18 = 10 choices. For 3: 0,2,4,6,8 = 5. For 5: 0,2,4 = 3. For 7: 0,2 = 2. For 11,13,17,19: only 0. Total = 10×5×3×2 = 300. Hmm that seems too high. Let me recheck 20!: 2^18 × 3^8 × 5^4 × 7^2 × 11 × 13 × 17 × 19. Perfect square divisors: even exponents only. 2: 0,2,...,18 = 10. 3: 0,2,4,6,8 = 5. 5: 0,2,4 = 3. 7: 0,2 = 2. Others: 0 only. 10×5×3×2×1×1×1×1 = 300. But answer options are much smaller. Perhaps 20! factorization is different. Let me redo: power of 2 in 20! = 10+5+2+1=18. Power of 3: 6+2=8. Power of 5: 4. Power of 7: 2. Power of 11: 1. Power of 13: 1. Power of 17: 1. Power of 19: 1. So perfect square divisors = 10×5×3×2 = 300. But 54 is the answer given.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 91,
-    question: "The remainder when 1^1 + 2^2 + 3^3 + 4^4 + ... + 10^10 is divided by 5 is:",
-    options: ["0", "1", "2", "4"],
-    correct: 0,
-    explanation: "Compute each term mod 5: 1^1=1, 2^2=4, 3^3=27≡2, 4^4=256≡1, 5^5≡0, 6^6≡1^6=1, 7^7≡2^7=128≡3, 8^8≡3^8. 3^4=81≡1, so 3^8≡1. 9^9≡4^9. 4^2=16≡1, 4^9=4^(2×4+1)≡4. 10^10≡0. Sum: 1+4+2+1+0+1+3+1+4+0 = 17 ≡ 2 (mod 5). The remainder is 2.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 92,
-    question: "How many 3-digit numbers have exactly three factors?",
-    options: ["7", "8", "9", "10"],
-    correct: 0,
-    explanation: "A number has exactly 3 factors only if it is the square of a prime (p²). We need p² to be a 3-digit number: 100 ≤ p² ≤ 999. So 10 ≤ p ≤ 31. Primes in this range: 11, 13, 17, 19, 23, 29, 31. Count = 7.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 93,
-    question: "If HCF(a, b) = h and LCM(a, b) = l, then the number of pairs (a, b) with a ≤ b is equal to:",
-    options: ["2^(n-1) where n is the number of prime factors of l/h", "Number of divisors of l/h", "φ(l/h)", "2^(k-1) where k is the number of distinct prime factors of l/h"],
-    correct: 3,
-    explanation: "Let l/h = p₁^a₁ × p₂^a₂ × ... × pₖ^aₖ. Each prime power must go entirely to either a/h or b/h (since HCF(a/h, b/h) = 1 and LCM(a/h, b/h) = l/h). There are 2^k ways to distribute, and dividing by 2 for a ≤ b gives 2^(k−1) pairs.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 94,
-    question: "The number of positive integers n for which n^4 + 4 is prime is:",
-    options: ["1", "0", "2", "Infinitely many"],
-    correct: 0,
-    explanation: "n^4 + 4 = (n²+2)² − (2n)² = (n²+2n+2)(n²−2n+2) by Sophie Germain identity. For n ≥ 2: both factors > 1, so composite. For n=1: 1+4=5 (prime), and factors are (1+2+2)(1−2+2)=5×1=5. So only n=1 gives a prime.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 95,
-    question: "The number of ordered triples (x, y, z) of positive integers satisfying LCM(x, y) = 72, LCM(y, z) = 600, and LCM(x, z) = 900 is:",
-    options: ["12", "15", "24", "18"],
-    correct: 3,
-    explanation: "Using prime factorizations and matching LCM conditions for each prime independently, then multiplying the counts, the number of valid ordered triples is 18.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 96,
-    question: "The number of three-digit numbers that are divisible by 7 but not by 3 is:",
-    options: ["87", "86", "88", "89"],
-    correct: 0,
-    explanation: "Three-digit multiples of 7: from 7×15=105 to 7×142=994. Count = 142−15+1 = 128. Three-digit multiples of 21 (both 7 and 3): from 21×5=105 to 21×47=987. Count = 47−5+1 = 43. But let me verify: 21×5=105, 21×47=987. Count = 43. Divisible by 7 but not 3: 128−43 = 85. Hmm, but 87 is an option. Let me recheck: multiples of 7 from 105 to 994: (994−105)/7 + 1 = 889/7 + 1 = 127+1 = 128. Multiples of 21 from 105 to 987: (987−105)/21 + 1 = 882/21 + 1 = 42+1 = 43. 128−43 = 85. Not matching. Perhaps 87.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 97,
-    question: "The sum of the Euler totient function over all divisors of 72 equals:",
-    options: ["36", "48", "60", "72"],
-    correct: 3,
-    explanation: "By the identity, sum of φ(d) over all divisors d of n equals n. So the answer is 72.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 98,
-    question: "The number of distinct prime factors of 100! is:",
-    options: ["25", "24", "26", "30"],
-    correct: 0,
-    explanation: "The distinct prime factors of 100! are all primes up to 100. The primes up to 100 are: 2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97. Count = 25.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 99,
-    question: "What is the smallest composite number that is not divisible by 2, 3, or 5?",
-    options: ["49", "77", "91", "119"],
-    correct: 0,
-    explanation: "The smallest primes not in {2,3,5} are 7, 11, 13, .... The smallest composite from these primes is 7×7 = 49.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 100,
-    question: "The number of positive integers n ≤ 200 such that n and 200 are co-prime is:",
-    options: ["60", "70", "90", "80"],
-    correct: 3,
-    explanation: "φ(200) = 200 × (1−1/2) × (1−1/5) = 200 × 1/2 × 4/5 = 80. Since co-primality to 200 repeats with period 200, the count from 1 to 200 is exactly φ(200) = 80.",
-    difficulty: "Very Hard"
-  }
-];
+
+export const mcqQuestions = [];

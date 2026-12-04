@@ -1,84 +1,27 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { sittingKey } from '../utils/papers';
 import { subjects } from '../data/subjects';
-import * as speedTimeDistanceData from '../data/speedTimeDistance';
-import * as seriesReasoningData from '../data/seriesReasoning';
-import * as bloodRelationsData from '../data/bloodRelations';
-import * as codingDecodingData from '../data/codingDecoding';
-import * as syllogismData from '../data/syllogism';
-import * as inequalityData from '../data/inequality';
-import * as directionSenseData from '../data/directionSense';
-import * as puzzlesData from '../data/puzzles';
-import * as seatingArrangementData from '../data/seatingArrangement';
-import * as vocabularyData from '../data/vocabulary';
-import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
-import * as percentageData from '../data/percentage';
-import * as profitLossData from '../data/profitLoss';
-import * as timeWorkData from '../data/timeWork';
-import * as readingComprehensionData from '../data/readingComprehension';
-import * as grammarData from '../data/grammar';
-import * as sentenceCorrectionData from '../data/sentenceCorrection';
-import * as paraJumblesData from '../data/paraJumbles';
-import * as clozeTestData from '../data/clozeTest';
-import * as currentAffairsData from '../data/currentAffairs';
-import * as indianHistoryData from '../data/indianHistory';
-import * as geographyData from '../data/geography';
-import * as indianPolityData from '../data/indianPolity';
-import * as economyData from '../data/economy';
-import * as scienceData from '../data/science';
-import * as ratioAndProportionData from '../data/ratioAndProportion';
-import * as mixturesAlligationsData from '../data/mixturesAlligations';
-import * as probabilityData from '../data/probability';
-import * as permutationCombinationData from '../data/permutationCombination';
-import * as pipesCisternsData from '../data/pipesCisterns';
-import * as numberSystemData from '../data/numberSystem';
-import * as dataInterpretationData from '../data/dataInterpretation';
-import * as trigonometryData from '../data/trigonometry';
-import * as algebraData from '../data/algebra';
-import * as geometryData from '../data/geometry';
+import { ALL_TOPIC_IDS } from '../data/topicLoaders';
+import { useTopicData } from '../utils/useTopicData';
+import { renderQuestion } from '../components/PracticeQuestions';
+import '../components/PracticeQuestions.css';
+import './TopicPage.css';
 import './MockTestPage.css';
 
-const topicDataMap = {
-  'speed-time-distance': speedTimeDistanceData,
-  'series': seriesReasoningData,
-  'blood-relations': bloodRelationsData,
-  'coding-decoding': codingDecodingData,
-  'syllogism': syllogismData,
-  'inequality': inequalityData,
-  'direction-sense': directionSenseData,
-  'puzzles': puzzlesData,
-  'seating-arrangement': seatingArrangementData,
-  'vocabulary': vocabularyData,
-  'simple-compound-interest': simpleCompoundInterestData,
-  'percentage': percentageData,
-  'profit-loss': profitLossData,
-  'time-work': timeWorkData,
-  'reading-comprehension': readingComprehensionData,
-  'grammar': grammarData,
-  'sentence-correction': sentenceCorrectionData,
-  'para-jumbles': paraJumblesData,
-  'cloze-test': clozeTestData,
-  'current-affairs': currentAffairsData,
-  'indian-history': indianHistoryData,
-  'geography': geographyData,
-  'indian-polity': indianPolityData,
-  'economy': economyData,
-  'science': scienceData,
-  'ratio-proportion': ratioAndProportionData,
-  'mixtures-alligations': mixturesAlligationsData,
-  'probability': probabilityData,
-  'permutation-combination': permutationCombinationData,
-  'pipes-cisterns': pipesCisternsData,
-  'number-system': numberSystemData,
-  'data-interpretation': dataInterpretationData,
-  'trigonometry': trigonometryData,
-  'algebra': algebraData,
-  'geometry': geometryData,
-};
+// Number of test questions a topic offers
+const topicCount = data => (data?.easyMcqQuestions?.length || 0) + (data?.mcqQuestions?.length || 0) + (data?.practiceQuestions?.length || 0);
 
-const availableTopics = subjects
-  .flatMap(s => s.topics)
-  .filter(t => t.available && topicDataMap[t.id]);
+// Every question a topic offers for a test: MCQs plus practice questions
+function topicPool(data, topicId) {
+  if (!data) return [];
+  const easy = (data.easyMcqQuestions || []).map(q => ({ ...q, topicId, section: 'easy' }));
+  const hard = (data.mcqQuestions || []).map(q => ({ ...q, topicId, section: 'hard' }));
+  const practice = (data.practiceQuestions || []).map(q => ({
+    ...q, topicId, section: 'practice', explanation: q.solution, difficulty: q.difficulty || 'Practice',
+  }));
+  return [...easy, ...hard, ...practice];
+}
 
 function shuffle(arr) {
   const a = [...arr];
@@ -97,8 +40,18 @@ function formatTime(seconds) {
 
 const QUESTION_COUNTS = [10, 20, 30, 50, 75, 100];
 const TIMER_OPTIONS = [5, 10, 15, 20, 30, 45, 60, 90, 120];
+const NEGATIVE_OPTIONS = [0, 0.25, 0.5, 1];
+
+// Net marks: +1 per correct, minus the penalty per wrong answer
+const netScore = (correct, wrong, neg) => Math.round((correct - wrong * neg) * 100) / 100;
 
 function MockTestPage() {
+  const { data: topicDataMap, loading } = useTopicData(ALL_TOPIC_IDS);
+  const hasMcqs = t => t.available && topicCount(topicDataMap[t.id]) > 0;
+  const availableTopics = useMemo(
+    () => subjects.flatMap(s => s.topics).filter(t => t.available && topicCount(topicDataMap[t.id]) > 0),
+    [topicDataMap]
+  );
   const [phase, setPhase] = useState('setup');
   const [selectedTopics, setSelectedTopics] = useState([]);
   const [questionCount, setQuestionCount] = useState(20);
@@ -111,6 +64,11 @@ function MockTestPage() {
   const [currentQ, setCurrentQ] = useState(0);
   const [startTime, setStartTime] = useState(null);
   const [timeTaken, setTimeTaken] = useState(0);
+  const [negMark, setNegMark] = useState(0);
+  const [paperTitle, setPaperTitle] = useState('');
+  const [searchParams] = useSearchParams();
+  const paperParam = searchParams.get('paper');
+  const negParam = Number(searchParams.get('neg'));
   const timerRef = useRef(null);
 
   const submitTest = useCallback(() => {
@@ -131,6 +89,9 @@ function MockTestPage() {
       wrong,
       skipped: questions.length - attempted,
       accuracy: attempted > 0 ? Math.round((correct / attempted) * 100) : 0,
+      negMark,
+      score: netScore(correct, wrong, negMark),
+      paper: paperTitle || undefined,
       timeTaken: elapsed,
       topics: [...new Set(questions.map(q => q.topicId))],
     };
@@ -143,7 +104,7 @@ function MockTestPage() {
     const wrongKeys = [];
     questions.forEach((q, i) => {
       if (answers[i] !== undefined && answers[i] !== q.correct) {
-        wrongKeys.push(`${q.topicId}_${q.difficulty === 'Easy' || q.difficulty === 'Medium' ? 'easy' : 'hard'}_${q.id}`);
+        wrongKeys.push(`${q.topicId}_${q.section || (q.difficulty === 'Easy' || q.difficulty === 'Medium' ? 'easy' : 'hard')}_${q.id}`);
       }
     });
     if (wrongKeys.length > 0) {
@@ -153,7 +114,7 @@ function MockTestPage() {
         localStorage.setItem('examprep_wrong_answers', JSON.stringify(merged));
       } catch {}
     }
-  }, [startTime, questions, answers]);
+  }, [startTime, questions, answers, negMark, paperTitle]);
 
   useEffect(() => {
     if (phase !== 'test') return;
@@ -209,11 +170,7 @@ function MockTestPage() {
 
     let pool = [];
     selectedTopics.forEach(topicId => {
-      const data = topicDataMap[topicId];
-      if (!data) return;
-      const easy = (data.easyMcqQuestions || []).map(q => ({ ...q, topicId }));
-      const hard = (data.mcqQuestions || []).map(q => ({ ...q, topicId }));
-      pool.push(...easy, ...hard);
+      pool.push(...topicPool(topicDataMap[topicId], topicId));
     });
 
     const shuffled = shuffle(pool).slice(0, questionCount);
@@ -224,6 +181,25 @@ function MockTestPage() {
     setStartTime(Date.now());
     setPhase('test');
   };
+
+  // Paper mode: /mock-test?paper=<sitting>&neg=<penalty> starts that sitting's questions directly
+  useEffect(() => {
+    if (!paperParam || loading || phase !== 'setup' || paperTitle === paperParam) return;
+    const pool = ALL_TOPIC_IDS.flatMap(topicId =>
+      topicPool(topicDataMap[topicId], topicId).filter(q => q.section === 'practice' && sittingKey(q.exam) === paperParam)
+    );
+    if (pool.length === 0) return;
+    const minutes = Math.max(5, pool.length);
+    setPaperTitle(paperParam);
+    setNegMark(NEGATIVE_OPTIONS.includes(negParam) ? negParam : 0);
+    setQuestions(shuffle(pool));
+    setAnswers({});
+    setCurrentQ(0);
+    setTimerMinutes(minutes);
+    setTimeLeft(minutes * 60);
+    setStartTime(Date.now());
+    setPhase('test');
+  }, [paperParam, negParam, loading, phase, paperTitle, topicDataMap]);
 
   const selectAnswer = (qIdx, optIdx) => {
     setAnswers(prev => ({ ...prev, [qIdx]: optIdx }));
@@ -256,8 +232,7 @@ function MockTestPage() {
 
   if (phase === 'setup') {
     const maxQ = selectedTopics.reduce((sum, id) => {
-      const data = topicDataMap[id];
-      return sum + (data?.easyMcqQuestions?.length || 0) + (data?.mcqQuestions?.length || 0);
+      return sum + topicCount(topicDataMap[id]);
     }, 0);
 
     return (
@@ -265,7 +240,7 @@ function MockTestPage() {
         <div className="tp-header">
           <Link to="/subjects" className="back-link">&larr; Subjects</Link>
           <h1>Mock Test</h1>
-          <p className="tp-subtitle">Configure your test and start practicing</p>
+          <p className="tp-subtitle">{loading ? 'Loading topics…' : 'Configure your test and start practicing'}</p>
         </div>
 
         <div className="mt-setup-section">
@@ -276,7 +251,7 @@ function MockTestPage() {
             </button>
           </div>
           <div className="mt-topic-groups">
-            {subjects.filter(s => s.topics.some(t => t.available && topicDataMap[t.id])).map(subject => (
+            {subjects.filter(s => s.topics.some(t => hasMcqs(t))).map(subject => (
               <div key={subject.id} className="mt-subject-group">
                 <div className="mt-subject-header">
                   <span className="mt-subject-icon" style={{ background: subject.color + '20', color: subject.color }}>{subject.icon}</span>
@@ -284,7 +259,7 @@ function MockTestPage() {
                   <button
                     className="mt-subject-toggle"
                     onClick={() => {
-                      const ids = subject.topics.filter(t => t.available && topicDataMap[t.id]).map(t => t.id);
+                      const ids = subject.topics.filter(t => hasMcqs(t)).map(t => t.id);
                       const allSelected = ids.every(id => selectedTopics.includes(id));
                       if (allSelected) {
                         setSelectedTopics(prev => prev.filter(id => !ids.includes(id)));
@@ -293,11 +268,11 @@ function MockTestPage() {
                       }
                     }}
                   >
-                    {subject.topics.filter(t => t.available && topicDataMap[t.id]).every(t => selectedTopics.includes(t.id)) ? 'Deselect' : 'Select All'}
+                    {subject.topics.filter(t => hasMcqs(t)).every(t => selectedTopics.includes(t.id)) ? 'Deselect' : 'Select All'}
                   </button>
                 </div>
                 <div className="mt-topic-grid">
-                  {subject.topics.filter(t => t.available && topicDataMap[t.id]).map(topic => (
+                  {subject.topics.filter(t => hasMcqs(t)).map(topic => (
                     <button
                       key={topic.id}
                       className={`mt-topic-chip ${selectedTopics.includes(topic.id) ? 'selected' : ''}`}
@@ -374,6 +349,21 @@ function MockTestPage() {
           </div>
         </div>
 
+        <div className="mt-setup-section">
+          <div className="mt-setup-label">Negative marking (per wrong answer)</div>
+          <div className="mt-option-row">
+            {NEGATIVE_OPTIONS.map(n => (
+              <button
+                key={n}
+                className={`mt-option-btn ${negMark === n ? 'selected' : ''}`}
+                onClick={() => setNegMark(n)}
+              >
+                {n === 0 ? 'None' : `−${n}`}
+              </button>
+            ))}
+          </div>
+        </div>
+
         <button
           className="mt-start-btn"
           onClick={startTest}
@@ -421,7 +411,7 @@ function MockTestPage() {
 
         <div className="mt-question-card">
           <div className="mt-q-number">Question {currentQ + 1} of {questions.length}</div>
-          <p className="mcq-question">{q.question}</p>
+          <div className="mcq-question pq-q-text">{renderQuestion(q.question)}</div>
           <div className="mcq-options">
             {q.options.map((opt, i) => (
               <button
@@ -485,14 +475,17 @@ function MockTestPage() {
     return (
       <div className="mock-test-page">
         <div className="tp-header">
-          <h1>Test Results</h1>
-          <p className="tp-subtitle">{questions.length} questions | {formatTime(timeTaken)} time taken</p>
+          <h1>{paperTitle || 'Test Results'}</h1>
+          <p className="tp-subtitle">
+            {questions.length} questions | {formatTime(timeTaken)} time taken
+            {negMark > 0 && ` | −${negMark} per wrong answer`}
+          </p>
         </div>
 
         <div className="mt-result-summary">
           <div className="mt-result-card score">
-            <div className="mt-result-value">{correct}/{questions.length}</div>
-            <div className="mt-result-label">Score</div>
+            <div className="mt-result-value">{netScore(correct, wrong, negMark)}/{questions.length}</div>
+            <div className="mt-result-label">{negMark > 0 ? `Score (−${negMark} per wrong)` : 'Score'}</div>
           </div>
           <div className="mt-result-card accuracy">
             <div className="mt-result-value">{accuracy}%</div>
@@ -567,7 +560,7 @@ function MockTestPage() {
                     {isSkipped ? 'Skipped' : isCorrect ? 'Correct' : 'Wrong'}
                   </span>
                 </div>
-                <p className="mcq-question">{q.question}</p>
+                <div className="mcq-question pq-q-text">{renderQuestion(q.question)}</div>
                 <div className="mcq-options">
                   {q.options.map((opt, oi) => {
                     let cls = 'mcq-option';
