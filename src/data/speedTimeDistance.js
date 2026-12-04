@@ -539,7 +539,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "42 6/7 km/h",
     "solution": "First part: 60 km at 40 km/h takes 60/40 = 1.5 h.\nSecond part: 90 km at 45 km/h takes 90/45 = 2 h.\nTotal distance = 60 + 90 = 150 km; total time = 3.5 h.\nAverage speed = 150/3.5 = 300/7 = 42 6/7 km/h.",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -553,7 +554,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8 17/26",
     "solution": "Walking at 5 km/h for 3 h 45 min (3.75 h) covers 5 × 3.75 = 18.75 km.\nThe same 18.75 km is cycled in 2 h 10 min = 13/6 h.\nCycling speed = 18.75 ÷ 13/6 = 112.5/13 = 225/26 km/h.\n225/26 = 8 17/26 km/h.",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 3,
@@ -567,7 +569,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "58",
     "solution": "Times: 110/55 = 2 h, 120/60 = 2 h, and 60 miles in 1 h.\nTotal distance = 110 + 120 + 60 = 290 miles.\nTotal time = 2 + 2 + 1 = 5 h.\nAverage speed = 290/5 = 58 miles/h.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 4,
@@ -581,7 +584,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "46.96km/hr",
     "solution": "Equal distances at 40, 45 and 60 km/h; take each part = 120 km (total 360 km).\nTimes: 120/40 = 3 h, 120/45 = 2.667 h, 120/60 = 2 h.\nTotal time = 7.667 h.\nAverage speed = 360/7.667 = 1080/23 ≈ 46.96 km/h.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
@@ -595,7 +599,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "93 3/4",
     "solution": "Distances 50 km and 75 km, each taking 40 minutes.\nTotal distance = 125 km; total time = 80 min = 4/3 h.\nAverage speed = 125 × 3/4 = 375/4 = 93 3/4 km/h.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 6,
@@ -609,7 +614,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30",
     "solution": "Total distance = 12.5 + 12.5 = 25 km.\nTotal time = 20 + 30 = 50 min = 5/6 h.\nAverage speed = 25 ÷ 5/6 = 30 km/h.",
-    "exam": "CPO - 27 Jun 2024 - Shift 3"
+    "exam": "CPO - 27 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 7,
@@ -623,7 +629,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "165",
     "solution": "Let the journey be x km; car speeds are 45 and 55 km/h.\nThe faster car takes 40 min = 2/3 h less: x/45 − x/55 = 2/3.\nx(11 − 9)/495 = 2/3, so 2x/495 = 2/3.\nx = 495/3 = 165 km.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 8,
@@ -637,7 +644,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25",
     "solution": "Distance = 37.5 km, time = 90 min = 1.5 h.\nAverage speed = 37.5/1.5 = 25 km/h.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 9,
@@ -651,7 +659,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "80",
     "solution": "Distances in three successive 15-minute spells: 20, 25 and 15 km.\nTotal distance = 60 km in 45 min = 0.75 h.\nAverage speed = 60/0.75 = 80 km/h.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 10,
@@ -665,7 +674,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "11 11/13 km/h",
     "solution": "Times: 11/7 h, 25/10 = 2.5 h, 30/20 = 1.5 h.\nTotal time = 11/7 + 4 = 39/7 h.\nTotal distance = 11 + 25 + 30 = 66 km.\nAverage speed = 66 × 7/39 = 154/13 = 11 11/13 km/h.",
-    "exam": "CPO - 28 Jun 2024 - Shift 2"
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -679,7 +689,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5:00 p.m.",
     "solution": "First rider (25 km/h) rides alone from 10 a.m. to 12 noon: 25 × 2 = 50 km.\nGap left at noon = 275 − 50 = 225 km.\nMoving towards each other, relative speed = 25 + 20 = 45 km/h.\nTime to meet = 225/45 = 5 h after noon, i.e. 5:00 p.m.",
-    "exam": "CPO - 28 Jun 2024 - Shift 2"
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 12,
@@ -693,7 +704,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "400 km",
     "solution": "Let total distance = x km.\nTime for 2/5 of it at 10 km/h = (2x/5)/10 = 2x/50.\nTime for 3/5 of it at 20 km/h = (3x/5)/20 = 3x/100.\n2x/50 + 3x/100 = 28, so 7x/100 = 28.\nx = 400 km.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 13,
@@ -707,7 +719,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "384/25 km/hr",
     "solution": "Total distance = 4 × 7 = 28 km, in four 7 km parts at 8, 16, 24, 32 km/h.\nTotal time = 7/8 + 7/16 + 7/24 + 7/32 = (84 + 42 + 28 + 21)/96 = 175/96 h.\nAverage speed = 28 ÷ 175/96 = 28 × 96/175 = 384/25 km/h.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 14,
@@ -721,7 +734,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "14 km",
     "solution": "Let distance = D km. At 5 km/h he is 28 min late; at 8 km/h he is 35 min early.\nDifference in times = 28 + 35 = 63 min = 21/20 h.\nD/5 − D/8 = 21/20, so 3D/40 = 21/20.\nD = 14 km.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 15,
@@ -735,7 +749,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "432",
     "solution": "Let total distance = D km; total time 12 h.\nTime for D/3 at 30 km/h = D/90; time for 2D/3 at 40 km/h = D/60.\nD/90 + D/60 = 12, so 5D/180 = 12.\nD = 432 km.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 16,
@@ -749,7 +764,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "63.46 km/h",
     "solution": "Times: 120/80 = 1.5 h, 100/40 = 2.5 h, 220/75 ≈ 2.933 h.\nTotal time ≈ 6.933 h; total distance = 120 + 100 + 220 = 440 km.\nAverage speed = 440/6.933 ≈ 63.46 km/h.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -763,7 +779,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "32",
     "solution": "First 25 min at 15.2 m/s: 25 × 60 × 15.2 = 22800 m = 22.8 km.\nRemaining distance = 90 − 22.8 = 67.2 km = 67200 m.\nTime left = 35 min = 2100 s.\nRequired speed = 67200/2100 = 32 m/s.",
-    "exam": "CGL - 14 July 2023 - Shift 3"
+    "exam": "CGL - 14 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 18,
@@ -777,7 +794,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 1/5 hours",
     "solution": "Walking time without rest: 7 km at 14 km/h = 1/2 h = 30 min.\nRests come after each km except the last: 7 − 1 = 6 rests.\nRest time = 6 × 7 = 42 min.\nTotal = 30 + 42 = 72 min = 6/5 h = 1 1/5 hours.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 19,
@@ -791,7 +809,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "74 11/12",
     "solution": "First part: 90 km/h for 37.5 min = 90 × 37.5/60 = 56.25 km.\nSecond part: 80 km/h for 14 min = 80 × 14/60 = 56/3 ≈ 18.67 km.\nTotal = 56.25 + 18.67 = 74.9167 km = 74 11/12 km.",
-    "exam": "CGL - 17 July 2023 - Shift 4"
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -805,7 +824,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1.5",
     "solution": "Let the last part last y hours at 4 km/h.\nDistance = 8.5 × 4 + 20 × 1.5 + 4y = 64 + 4y; time = 4 + 1.5 + y = 5.5 + y.\nAverage 10 km/h: 64 + 4y = 10(5.5 + y) = 55 + 10y.\n6y = 9, so y = 1.5 hours.",
-    "exam": "CGL - 18 July 2023 - Shift 4"
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -819,7 +839,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "(10/3)v",
     "solution": "Day one: speed v = x/t.\nDay two: distance 2.5x in time 0.75t.\nNew speed = 2.5x/0.75t = (10/3)(x/t).\nNew speed = (10/3)v.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 22,
@@ -833,7 +854,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "72",
     "solution": "First part: 24 km at 48 km/h takes 0.5 h.\nSecond part: 1.5 h at 80 km/h covers 120 km.\nTotal distance = 144 km; total time = 2 h.\nAverage speed = 144/2 = 72 km/h.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -847,7 +869,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "180 minutes",
     "solution": "Riding time for 84 km at 36 km/h = 84/36 h = 140 min.\nStops are made after every 10 km: at 10, 20, ..., 80 km, i.e. 8 stops.\nStop time = 8 × 5 = 40 min.\nTotal time = 140 + 40 = 180 minutes.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 24,
@@ -861,7 +884,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1 hour 30 minutes",
     "solution": "Distance = 72 × 7.5 = 540 km.\nNew speed after 25% increase = 72 × 1.25 = 90 km/h.\nNew time = 540/90 = 6 h.\nTime saved = 7.5 − 6 = 1.5 h = 1 hour 30 minutes.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -875,7 +899,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8 hours",
     "solution": "Anuj's halts: 3 × 10 = 30 min, so his moving time = 8.5 − 0.5 = 8 h.\nDistance AB = 70 × 8 = 560 km.\nAnup's moving time = 560/80 = 7 h.\nAnup's halts: 4 × 15 = 60 min = 1 h.\nAnup's total time = 7 + 1 = 8 hours.",
-    "exam": "CGL - 21 July 2023 - Shift 1"
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 26,
@@ -889,7 +914,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16",
     "solution": "Lap 1: 50 km/h for 5 h gives 250 km.\nLap 2: speed 20% more = 60 km/h, distance 20% more = 300 km, time = 300/60 = 5 h.\nLap 3: speed = average of 50 and 60 = 55 km/h, distance 10% more than lap 2 = 330 km, time = 330/55 = 6 h.\nTotal time = 5 + 5 + 6 = 16 hours.",
-    "exam": "CGL - 21 July 2023 - Shift 1"
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -903,7 +929,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4.4",
     "solution": "Distance = 3300 m = 3.3 km; time = 45 min = 3/4 h.\nSpeed = 3.3 ÷ 3/4 = 4.4 km/h.",
-    "exam": "CGL - 21 July 2023 - Shift 1"
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -917,7 +944,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "36 4/11",
     "solution": "Take total journey = 400 units.\n1/4 of it (100) at 25 km/h takes 4 h; 1/2 of it (200) at 40 km/h takes 5 h.\nRemaining 100 at 50 km/h takes 2 h.\nTotal time = 11 h.\nAverage speed = 400/11 = 36 4/11 km/h.",
-    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1"
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 29,
@@ -931,7 +959,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "15 km",
     "solution": "Let distance = D km. At 15 km/h he is 10 min late; at 20 km/h he is 5 min early.\nTime difference = 10 + 5 = 15 min = 1/4 h.\nD/15 − D/20 = 1/4, so D/60 = 1/4.\nD = 15 km.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 30,
@@ -945,7 +974,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "100",
     "solution": "Take total distance = 100 units: 30 at 90 km/h, 45 at 135 km/h, remaining 25 at 75 km/h.\nTimes: 30/90 = 1/3, 45/135 = 1/3, 25/75 = 1/3.\nTotal time = 1 h.\nAverage speed = 100/1 = 100 km/h.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 31,
@@ -959,7 +989,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "48 km per hour",
     "solution": "Let each half be D km: first half at 40 km/h, second at 60 km/h, total 7 h.\nD/40 + D/60 = 7, so 5D/120 = 7.\nD = 168 km; total distance = 336 km.\nAverage speed = 336/7 = 48 km/h.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -973,7 +1004,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5",
     "solution": "Going at 10 km/h and returning at 5 km/h, total time 3/2 h.\nAverage speed for the round trip = 2 × 10 × 5/(10 + 5) = 20/3 km/h.\nRound-trip distance = 20/3 × 3/2 = 10 km.\nOne-way distance = 10/2 = 5 km.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -987,7 +1019,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2.7 hours",
     "solution": "Distance = 80 × 5 = 400 km.\nTime at 150 km/h = 400/150 = 2.67 h.\nThis is about 2.7 hours.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 34,
@@ -1001,7 +1034,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9",
     "solution": "Distance = 900 m = 0.9 km; time = 6 min = 1/10 h.\nSpeed = 0.9 ÷ 1/10 = 9 km/h.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 35,
@@ -1015,7 +1049,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "45",
     "solution": "Each way is 35 km: up at 36 km/h, back at 60 km/h.\nTotal time = 35/36 + 35/60 = 35 × 96/2160 = 14/9 h.\nAverage speed = 70 ÷ 14/9 = 45 km/h.\nCheck: 2 × 36 × 60/(36 + 60) = 45.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 36,
@@ -1029,7 +1064,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "36 km/h",
     "solution": "First 1 km at 30 km/h takes 1/30 h; next 1 km at 45 km/h takes 1/45 h.\nTotal time = 1/30 + 1/45 = 5/90 = 1/18 h.\nAverage speed = 2 ÷ 1/18 = 36 km/h.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 37,
@@ -1043,7 +1079,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "160/3 km/h",
     "solution": "Four 10 km stretches with times 2x, x, x, 2x (1st is twice the 2nd; 3rd is half the 4th, with 4th = 2x).\nFirst 10 km at 40 km/h takes 1/4 h, so 2x = 1/4 and x = 1/8.\nTotal time = 6x = 6/8 = 3/4 h.\nAverage speed = 40 ÷ 3/4 = 160/3 km/h.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 38,
@@ -1057,7 +1094,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "15 minutes",
     "solution": "For a fixed distance, time is inversely proportional to speed.\nNew speed = 1/4 of usual speed, so new time = 4 × usual time.\nLet usual time = t; new time = 4t.\nExtra time: 4t − t = 3t = 45 min.\nt = 15 minutes.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 39,
@@ -1071,7 +1109,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "65",
     "solution": "Total time = 45 min + 75 min + 3 h = 5 h; average speed 73 km/h, so total distance = 73 × 5 = 365 km.\nDistance in 75 min at 85 km/h = 85 × 75/60 = 106.25 km.\nDistance in 3 h at 70 km/h = 210 km.\nDistance in first 45 min = 365 − 106.25 − 210 = 48.75 km.\nX = 48.75 ÷ (45/60) = 65 km/h.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 40,
@@ -1085,7 +1124,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "11 km/h",
     "solution": "Half the journey = 88/2 = 44 km, covered in 3/4 × 16 = 12 h.\nRemaining distance = 44 km; remaining time = 16 − 12 = 4 h.\nRequired speed = 44/4 = 11 km/h.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -1099,7 +1139,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Julie - 7 km/h; Soma - 3 km/h",
     "solution": "Let Julie's speed = J and Soma's = S (km/h).\nOpposite directions: J + S = 40/4 = 10.\nJulie is 4 km/h faster: J − S = 4.\nAdding: 2J = 14, so J = 7 km/h.\nS = 10 − 7 = 3 km/h.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -1113,7 +1154,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "42 km/h",
     "solution": "Same distance each way, so average speed = 2xy/(x + y).\nx = 30 km/h, y = 70 km/h.\nAverage = 2 × 30 × 70/100 = 4200/100 = 42 km/h.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 43,
@@ -1127,7 +1169,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "25 km/h",
     "solution": "Take total distance = 100 km.\n25 km at 25 km/h takes 1 h.\n50 km at 50 km/h takes 1 h.\nRemaining 25 km at 12.5 km/h takes 2 h.\nAverage speed = 100/(1 + 1 + 2) = 25 km/h.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 44,
@@ -1141,7 +1184,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "21",
     "solution": "Time is the same, so distance is proportional to speed.\nDistance at 6 km/h = 28 × 6/8.\n= 21 km.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 45,
@@ -1155,7 +1199,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9 km/hr",
     "solution": "Half the journey = 288/2 = 144 km.\nTime used for it = 1/5 × 20 = 4 h.\nRemaining distance = 144 km, remaining time = 20 − 4 = 16 h.\nRequired speed = 144/16 = 9 km/h.",
-    "exam": "MTS - 2 May 2023 - Shift 3"
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -1169,7 +1214,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8",
     "solution": "Total distance = 20 + 10 = 30 miles.\nTimes: 2 h 30 min = 5/2 h and 1 h 15 min = 5/4 h.\nTotal time = 5/2 + 5/4 = 15/4 h.\nAverage speed = 30 ÷ 15/4 = 8 miles per hour.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 4"
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 47,
@@ -1183,7 +1229,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "84 km/h",
     "solution": "Distance in 4 h at 75 km/h = 300 km.\nDistance in 6 h at 90 km/h = 540 km.\nTotal = 840 km in 10 h.\nAverage speed = 840/10 = 84 km/h.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 2"
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 48,
@@ -1197,7 +1244,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "78.75 km/h",
     "solution": "Equal distances P to Q and back, so average = 2xy/(x + y).\nx = 70, y = 90.\nAverage = 2 × 70 × 90/160 = 12600/160 = 78.75 km/h.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 2"
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -1211,7 +1259,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25.6 km/h",
     "solution": "Same distance out and back, so average = 2xy/(x + y).\nx = 64 km/h (scooter), y = 16 km/h (bicycle).\nAverage = 2 × 64 × 16/80 = 2048/80 = 25.6 km/h.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 1"
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -1225,7 +1274,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5 h",
     "solution": "Usual speed = 240/5 = 48 km/h.\nHalf speed = 24 km/h.\nNew time = 240/24 = 10 h.\nExtra time = 10 − 5 = 5 h.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 1"
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 51,
@@ -1239,7 +1289,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4 hr",
     "solution": "Distance = 108 × 3 = 324 km.\nReduced speed = 108 − 27 = 81 km/h.\nTime = 324/81 = 4 hours.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 3"
+    "exam": "GD Con - 10 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 52,
@@ -1253,7 +1304,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3.43 km/h",
     "solution": "Same distance out (4 km/h) and back (3 km/h).\nAverage = 2 × 4 × 3/(4 + 3) = 24/7.\n≈ 3.43 km/h.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 3"
+    "exam": "GD Con - 10 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 53,
@@ -1267,7 +1319,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "38 14/47",
     "solution": "Three equal parts at 30, 40, 50 km/h.\nAverage = 3/(1/30 + 1/40 + 1/50).\n1/30 + 1/40 + 1/50 = (20 + 15 + 12)/600 = 47/600.\nAverage = 3 × 600/47 = 1800/47 = 38 14/47 km/h.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 3"
+    "exam": "GD Con - 10 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 54,
@@ -1281,7 +1334,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8 2/11 km/hr",
     "solution": "Let each of the three equal parts be D km.\nTimes: D/5 + D/10 + D/15 = D(6 + 3 + 2)/30 = 11D/30.\nAverage speed = 3D ÷ 11D/30 = 90/11.\n= 8 2/11 km/h.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 1"
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 55,
@@ -1295,7 +1349,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "17.96 km",
     "solution": "Let the distance be x km; total time = 6 h 30 min = 13/2 h.\nx/35 + x/3 = 13/2.\n(3x + 35x)/105 = 13/2, so 38x/105 = 13/2.\nx = 13 × 105/76 = 1365/76 ≈ 17.96 km.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 4"
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 56,
@@ -1309,7 +1364,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "52.5 kms",
     "solution": "Total distance = 240 + 360 + 450 = 1050 km.\nTotal time = 6 + 8 + 6 = 20 h.\nAverage = 1050/20 = 52.5 km per hour.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 57,
@@ -1323,7 +1379,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50 km/h",
     "solution": "Times: 600/50 = 12 h, 100/100 = 1 h, 50/25 = 2 h.\nTotal distance = 600 + 100 + 50 = 750 km.\nTotal time = 15 h.\nAverage = 750/15 = 50 km/h.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 58,
@@ -1337,7 +1394,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "22.86 km/h",
     "solution": "Let total distance = 4x: x at 20 km/h, x at 10 km/h, 2x at 80 km/h.\nTime = x/20 + x/10 + 2x/80 = x(4 + 8 + 2)/80 = 14x/80.\nAverage = 4x ÷ 14x/80 = 320/14.\n≈ 22.86 km/h.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 59,
@@ -1351,7 +1409,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "60 km/h",
     "solution": "Let bike speed = x km/h; bus speed = 1.2x = 6x/5.\nBike takes 10 min (1/6 h) more for 60 km: 60/x − 60/(6x/5) = 1/6.\n60/x − 50/x = 1/6, so 10/x = 1/6.\nx = 60 km/h.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 2"
+    "exam": "GD Con - 11 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 60,
@@ -1365,7 +1424,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1 : 6",
     "solution": "Distance ratio (jogger : cyclist) = 1 : 3.\nTime ratio = 2 : 1.\nSpeed = distance/time, so ratio = (1/2) : (3/1).\n= 1 : 6.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 4"
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 61,
@@ -1379,7 +1439,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "617.14 km",
     "solution": "Let the distance be D km; going at 180 and returning at 240 takes 6 h in all.\nD/180 + D/240 = 6.\n(4D + 3D)/720 = 6, so 7D = 4320.\nD = 4320/7 ≈ 617.14 km.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 4"
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1393,7 +1454,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8:00 p.m.",
     "solution": "From 3:30 to 4:00 p.m. the thief goes 80 × 0.5 = 40 km ahead.\nOwner chases at 90 km/h; relative speed = 90 − 80 = 10 km/h.\nTime to close 40 km = 40/10 = 4 h.\nCaught at 4:00 p.m. + 4 h = 8:00 p.m.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 63,
@@ -1407,7 +1469,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "48 sec",
     "solution": "Speed = 15 km/h = 15 × 5/18 = 25/6 m/s.\nTime for 200 m = 200 ÷ 25/6.\n= 200 × 6/25 = 48 seconds.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 64,
@@ -1421,7 +1484,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7 km/hr",
     "solution": "Total distance = 15 + 20 = 35 km.\nTotal time = 3 + 2 = 5 h.\nAverage = 35/5 = 7 km/h.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 65,
@@ -1435,7 +1499,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "25 : 24",
     "solution": "Dog makes 5 leaps while hare makes 6.\n4 dog leaps = 5 hare leaps, so 1 dog leap = 5/4 hare leap.\nIn the same time: dog covers 5 × 5/4 = 25/4 hare leaps; hare covers 6.\nSpeed ratio = 25/4 : 6 = 25 : 24.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 2"
+    "exam": "GD Con - 13 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 66,
@@ -1449,7 +1514,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "126 km/h",
     "solution": "To convert m/s to km/h multiply by 18/5.\n35 × 18/5 = 126 km/h.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 4"
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 67,
@@ -1463,7 +1529,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "76 sec",
     "solution": "Relative speed = 30 − 25 = 5 m/s.\nGap = 380 m.\nTime = 380/5 = 76 seconds.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 2"
+    "exam": "GD Con - 13 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 68,
@@ -1477,7 +1544,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "52 km/h",
     "solution": "Let bus speed = x km/h; the other vehicle moves at 70 km/h in the same direction.\nDistance to cover = 40 + 35 = 75 m in 15 s, so relative speed = 5 m/s.\n5 m/s = 5 × 18/5 = 18 km/h.\n70 − x = 18, so x = 52 km/h.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 69,
@@ -1491,7 +1559,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "30 km/h",
     "solution": "Equal distances, so average = 2S₁S₂/(S₁ + S₂) with S₂ = 50.\n37.5 = 100S₁/(S₁ + 50).\n37.5S₁ + 1875 = 100S₁, so 62.5S₁ = 1875.\nS₁ = 30 km/h.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 1"
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 70,
@@ -1505,7 +1574,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "270 km",
     "solution": "Speed = 162/3 = 54 km/h.\nDistance in 5 h = 54 × 5 = 270 km.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 1"
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 71,
@@ -1519,7 +1589,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "440 m/min",
     "solution": "One round = 2πr = 2 × 22/7 × 140 = 880 m.\nTime per round = 2 min.\nSpeed = 880/2 = 440 m/min.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1533,7 +1604,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7 km",
     "solution": "In 10 min Mohan covers 24 × 10/60 = 4 km.\nSohan covers 18 × 10/60 = 3 km.\nThey move towards each other, so PQ = 4 + 3 = 7 km.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 73,
@@ -1547,7 +1619,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "84 miles per hour",
     "solution": "XY = 75 × 3 = 225 miles.\nSpeed on YZ = 75 × 130/100 = 97.5 mph; YZ = 97.5 × 2 = 195 miles.\nTotal = 420 miles in 5 h.\nAverage = 420/5 = 84 mph.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 74,
@@ -1561,7 +1634,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4.5",
     "solution": "Time for 20 km at 4 km/h = 5 h.\nNext 5 h at 5 km/h = 25 km.\nTotal = 45 km in 10 h.\nAverage = 45/10 = 4.5 km/h.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1575,7 +1649,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "12:12 PM",
     "solution": "Same direction: relative speed = 90 − 72 = 18 km/h.\nGap to close = 3.6 km.\nTime = 3.6/18 h = 0.2 h = 12 min.\nThey meet again 12 min after 12:00, i.e. at 12:12 PM.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 4"
+    "exam": "GD Con - 16 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 76,
@@ -1589,7 +1664,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "112.5 km",
     "solution": "Let the last part be D km at 15 km/h.\nTotal time = 20/12 + 25/10 + D/15 = 25/6 + D/15 h.\nAverage: 13.5 × (25/6 + D/15) = 45 + D.\n56.25 + 0.9D = 45 + D, so 0.1D = 11.25.\nD = 112.5 km.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 77,
@@ -1603,7 +1679,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "75",
     "solution": "Distance = 1080 km = 1,080,000 m.\nTime = 240 min = 14,400 s.\nSpeed = 1,080,000/14,400 = 75 m/s.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 78,
@@ -1617,7 +1694,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5.1 minutes",
     "solution": "Relative speed = 8 − 7 = 1 km/h = 1000/60 = 50/3 m/min.\nGap = 85 m.\nTime = 85 ÷ 50/3 = 255/50 = 5.1 min.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 2"
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 79,
@@ -1631,7 +1709,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "18 min",
     "solution": "Relative speed = 12 − 10 = 2 km/h = 2000/60 = 100/3 m/min.\nGap = 600 m.\nTime = 600 ÷ 100/3 = 18 min.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 2"
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 80,
@@ -1645,7 +1724,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "0.5",
     "solution": "Total distance = 100 + 200 = 300 m.\nTotal time = 200 + 400 = 600 s.\nAverage = 300/600 = 0.5 m/s.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 3"
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 81,
@@ -1659,7 +1739,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1 min 48 sec",
     "solution": "Speed = 10 km/h = 10 × 5/18 = 25/9 m/s.\nTime = 300 ÷ 25/9 = 108 s.\n108 s = 1 min 48 s.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 1"
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 82,
@@ -1673,7 +1754,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "300",
     "solution": "Let bike distance = x km (30 km/h); car distance = 500 − x (20 km/h).\nx/30 + (500 − x)/20 = 20.\nx/30 + 25 − x/20 = 20, so x/20 − x/30 = 5.\nx/60 = 5, x = 300 km.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 1"
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 83,
@@ -1687,7 +1769,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4.5 km",
     "solution": "Same direction: relative speed = 9 − 8 = 1 km/h.\nDistance apart = relative speed × time.\n= 1 × 4.5 = 4.5 km.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 2"
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 84,
@@ -1701,7 +1784,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1,333.33 metres",
     "solution": "Relative speed = 11 − 8 = 3 km/h = 5/6 m/s.\nTime to close 500 m = 500 ÷ 5/6 = 600 s.\nThief's speed = 8 × 5/18 = 20/9 m/s.\nThief's distance = 600 × 20/9 ≈ 1333.33 m.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 85,
@@ -1715,7 +1799,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8",
     "solution": "Let the travel time be t h; actual distance = 12t.\nAt 15 km/h in the same time he would go 2 km more: 15t = 12t + 2.\n3t = 2, so t = 2/3 h.\nActual distance = 12 × 2/3 = 8 km.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 86,
@@ -1729,7 +1814,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "37 1/2 km/hr",
     "solution": "Equal distances: average = 2xy/(x + y) with x = 25, average = 30.\n30(25 + y) = 50y.\n750 + 30y = 50y, so 20y = 750.\ny = 37.5 = 37 1/2 km/h.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 4"
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 87,
@@ -1743,7 +1829,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "20 kmph",
     "solution": "Total distance = 320 + 40 + 40 = 400 km.\nTotal time = 8 + 5 + 7 = 20 h.\nAverage = 400/20 = 20 km/h.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 4"
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 88,
@@ -1757,7 +1844,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "36 minutes",
     "solution": "Stoppage time per hour = (speed without stops − speed with stops)/speed without stops × 60 min.\n= (90 − 36)/90 × 60.\n= 54/90 × 60 = 36 minutes.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 4"
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1771,7 +1859,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "68 4/7 km/hr",
     "solution": "Same distance each way: average = 2xy/(x + y).\n= 2 × 60 × 80/140 = 9600/140.\n= 480/7 = 68 4/7 km/h.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 90,
@@ -1785,7 +1874,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2.4 km",
     "solution": "Let the three equal parts be X km each, at 2, 3 and 4 km/h.\nTotal time = 52 min = 52/60 h.\nX/2 + X/3 + X/4 = 13X/12 = 52/60.\nX = 52/60 × 12/13 = 4/5 km.\nTotal distance = 3X = 12/5 = 2.4 km.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 1"
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 91,
@@ -1799,7 +1889,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7.93",
     "solution": "First part: 15 m in 2.6 min = 2.6 × 60 = 156 s.\nSecond part: 26 km = 26000 m at 30 km/h = 30 × 5/18 = 25/3 m/s.\nTime for second part = 26000 ÷ 25/3 = 3120 s.\nTotal distance = 26000 + 15 = 26015 m; total time = 156 + 3120 = 3276 s.\nAverage speed = 26015/3276 ≈ 7.94 m/s, so the nearest option is 7.93 m/s.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 1"
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 92,
@@ -1813,7 +1904,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "72",
     "solution": "Speed = distance/time.\n72 km covered in 60 minutes = 1 hour.\nSpeed = 72/1 = 72 km/h.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 2"
+    "exam": "GD Con - 24 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 93,
@@ -1827,7 +1919,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "20 min",
     "solution": "Relative speed = 26 − 20 = 6 m/min.\nGap = 120 m.\nTime = 120/6 = 20 min.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 2"
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 94,
@@ -1841,7 +1934,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "170 m",
     "solution": "Relative speed = 25 − 20 = 5 km/h = 5000/60 = 250/3 m/min.\nGap closed in 3 min = 250/3 × 3 = 250 m.\nRemaining gap = 420 − 250 = 170 m.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 2"
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 95,
@@ -1855,7 +1949,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6400 m",
     "solution": "Relative speed = 8 − 7 = 1 km/h = 5/18 m/s.\nTime to close 800 m = 800 ÷ 5/18 = 2880 s.\nPolice officer's speed = 8 × 5/18 = 20/9 m/s.\nDistance run by officer = 2880 × 20/9 = 6400 m.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 1"
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 96,
@@ -1869,7 +1964,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "720 m",
     "solution": "Distance the thief runs in the first 12 s = 15 × 12 = 180 m.\nPolice chase in the same direction, so relative speed = 20 − 15 = 5 m/s.\nTime to close the 180 m gap = 180 ÷ 5 = 36 s.\nDistance run by the policeman = 20 × 36 = 720 m.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 1"
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 97,
@@ -1883,7 +1979,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5.00 a.m.",
     "solution": "Take the whole journey as 10D units.\nBy 10 a.m. he has done 1/2 of it = 5D; by 1 p.m. he has done 4/5 of it = 8D.\nSo 3D units take 3 hours (10 a.m. to 1 p.m.), i.e. speed = D units per hour.\nRemaining 2D units take 2 hours, so he finishes at 3 p.m.\nWhole journey of 10D takes 10 hours, so he started at 3 p.m. − 10 h = 5 a.m.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 3"
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 98,
@@ -1897,7 +1994,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "26.87 km/h",
     "solution": "Time for first part = 10/30 h; time for second part = 14/25 h.\nTotal time = (50 + 84)/150 = 134/150 h.\nTotal distance = 10 + 14 = 24 km.\nAverage speed = 24 ÷ (134/150) = 3600/134 ≈ 26.87 km/h.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 3"
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 99,
@@ -1911,7 +2009,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "24 km",
     "solution": "Same distance each way, so average speed = 2 × 20 × 30/(20 + 30) = 24 km/h.\nTotal distance (both ways) = 24 × 2 = 48 km.\nOne-way distance = 48 ÷ 2 = 24 km.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 100,
@@ -1925,7 +2024,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "33.33 km",
     "solution": "In 5 hours A walks 4 × 5 = 20 km.\nB follows at 10 km/h, so B gains 10 − 4 = 6 km every hour.\nTime to catch A = 20/6 h.\nDistance B covers = 10 × 20/6 = 200/6 ≈ 33.33 km.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 101,
@@ -1939,7 +2039,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "48 km/h",
     "solution": "Assume home-to-office distance = 240 km (LCM of 40 and 60).\nTime going = 240/40 = 6 h; time returning = 240/60 = 4 h.\nAverage speed = total distance ÷ total time = 480/10 = 48 km/h.\n(Check: 2 × 40 × 60/(40 + 60) = 48.)",
-    "exam": "GD Con - 24 Jan 2023 - Shift 4"
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 102,
@@ -1953,7 +2054,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "156 km",
     "solution": "Time = 3 h 15 min = 3 + 15/60 = 13/4 h.\nDistance = speed × time = 48 × 13/4.\n= 12 × 13 = 156 km.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 3"
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 103,
@@ -1967,7 +2069,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "19 km",
     "solution": "Sumati's speed = 475 m/min = 475 × 60/1000 = 28.5 km/h.\nRachna's speed = 1.6 × 28.5 = 45.6 km/h, and A to C = 45.6 km.\nLet A to B = x km (at 28.5 km/h) and B to C = 45.6 − x km (at 45.6 km/h).\nTotal time 75 min = 1.25 h: x/28.5 + (45.6 − x)/45.6 = 1.25.\nMultiply out: 45.6x + 1299.6 − 28.5x = 1624.5, so 17.1x = 324.9.\nx = 19 km.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 3"
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 104,
@@ -1981,7 +2084,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "150 km/h",
     "solution": "Distance is fixed, so speed × time stays constant.\nNew time = 10 1/5 h = 51/5 h.\n510 × 3 = S × 51/5.\nS = 510 × 15/51 = 7650/51 = 150 km/h.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 2"
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 105,
@@ -1995,7 +2099,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "77000",
     "solution": "Running towards each other, relative speed = 26 + 18 = 44 km/h.\nTime = 1 h 45 min = 1.75 h.\nDistance apart initially = 44 × 1.75 = 77 km.\nIn metres = 77 × 1000 = 77000 m.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 4"
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 106,
@@ -2009,7 +2114,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4.8 km/h",
     "solution": "Take total distance 48 km, so each half = 24 km.\nTime for first half at 4 km/h = 24/4 = 6 h.\nTime for second half at 6 km/h = 24/6 = 4 h.\nAverage speed = 48/(6 + 4) = 4.8 km/h.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 3"
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 107,
@@ -2023,7 +2129,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4 hours 12 minutes",
     "solution": "The thief had travelled for 5 h 15 min = 21/4 h.\nDistance covered by the thief = 40 × 21/4 = 210 km.\nTime for the police to cover 210 km at 50 km/h = 210/50 = 4.2 h.\n4.2 h = 4 h 12 min.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 3"
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 108,
@@ -2037,7 +2144,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "45km",
     "solution": "Let the distance be x km.\nDifference in times = 15 min = 1/4 h: x/18 − x/20 = 1/4.\n(10x − 9x)/180 = 1/4, so x/180 = 1/4.\nx = 45 km.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 2"
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 109,
@@ -2051,7 +2159,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "43.37 km/h",
     "solution": "Let total distance = x km; remaining part = x − (x/3 + x/4) = 5x/12.\nTotal time = (x/3)/30 + (x/4)/50 + (5x/12)/60 = x/90 + x/200 + x/144.\nWith LCM 1800: total time = x(20 + 9 + 12.5)/1800 = 41.5x/1800.\nAverage speed = x ÷ (41.5x/1800) = 1800/41.5 ≈ 43.37 km/h.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 2"
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 110,
@@ -2065,7 +2174,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16 km",
     "solution": "Both walk for the same time, so distances are in the ratio of speeds 2 : 4 = 1 : 2.\nLet Ravi walk A to C = x km.\nSuhas goes A to B and back to C: 24 + (24 − x) = 48 − x km.\nx/(48 − x) = 1/2, so 2x = 48 − x.\nx = 16 km.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 2"
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 111,
@@ -2079,7 +2189,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15",
     "solution": "Total distance = 60 + 100 + 20 = 180 km.\nTimes: 60/15 = 4 h, 100/25 = 4 h, 20/5 = 4 h; total = 12 h.\nAverage speed = 180/12 = 15 km/h.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 1"
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 112,
@@ -2093,7 +2204,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "48 sec",
     "solution": "In the 10 s head start the thief runs 12 × 10 = 120 m.\nSame direction, so relative speed = 14.5 − 12 = 2.5 m/s.\nTime to catch up = 120 ÷ 2.5 = 48 s.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 1"
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 113,
@@ -2107,7 +2219,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50 10/11",
     "solution": "Assume the distance = 280 km (LCM of 40 and 70).\nTime to office = 280/40 = 7 h; time back = 280/70 = 4 h.\nAverage speed = 560/11 = 50 10/11 km/h.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 3"
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 114,
@@ -2121,7 +2234,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "18 km/h",
     "solution": "Take total distance 90 km, so each third = 30 km.\nTimes: 30/10 = 3 h, 30/20 = 1.5 h, 30/60 = 0.5 h.\nTotal time = 3 + 1.5 + 0.5 = 5 h.\nAverage speed = 90/5 = 18 km/h.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 115,
@@ -2135,7 +2249,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "120 km/h",
     "solution": "Total distance = 35 + 45 = 80 km.\nTotal time = 15 + 25 = 40 min = 2/3 h.\nAverage speed = 80 ÷ (2/3) = 120 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 116,
@@ -2149,7 +2264,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "155 m",
     "solution": "Same direction, so relative speed = 10 − 9 = 1 km/h = 1000 m per 60 min.\nGap closed in 4.2 min = (1000/60) × 4.2 = 70 m.\nDistance left between them = 225 − 70 = 155 m.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 2"
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 117,
@@ -2163,7 +2279,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "321.43 km",
     "solution": "Distance per litre = 450/35 = 90/7 km.\nDistance on 25 litres = 25 × 90/7 = 2250/7.\n≈ 321.43 km.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 2"
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 118,
@@ -2177,7 +2294,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "30 km/h",
     "solution": "Equal distances each way, so average speed = 2xy/(x + y).\nLet return speed = y: 24 = 2 × 20 × y/(20 + y).\n24(20 + y) = 40y, so 480 + 24y = 40y.\n16y = 480, y = 30 km/h.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 4"
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 119,
@@ -2191,7 +2309,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1421",
     "solution": "Cost of 1 pen = 42/12 = Rs 3.5, so 10 pens cost X = 35.\nTime to cover 175 km at 12.5 km/h: Y = 175/12.5 = 14 hours.\nX² + Y² = 35² + 14² = 1225 + 196.\n= 1421.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 4"
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 120,
@@ -2205,7 +2324,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "20 min",
     "solution": "Time = distance ÷ speed.\n= 1500 m ÷ 75 m/min.\n= 20 minutes.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 4"
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 121,
@@ -2219,7 +2339,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "54.54 km/h",
     "solution": "Same distance each way, so average speed = 2xy/(x + y).\n= 2 × 50 × 60/(50 + 60).\n= 6000/110 ≈ 54.54 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 122,
@@ -2233,7 +2354,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "85.7",
     "solution": "First half = 25 km in 20 min = 1/3 h.\nLet speed on the second 25 km = S; total time = 1/3 + 25/S.\nAverage speed 80 = 50 ÷ (1/3 + 25/S), so 1/3 + 25/S = 5/8.\n25/S = 5/8 − 1/3 = 7/24.\nS = 600/7 ≈ 85.7 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 4"
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 123,
@@ -2247,7 +2369,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "288 km/h",
     "solution": "Let each side of the square = s km; total distance = 4s.\nTime = s/150 + s/300 + s/450 + s/600.\nWith LCM 1800: time = (12s + 6s + 4s + 3s)/1800 = 25s/1800.\nAverage speed = 4s ÷ (25s/1800) = 7200/25 = 288 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 4"
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 124,
@@ -2261,7 +2384,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "6 km/h",
     "solution": "Total distance = 350 × 2 = 700 m.\nTotal time = 3 + 4 = 7 min = 420 s.\nAverage speed = 700/420 m/s = 5/3 m/s.\nIn km/h: 5/3 × 18/5 = 6 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 125,
@@ -2275,7 +2399,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7.5",
     "solution": "Up and back cover the same distance, so average speed = 2XY/(X + Y).\n= 2 × 6 × 10/(6 + 10).\n= 120/16 = 7.5 km/h.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 126,
@@ -2289,7 +2414,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "54.54",
     "solution": "Bike: 50 × 3 = 150 miles; car: 65 × 2 = 130 miles; then a 2-hour rest.\nBike again: 80 × 4 = 320 miles.\nTotal distance = 150 + 130 + 320 = 600 miles.\nTotal time including the rest = 3 + 2 + 2 + 4 = 11 h.\nAverage speed = 600/11 ≈ 54.54 miles/hour.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 127,
@@ -2303,7 +2429,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "85 5/7 km/h",
     "solution": "Let one-way distance = D km.\nTotal time = D/75 + D/100 = D(4 + 3)/300 = 7D/300 h.\nAverage speed = 2D ÷ (7D/300) = 600/7.\n= 85 5/7 km/h.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 128,
@@ -2317,7 +2444,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "48.5 sec",
     "solution": "Both run in the same direction, so relative speed = 23 − 21 = 2 m/s.\nGap = 97 m.\nTime to catch = 97 ÷ 2 = 48.5 s.",
-    "exam": "CGL - 02 Dec 2022 - Shift 1"
+    "exam": "CGL - 02 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 129,
@@ -2331,7 +2459,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "250m",
     "solution": "Bus A in 15 s: 48 × 5/18 × 15 = 200 m.\nBus B in 15 s: 36 × 5/18 × 15 = 150 m.\nThe tracks are at right angles, so distance² = 200² + 150² = 62500.\nDistance = 250 m.",
-    "exam": "CGL - 05 Dec 2022 - Shift 4"
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 130,
@@ -2345,7 +2474,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "49.77 km/h",
     "solution": "Let total distance = 12x; parts are 8x (2/3), 3x (1/4) and x (the rest).\nTime = 8x/45 + 3x/60 + x/75.\nWith LCM 900: time = x(160 + 45 + 12)/900 = 217x/900.\nAverage speed = 12x ÷ (217x/900) = 10800/217 ≈ 49.77 km/h.",
-    "exam": "CGL - 01 Dec 2022 - Shift 4"
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 131,
@@ -2359,7 +2489,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "54",
     "solution": "Distance is fixed, so time varies inversely with speed.\nSpeed falls to 60% (ratio 5 : 3), so times are in the ratio 3 : 5.\nLet usual time = 3x and new time = 5x; the delay is 2x = 36 min.\nx = 18, so usual time = 3 × 18 = 54 min.",
-    "exam": "CGL - 01 Dec 2022 - Shift 4"
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 132,
@@ -2373,7 +2504,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "451km",
     "solution": "Mileage = 492/36 = 41/3 km per litre.\nDistance on 33 litres = 41/3 × 33.\n= 41 × 11 = 451 km.",
-    "exam": "CGL - 01 Dec 2022 - Shift 4"
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 133,
@@ -2387,7 +2519,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2/(x + x²)",
     "solution": "Equal distances, so average speed = 2ab/(a + b) with a = 1/x and b = 1/x².\nNumerator: 2 × 1/x × 1/x² = 2/x³.\nDenominator: 1/x + 1/x² = (x + 1)/x².\nAverage = (2/x³) × x²/(x + 1) = 2/(x(x + 1)) = 2/(x² + x).",
-    "exam": "CGL - 02 Dec 2022 - Shift 3"
+    "exam": "CGL - 02 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 134,
@@ -2401,7 +2534,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3:24 p.m.",
     "solution": "In the half hour head start the thief covers 48 × 0.5 = 24 km.\nSame direction, so relative speed = 58 − 48 = 10 km/h.\nTime to catch = 24/10 = 2.4 h = 2 h 24 min.\nCaught at 1 p.m. + 2 h 24 min = 3:24 p.m.",
-    "exam": "CGL - 03 Dec 2022 - Shift 2"
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 135,
@@ -2415,7 +2549,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25 km/h",
     "solution": "Let total distance = 10x: 4x at 40 km/h, 5x at 25 km/h, x at 10 km/h.\nTime = 4x/40 + 5x/25 + x/10 = 0.1x + 0.2x + 0.1x = 0.4x.\nAverage speed = 10x ÷ 0.4x = 25 km/h.",
-    "exam": "CGL - 03 Dec 2022 - Shift 2"
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 136,
@@ -2429,7 +2564,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3.6",
     "solution": "Let the speeds of the policeman and the thief be 8x and 7x.\nSame direction, so relative speed = 8x − 7x = x.\nTime to close the 450 m gap = 450/x.\nDistance run by the policeman = 8x × 450/x = 3600 m = 3.6 km.",
-    "exam": "CGL - 05 Dec 2022 - Shift 1"
+    "exam": "CGL - 05 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 137,
@@ -2443,7 +2579,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "80/9",
     "solution": "Walking 5 km/h, jogging 10 km/h, running 20 km/h; total distance = 10 + 10 = 20 km.\nTo office (5 km walk + 5 km jog): 5/5 + 5/10 = 3/2 h.\nBack home (5 km jog + 5 km run): 5/10 + 5/20 = 3/4 h.\nTotal time = 3/2 + 3/4 = 9/4 h.\nAverage speed = 20 ÷ (9/4) = 80/9 km/h.",
-    "exam": "CGL - 05 Dec 2022 - Shift 1"
+    "exam": "CGL - 05 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 138,
@@ -2457,7 +2594,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "61.53 km/h",
     "solution": "Take P to Q = 50 km, so the round trip = 100 km.\nP to Q at 50 km/h takes 1 h.\nReturn speed = 160% of 50 = 80 km/h, taking 50/80 = 5/8 h.\nAverage speed = 100 ÷ (1 + 5/8) = 800/13 ≈ 61.53 km/h.",
-    "exam": "CGL - 05 Dec 2022 - Shift 3"
+    "exam": "CGL - 05 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 139,
@@ -2471,7 +2609,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "The speed of 99 km/h is less than the speed of 24 m/s.",
     "solution": "I: 20 m/s = 20 × 18/5 = 72 km/h, which is less than 85 km/h, so true.\nII: Speed = distance/time gives time = distance/speed, so true.\nIII: For a fixed distance, speed is inversely proportional to time, so less time means more speed: true.\nIV: 99 km/h = 99 × 5/18 = 27.5 m/s, which is more than 24 m/s, so this statement is false.\nThe false statement is option 4.",
-    "exam": "CGL - 05 Dec 2022 - Shift 3"
+    "exam": "CGL - 05 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 140,
@@ -2485,7 +2624,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "13 km/h",
     "solution": "Times: 96/16 = 6 h, 124/31 = 4 h, 105/7 = 15 h.\nTotal time = 6 + 4 + 15 = 25 h.\nTotal distance = 96 + 124 + 105 = 325 km.\nAverage speed = 325/25 = 13 km/h.",
-    "exam": "CGL - 05 Dec 2022 - Shift 4"
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 141,
@@ -2499,7 +2639,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "250 m",
     "solution": "Same direction, so relative speed = 15 − 5 = 10 m/s.\nTime to close the 500 m gap = 500/10 = 50 s.\nDistance run by the thief in 50 s = 5 × 50 = 250 m.",
-    "exam": "CGL - 03 Dec 2022 - Shift 3"
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 142,
@@ -2513,7 +2654,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1.2min",
     "solution": "Relative speed = 24 − 10 = 14 km/h = 14 × 5/18 = 35/9 m/s.\nGap = 280 m.\nTime = 280 ÷ (35/9) = 72 s.\n72 s = 1.2 min.",
-    "exam": "CGL - 06 Dec 2022 - Shift 2"
+    "exam": "CGL - 06 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 143,
@@ -2527,7 +2669,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "240km",
     "solution": "Let AB = D km. First car takes D/20 h; second car takes D/30 h.\nThe second car starts 1.5 h later and arrives 2.5 h earlier, so D/20 − D/30 = 1.5 + 2.5 = 4.\nD(3 − 2)/60 = 4, so D/60 = 4.\nD = 240 km.",
-    "exam": "CGL - 03 Dec 2022 - Shift 1"
+    "exam": "CGL - 03 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 144,
@@ -2541,7 +2684,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "64",
     "solution": "Let the distance = x.\nTime for 60% at 60 km/h = 0.6x/60 = x/100.\nTime for 40% at 70 km/h = 0.4x/70 = x/175.\nAverage speed = x ÷ (x/100 + x/175) = 17500/275.\n≈ 63.6, i.e. about 64 km/h.",
-    "exam": "CHSL - 26 May 2022 - Shift 3"
+    "exam": "CHSL - 26 May 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 145,
@@ -2555,7 +2699,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5",
     "solution": "Ram's speed = 72 km/h, Shyam's speed = 90 km/h.\nDifference = 90 − 72 = 18 km/h.\nIn m/s: 18 × 1000/3600 = 5 m/s.",
-    "exam": "CHSL - 26 May 2022 - Shift 3"
+    "exam": "CHSL - 26 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 146,
@@ -2569,7 +2714,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "224",
     "solution": "Let the whole distance be 2D, so each half is D.\nTime for first half = D/21, time for second half = D/24.\nD/21 + D/24 = 10 ⇒ (8D + 7D)/168 = 10.\n15D = 1680 ⇒ D = 112.\nTotal distance = 2 × 112 = 224 km.",
-    "exam": "CHSL - 25 May 2022 - Shift 3"
+    "exam": "CHSL - 25 May 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 147,
@@ -2583,7 +2729,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "17",
     "solution": "Speed = 378/7 = 54 km/h.\nTime for 918 km = 918/54.\n= 17 hours.",
-    "exam": "CHSL - 25 May 2022 - Shift 3"
+    "exam": "CHSL - 25 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 148,
@@ -2597,7 +2744,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "51 93/97",
     "solution": "Time for first 75 km = 75/45 = 5/3 h.\nTime for next 45 km = 45/70 = 9/14 h.\nTotal time = 5/3 + 9/14 = (70 + 27)/42 = 97/42 h.\nTotal distance = 75 + 45 = 120 km.\nAverage speed = 120 ÷ (97/42) = 5040/97 = 51 93/97 km/h.",
-    "exam": "CHSL - 31 May 2022 - Shift 3"
+    "exam": "CHSL - 31 May 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 149,
@@ -2611,7 +2759,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50 km",
     "solution": "Let distance = D km and the on-time travel time = t.\nAt 40 km/h: D/40 = t + 25 min; at 50 km/h: D/50 = t + 10 min.\nSubtracting: D/40 − D/50 = 15 min = 1/4 h.\n(5D − 4D)/200 = 1/4 ⇒ D/200 = 1/4.\nD = 50 km.",
-    "exam": "CHSL - 24 May 2022 - Shift 1"
+    "exam": "CHSL - 24 May 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 150,
@@ -2625,7 +2774,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "19.2 km/h",
     "solution": "For equal distances, average speed = 2xy/(x + y).\nx = 24 km/h (A to B), y = 16 km/h (B to A).\nAverage = (2 × 24 × 16)/(24 + 16) = 768/40.\n= 19.2 km/h.",
-    "exam": "CHSL - 30 May 2022 - Shift 2"
+    "exam": "CHSL - 30 May 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 151,
@@ -2639,7 +2789,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "36 km",
     "solution": "Take the distances of Ravina and Suhel as 4x and 7x.\nSuhel's distance 7x = 63 ⇒ x = 9.\nRavina's distance = 4 × 9 = 36 km.",
-    "exam": "CHSL - 3 June 2022 - Shift 1"
+    "exam": "CHSL - 3 June 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 152,
@@ -2653,7 +2804,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "40 km/h",
     "solution": "Let AB = D km and return speed = x km/h; speed A to B = 60 km/h.\nAverage speed = 2D/(D/60 + D/x) = 48.\n⇒ 2/(1/60 + 1/x) = 48 ⇒ 1/60 + 1/x = 1/24.\n1/x = 1/24 − 1/60 = (5 − 2)/120 = 1/40.\nx = 40 km/h.",
-    "exam": "CHSL - 2 June 2022 - Shift 2"
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 153,
@@ -2667,7 +2819,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1 km 200 m",
     "solution": "108 km/h = 108 × 5/18 = 30 m/s.\nDistance = 30 × 40 = 1200 m.\n= 1 km 200 m.",
-    "exam": "CHSL - 2 June 2022 - Shift 2"
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 154,
@@ -2681,7 +2834,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "60 km",
     "solution": "Speeds are in ratio 60 : 45 = 4 : 3, so times are in ratio 3 : 4; let them be 3x and 4x.\nDifference 4x − 3x = 20 min ⇒ x = 20 min = 1/3 h.\nTime at 60 km/h = 3x = 1 h.\nDistance = 60 × 1 = 60 km.",
-    "exam": "CHSL - 3 June 2022 - Shift 2"
+    "exam": "CHSL - 3 June 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 155,
@@ -2695,7 +2849,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30 km/h",
     "solution": "Speed = 200/24 m/s = 25/3 m/s.\nConvert: 25/3 × 18/5 = 30 km/h.",
-    "exam": "CHSL - 2 June 2022 - Shift 3"
+    "exam": "CHSL - 2 June 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 156,
@@ -2709,7 +2864,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "57.5 km/h",
     "solution": "Distance in first hour = 1 × 50 = 50 km.\nDistance in next 3 hours = 3 × 60 = 180 km.\nTotal = 230 km in 4 hours.\nAverage speed = 230/4 = 57.5 km/h.",
-    "exam": "CHSL - 2 June 2022 - Shift 3"
+    "exam": "CHSL - 2 June 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 157,
@@ -2723,7 +2879,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "28.6",
     "solution": "Running: 20 km/h for 30 min = 1/2 h ⇒ 10 km.\nCycling: 32 km/h for 1 h 15 min = 5/4 h ⇒ 40 km.\nTotal distance = 50 km, total time = 1/2 + 5/4 = 7/4 h.\nAverage speed = 50 ÷ 7/4 = 200/7 ≈ 28.6 km/h.",
-    "exam": "CHSL - 3 June 2022 - Shift 3"
+    "exam": "CHSL - 3 June 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 158,
@@ -2737,7 +2894,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "72 km/h",
     "solution": "Bus is 20% faster, so scooter : bus = 5x : 6x.\nThe bus loses 10 min = 1/6 h, so its running time is 1/6 h less than the scooter's.\n60/5x − 60/6x = 1/6 ⇒ 12/x − 10/x = 1/6.\n2/x = 1/6 ⇒ x = 12.\nBus speed = 6 × 12 = 72 km/h.",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 159,
@@ -2751,7 +2909,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9 : 48 a.m.",
     "solution": "A takes 3 h (8 to 11 am), B takes 2 h (9 to 11 am).\nTake PQ = 6 km (LCM of 3 and 2): speed of A = 2 km/h, speed of B = 3 km/h.\nBy 9 am A has covered 2 km, leaving 4 km.\nThey now approach each other at 2 + 3 = 5 km/h.\nTime = 4/5 h = 48 min, so they cross at 9 : 48 am.",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 160,
@@ -2765,7 +2924,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "50 m/min",
     "solution": "Distance = 600 m, time = 12 min.\nSpeed = 600/12 = 50 m/min.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 161,
@@ -2779,7 +2939,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "600 km/h",
     "solution": "Speed = distance/time = 900/1.5.\n= 600 km/h.",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 162,
@@ -2793,7 +2954,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "25 minutes",
     "solution": "New speed is 5/7 of usual, so speeds are 7x : 5x and times are 5x : 7x.\nExtra time = 7x − 5x = 2x = 10 min.\nx = 5 min.\nUsual time = 5x = 25 minutes.",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 163,
@@ -2807,7 +2969,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "200 m",
     "solution": "72 km/h = 72 × 5/18 = 20 m/s.\nDistance in 10 s = 20 × 10 = 200 m.",
-    "exam": "MTS - 19 July 2022 - Shift 1"
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 164,
@@ -2821,7 +2984,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8.4 km",
     "solution": "Let distance = D km.\nTime gap between the two cases = 7 min early to 14 min late = 21 min = 21/60 h.\nD/8 − D/12 = 21/60 ⇒ D/24 = 7/20.\nD = 168/20 = 8.4 km.",
-    "exam": "MTS - 19 July 2022 - Shift 1"
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 165,
@@ -2835,7 +2999,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "20",
     "solution": "Total distance = 10 + 120 + 70 = 200 km.\nTotal time = 3 + 3 + 4 = 10 h.\nAverage speed = 200/10 = 20 km/h.",
-    "exam": "MTS - 19 July 2022 - Shift 2"
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 166,
@@ -2849,7 +3014,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50 km/h",
     "solution": "Let each bus run at X km/h; buses 30 min apart are X × 1/2 = X/2 km apart.\nZ moves opposite at 25 km/h, so relative speed = X + 25.\nZ closes the gap X/2 in 20 min: (X + 25) × 1/3 = X/2.\n2X + 50 = 3X ⇒ X = 50 km/h.",
-    "exam": "MTS - 19 July 2022 - Shift 3"
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 167,
@@ -2863,7 +3029,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2 : 18 p.m",
     "solution": "From 6:00 to 6:30 a.m. the first person covers 20 × 1/2 = 10 km.\nRemaining gap = 400 − 10 = 390 km.\nThey approach at 20 + 30 = 50 km/h.\nTime = 390/50 = 7.8 h = 7 h 48 min.\nMeeting time = 6:30 a.m. + 7 h 48 min = 2:18 p.m.",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 168,
@@ -2877,7 +3044,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "35 minutes",
     "solution": "At 5/6 of usual speed, time becomes 6/5 of usual time t.\nExtra time = 6t/5 − t = t/5 = 7 min.\nt = 35 minutes.",
-    "exam": "MTS - 21 July 2022 - Shift 1"
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 169,
@@ -2891,7 +3059,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "6",
     "solution": "5 min = 300 s.\nSpeed = 500/300 = 5/3 m/s.\nIn km/h: 5/3 × 18/5 = 6 km/h.",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 170,
@@ -2905,7 +3074,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "80 km",
     "solution": "Let each half be d km.\nd/10 + d/20 = 6 ⇒ 3d/20 = 6.\nd = 40.\nTotal length = 2 × 40 = 80 km.",
-    "exam": "MTS - 21 July 2022 - Shift 3"
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 171,
@@ -2919,7 +3089,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2 h",
     "solution": "Walking towards each other, relative speed = 6 + 8 = 14 km/h.\nTime = 28/14 = 2 h.",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 172,
@@ -2933,7 +3104,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5hours",
     "solution": "First car covers 30, 35, 40, 45, 50 km in successive hours.\nIn 5 hours it covers 30 + 35 + 40 + 45 + 50 = 200 km.\nSecond car at 40 km/h covers 40 × 5 = 200 km in 5 hours.\nSo both cover equal distance after 5 hours.",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 173,
@@ -2947,7 +3119,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "25.26 m/s",
     "solution": "Total distance = 20 m + 50 km = 50020 m.\nTime for 50 km at 100 km/h = 1/2 h = 30 min; total time = 3 + 30 = 33 min = 1980 s.\nAverage speed = 50020/1980 ≈ 25.26 m/s.",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 174,
@@ -2961,7 +3134,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1100 metres",
     "solution": "22 km/h = 22000 m per 60 min = 1100/3 m per min.\nDistance in 3 min = 1100/3 × 3 = 1100 m.",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 175,
@@ -2975,7 +3149,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "66.67 kmph",
     "solution": "Time for 30 km at 60 km/h = 1/2 h.\nTime for 20 km at 80 km/h = 1/4 h.\nTotal distance = 50 km, total time = 3/4 h.\nAverage speed = 50 ÷ 3/4 = 200/3 ≈ 66.67 km/h.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 176,
@@ -2989,7 +3164,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "12",
     "solution": "Gap between the two cycles = 24 × 15/60 = 6 km.\nLet the woman's speed be x km/h; she and the second cycle approach at (24 + x) km/h.\nThey close the 6 km gap in 10 min: (24 + x) × 10/60 = 6.\n24 + x = 36 ⇒ x = 12 km/h.",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 177,
@@ -3003,7 +3179,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "224",
     "solution": "Let total distance = D; each half is D/2.\nTime = (D/2)/21 + (D/2)/24 = D/42 + D/48.\nD/42 + D/48 = 10 ⇒ (8D + 7D)/336 = 10.\n15D = 3360 ⇒ D = 224 km.",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 178,
@@ -3017,7 +3194,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "20 km",
     "solution": "Let each half be d km.\nFirst half at 3 km/h takes d/3 h; second half at 6 km/h takes d/6 h.\nd/3 + d/6 = 5 ⇒ d/2 = 5 ⇒ d = 10.\nTotal distance = 2 × 10 = 20 km.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 179,
@@ -3031,7 +3209,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "40 sec",
     "solution": "Running towards each other, relative speed = 8 + 9 = 17 m/s.\nTime to meet = 680/17 = 40 s.",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 180,
@@ -3045,7 +3224,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "0.9km/hr",
     "solution": "Walking time = 1 h 40 min = 5/3 h ⇒ speed = 6 ÷ 5/3 = 3.6 km/h.\nRunning time = 1 h 20 min = 4/3 h ⇒ speed = 6 ÷ 4/3 = 4.5 km/h.\nDifference = 4.5 − 3.6 = 0.9 km/h.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 181,
@@ -3059,7 +3239,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "120 kmph",
     "solution": "Speed of car A = 90 ÷ 1.5 = 60 km/h.\nCar B is twice as fast: 2 × 60 = 120 km/h.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 182,
@@ -3073,7 +3254,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "40 kmph",
     "solution": "Speed of car A = 120 ÷ 1.5 = 80 km/h.\nCar B is half as fast: 80/2 = 40 km/h.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 183,
@@ -3087,7 +3269,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "200 km",
     "solution": "Let the actual distance = D km at 40 km/h; at 40 + 16 = 56 km/h he would cover D + 80 km in the same time.\nD/40 = (D + 80)/56.\n56D = 40D + 3200 ⇒ 16D = 3200.\nD = 200 km.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 184,
@@ -3101,7 +3284,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "22km/hr",
     "solution": "Speed of second bus = 270/15 = 18 km/h.\nFirst : second = 11 : 9.\nSpeed of first bus = 11/9 × 18 = 22 km/h.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 185,
@@ -3115,7 +3299,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "40 sec",
     "solution": "Perimeter of the square park = 4 × 50 = 200 m.\n18 km/h = 18 × 5/18 = 5 m/s.\nTime = 200/5 = 40 s.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 186,
@@ -3129,7 +3314,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "500 m",
     "solution": "90 km/h = 90 × 5/18 = 25 m/s.\nDistance in 20 s = 25 × 20 = 500 m.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 187,
@@ -3143,7 +3329,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3 hr 20 min",
     "solution": "Walk one way + ride one way = 4 h 30 min = 270 min.\nWalk both ways = 5 h 40 min = 340 min ⇒ one walk = 170 min.\nOne ride = 270 − 170 = 100 min.\nRide both ways = 200 min = 3 h 20 min.",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 188,
@@ -3157,7 +3344,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8",
     "solution": "Monday to Friday total = 3 + 4 + 3.5 + 5 + 4.5 = 20 km.\nFor an average of 4 km/day over 7 days, weekly total = 28 km.\nRequired on the remaining two days = 28 − 20 = 8 km.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 189,
@@ -3171,7 +3359,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "100 km",
     "solution": "Increasing speed by 10 km/h adds 20 km in the same time.\nSo time = 20/10 = 2 h.\nActual distance = 50 × 2 = 100 km.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 190,
@@ -3185,7 +3374,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "70.5",
     "solution": "Trains moving towards each other meet in 35 h, so relative speed = 3710/35 = 106 km/h.\nLet slower speed = x; faster = x + 35.\nx + x + 35 = 106 ⇒ 2x = 71 ⇒ x = 35.5.\nFaster train = 35.5 + 35 = 70.5 km/h.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 191,
@@ -3199,7 +3389,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "70",
     "solution": "Time gap between the two trips = 17.5 late to 17.5 early = 35 min = 35/60 h.\nDistance = (product of speeds ÷ difference of speeds) × time gap.\n= (20 × 24)/(24 − 20) × 35/60 = 120 × 35/60.\n= 70 km.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 192,
@@ -3213,7 +3404,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "66",
     "solution": "Time gap = 16.5 min late to 16.5 min early = 33 min = 33/60 h.\nDistance = (20 × 24)/(24 − 20) × 33/60.\n= 120 × 33/60 = 66 km.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 193,
@@ -3227,7 +3419,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7560",
     "solution": "Let total distance = x; each half is x/2.\nx/(2 × 84) + x/(2 × 90) = 87 ⇒ x/168 + x/180 = 87.\nLCM 2520: (15x + 14x)/2520 = 87 ⇒ 29x = 87 × 2520.\nx = 3 × 2520 = 7560 km.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 194,
@@ -3241,7 +3434,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "10296",
     "solution": "Time gap = 180 min late to 180 min early = 360 min = 6 h.\nDistance = (132 × 143)/(143 − 132) × 6.\n= (18876/11) × 6 = 1716 × 6.\n= 10296 km.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 195,
@@ -3255,7 +3449,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1357",
     "solution": "Let the travel time be x hours (same in both cases).\n59x − 55x = 92 ⇒ 4x = 92 ⇒ x = 23 h.\nDistance at 59 km/h = 59 × 23 = 1357 km.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 196,
@@ -3269,7 +3464,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "94.55",
     "solution": "Same distance both ways, so average speed = 2xy/(x + y).\n= (2 × 78 × 120)/(78 + 120) = 18720/198.\n≈ 94.55 km/h.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 197,
@@ -3283,7 +3479,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "48384",
     "solution": "Let the original speed = X km/h; reduced speed = X − 280 km/h.\nThe distance is the same: 27X = 32(X − 280).\n27X = 32X − 8960 ⇒ 5X = 8960 ⇒ X = 1792 km/h.\nDistance AB = 1792 × 27 = 48384 km.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 198,
@@ -3297,7 +3494,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "62",
     "solution": "Time gap = 15.5 min late to 15.5 min early = 31 min = 31/60 h.\nDistance = (20 × 24)/(24 − 20) × 31/60.\n= 120 × 31/60 = 62 km.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 199,
@@ -3311,7 +3509,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "7260",
     "solution": "Time gap = 150 min late to 150 min early = 300 min = 5 h.\nDistance = (121 × 132)/(132 − 121) × 5.\n= 11 × 132 × 5 = 7260 km.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 200,
@@ -3325,7 +3524,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1113",
     "solution": "Let the time be t hours (same in both cases).\n53t − 49t = 84 ⇒ 4t = 84 ⇒ t = 21 h.\nDistance at 53 km/h = 53 × 21 = 1113 km.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 201,
@@ -3339,7 +3539,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1 hour and 30 minutes",
     "solution": "Upstream speed = 3 km in 1 h = 3 km/h.\nDownstream speed = 1 km in 12 min = 1 × 60/12 = 5 km/h.\nBoat speed in still water = (5 + 3)/2 = 4 km/h.\nTime for 6 km in still water = 6/4 = 1.5 h = 1 hour 30 minutes.",
-    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1"
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 202,
@@ -3353,7 +3554,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6 km/h",
     "solution": "Let stream speed = x; downstream = 18 + x, upstream = 18 − x.\nSame distance, upstream time = 2 × downstream time, so speeds are in ratio 2 : 1.\n18 + x = 2(18 − x) ⇒ 3x = 18.\nx = 6 km/h.",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 203,
@@ -3367,7 +3569,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "25/8 km/h",
     "solution": "Let a = 1/(upstream speed), b = 1/(downstream speed).\n24a + 36b = 10 and 36a + 24b = 12.\nAdding: 60(a + b) = 22 ⇒ a + b = 11/30; subtracting: 12(a − b) = 2 ⇒ a − b = 1/6.\na = 4/15 ⇒ upstream = 15/4 km/h; b = 1/10 ⇒ downstream = 10 km/h.\nCurrent = (10 − 15/4)/2 = 25/8 km/h.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 204,
@@ -3381,7 +3584,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3 km/h",
     "solution": "Downstream speed = 2 km in 10 min = 12 km/h.\nUpstream speed = 12 km in 2 h = 6 km/h.\nStream speed = (12 − 6)/2 = 3 km/h.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 205,
@@ -3395,7 +3599,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4.5 km/h",
     "solution": "Upstream time = 4 × downstream time, so downstream speed = 4 × upstream speed.\n7.5 + x = 4(7.5 − x).\n5x = 30 − 7.5 = 22.5.\nx = 4.5 km/h.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 206,
@@ -3409,7 +3614,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9",
     "solution": "Let d = downstream speed, u = upstream speed.\n60/d + 40/u = 12.5 and 84/d + 63/u = 18.9.\nSolving (multiply first by 1.4 → 84/d + 56/u = 17.5, subtract): 7/u = 1.4 ⇒ u = 5.\nThen 60/d = 12.5 − 8 = 4.5 ⇒ d = 40/3.\nBoat speed = (40/3 + 5)/2 = 55/6 ≈ 9.17 ≈ 9 km/h.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 207,
@@ -3423,7 +3629,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "540",
     "solution": "Upstream speed = 45 − 15 = 30 km/h; downstream speed = 45 + 15 = 60 km/h.\nD/30 − D/60 = 9.\nD/60 = 9.\nD = 540 km.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 208,
@@ -3437,7 +3644,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6 h 10 min",
     "solution": "Let boat speed = 31k, current = 6k.\nDownstream speed = 37k, upstream speed = 25k.\nDistance = 37k × 25/6 (4 h 10 min = 25/6 h).\nReturn time = 37k × (25/6) ÷ 25k = 37/6 h.\n37/6 h = 6 h 10 min.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 209,
@@ -3451,7 +3659,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1/2",
     "solution": "Still-water speed = 20 km in 30 min = 40 km/h.\nDownstream speed = 125% of 40 = 50 km/h, so stream = 10 km/h.\nUpstream speed = 40 − 10 = 30 km/h.\nTime for 15 km upstream = 15/30 = 1/2 hour.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 210,
@@ -3465,7 +3674,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "15",
     "solution": "Upstream speed = 10 km in 50 min = 10 × 60/50 = 12 km/h.\nBoat speed = upstream speed + stream speed = 12 + 3.\nBoat speed = 15 km/h.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 211,
@@ -3479,7 +3689,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3",
     "solution": "Boat speed = 2(2/9) m/s = 20/9 × 18/5 = 8 km/h.\nSame distance: (8 + y) × 5 = (8 − y) × 11.\n40 + 5y = 88 − 11y ⇒ 16y = 48.\ny = 3 km/h.",
-    "exam": "CHSL - 4 Aug 2023 - Shift 4"
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 212,
@@ -3493,7 +3704,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5 hours",
     "solution": "Downstream speed = 17 + 5 = 22 km/h.\nTime = 110/22 = 5 hours.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 213,
@@ -3507,7 +3719,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9 km/h",
     "solution": "Downstream speed = 72/6 = 12 km/h.\nUpstream speed = 72/12 = 6 km/h.\nBoat speed = (12 + 6)/2 = 9 km/h.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 214,
@@ -3521,7 +3734,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "11.5 and 3.5",
     "solution": "Boat speed = (15 + 8)/2 = 11.5 km/h.\nStream speed = (15 − 8)/2 = 3.5 km/h.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 215,
@@ -3535,7 +3749,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "126 km",
     "solution": "Downstream speed = 20 + 8 = 28 km/h; upstream speed = 20 − 8 = 12 km/h.\nD/12 − D/28 = 6.\nD × (7 − 3)/84 = 6 ⇒ D × 4/84 = 6.\nD = 126 km.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 216,
@@ -3549,7 +3764,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "15 km/h",
     "solution": "Let stream speed = y.\n35/(20 + y) + 35/(20 − y) = 8.\n35 × 40 = 8(400 − y²) ⇒ 400 − y² = 175.\ny² = 225 ⇒ y = 15 km/h.\nCheck: 35/35 + 35/5 = 1 + 7 = 8 h.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 217,
@@ -3563,7 +3779,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "18 km/hr",
     "solution": "Upstream speed = boat speed − stream speed.\n= 44 − 26 = 18 km/hr.",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 218,
@@ -3577,7 +3794,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24 hours",
     "solution": "Downstream speed = 9 + 1.5 = 10.5 km/h; upstream speed = 9 − 1.5 = 7.5 km/h.\nTime = 105/10.5 + 105/7.5.\n= 10 + 14 = 24 hours.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 219,
@@ -3591,7 +3809,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4 : 1",
     "solution": "Upstream speed = 375/30 m/min; downstream speed = 375/18 m/min.\nRatio upstream : downstream = 18 : 30 = 3 : 5.\nBoat = (5 + 3)/2 = 4 parts, stream = (5 − 3)/2 = 1 part.\nRatio = 4 : 1.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 1"
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 220,
@@ -3605,7 +3824,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2.25",
     "solution": "Let boat speed = x and stream speed = y (km/h).\nDownstream: x + y = 12/4 = 3.\nUpstream: x − y = 6/4 = 3/2.\nAdd: 2x = 3 + 3/2 = 9/2.\nx = 9/4 = 2.25 km/h.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 4"
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 221,
@@ -3619,7 +3839,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "40 min",
     "solution": "Let boat speed = B, stream speed = S.\nGiven B = 1.5(B − S) ⇒ 0.5B = 1.5S ⇒ B = 3S.\nDownstream speed = 4S, time = 20 min = 1/3 h, so PQ = 4S/3.\nUpstream speed = B − S = 2S.\nTime = (4S/3) ÷ 2S = 2/3 h = 40 minutes.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 4"
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 222,
@@ -3633,7 +3854,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16 km/h and 4 km/h",
     "solution": "Let still-water speed = x, current = y.\nUpstream: x − y = 12; downstream: x + y = 20.\nAdd: 2x = 32 ⇒ x = 16 km/h.\ny = 20 − 16 = 4 km/h.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 3"
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 223,
@@ -3647,7 +3869,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4.5 km/h",
     "solution": "Downstream speed = 23 km/h, upstream speed = 14 km/h.\nStream speed = (downstream − upstream)/2.\n= (23 − 14)/2 = 9/2 = 4.5 km/h.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 224,
@@ -3661,7 +3884,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5.88 km/h",
     "solution": "Downstream speed = 525/250 = 2.1 m/s = 2.1 × 18/5 = 7.56 km/h.\nUpstream speed = 525/450 = 7/6 m/s = (7/6) × 18/5 = 4.2 km/h.\nStill-water speed = (7.56 + 4.2)/2.\n= 11.76/2 = 5.88 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 225,
@@ -3675,7 +3899,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2 km/h",
     "solution": "Let boat speed = x, stream speed = y.\nx + y = 16 and x − y = 12.\nAdd: 2x = 28 ⇒ x = 14.\ny = 16 − 14 = 2 km/h.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 226,
@@ -3689,7 +3914,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8.47 kmph",
     "solution": "Let still-water speed = x; stream = 2 km/h.\n40/(x − 2) + 40/(x + 2) = 10.\n40(x + 2) + 40(x − 2) = 10(x² − 4) ⇒ 80x = 10x² − 40.\nx² − 8x − 4 = 0 ⇒ x = (8 + √80)/2 = 4 + 2√5.\nx ≈ 4 + 4.47 = 8.47 km/h.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 227,
@@ -3703,7 +3929,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "13 hours 18 minutes",
     "solution": "Downstream speed = 15.5 + 4.5 = 20 km/h.\nUpstream speed = 15.5 − 4.5 = 11 km/h.\nTime = 76/20 + 104.5/11 = 3.8 + 9.5 = 13.3 h.\n0.3 h = 18 min, so 13 hours 18 minutes.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 228,
@@ -3717,7 +3944,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3 h 40 m",
     "solution": "Let stream speed = x; boat = 20 km/h.\n24/(20 − x) − 24/(20 + x) = 1/2 ⇒ 48x/(400 − x²) = 1/2.\nx² + 96x − 400 = 0 ⇒ (x − 4)(x + 100) = 0 ⇒ x = 4.\nNew boat speed 22: upstream 18 km/h, downstream 26 km/h.\nTime = 39/18 + 39/26 = 13/6 + 3/2 = 22/6 = 11/3 h.\n11/3 h = 3 h 40 min.",
-    "exam": "CGL - 11 April 2022 - Shift 1"
+    "exam": "CGL - 11 April 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 229,
@@ -3731,7 +3959,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7",
     "solution": "Boat speed = 9 km/h; let stream = x.\n44/(9 + x) + 35/(9 − x) = 9.\n44(9 − x) + 35(9 + x) = 9(81 − x²) ⇒ 711 − 9x = 729 − 9x².\n9x² − 9x − 18 = 0 ⇒ x² − x − 2 = 0 ⇒ x = 2.\nTime = 33/11 + 28/7 = 3 + 4 = 7 hours.",
-    "exam": "CGL - 11 April 2022 - Shift 3"
+    "exam": "CGL - 11 April 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 230,
@@ -3745,7 +3974,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7",
     "solution": "Let boat = x, stream = y.\n33/(x + y) + 35/(x − y) = 8 and 44/(x + y) + 28/(x − y) = 8.\nSubtracting: 11/(x + y) = 7/(x − y) ⇒ 11x − 11y = 7x + 7y ⇒ x = 9y/2.\nThen x + y = 11y/2, x − y = 7y/2; substituting gives 6/y + 10/y = 8 ⇒ y = 2, x = 9.\nTime = 55/11 + 14/7 = 5 + 2 = 7 hours.",
-    "exam": "CGL - 18 April 2022 - Shift 3"
+    "exam": "CGL - 18 April 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 231,
@@ -3759,7 +3989,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2.6",
     "solution": "Downstream speed = 56/3.5 = 16 km/h.\nTime for 41.6 km = 41.6/16.\n= 2.6 hours.",
-    "exam": "CGL - 18 April 2022 - Shift 1"
+    "exam": "CGL - 18 April 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 232,
@@ -3773,7 +4004,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "7.2",
     "solution": "Let distance = D, boat = S, river = R.\nD/(S + R) = 9 and D/(S − R) = 18 ⇒ (S + R)/(S − R) = 2.\nS + R = 2S − 2R ⇒ S = 3R.\nD = 9 × 4R = 36R.\nTime for 3/5 of D in still water = (36R × 3/5)/(3R) = 7.2 hours.",
-    "exam": "CGL - 01 Dec 2022 - Shift 2"
+    "exam": "CGL - 01 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 233,
@@ -3787,7 +4019,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20/27 m/sec",
     "solution": "Boat speed = 16/3 km/h; let stream = y, distance = D.\nUpstream time = 3 × downstream time ⇒ downstream speed = 3 × upstream speed.\n16/3 + y = 3(16/3 − y) = 16 − 3y.\n4y = 16 − 16/3 = 32/3 ⇒ y = 8/3 km/h.\nIn m/s: 8/3 × 5/18 = 20/27 m/s.",
-    "exam": "CGL - 05 Dec 2022 - Shift 2"
+    "exam": "CGL - 05 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 234,
@@ -3801,7 +4034,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5(5/27) km",
     "solution": "Boat = 22.5 km/h, stream = 12.5 km/h.\nDownstream speed = 35 km/h, upstream speed = 10 km/h.\nTotal time 40 min = 2/3 h: D/35 + D/10 = 2/3.\n(2D + 7D)/70 = 2/3 ⇒ 9D/70 = 2/3.\nD = 140/27 = 5 5/27 km.",
-    "exam": "CGL - 06 Dec 2022 - Shift 1"
+    "exam": "CGL - 06 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 235,
@@ -3815,7 +4049,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9",
     "solution": "Let stream speed = x; boat = 12 km/h.\n18/(12 + x) + 18/(12 − x) = 48/7.\nTry x = 9: 18/21 + 18/3 = 6/7 + 6 = 48/7. It fits.\nStream speed = 9 km/h.",
-    "exam": "CHSL - 26 May 2022 - Shift 1"
+    "exam": "CHSL - 26 May 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 236,
@@ -3829,7 +4064,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "105 km",
     "solution": "Upstream speed = 22 − 8 = 14 km/h; downstream = 22 + 8 = 30 km/h.\nLet distance = x: x/14 − x/30 = 4.\n(30x − 14x)/420 = 4 ⇒ 16x = 1680.\nx = 105 km.",
-    "exam": "CHSL - 3 June 2022 - Shift 3"
+    "exam": "CHSL - 3 June 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 237,
@@ -3843,7 +4079,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "15.5 Second",
     "solution": "Let stream = x, boat = 3x.\nDownstream speed = 4x, upstream speed = 2x.\nDownstream time 15.5 s ⇒ D = 62x.\nUpstream time = 62x/2x = 31 s.\nExtra time = 31 − 15.5 = 15.5 s.",
-    "exam": "CPO - 11 Nov 2022 - Shift 2"
+    "exam": "CPO - 11 Nov 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 238,
@@ -3857,7 +4094,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1(4/9) hours",
     "solution": "Downstream: 104/(x + y) = 8 ⇒ x + y = 13.\nStream y = 2 ⇒ boat x = 11 km/h.\nUpstream speed = 11 − 2 = 9 km/h.\nTime for 13 km = 13/9 = 1 4/9 hours.",
-    "exam": "CPO - 9 Nov 2022 - Shift 2"
+    "exam": "CPO - 9 Nov 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 240,
@@ -3871,7 +4109,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8 km/h",
     "solution": "Let boat = x, stream = y.\nUpstream: x − y = 4; downstream: x + y = 12.\nAdd: 2x = 16.\nx = 8 km/h.",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 241,
@@ -3885,7 +4124,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1 km/h",
     "solution": "Let boat = b, stream = c.\nDownstream: b + c = 18/4.5 = 4.\nUpstream: b − c = 7/3.5 = 2.\nAdd: 2b = 6 ⇒ b = 3.\nc = 4 − 3 = 1 km/h.",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 242,
@@ -3899,7 +4139,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "106 km",
     "solution": "Downstream speed 22 km/h, stream 1 km/h ⇒ boat B = 21 km/h.\nUpstream speed = 21 − 1 = 20 km/h.\nDownstream in 3 h: 22 × 3 = 66 km.\nUpstream in 2 h: 20 × 2 = 40 km.\nTotal = 66 + 40 = 106 km.",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 243,
@@ -3913,7 +4154,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3 km/h and 1.5 km/h",
     "solution": "Let boat = x, current = y.\nDownstream: x + y = 9/2 = 4.5.\nUpstream: x − y = 9/6 = 1.5.\nx = (4.5 + 1.5)/2 = 3 km/h.\ny = (4.5 − 1.5)/2 = 1.5 km/h.",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 244,
@@ -3927,7 +4169,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3 km/h",
     "solution": "Let boat = B, stream = C.\nDownstream: 2(B + C) = 20 ⇒ B + C = 10.\nUpstream: 5(B − C) = 20 ⇒ B − C = 4.\nSubtract: 2C = 6.\nC = 3 km/h.",
-    "exam": "MTS - 21 July 2022 - Shift 1"
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 245,
@@ -3941,7 +4184,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6 hours",
     "solution": "Boat : current = 20 : 4 ⇒ x = 5y.\nDownstream speed = 6y, upstream speed = 4y.\nSame distance: 6y × 4 = 4y × t.\nt = 24y/4y = 6 hours.",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 246,
@@ -3955,7 +4199,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 h 15 m",
     "solution": "Upstream speed = 14 − 2 = 12 km/h; distance = 12 × 3 = 36 km.\nDownstream speed = 14 + 2 = 16 km/h.\nTime = 36/16 = 2.25 h.\n= 2 hours 15 minutes.",
-    "exam": "CHSL - 6 Aug 2021 - Shift 1"
+    "exam": "CHSL - 6 Aug 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 247,
@@ -3969,7 +4214,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25",
     "solution": "Let upstream speed = u; downstream = 250% of u = 2.5u.\n80/(2.5u) + 50/u = 8.2.\n32/u + 50/u = 82/u = 8.2 ⇒ u = 10 km/h.\nDownstream speed = 2.5 × 10 = 25 km/h.",
-    "exam": "CHSL - 15 April 2021 - Shift 1"
+    "exam": "CHSL - 15 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 248,
@@ -3983,7 +4229,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8",
     "solution": "Let boat = x; current = 2 km/h.\n24/(x − 2) − 24/(x + 2) = 1.\n24 × 4 = x² − 4 ⇒ x² = 100 ⇒ x = 10.\nUpstream speed = 10 − 2 = 8 km/h.",
-    "exam": "GD Con - 26 Nov 2021 - Shift 2"
+    "exam": "GD Con - 26 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 249,
@@ -3997,7 +4244,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4",
     "solution": "Let a = 1/(upstream speed), b = 1/(downstream speed).\n10a + 12b = 4 and 7.5a + 7b = 2.75.\nMultiply the second by 4/3: 10a + (28/3)b = 11/3.\nSubtract: (12 − 28/3)b = 4 − 11/3 ⇒ (8/3)b = 1/3 ⇒ b = 1/8.\n10a = 4 − 12/8 = 2.5 ⇒ a = 1/4.\nUpstream speed = 4 km/h (downstream 8 km/h).",
-    "exam": "GD Con - 24 Nov 2021 - Shift 1"
+    "exam": "GD Con - 24 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 250,
@@ -4011,7 +4259,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30",
     "solution": "Stream = 5 km/h; let boat = x; total time 52 min = 13/15 h.\n10/(x − 5) + 11/(x + 5) = 13/15 ⇒ (21x − 5)/(x² − 25) = 13/15.\n315x − 75 = 13x² − 325 ⇒ 13x² − 315x − 250 = 0.\n(x − 25)(13x + 10) = 0 ⇒ x = 25.\nDownstream speed = 25 + 5 = 30 km/h.",
-    "exam": "GD Con - 16 Nov 2021 - Shift 3"
+    "exam": "GD Con - 16 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 251,
@@ -4025,7 +4274,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "10",
     "solution": "Distance to cover = 310 + 330 + 160 = 800 m.\nMoving towards each other, relative speed = 130 + 158 = 288 km/h.\n288 km/h = 288 × 5/18 = 80 m/s.\nTime = 800/80 = 10 seconds.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 252,
@@ -4039,7 +4289,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50 seconds",
     "solution": "Distance = train + platform = 255 + 745 = 1000 m.\nSpeed = 72 × 5/18 = 20 m/s.\nTime = 1000/20 = 50 seconds.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 253,
@@ -4053,7 +4304,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "99 km/h",
     "solution": "Times: 60/80 = 3/4 h, 100/90 = 10/9 h, 140/120 = 7/6 h.\nTotal time = 3/4 + 10/9 + 7/6 = 109/36 h.\nTotal distance = 60 + 100 + 140 = 300 km.\nAverage speed = 300 ÷ 109/36 = 10800/109 ≈ 99.08 km/h ≈ 99 km/h.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 254,
@@ -4067,7 +4319,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "68",
     "solution": "Speed = 850/45 m/s = 170/9 m/s.\nIn km/h: 170/9 × 18/5 = 68 km/h.\nSo in one hour the train covers 68 km.",
-    "exam": "CPO - 28 Jun 2024 - Shift 2"
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 255,
@@ -4081,7 +4334,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "65.04 km/h",
     "solution": "Total distance = 1200 + 1600 + 1000 + 200 = 4000 km.\nTimes: 1200/80 = 15 h, 1600/40 = 40 h, 1000/400 = 2.5 h, 200/50 = 4 h.\nTotal time = 61.5 h.\nAverage speed = 4000/61.5 ≈ 65.04 km/h.",
-    "exam": "CPO - 28 Jun 2024 - Shift 2"
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 256,
@@ -4095,7 +4349,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "60 s",
     "solution": "Distance = 900 + 900 = 1800 m.\nSpeed = 108 × 5/18 = 30 m/s.\nTime = 1800/30 = 60 s.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 257,
@@ -4109,7 +4364,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "86 s",
     "solution": "Same direction, so relative speed = 144 − 108 = 36 km/h = 10 m/s.\nDistance = 320 + 540 = 860 m.\nTime = 860/10 = 86 s.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 258,
@@ -4123,7 +4379,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "250",
     "solution": "Same direction, so relative speed = 70 − 34 = 36 km/h = 10 m/s.\nIn 25 s the faster train gains 10 × 25 = 250 m.\nThis equals the sum of both lengths = 250 m.",
-    "exam": "CGL - 18 July 2023 - Shift 3"
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 259,
@@ -4137,7 +4394,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "90sec",
     "solution": "Same direction, so relative speed = 50 − 40 = 10 km/h = 25/9 m/s.\nDistance = 130 + 120 = 250 m.\nTime = 250 ÷ 25/9 = 90 seconds.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 260,
@@ -4151,7 +4409,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "29 13/18",
     "solution": "Total distance = 700 + 1012 = 1712 km.\nTotal time = 5 + 11 = 16 h.\nAverage speed = 1712/16 = 107 km/h.\nIn m/s: 107 × 5/18 = 535/18 = 29 13/18 m/s.",
-    "exam": "CGL - 18 July 2023 - Shift 4"
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 261,
@@ -4165,7 +4424,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "11 p.m.",
     "solution": "From 6 p.m. to 8 p.m. the first train covers 75 × 2 = 150 km.\nRemaining gap = 690 − 150 = 540 km.\nRelative speed towards each other = 75 + 105 = 180 km/h.\nTime to meet = 540/180 = 3 h after 8 p.m., i.e. 11 p.m.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 262,
@@ -4179,7 +4439,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "84",
     "solution": "Let train speed = x km/h; relative speed with the man = (x − 12) km/h.\nRelative speed needed = 130 ÷ 6.5 = 20 m/s = 20 × 18/5 = 72 km/h.\nx − 12 = 72, so x = 84 km/h.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 263,
@@ -4193,7 +4454,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "200",
     "solution": "Let length of A = L m and speed = S m/s; speed of B = 36 × 5/18 = 10 m/s.\nCrossing B (opposite direction): (L + 300)/(S + 10) = 15, so L = 15S − 150.\nCrossing stationary C: (L + 500)/S = 30, so L = 30S − 500.\n15S − 150 = 30S − 500 gives S = 70/3 m/s.\nL = 15 × 70/3 − 150 = 200 m.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 264,
@@ -4207,7 +4469,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "72 km/h",
     "solution": "Distance = 350 + 1250 = 1600 m.\nSpeed = 1600/80 = 20 m/s.\nIn km/h: 20 × 18/5 = 72 km/h.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 265,
@@ -4221,7 +4484,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "90",
     "solution": "Same direction, so relative speed = 68 − 50 = 18 km/h = 5 m/s.\nDistance = 200 + 250 = 450 m.\nTime = 450/5 = 90 seconds.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 266,
@@ -4235,7 +4499,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5 hours",
     "solution": "Let original time = t h; original speed = 1000/t, new speed = 1000/(t + 3).\n1000/t − 1000/(t + 3) = 75.\n3000 = 75t(t + 3), so t² + 3t − 40 = 0.\n(t + 8)(t − 5) = 0, so t = 5 hours.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 267,
@@ -4249,7 +4514,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "110",
     "solution": "First leg: 540 km in 240 min = 4 h.\nSecond leg: 90 km/h for 5 h = 450 km.\nTotal distance = 540 + 450 = 990 km.\nTotal time = 4 + 5 = 9 h.\nAverage speed = 990 ÷ 9 = 110 km/h.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 268,
@@ -4263,7 +4529,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "61.2",
     "solution": "To clear the tunnel the train covers its own length plus the tunnel: 180 + 500 = 680 m.\nSpeed = 680 ÷ 40 = 17 m/s.\nIn km/h: 17 × 18/5 = 61.2 km/h.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 269,
@@ -4277,7 +4544,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "40",
     "solution": "Let the slow local's speed be s km/h; the fast local's speed is s + 10.\n45 min = 3/4 h, so 150/s − 150/(s + 10) = 3/4.\n150 × 10/(s(s + 10)) = 3/4, so s(s + 10) = 2000.\ns² + 10s − 2000 = 0, i.e. (s + 50)(s − 40) = 0.\ns = 40 km/h.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 270,
@@ -4291,7 +4559,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "80",
     "solution": "Opposite directions, so relative speed = 62 + 55 = 117 km/h = 117 × 5/18 = 32.5 m/s.\nDistance to fully pass each other = gap + both lengths = 1050 + 850 + 700 = 2600 m.\nTime = 2600 ÷ 32.5 = 80 s.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 271,
@@ -4305,7 +4574,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "63 1/13 Km/h",
     "solution": "Distances: 90 × 10/60 = 15 km, 60 × 25/60 = 25 km, 15 × 4/60 = 1 km.\nTotal distance = 41 km.\nTotal time = 10 + 25 + 4 = 39 min = 39/60 h.\nAverage speed = 41 × 60/39 = 820/13 = 63 1/13 km/h.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 4"
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 272,
@@ -4319,7 +4589,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "40",
     "solution": "Opposite directions: relative speed = 68 + 40 = 108 km/h = 108 × 5/18 = 30 m/s.\nDistance = sum of lengths = 550 + 650 = 1200 m.\nTime = 1200 ÷ 30 = 40 s.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 4"
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 273,
@@ -4333,7 +4604,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8 min",
     "solution": "Stoppages reduce the speed by 75 − 65 = 10 km/h.\nThat 10 km is distance the train would have covered at 75 km/h in the lost time.\nStop time per hour = 10/75 × 60 = 8 min.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 4"
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 274,
@@ -4347,7 +4619,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "73.92 km/h",
     "solution": "Equal distance each way, so average speed = 2ab/(a + b).\n= 2 × 84 × 66/(84 + 66) = 11088/150.\n= 73.92 km/h.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 2"
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 275,
@@ -4361,7 +4634,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "11:00 A.M.",
     "solution": "Train A starts at 7:00 and runs alone for 1 h, covering 20 km.\nRemaining gap at 8:00 = 155 − 20 = 135 km.\nMoving towards each other, relative speed = 20 + 25 = 45 km/h.\nTime to meet = 135 ÷ 45 = 3 h.\nThey meet at 8:00 + 3 h = 11:00 A.M.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 4"
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 276,
@@ -4375,7 +4649,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "54 km/h",
     "solution": "Distance to cross the platform = 90 + 210 = 300 m.\nSpeed = 300 ÷ 20 = 15 m/s.\nIn km/h: 15 × 18/5 = 54 km/h.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 1"
+    "exam": "GD Con - 24 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 277,
@@ -4389,7 +4664,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "10.5 seconds",
     "solution": "Opposite directions: relative speed = 56 + 76 = 132 km/h = 132 × 5/18 = 110/3 m/s.\nDistance = 190 + 195 = 385 m.\nTime = 385 ÷ (110/3) = 385 × 3/110 = 10.5 s.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 1"
+    "exam": "GD Con - 24 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 278,
@@ -4403,7 +4679,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "52 seconds",
     "solution": "Let each train's length be L m.\nSpeeds: L/13 and L/26 m/s.\nSame direction: relative speed = L/13 − L/26 = L/26.\nDistance to cross = 2L.\nTime = 2L ÷ (L/26) = 52 s.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 3"
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 279,
@@ -4417,7 +4694,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 : 1",
     "solution": "Let speeds be x and y m/s; lengths are 30x and 15y (time to pass a standing man).\nCrossing each other in opposite directions: 30x + 15y = 25(x + y).\n5x = 10y, so x/y = 2.\nRatio of speeds = 2 : 1.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 3"
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 280,
@@ -4431,7 +4709,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8 : 56 a.m",
     "solution": "First train takes 4 h (6 to 10 a.m.); second takes 3.5 h (8 to 11:30 a.m.).\nTake the distance as 56 km: speeds are 56/4 = 14 km/h and 56/3.5 = 16 km/h.\nBy 8 a.m. the first train has gone 2 × 14 = 28 km, leaving 28 km.\nRelative speed = 14 + 16 = 30 km/h, so meeting time = 28/30 h = 56 min.\nThey meet at 8:56 a.m.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 2"
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 281,
@@ -4445,7 +4724,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2100 km",
     "solution": "Both start together; distances covered by meeting time t are 80t and 95t.\nThe faster one has gone 180 km more: 95t − 80t = 180, so t = 12 h.\nTotal distance = (80 + 95) × 12 = 175 × 12 = 2100 km.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 282,
@@ -4459,7 +4739,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "898.18 km",
     "solution": "By 12:00 P.M. the first train has a 2 h head start: 65 × 2 = 130 km.\nSame direction: relative speed = 76 − 65 = 11 km/h.\nTime to catch up = 130/11 h.\nDistance covered by the second train = 76 × 130/11 = 9880/11 ≈ 898.18 km.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 283,
@@ -4473,7 +4754,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7.2 sec",
     "solution": "Speed = 100 km/h = 100 × 5/18 = 250/9 m/s.\nTo pass a man the train covers its length, 200 m.\nTime = 200 ÷ (250/9) = 200 × 9/250 = 7.2 s.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 284,
@@ -4487,7 +4769,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "43.2 km",
     "solution": "Speed = 6 m/s = 6 × 18/5 = 21.6 km/h.\nDistance = 21.6 × 2 = 43.2 km.",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 285,
@@ -4501,7 +4784,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "360 km/h",
     "solution": "Let the train's length be x m.\nPole: speed = x/20; bridge: speed = (x + 1200)/32.\nx/20 = (x + 1200)/32 gives 32x = 20x + 24000, so x = 2000 m.\nSpeed = 2000 ÷ 20 = 100 m/s.\nIn km/h: 100 × 18/5 = 360 km/h.",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 286,
@@ -4515,7 +4799,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "48 s",
     "solution": "Speed = 45 × 5/18 = 12.5 m/s.\nDistance = train length = 600 m.\nTime = 600 ÷ 12.5 = 48 s.",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 287,
@@ -4529,7 +4814,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "350 m",
     "solution": "Speed = 36 × 5/18 = 10 m/s.\nDistance in 55 s = 10 × 55 = 550 m = train + bridge.\nBridge length = 550 − 200 = 350 m.",
-    "exam": "MTS - 19 July 2022 - Shift 2"
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 288,
@@ -4543,7 +4829,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "50 km/h",
     "solution": "Let the initial speed be X km/h; distance = 3X.\nAt X + 10 the journey takes 30 min less = 5/2 h.\n3X = (X + 10) × 5/2, so 6X = 5X + 50.\nX = 50 km/h.",
-    "exam": "MTS - 19 July 2022 - Shift 3"
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 289,
@@ -4557,7 +4844,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "90Km/hr",
     "solution": "Distance = train + tunnel = 500 + 1000 = 1500 m.\nTime = 1 min = 60 s, so speed = 1500 ÷ 60 = 25 m/s.\nIn km/h: 25 × 18/5 = 90 km/h.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 290,
@@ -4571,7 +4859,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "375 m",
     "solution": "Train speed = 90 × 5/18 = 25 m/s; bike speed = 36 × 5/18 = 10 m/s.\nOvertaking means same direction: relative speed = 25 − 10 = 15 m/s.\nTrain length = 15 × 25 = 375 m.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 291,
@@ -4585,7 +4874,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "561",
     "solution": "Let the train's length be L m; the speed is the same in both cases.\nL/51 = (L + 121)/62.\n62L = 51L + 6171, so 11L = 6171.\nL = 561 m.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 292,
@@ -4599,7 +4889,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "572",
     "solution": "Let the train's length be x m.\nEqual speed: x/52 = (x + 99)/61.\n61x = 52x + 5148, so 9x = 5148.\nx = 572 m.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 293,
@@ -4613,7 +4904,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "795",
     "solution": "In the first 45 min the train from A covers 212 × 3/4 = 159 km.\nRemaining gap = 855 − 159 = 696 km.\nRelative speed = 212 + 20 = 232 km/h, so they meet after 696/232 = 3 h.\nDistance from A = 159 + 212 × 3 = 795 km.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 294,
@@ -4627,7 +4919,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "408",
     "solution": "Same direction: relative speed = 130 − 100 = 30 km/h = 30 × 5/18 = 25/3 m/s.\nDistance = 1750 + 1650 = 3400 m.\nTime = 3400 ÷ (25/3) = 408 s.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 295,
@@ -4641,7 +4934,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3405",
     "solution": "Speed = 234 × 5/18 = 65 m/s.\nDistance in 67 s = 65 × 67 = 4355 m = train + tunnel.\nTunnel length = 4355 − 950 = 3405 m.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 296,
@@ -4655,7 +4949,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "825",
     "solution": "In the first 45 min the train from A covers 220 × 3/4 = 165 km.\nRemaining gap = 855 − 165 = 690 km.\nRelative speed = 220 + 10 = 230 km/h, so they meet after 690/230 = 3 h.\nDistance from A = 165 + 220 × 3 = 825 km.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 297,
@@ -4669,7 +4964,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9408",
     "solution": "Let the one-way distance be D km.\nD/96 + D/98 = 194.\nD × (98 + 96)/(96 × 98) = 194, i.e. D × 194/9408 = 194.\nD = 9408 km.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 298,
@@ -4683,7 +4979,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "7568",
     "solution": "Let the one-way distance be x km.\nx/86 + x/88 = 174.\nx × 174/(86 × 88) = 174.\nx = 86 × 88 = 7568 km.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 299,
@@ -4697,7 +4994,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "7920 km",
     "solution": "Let the one-way distance be X km.\nX/88 + X/90 = 178.\nX × 178/(88 × 90) = 178.\nX = 88 × 90 = 7920 km.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 300,
@@ -4711,7 +5009,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "68.5",
     "solution": "Moving towards each other, relative speed = 3502 ÷ 34 = 103 km/h.\nLet the slower speed be X; the faster is X + 34.\n2X + 34 = 103, so X = 34.5.\nFaster train = 34.5 + 34 = 68.5 km/h.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 301,
@@ -4725,7 +5024,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5:36 p.m.",
     "solution": "In the 12 minutes before the chase begins, the robber covers 10 × 12/60 = 2 km.\nThe policeman gains at 15 − 10 = 5 km/h.\nTime to close 2 km = 2/5 h = 24 minutes.\nCatch time = 5:12 p.m. + 24 min = 5:36 p.m.",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 302,
@@ -4739,7 +5039,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3 9/25",
     "solution": "Relative speed = 12 − 7 = 5 km/h = 5 × 5/18 = 25/18 m/s.\nTime = 280 ÷ (25/18) = 201.6 s.\nIn minutes: 201.6/60 = 3.36 = 3 9/25 minutes.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 303,
@@ -4753,7 +5054,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "11 minutes 15 seconds",
     "solution": "Ram gains 50 − 30 = 20 m every minute.\nGap to close = 225 m.\nTime = 225/20 = 11.25 min = 11 minutes 15 seconds.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 304,
@@ -4767,7 +5069,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15",
     "solution": "Both start together in the same direction.\nThey are together at the start again when the faster one has gained a whole lap (and both are at the start).\nRelative speed = 30 − 25 = 5 km/h.\nTime = 75/5 = 15 hours (also LCM of lap times 2.5 h and 3 h = 15 h).",
-    "exam": "CGL - 14 July 2023 - Shift 2"
+    "exam": "CGL - 14 July 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 305,
@@ -4781,7 +5084,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "600",
     "solution": "Relative speed = 8 − 6 = 2 km/h.\nTime to close 200 m = 0.2/2 = 0.1 h.\nDistance run by thief = 6 × 0.1 = 0.6 km = 600 m.",
-    "exam": "CGL - 17 July 2023 - Shift 2"
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 306,
@@ -4795,7 +5099,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5",
     "solution": "Relative speed = 10 − 8 = 2 km/h.\nTime to close 1.25 km = 1.25/2 = 0.625 h.\nThief's distance = 8 × 0.625 = 5 km.",
-    "exam": "CGL - 14 July 2023 - Shift 4"
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 307,
@@ -4809,7 +5114,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1600m",
     "solution": "Relative speed = 40 − 32 = 8 km/h.\nTime to close 0.4 km = 0.4/8 = 0.05 h.\nThief's distance = 32 × 0.05 = 1.6 km = 1600 m.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 308,
@@ -4823,7 +5129,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "18",
     "solution": "Relative speed = 10 − 8 = 2 km/h.\nTime to close 0.6 km = 0.6/2 = 0.3 h.\n0.3 h = 18 minutes.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 309,
@@ -4837,7 +5144,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "150 m",
     "solution": "When X finishes 1500 m, Y has run 1400 m and Z 1260 m.\nRatio Y : Z = 1400 : 1260 = 10 : 9.\nWhen Y runs 1500 m, Z runs 1500 × 9/10 = 1350 m.\nY beats Z by 1500 − 1350 = 150 m.",
-    "exam": "CGL - 18 July 2023 - Shift 3"
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 310,
@@ -4851,7 +5159,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4000 sec",
     "solution": "A (faster) needs 18000/800 = 22.5 rounds, taking 22.5 × 200 = 4500 s.\nSpeeds: A = 4 m/s, B = 3.2 m/s; A gains a full lap every 800/0.8 = 1000 s.\nMeetings occur at 1000, 2000, 3000, 4000 s.\nThe next would be 5000 s, after A has finished, so the last meeting is at 4000 s.",
-    "exam": "CGL - 17 July 2023 - Shift 4"
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 311,
@@ -4865,7 +5174,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "256m",
     "solution": "Speed ratio Ashok : Bharat = 8/3 : 1 = 8 : 3.\nIn the time Ashok runs 8 m, Bharat runs 3 m, so Ashok gains 5 m.\nTo gain 160 m, Ashok must run 160 × 8/5 = 256 m.\nSo the winning post is 256 m away.",
-    "exam": "CGL - 19 July 2023 - Shift 4"
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 312,
@@ -4879,7 +5189,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "198seconds",
     "solution": "Q's time for 400 m = 400/2 = 200 s.\nQ started 2 s earlier, and both finished together.\nP's time = 200 − 2 = 198 s.",
-    "exam": "CGL - 20 July 2023 - Shift 3"
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 313,
@@ -4893,7 +5204,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "325 m",
     "solution": "Mohan's speed = 1170/90 = 13 m/s.\nIn Raman's 65 s, Mohan covers 65 × 13 = 845 m.\nMargin = 1170 − 845 = 325 m.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 314,
@@ -4907,7 +5219,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "480 seconds",
     "solution": "Same direction, so relative speed = 27 − 18 = 9 km/h = 9 × 5/18 = 2.5 m/s.\nFirst meeting when the faster gains one full lap of 1200 m.\nTime = 1200/2.5 = 480 s.",
-    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 315,
@@ -4921,7 +5234,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8",
     "solution": "Track = 1.2 km; speeds 18 km/h and 27 km/h, same direction.\nTime per lap: Zeenat = 1.2/18 h = 4 min, Nasreen = 1.2/27 h = 8/3 min.\nThey are together at the start again after LCM(4, 8/3) = 8 min.\n(Same as track ÷ relative speed = 1.2/9 h = 8 min.)\nAnswer: 8 minutes.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 316,
@@ -4935,7 +5249,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "15 km/h",
     "solution": "Race = 5000 m; T starts 500 m ahead, so T runs 4500 m and S runs 5000 m.\nBoth finish together, so speeds are in the ratio of distances.\nSpeed of S / 13.5 = 5000/4500 = 10/9.\nSpeed of S = 13.5 × 10/9 = 15 km/h.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 317,
@@ -4949,7 +5264,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "40 metres",
     "solution": "Track = 1000 m; P takes 120 s, Q takes 125 s.\nQ's speed = 1000/125 = 8 m/s.\nWhen P finishes, Q still needs 125 − 120 = 5 s.\nDistance Q is behind = 8 × 5 = 40 m.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 318,
@@ -4963,7 +5279,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "250 m",
     "solution": "Let Rekha's speed = 4x, so Reema's speed = 5x (5/4 times).\nRekha has a 50 m lead; let Reema cover y m when they meet, so Rekha covers y − 50.\nSame time: 5x/4x = y/(y − 50).\n5y − 250 = 4y, so y = 250.\nThey meet 250 m from the start.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 319,
@@ -4977,7 +5294,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "24minutes",
     "solution": "Gap = 288 m; inspector 42 m/min, thief 30 m/min.\nRelative speed = 42 − 30 = 12 m/min.\nTime to catch = 288/12 = 24 minutes.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 320,
@@ -4991,7 +5309,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "50",
     "solution": "Speed = 750/54 m/s.\nIn km/h: (750/54) × 18/5 = 50.\nAnswer: 50 km/h.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 321,
@@ -5005,7 +5324,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "120 m",
     "solution": "Race = 1200 m; Rakesh takes 36 s, Rajesh takes 40 s.\nRajesh's speed = 1200/40 = 30 m/s.\nWhen Rakesh finishes, Rajesh still needs 40 − 36 = 4 s.\nDistance = 30 × 4 = 120 m, so Rakesh wins by 120 m.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 322,
@@ -5019,7 +5339,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "200 s",
     "solution": "Track = 400 m; speeds 16 and 10.\nLap times: 400/16 = 25 s and 400/10 = 40 s.\nFirst time both are at the start together = LCM(25, 40) = 200 s.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 2"
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 323,
@@ -5033,7 +5354,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "235 m",
     "solution": "In 1000 m: Saloni : Shweta = 1000 : 900 = 10 : 9.\nShweta : Sonam = 1000 : 850 = 20 : 17.\nCombine: Saloni : Shweta : Sonam = 200 : 180 : 153.\nWhen Saloni runs 1000 m, Sonam runs 153 × 5 = 765 m.\nSaloni beats Sonam by 1000 − 765 = 235 m.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 4"
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 324,
@@ -5047,7 +5369,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1750 m",
     "solution": "Race = 4 km. A beats B by 1 km, so A : B = 4 : 3.\nB beats C by 1 km, so B : C = 4 : 3.\nA : B : C = 16 : 12 : 9.\nWhen A runs 4000 m, C runs 4000 × 9/16 = 2250 m.\nA beats C by 4000 − 2250 = 1750 m.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 4"
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 325,
@@ -5061,7 +5384,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "300 m",
     "solution": "Arvind's speed is 5/4 of Bhanu's, so Arvind runs 5 m while Bhanu runs 4 m.\nArvind gains 1 m for every 5 m he runs.\nTo make up the 60 m lead he must gain 60 m.\nArvind's distance = 60 × 5 = 300 m from the start.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 3"
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 326,
@@ -5075,7 +5399,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1.8 kmph",
     "solution": "Race = 500 m; P's speed = 2 km/h = 2 × 5/18 = 5/9 m/s.\nP's time = 500 ÷ (5/9) = 900 s.\nQ has a 20 m start, so Q runs 480 m, and takes 60 s longer: 960 s.\nQ's speed = 480/960 = 1/2 m/s.\nIn km/h: 1/2 × 18/5 = 1.8 km/h.",
-    "exam": "GD Con - 16 jan 2023 - Shift 4"
+    "exam": "GD Con - 16 jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 327,
@@ -5089,7 +5414,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "135 sec",
     "solution": "Opposite directions: relative speed = 23 + 49 = 72 km/h.\n72 km/h = 72 × 5/18 = 20 m/s.\nTrack = 2700 m.\nTime to meet = 2700/20 = 135 s.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 2"
+    "exam": "GD Con - 16 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 328,
@@ -5103,7 +5429,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "16.36",
     "solution": "Let each lap be x m, run at 10, 20 and 30 m/s.\nTimes: x/10 + x/20 + x/30 = 11x/60.\nAverage speed = 3x ÷ (11x/60) = 180/11.\n= 16.36 m/s.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 4"
+    "exam": "GD Con - 17 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 329,
@@ -5117,7 +5444,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "240 metres",
     "solution": "Let race length = x m. When Aman finishes, Ramesh has run x − 48 and Naresh x − 68.\nSo Ramesh : Naresh = (x − 48)/(x − 68).\nRamesh beats Naresh by 25 m, so Ramesh : Naresh = x/(x − 25).\n(x − 48)(x − 25) = x(x − 68).\nx² − 73x + 1200 = x² − 68x, so 5x = 1200.\nx = 240 m.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 4"
+    "exam": "GD Con - 17 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 330,
@@ -5131,7 +5459,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "In 125 seconds",
     "solution": "Same direction: relative speed = 90 − 72 = 18 km/h.\n18 km/h = 18 × 5/18 = 5 m/s.\nTrack = 625 m.\nTime to meet = 625/5 = 125 s.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 2"
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 331,
@@ -5145,7 +5474,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "40 m",
     "solution": "A runs 1000 m in 4 min = 240 s.\nB runs 1000 m in 4 min 10 s = 250 s, so B's speed = 1000/250 = 4 m/s.\nWhen A finishes, B still needs 250 − 240 = 10 s.\nA beats B by 4 × 10 = 40 m.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 2"
+    "exam": "GD Con - 24 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 332,
@@ -5159,7 +5489,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "240 sec",
     "solution": "Track = 1200 m; same direction.\nRelative speed = 45 − 27 = 18 km/h = 5 m/s.\nFirst meeting = 1200/5 = 240 s.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 3"
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 333,
@@ -5173,7 +5504,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "27 m",
     "solution": "Race = 117 m. Let B's speed = x, so A's speed = 1.3x = 13x/10.\nWith a head start d, B runs 117 − d in the same time A runs 117.\n117 ÷ (13x/10) = (117 − d)/x.\n90 = 117 − d.\nd = 27 m.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 4"
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 334,
@@ -5187,7 +5519,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "500 sec",
     "solution": "Track = 500 m; speeds 4 m/s and 5 m/s, same direction.\nLap times: 500/4 = 125 s and 500/5 = 100 s.\nFirst time both are at the start together = LCM(125, 100) = 500 s.\n(Also track ÷ relative speed = 500/1 = 500 s.)",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 335,
@@ -5201,7 +5534,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4 m",
     "solution": "All three run in the same direction from the same point.\nC gains on A at 8 − 5 = 3 m/s, so they are 6 m apart after 6/3 = 2 s.\nA gains on B at 5 − 3 = 2 m/s.\nIn 2 s, the gap between A and B = 2 × 2 = 4 m.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 1"
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 337,
@@ -5215,7 +5549,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "800",
     "solution": "Track = 5000 m; speeds 36 and 54 km/h.\nOpposite: 36 + 54 = 90 km/h = 25 m/s; first meeting = 5000/25 = 200 s.\nSame direction: 54 − 36 = 18 km/h = 5 m/s; first meeting = 5000/5 = 1000 s.\nDifference = 1000 − 200 = 800 s.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 338,
@@ -5229,7 +5564,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "In 25seconds",
     "solution": "Track = 625 m; X at 36 km/h, Y at 54 km/h, opposite directions.\nRelative speed = 90 km/h = 25 m/s.\nFirst meeting = 625/25 = 25 s.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 339,
@@ -5243,7 +5579,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "35.2 km/h",
     "solution": "In 1000 m, John beats Khan by 120 m, so Khan runs 880 m while John runs 1000 m.\nSpeeds are in the ratio of distances: Khan : John = 880 : 1000.\nKhan's speed = 40 × 880/1000.\n= 35.2 km/h.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 340,
@@ -5257,7 +5594,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "11 m/sec",
     "solution": "Race = 400 m; A at 16 m/s takes 400/16 = 25 s.\nB starts 15 m ahead, so B runs 385 m.\nB finishes 10 s after A: 35 s.\nB's speed = 385/35 = 11 m/s.",
-    "exam": "CGL - 02 Dec 2022 - Shift 2"
+    "exam": "CGL - 02 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 341,
@@ -5271,7 +5609,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "36 m",
     "solution": "A : B = 100 : 80 = 10 : 8.\nB : C = 100 : 80 = 10 : 8.\nA : B : C = 100 : 80 : 64.\nIn a 100 m race, A beats C by 100 − 64 = 36 m.",
-    "exam": "CGL - 02 Dec 2022 - Shift 3"
+    "exam": "CGL - 02 Dec 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 342,
@@ -5285,7 +5624,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "17/3 m/sec",
     "solution": "1200 m race, A beats B by 100 m: A : B = 1200 : 1100 = 12 : 11.\n600 m race, B beats C by 100 m: B : C = 600 : 500 = 6 : 5.\nSpeeds A : B : C = 72 : 66 : 55, so times A : C = 55 : 72.\nA beats C by 30 s: 72 − 55 = 17 parts = 30 s.\nC's time for 720 m = 72 × 30/17 = 2160/17 s.\nC's speed = 720 ÷ (2160/17) = 17/3 m/s.",
-    "exam": "CGL - 03 Dec 2022 - Shift 4"
+    "exam": "CGL - 03 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 343,
@@ -5299,7 +5639,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "40 km/hr",
     "solution": "Total distance = 4 × 5 = 20 km.\nTotal time = 30 min = 1/2 h.\nAverage speed = 20 ÷ (1/2) = 40 km/h.",
-    "exam": "CGL - 06 Dec 2022 - Shift 4"
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 344,
@@ -5313,7 +5654,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "10/19",
     "solution": "B covers 50 m in 5 s, so B's speed = 10 m/s.\nB's time for 1000 m = 100 s.\nA takes 5 s less: 95 s, so A's speed = 1000/95 = 200/19 m/s.\nDifference = 200/19 − 10 = 10/19 m/s.",
-    "exam": "CGL - 06 Dec 2022 - Shift 3"
+    "exam": "CGL - 06 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 345,
@@ -5327,7 +5669,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "66.67 m",
     "solution": "Let Babita's speed = x, so Geeta's = 5x/2; Babita has a 40 m lead.\nIf Babita runs D m, Geeta runs D + 40 m in the same time.\n(D + 40) ÷ (5x/2) = D/x, so 2(D + 40) = 5D.\n3D = 80, D = 80/3.\nMeeting point from start = D + 40 = 200/3 ≈ 66.67 m.",
-    "exam": "CGL - 10 Nov 2022 - Shift 1"
+    "exam": "CGL - 10 Nov 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 346,
@@ -5341,7 +5684,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4",
     "solution": "B's speed = 6 m/s; B's time for 1500 m = 1500/6 = 250 s.\nB starts 10 s earlier and they finish together.\nA's time = 250 − 10 = 240 s.\n240 s = 4 minutes.",
-    "exam": "CPO - 11 Nov 2022 - Shift 2"
+    "exam": "CPO - 11 Nov 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 347,
@@ -5355,7 +5699,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25%",
     "solution": "Time cut by 20%: new time : old time = 4 : 5.\nFor a fixed distance, speed is inversely proportional to time: old : new speed = 4 : 5.\nIncrease = (5 − 4)/4 × 100 = 25%.",
-    "exam": "CPO - 10 Nov 2022 - Shift 3"
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 348,
@@ -5369,7 +5714,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2400 seconds",
     "solution": "Race = 12 km on a 1200 m track = 10 rounds.\nSpeeds: A = 1200/300 = 4 m/s, B = 1200/400 = 3 m/s.\nA gains 1 m/s, so A meets (laps) B every 1200/1 = 1200 s.\nA finishes at 10 × 300 = 3000 s.\nMeetings at 1200 s and 2400 s; 3600 s is after A finishes.\nLast meeting = 2400 seconds.",
-    "exam": "CPO - 10 Nov 2022 - Shift 3"
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 349,
@@ -5383,7 +5729,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "12 m/sec",
     "solution": "Shyam's speed = 200/20 = 10 m/s.\nShyam's time for 1200 m = 1200/10 = 120 s.\nRam takes 20 s less: 100 s.\nRam's speed = 1200/100 = 12 m/s.",
-    "exam": "CPO - 11 Nov 2022 - Shift 1"
+    "exam": "CPO - 11 Nov 2022 - Shift 1",
+    "difficulty": "Easy"
   }
 ];
 

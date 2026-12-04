@@ -1,93 +1,24 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { subjects } from '../data/subjects';
-import * as speedTimeDistanceData from '../data/speedTimeDistance';
-import * as seriesReasoningData from '../data/seriesReasoning';
-import * as bloodRelationsData from '../data/bloodRelations';
-import * as codingDecodingData from '../data/codingDecoding';
-import * as syllogismData from '../data/syllogism';
-import * as inequalityData from '../data/inequality';
-import * as directionSenseData from '../data/directionSense';
-import * as puzzlesData from '../data/puzzles';
-import * as seatingArrangementData from '../data/seatingArrangement';
-import * as vocabularyData from '../data/vocabulary';
-import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
-import * as percentageData from '../data/percentage';
-import * as profitLossData from '../data/profitLoss';
-import * as timeWorkData from '../data/timeWork';
-import * as readingComprehensionData from '../data/readingComprehension';
-import * as grammarData from '../data/grammar';
-import * as sentenceCorrectionData from '../data/sentenceCorrection';
-import * as paraJumblesData from '../data/paraJumbles';
-import * as clozeTestData from '../data/clozeTest';
-import * as currentAffairsData from '../data/currentAffairs';
-import * as indianHistoryData from '../data/indianHistory';
-import * as geographyData from '../data/geography';
-import * as indianPolityData from '../data/indianPolity';
-import * as economyData from '../data/economy';
-import * as scienceData from '../data/science';
-import * as ratioAndProportionData from '../data/ratioAndProportion';
-import * as mixturesAlligationsData from '../data/mixturesAlligations';
-import * as probabilityData from '../data/probability';
-import * as permutationCombinationData from '../data/permutationCombination';
-import * as pipesCisternsData from '../data/pipesCisterns';
-import * as numberSystemData from '../data/numberSystem';
-import * as dataInterpretationData from '../data/dataInterpretation';
-import * as trigonometryData from '../data/trigonometry';
-import * as algebraData from '../data/algebra';
-import * as geometryData from '../data/geometry';
-import * as partnershipData from '../data/partnership';
-import * as agesData from '../data/ages';
-import * as averageData from '../data/average';
+import { ALL_TOPIC_IDS } from '../data/topicLoaders';
+import { useTopicData } from '../utils/useTopicData';
+import './TopicPage.css';
 import './MockTestPage.css';
 
-const topicDataMap = {
-  'speed-time-distance': speedTimeDistanceData,
-  'series': seriesReasoningData,
-  'blood-relations': bloodRelationsData,
-  'coding-decoding': codingDecodingData,
-  'syllogism': syllogismData,
-  'inequality': inequalityData,
-  'direction-sense': directionSenseData,
-  'puzzles': puzzlesData,
-  'seating-arrangement': seatingArrangementData,
-  'vocabulary': vocabularyData,
-  'simple-compound-interest': simpleCompoundInterestData,
-  'percentage': percentageData,
-  'profit-loss': profitLossData,
-  'time-work': timeWorkData,
-  'reading-comprehension': readingComprehensionData,
-  'grammar': grammarData,
-  'sentence-correction': sentenceCorrectionData,
-  'para-jumbles': paraJumblesData,
-  'cloze-test': clozeTestData,
-  'current-affairs': currentAffairsData,
-  'indian-history': indianHistoryData,
-  'geography': geographyData,
-  'indian-polity': indianPolityData,
-  'economy': economyData,
-  'science': scienceData,
-  'ratio-proportion': ratioAndProportionData,
-  'mixtures-alligations': mixturesAlligationsData,
-  'probability': probabilityData,
-  'permutation-combination': permutationCombinationData,
-  'pipes-cisterns': pipesCisternsData,
-  'number-system': numberSystemData,
-  'data-interpretation': dataInterpretationData,
-  'trigonometry': trigonometryData,
-  'algebra': algebraData,
-  'geometry': geometryData,
-  'partnership': partnershipData,
-  'ages': agesData,
-  'average': averageData,
-};
+// Number of test questions a topic offers
+const topicCount = data => (data?.easyMcqQuestions?.length || 0) + (data?.mcqQuestions?.length || 0) + (data?.practiceQuestions?.length || 0);
 
-// Topics that have at least one MCQ
-const hasMcqs = t => t.available && (topicDataMap[t.id]?.easyMcqQuestions?.length || topicDataMap[t.id]?.mcqQuestions?.length) > 0;
-
-const availableTopics = subjects
-  .flatMap(s => s.topics)
-  .filter(t => hasMcqs(t));
+// Every question a topic offers for a test: MCQs plus practice questions
+function topicPool(data, topicId) {
+  if (!data) return [];
+  const easy = (data.easyMcqQuestions || []).map(q => ({ ...q, topicId, section: 'easy' }));
+  const hard = (data.mcqQuestions || []).map(q => ({ ...q, topicId, section: 'hard' }));
+  const practice = (data.practiceQuestions || []).map(q => ({
+    ...q, topicId, section: 'practice', explanation: q.solution, difficulty: q.difficulty || 'Practice',
+  }));
+  return [...easy, ...hard, ...practice];
+}
 
 function shuffle(arr) {
   const a = [...arr];
@@ -108,6 +39,12 @@ const QUESTION_COUNTS = [10, 20, 30, 50, 75, 100];
 const TIMER_OPTIONS = [5, 10, 15, 20, 30, 45, 60, 90, 120];
 
 function MockTestPage() {
+  const { data: topicDataMap, loading } = useTopicData(ALL_TOPIC_IDS);
+  const hasMcqs = t => t.available && topicCount(topicDataMap[t.id]) > 0;
+  const availableTopics = useMemo(
+    () => subjects.flatMap(s => s.topics).filter(t => t.available && topicCount(topicDataMap[t.id]) > 0),
+    [topicDataMap]
+  );
   const [phase, setPhase] = useState('setup');
   const [selectedTopics, setSelectedTopics] = useState([]);
   const [questionCount, setQuestionCount] = useState(20);
@@ -152,7 +89,7 @@ function MockTestPage() {
     const wrongKeys = [];
     questions.forEach((q, i) => {
       if (answers[i] !== undefined && answers[i] !== q.correct) {
-        wrongKeys.push(`${q.topicId}_${q.difficulty === 'Easy' || q.difficulty === 'Medium' ? 'easy' : 'hard'}_${q.id}`);
+        wrongKeys.push(`${q.topicId}_${q.section || (q.difficulty === 'Easy' || q.difficulty === 'Medium' ? 'easy' : 'hard')}_${q.id}`);
       }
     });
     if (wrongKeys.length > 0) {
@@ -218,11 +155,7 @@ function MockTestPage() {
 
     let pool = [];
     selectedTopics.forEach(topicId => {
-      const data = topicDataMap[topicId];
-      if (!data) return;
-      const easy = (data.easyMcqQuestions || []).map(q => ({ ...q, topicId }));
-      const hard = (data.mcqQuestions || []).map(q => ({ ...q, topicId }));
-      pool.push(...easy, ...hard);
+      pool.push(...topicPool(topicDataMap[topicId], topicId));
     });
 
     const shuffled = shuffle(pool).slice(0, questionCount);
@@ -265,8 +198,7 @@ function MockTestPage() {
 
   if (phase === 'setup') {
     const maxQ = selectedTopics.reduce((sum, id) => {
-      const data = topicDataMap[id];
-      return sum + (data?.easyMcqQuestions?.length || 0) + (data?.mcqQuestions?.length || 0);
+      return sum + topicCount(topicDataMap[id]);
     }, 0);
 
     return (
@@ -274,7 +206,7 @@ function MockTestPage() {
         <div className="tp-header">
           <Link to="/subjects" className="back-link">&larr; Subjects</Link>
           <h1>Mock Test</h1>
-          <p className="tp-subtitle">Configure your test and start practicing</p>
+          <p className="tp-subtitle">{loading ? 'Loading topics…' : 'Configure your test and start practicing'}</p>
         </div>
 
         <div className="mt-setup-section">

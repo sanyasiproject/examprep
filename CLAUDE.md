@@ -6,7 +6,8 @@ React exam prep app for competitive exams (SSC, Bank PO, IBPS, CAT). Dark/light 
 ## Tech Stack
 - React (create-react-app), React Router
 - No backend, no database
-- localStorage for: favorites, theme, test history, wrong answers
+- localStorage for: favorites, theme, test history, wrong answers, practice progress
+- Topic data is code-split: each topic file loads on demand via `src/data/topicLoaders.js`
 
 ---
 
@@ -21,13 +22,23 @@ React exam prep app for competitive exams (SSC, Bank PO, IBPS, CAT). Dark/light 
 /mock-test       → MockTestPage.js
 /dashboard       → DashboardPage.js
 /favorites       → FavoritesPage.js
+/search          → SearchPage.js
 ```
+All pages except Home/Subjects/SubjectDetail are lazy-loaded (`React.lazy` in App.js), so each page must import the CSS it uses — e.g. Mock Test, Dashboard and Favorites import `TopicPage.css` for the shared `mcq-option` styles.
 
 ### Key Files
 | File | Purpose |
 |------|---------|
 | `src/data/subjects.js` | Master list of subjects & topics. Set `available: true` to enable a topic |
-| `src/pages/TopicPage.js` | Renders ANY topic — imports all data files via `topicDataMap` |
+| `src/data/topicLoaders.js` | **Single registry of topic data**: `'topic-id': () => import('./file')`. Every page loads data through it |
+| `src/data/practiceCounts.js` | Generated: practice-question count per topic (for topic cards). Regenerate with `npm run practice-counts` |
+| `src/utils/useTopicData.js` | Hook: `useTopicData(ids)` → `{ data: {topicId: module}, loading }` |
+| `src/utils/usePracticeProgress.js` | Hook: per-topic practice attempts + solved list, page size; saved in localStorage |
+| `src/utils/practiceStorage.js` | Read-only helpers for saved practice progress (Dashboard, topic cards) |
+| `src/components/PracticeQuestions.js` | Practice/Solved tabs: filters, pagination, go-to, timer, favourites, `|`-row tables |
+| `src/components/PracticeStats.js` | Dashboard "Practice" tab: per-topic attempted/correct/wrong/accuracy |
+| `src/pages/SearchPage.js` | Search across every question (loads all topics on that page only) |
+| `src/pages/TopicPage.js` | Renders ANY topic — loads its data with `useTopicData([topicId])` |
 | `src/pages/TopicPage.css` | All topic page styles (theory, formulas, MCQs, favorites, score tracker) |
 | `src/pages/MockTestPage.js` | Mock test setup → test → results → PDF export. Topics grouped by subject |
 | `src/pages/MockTestPage.css` | Mock test styles + `@media print` for PDF |
@@ -43,18 +54,28 @@ React exam prep app for competitive exams (SSC, Bank PO, IBPS, CAT). Dark/light 
 Each topic has its own file exporting:
 ```js
 export const theory = [{title, content}, ...];        // array of sections
-export const formulas = [{title, formula, description}, ...];  // or `wordList` for vocabulary
+export const formulas = [{name, formula, note}, ...];  // older files use {title, formula, description} — both render; or `wordList` for vocabulary
 export const sampleQuestions = [{id, question, solution}, ...]; // 5 solved examples
-export const easyMcqQuestions = [{id, question, options, correct, explanation, difficulty}, ...]; // 100 MCQs
-export const mcqQuestions = [{id, question, options, correct, explanation, difficulty}, ...];     // 100 MCQs
+export const practiceQuestions = [{id, question, options, correct, answer, solution, exam, difficulty}, ...]; // math topics (see below)
+export const easyMcqQuestions = [{id, question, options, correct, explanation, difficulty}, ...]; // 100 MCQs ([] for math)
+export const mcqQuestions = [{id, question, options, correct, explanation, difficulty}, ...];     // 100 MCQs ([] for math)
 ```
+
+### Practice questions (math topics)
+- Source: Rakesh Yadav quant book (SSC previous-year questions), English only; every entry checked against the book's answer key and re-solved independently. Solutions are rewritten, not copied.
+- Format: `{ id, question, options: [4], correct: 0-3, answer (= options[correct]), solution: "step\nstep", exam: "CHSL - 1 July 2024 - Shift 1", difficulty: "Easy"|"Medium"|"Hard" }`
+- `difficulty` is an estimate (rated from question/solution text), not from the book.
+- Combined chapters keep book numbering with offsets: Speed-Time-Distance (Boats 201+, Train 251+, Race 301+), Number System (HCF/LCM 251+), Geometry (Mensuration 201+, Coordinate 401+), Time & Work (Work & Wages 101+).
+- Data Interpretation questions embed their chart as `a | b | c` rows; PracticeQuestions renders 2+ such rows as a table.
+- Rules: no Hindi, 4 options, `answer === options[correct]`, the correct option text must not appear twice, solutions never mention "the book".
 
 All data files:
 
-**Mathematics (15 files)**
+**Mathematics (18 files)**
 - `speedTimeDistance.js`, `percentage.js`, `profitLoss.js`, `simpleCompoundInterest.js`, `timeWork.js`
 - `ratioAndProportion.js`, `pipesCisterns.js`, `mixturesAlligations.js`, `numberSystem.js`
 - `algebra.js`, `geometry.js`, `permutationCombination.js`, `probability.js`, `trigonometry.js`, `dataInterpretation.js`
+- `partnership.js`, `ages.js`, `average.js`
 
 **English (6 files)**
 - `readingComprehension.js`, `grammar.js`, `sentenceCorrection.js`, `paraJumbles.js`, `clozeTest.js`
@@ -72,27 +93,22 @@ All data files:
 ## How to Add a New Topic
 
 ### Step 1: Create data file
-Create `src/data/newTopic.js` with exports: `theory`, `formulas`, `sampleQuestions`, `easyMcqQuestions`, `mcqQuestions`
+Create `src/data/newTopic.js` with exports: `theory`, `formulas`, `sampleQuestions`, `practiceQuestions`, `easyMcqQuestions`, `mcqQuestions` (empty arrays are fine)
 
 ### Step 2: Enable in subjects.js
 In `src/data/subjects.js`, find the topic and set `available: true`. If adding a brand new topic, add it to the correct subject's `topics` array with `{ id: "topic-id", name: "Topic Name", available: true, icon: "emoji" }`.
 
-### Step 3: Wire imports (4 files need changes)
-Add to ALL of these files — import the data and add to `topicDataMap`:
-
-1. **`src/pages/TopicPage.js`** — import + topicDataMap entry
-2. **`src/pages/FavoritesPage.js`** — import + topicDataMap entry
-3. **`src/pages/MockTestPage.js`** — import + topicDataMap entry
-4. **`src/pages/DashboardPage.js`** — import + topicDataMap entry
-
-Pattern:
+### Step 3: Register the loader (one line)
+In `src/data/topicLoaders.js` add:
 ```js
-import * as newTopicData from '../data/newTopic';
-// inside topicDataMap:
-'topic-id': newTopicData,
+'topic-id': () => import('./newTopic'),
 ```
+Topic, Mock Test, Favorites, Dashboard and Search all pick it up from there.
 
-That's it. No routing changes needed — TopicPage handles all topics dynamically.
+### Step 4: If it has practice questions
+Run `npm run practice-counts` so the topic card shows its total.
+
+No routing changes needed — TopicPage handles all topics dynamically.
 
 ---
 
@@ -150,10 +166,19 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 
 ### Per-Topic Page (TopicPage.js)
 - Theory (collapsible sections), Formulas, Solved Examples
-- Easy & Medium MCQs (100), Hard & Very Hard MCQs (100)
+- Easy & Medium MCQs (100), Hard & Very Hard MCQs (100) — tabs hidden when a topic has none (all math topics)
 - Live score tracker (correct/wrong/remaining) — resets on refresh
 - Favorites heart button on each MCQ
 - Vocabulary topic has "Word List" tab instead of Formulas (500 words, search + difficulty filter)
+- **Practice Questions** tab (math): instant check on click, ↺ Reset, Move to Solved, "Move correct to Solved", "Move all attempted to Solved"; filters (All / Not attempted / Correct / Wrong, exam, difficulty); 10/20/50/100 per page; Go to Q#; stopwatch with seconds per question; ♡ favourite. Progress persists in localStorage.
+- **Solved** tab: questions moved out of Practice, with "Back to Practice"
+- Tab row wraps on phones (≤768px)
+
+### Subject page (SubjectDetail.js)
+- Topic cards show "attempted / total practised · N solved" with a progress bar (totals from `practiceCounts.js`)
+
+### Search (SearchPage.js)
+- Searches all practice questions and MCQs (all words must match), optional topic filter, first 50 results with answer reveal and link to the topic
 
 ### Mock Test (MockTestPage.js)
 - Select topics grouped by subject (Mathematics, English, Logical Reasoning, General Awareness)
@@ -165,9 +190,11 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 - Results: score summary, topic breakdown table, full answer sheet with tags + explanations
 - Export as PDF (window.print with @media print styles, 40px side padding)
 - Auto-saves test history and wrong answers to localStorage
+- Pool = MCQs + practice questions; wrong practice answers are saved with section `practice`
 
 ### Dashboard (DashboardPage.js)
 - Overview: tests taken, questions attempted, correct/wrong, avg accuracy, avg time, topic performance bars
+- Practice: totals and a per-topic table (attempted/total, correct, wrong, accuracy, solved) from practice progress
 - Test History: list of past tests with date, score, topics
 - Wrong Answers: auto-collected from mock tests, filter by topic, retry (auto-removes if correct), clear all
 
@@ -180,7 +207,8 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 ### Other
 - Dark/Light mode toggle (Navbar) — persists in localStorage
 - Home page stats calculated dynamically from subjects data
-- Navbar: Home, Subjects, Mock Test, Dashboard, Favorites, Theme Toggle
+- Navbar: Home, Subjects, Mock Test, Dashboard, Search, Favorites, Theme Toggle
+- Favorite keys use section `easy`, `hard` or `practice`
 
 ---
 
@@ -190,14 +218,17 @@ That's it. No routing changes needed — TopicPage handles all topics dynamicall
 | `examprep_favorites` | `["topicId_section_qId", ...]` | Favorited questions |
 | `examprep_theme` | `"dark"` or `"light"` | Theme preference |
 | `examprep_test_history` | `[{date, totalQ, attempted, correct, wrong, skipped, accuracy, timeTaken, topics}, ...]` | Mock test records |
-| `examprep_wrong_answers` | `["topicId_section_qId", ...]` | Wrong answer keys from mock tests |
+| `examprep_wrong_answers` | `["topicId_section_qId", ...]` | Wrong answer keys from mock tests (section `easy`/`hard`/`practice`) |
+| `examprep_practice_<topicId>` | `{ attempts: {qId: optionIndex}, solved: [qId, ...] }` | Practice progress per topic |
+| `examprep_practice_page_size` | `10`/`20`/`50`/`100` | Practice questions per page |
 
 ---
 
-## Current Status: COMPLETE (35 topics, 7,000 MCQs)
+## Current Status (38 topics)
 
-### Mathematics (15/15) ✅
-Speed Time & Distance, Percentage, Profit & Loss, Simple & Compound Interest, Time & Work, Ratio & Proportion, Pipes & Cisterns, Mixtures & Alligations, Number System, Algebra, Geometry & Mensuration, Permutation & Combination, Probability, Trigonometry, Data Interpretation
+### Mathematics (18 topics) ✅
+Speed Time & Distance, Percentage, Profit & Loss, Simple & Compound Interest, Time & Work, Ratio & Proportion, Pipes & Cisterns, Mixtures & Alligations, Partnership, Problems on Ages, Average, Number System, Algebra, Geometry & Mensuration, Permutation & Combination, Probability, Trigonometry, Data Interpretation
+- 2,960 practice questions across 17 topics (Permutation & Combination has none — no source chapter). Old math MCQs were removed.
 
 ### English (6/6) ✅
 Reading Comprehension, Grammar & Usage, Vocabulary (500 words + MCQs), Sentence Correction, Para Jumbles, Cloze Test
@@ -217,11 +248,9 @@ Key variables: `--bg`, `--bg-card`, `--bg-card-hover`, `--bg-section`, `--text`,
 ---
 
 ## Potential Future Features
-- Difficulty filter within topics (Easy/Medium/Hard/Very Hard)
 - Vocabulary flashcard mode with spaced repetition
-- Progress tracker per topic (outside mock tests)
 - Notes per question (localStorage)
-- Global search across all questions
 - PWA / offline support
-- Timed practice per single topic
 - Formula quick sheet (all topics in one page)
+- Export/import of progress (everything lives in one browser's localStorage)
+- Render `|`-row tables inside Mock Test and Favorites (only Practice/Search render them today)

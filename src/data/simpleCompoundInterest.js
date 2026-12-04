@@ -590,7 +590,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹5,500",
     "solution": "Let the sum be P; rate 5% p.a., time 4 years.\nSI = P × 5 × 4/100 = P/5.\nAmount = P + P/5 = 6P/5 = 6600.\nP = 6600 × 5/6 = 5500.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 2,
@@ -604,7 +605,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9%",
     "solution": "Principal = 12,00,000, interest paid = 9,72,000; time (years) equals the rate R.\nSI = P × R × R/100 ⇒ 972000 = 1200000 × R²/100.\nR² = 972000 × 100/1200000 = 81.\nR = 9%.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -618,7 +620,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "21",
     "solution": "The sum doubles in 7 years, so SI for 7 years = P.\nTo become 4 times, SI needed = 3P.\nAt a fixed rate, SI is proportional to time.\nTime = 7 × 3 = 21 years.",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 4,
@@ -632,7 +635,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "10 years",
     "solution": "Under compound interest the sum becomes 3 times in 5 years: (1 + r/100)^5 = 3.\nFor 9 times we need (1 + r/100)^x = 9 = 3².\nSo (1 + r/100)^x = ((1 + r/100)^5)² = (1 + r/100)^10.\nx = 10 years.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
@@ -646,7 +650,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "30",
     "solution": "Amount becomes 9P in 20 years, so SI = 8P.\n8P = P × R × 20/100 ⇒ R = 40%.\nFor amount 13P, SI = 12P.\n12P = P × 40 × T/100 ⇒ T = 30 years.",
-    "exam": "CPO - 27 Jun 2024 - Shift 3"
+    "exam": "CPO - 27 Jun 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -660,7 +665,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5",
     "solution": "Interest per year on ₹1760 at 6% = 1760 × 6/100 = 105.6.\nInterest per year on ₹2240 at 9% = 2240 × 9/100 = 201.6.\nTotal interest per year = 307.2.\nTime = 1536 ÷ 307.2 = 5 years.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -674,7 +680,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8",
     "solution": "SI = Amount − Principal = 4900 − 2500 = 2400.\n2400 = 2500 × 12 × T/100 = 300T.\nT = 2400 ÷ 300 = 8 years.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 8,
@@ -688,7 +695,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "12",
     "solution": "Under CI the sum doubles in 4 years: (1 + r/100)^4 = 2.\nFor 8 times: (1 + r/100)^T = 8 = 2³.\n2³ = ((1 + r/100)^4)³ = (1 + r/100)^12.\nT = 12 years.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 9,
@@ -702,7 +710,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3000",
     "solution": "Time is 4 years; a rate higher by 11% gives ₹1320 more interest.\nExtra interest = P × 11 × 4/100 = 44P/100.\n44P/100 = 1320 ⇒ 44P = 132000.\nP = 3000.",
-    "exam": "CPO - 28 Jun 2024 - Shift 2"
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 10,
@@ -716,7 +725,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs. 122000",
     "solution": "CI at 5% for 2 years = P(1.05² − 1) = 0.1025P.\nSI at 10% for 1 year = 0.1P.\nDifference: 0.1025P − 0.1P = 0.0025P = 305.\nP = 305 ÷ 0.0025 = 122000.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 11,
@@ -730,7 +740,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 9000",
     "solution": "Half-yearly compounding at 40% p.a.: rate = 20% per half-year, 2 periods in 1 year.\nCI = P(1.2² − 1) = 0.44P.\nSI for 1 year at 40% = 0.4P.\nDifference = 0.44P − 0.4P = 0.04P = 360.\nP = 360 ÷ 0.04 = Rs. 9000.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 12,
@@ -744,7 +755,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 98000",
     "solution": "SI = 50000 × 12 × 8/100 = 500 × 96 = 48000.\nAmount = 50000 + 48000 = 98000.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -758,7 +770,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹200 and ₹400",
     "solution": "Let ₹x be lent at 5% and ₹(600 − x) at 13% for 1 year.\nTotal interest: 5x/100 + 13(600 − x)/100 = 62.\n5x + 7800 − 13x = 6200 ⇒ 8x = 1600.\nx = 200, so the other part = 600 − 200 = 400.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 14,
@@ -772,7 +785,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 23762",
     "solution": "A = P(1 + R/100)^T = 20000 × (1.09)².\n1.09² = 1.1881.\nA = 20000 × 1.1881 = 23762.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 15,
@@ -786,7 +800,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20 years",
     "solution": "SI for 5 years = 25% of P.\n0.25P = P × R × 5/100 ⇒ R = 5%.\nFor SI = P: P = P × 5 × n/100 ⇒ 5n = 100.\nn = 20 years.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 16,
@@ -800,7 +815,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs. 28800",
     "solution": "For 2 years, CI − SI = P × (R/100)².\nWith R = 50%: 7200 = P × (50/100)² = P/4.\nP = 7200 × 4 = 28800.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -814,7 +830,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 8000",
     "solution": "Let the sum lent be x at 15% for 6 years; the interest equals x − 800.\nSI = x × 15 × 6/100 = 0.9x.\n0.9x = x − 800 ⇒ 0.1x = 800.\nx = 8000.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 18,
@@ -828,7 +845,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2 percent",
     "solution": "SI = 2/5 of P in 20 years.\n2P/5 = P × R × 20/100 = PR/5.\n2 = R, so R = 2% per annum.",
-    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+    "exam": "GD Con - 21 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 19,
@@ -842,7 +860,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "420",
     "solution": "x = SI on 2800 at 10% for 3 years = 2800 × 10 × 3/100 = 840.\n1736 = 6200 × 14 × y/100 = 868y ⇒ y = 2.\nx/y = 840/2 = 420.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -856,7 +875,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2",
     "solution": "CI = 4641 on 10000, so amount = 14641.\nHalf-yearly: rate per half-year = 10%, periods = 2n.\n14641 = 10000 × (1.1)^(2n) ⇒ (1.1)^(2n) = 1.4641 = (1.1)^4.\n2n = 4 ⇒ n = 2 years.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 21,
@@ -870,7 +890,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5 years",
     "solution": "SI = 12300 − 9840 = 2460.\nSI per year = 9840 × 5/100 = 492.\nTime = 2460 ÷ 492 = 5 years.",
-    "exam": "CGL - 20 July 2023 - Shift 3"
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 22,
@@ -884,7 +905,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹840",
     "solution": "P = 6000, R = 8%, T = 21 months = 21/12 years.\nSI = 6000 × 8 × (21/12)/100.\nSI = 480 × 1.75 = 840.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -898,7 +920,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3.5",
     "solution": "SI = 38400 − 30000 = 8400.\nSI per year = 30000 × 8/100 = 2400.\nT = 8400 ÷ 2400 = 3.5 years.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 24,
@@ -912,7 +935,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹80,741",
     "solution": "P = 78000, R = 8 3/4% = 35/4% p.a.; 2012 is a leap year (366 days).\nDays from 24 Jan to 18 June = 7 + 29 + 31 + 30 + 31 + 18 = 146, giving SI = 78000 × (35/4) × (146/366)/100 ≈ 2723 and amount ≈ ₹80,723 (no exact option).\nThe keyed answer counts both 24 Jan and 18 June, i.e. 147 days.\nSI = 78000 × (35/4) × (147/366)/100 ≈ 2741.\nAmount = 78000 + 2741 = ₹80,741, the only option near the true value.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 25,
@@ -926,7 +950,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2,00,000",
     "solution": "S must earn at least ₹17,000 from T to cover what S owes R.\nT pays 8.5% interest to S.\nMinimum sum = 17000 ÷ 0.085 = 2,00,000.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 26,
@@ -940,7 +965,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "20% p.a.",
     "solution": "Let the sum be 100; in 4 years it becomes 9/5 of itself = 180.\nSI = 180 − 100 = 80.\n80 = 100 × R × 4/100 = 4R.\nR = 20% p.a.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -954,7 +980,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹10,800",
     "solution": "SI = 8320 − 6400 = 1920 for 3 years.\nR = 1920 × 100/(6400 × 3) = 10%.\nNew SI = 7200 × 10 × 5/100 = 3600.\nAmount = 7200 + 3600 = 10800.",
-    "exam": "CGL - 21 July 2023 - Shift 1"
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 28,
@@ -968,7 +995,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20 20/29 %",
     "solution": "Balance after down payment = 39000 - 19000 = Rs 20000.\nValue of this balance after 5 months = 20000 + 20000 × (5/12) × R/100 = 20000 + 250R/3.\nInstalments of Rs 4200 earn SI for 4, 3, 2, 1 and 0 months, i.e. 10 months in all.\nValue of instalments = 5 × 4200 + 4200 × (10/12) × R/100 = 21000 + 35R.\nEquate: 20000 + 250R/3 = 21000 + 35R ⇒ 145R/3 = 1000.\nR = 3000/145 = 20 20/29%.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 29,
@@ -982,7 +1010,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs 4080",
     "solution": "Half-yearly compounding: rate = 8/2 = 4% per period, periods = 2 × 1 = 2.\nAmount = 50000 × (1.04)² = 50000 × 1.0816 = 54080.\nCI = 54080 - 50000 = Rs 4080.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 30,
@@ -996,7 +1025,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6 2/3",
     "solution": "A 40% increase means SI = 40% of the principal.\nSI per year = 6% of the principal.\nTime = 40/6 = 6 2/3 years.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 31,
@@ -1010,7 +1040,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹8,000",
     "solution": "Take the sum as 1000 units.\nFirst year at 10%: interest = 100 units, amount = 1100 units.\nNext 9 months: rate = 10 × 9/12 = 7.5%, interest = 1100 × 7.5/100 = 82.5 units.\nTotal CI = 100 + 82.5 = 182.5 units = ₹1460.\n1 unit = 1460/182.5 = 8, so the sum = 1000 × 8 = ₹8000.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -1024,7 +1055,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹76,350",
     "solution": "Days from 26 March to 7 June 2022 = 5 + 30 + 31 + 7 = 73 days = 73/365 year = 1/5 year.\nSI = 75000 × 9 × (1/5)/100 = ₹1350.\nAmount = 75000 + 1350 = ₹76350.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -1038,7 +1070,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2",
     "solution": "Amount/Principal = 46656/40000 = 1.1664.\n(1.08)^T = 1.1664 = (1.08)².\nT = 2 years.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -1052,7 +1085,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8,000",
     "solution": "Yearly rates over 5 years: 8%, 12%, 16%, 20%, 24%.\nTotal rate = 8 + 12 + 16 + 20 + 24 = 80%.\nTotal SI = 80% of 10000 = ₹8000.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 35,
@@ -1066,7 +1100,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 10,400",
     "solution": "Amount = 62500 × (1.08)² = 62500 × 729/625 = 72900.\nCI = 72900 - 62500 = Rs 10400.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 36,
@@ -1080,7 +1115,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹40,255",
     "solution": "Amount = 100000 × (1.07)^5 = 100000 × 1.4025517 ≈ 140255.17.\nCI = 140255.17 - 100000 = 40255.17 ≈ ₹40255.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 37,
@@ -1094,7 +1130,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹8,000",
     "solution": "Let x go to Scheme A (8%) and 10000 - x to Scheme B (10%), each for 2 years.\nTotal SI: 16x/100 + 20(10000 - x)/100 = 1680.\n16x + 200000 - 20x = 168000 ⇒ 4x = 32000.\nx = ₹8000 in Scheme A.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 38,
@@ -1108,7 +1145,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹1,21,000",
     "solution": "Maturity amount after 5 years at 10% CI = ₹1,61,051.\nP × (1.1)^5 = 161051 ⇒ P × 1.61051 = 161051 ⇒ P = ₹1,00,000.\nDebt owed now (after 3 years) = 100000 × (1.1)³ = ₹1,33,100, which equals 161051 ÷ (1.1)²; no option matches this exactly.\nThe keyed option takes the principal grown for the remaining 2 years: 100000 × (1.1)² = 100000 × 1.21.\nKeyed value = ₹1,21,000.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 39,
@@ -1122,7 +1160,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹93,000",
     "solution": "SI on Rs 80 in 2 years = 96 - 80 = 16.\nR = 16 × 100/(80 × 2) = 10%.\nSI on 62000 for 5 years at 10% = 62000 × 5 × 10/100 = 31000.\nAmount = 62000 + 31000 = Rs 93000.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 40,
@@ -1136,7 +1175,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 56,000",
     "solution": "Half-yearly: rate = 10/2 = 5%, periods = 1.5 × 2 = 3.\n64827 = P × (21/20)³ = P × 9261/8000.\nP = 64827 × 8000/9261 = 7 × 8000 = ₹56000.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -1150,7 +1190,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "20%",
     "solution": "Balance after down payment = 4400 - 2000 = Rs 2400.\nInterest for 1 month = 2440 - 2400 = Rs 40.\n40 = 2400 × R × (1/12)/100 ⇒ 40 = 2R.\nR = 20% p.a.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 42,
@@ -1164,7 +1205,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5%",
     "solution": "Amount after 2 years = 1200, after 3 years = 1260.\nThe 3rd year's interest = 1260 - 1200 = 60, earned on 1200 for one year.\nR = 60 × 100/1200 = 5%.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 43,
@@ -1178,7 +1220,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5%",
     "solution": "SI on 10000 for 2 years + SI on 5000 for 4 years = 2000.\n10000 × 2 × R/100 + 5000 × 4 × R/100 = 2000.\n200R + 200R = 2000 ⇒ 400R = 2000.\nR = 5%.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 44,
@@ -1192,7 +1235,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹13,000",
     "solution": "Let Peter invest 2x (SI, 10%, 2 years) and Rachel invest x (CI, 10%, 3 years).\nPeter's SI = 2x × 10 × 2/100 = 4x/10.\nRachel's CI = x × (1.1)³ - x = 331x/1000.\n4x/10 - 331x/1000 = 897 ⇒ 69x/1000 = 897.\nx = 13000, so Rachel invested ₹13000.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 45,
@@ -1206,7 +1250,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8%",
     "solution": "Total paid = 6000 + 18600 = 24600, so total SI = 24600 - 15000 = ₹9600.\nFirst 5 years on 15000: SI = 15000 × R × 5/100 = 750R.\nNext 5 years on 15000 - 6000 = 9000: SI = 9000 × R × 5/100 = 450R.\n1200R = 9600 ⇒ R = 8% p.a.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 46,
@@ -1220,7 +1265,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2800",
     "solution": "Let each annual instalment be 100 units.\nThe 1st instalment earns SI for 2 years, the 2nd for 1 year, the 3rd for none.\nValues: 100 + 24.5 = 124.5, 100 + 12.25 = 112.25, and 100.\nTotal = 336.75 units = ₹9429 ⇒ 1 unit = 9429/336.75 = 28.\nInstalment = 100 × 28 = ₹2800.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 47,
@@ -1234,7 +1280,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8%",
     "solution": "SI for 1 year = 8120 - 7656 = ₹464.\nSI for 4 years = 4 × 464 = ₹1856.\nPrincipal = 7656 - 1856 = ₹5800.\nR = 464 × 100/5800 = 8% p.a.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -1248,7 +1295,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹7,900",
     "solution": "Half-yearly: rate = 10/2 = 5%, periods = 2 × 2 = 4.\nAmount = 6500 × (1.05)^4 = 6500 × 1.21550625.\nAmount ≈ 7900.79 ≈ ₹7900.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -1262,7 +1310,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹1,680",
     "solution": "Half-yearly: rate = 20/2 = 10%, periods = 2.\nAmount = 8000 × (1.1)² = 8000 × 1.21 = 9680.\nCI = 9680 - 8000 = ₹1680.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -1276,7 +1325,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹10,123.20",
     "solution": "Amount = 25000 × (1.12)³ = 25000 × (28/25)³ = 25000 × 21952/15625 = 35123.2.\nCI = 35123.2 - 25000 = ₹10123.20.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 51,
@@ -1290,7 +1340,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹9,800",
     "solution": "Total rate over 12 years = 5 × 4 + 8 × 6 + 12 × 2 = 20 + 48 + 24 = 92%.\nTotal SI: 92P/100 = 9016.\nP = 901600/92 = ₹9800.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 52,
@@ -1304,7 +1355,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6% per annum",
     "solution": "SI = 12880 - 11500 = 1380.\n1380 = 11500 × 2 × R/100 = 230R.\nR = 6% per annum.",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 53,
@@ -1318,7 +1370,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3 years",
     "solution": "15972 = 12000 × (11/10)^T.\n(11/10)^T = 15972/12000 = 1331/1000 = (11/10)³.\nT = 3 years.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -1332,7 +1385,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs.5,416",
     "solution": "CI for the 2nd year = 20% of the amount at the end of year 1.\nAmount after 1 year = 1300 × 100/20 = Rs 6500.\n6500 = P × 1.2 = 6P/5.\nP = 32500/6 ≈ Rs 5416.67, i.e. about Rs 5416.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 4"
+    "exam": "GD Con - 16 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 55,
@@ -1346,7 +1400,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs.25,000",
     "solution": "Interest in the 3rd year = 33275 - 30250 = 3025.\nR = 3025 × 100/30250 = 10%.\n30250 = P × (1.1)² = 1.21P.\nP = 30250/1.21 = Rs 25000.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 56,
@@ -1360,7 +1415,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹8,166.67",
     "solution": "14112 = P × (1.2)³ = P × 216/125.\nP = 14112 × 125/216 = 49000/6.\nP ≈ ₹8166.67.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 1"
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 57,
@@ -1374,7 +1430,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "12%",
     "solution": "For 2 years, CI - SI = P × (R/100)².\n72 = 5000 × R²/10000 = R²/2.\nR² = 144 ⇒ R = 12%.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 58,
@@ -1388,7 +1445,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 441",
     "solution": "Half-yearly: rate = 20/2 = 10%, periods = 2.\nCI = 2100 × [(1.1)² - 1] = 2100 × 21/100.\nCI = Rs 441.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 59,
@@ -1402,7 +1460,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹20,000",
     "solution": "For 2 years, CI - SI = P × R²/100².\nWith R = 10%: 200 = P × 100/10000 = P/100.\nP = ₹20000.",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 60,
@@ -1416,7 +1475,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs.3,000",
     "solution": "SI for 4 years: 2000 = P × R × 4/100 ⇒ PR = 50000.\nSI for 6 years = PR × 6/100 = 50000 × 6/100.\nSI = Rs 3000.",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 61,
@@ -1430,7 +1490,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs.2,904",
     "solution": "P = 4840, R = 6%, T = 10 years.\nSI = P × R × T / 100.\nSI = 4840 × 6 × 10 / 100 = 484 × 6.\nSI = Rs.2,904.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 62,
@@ -1444,7 +1505,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs.12,000",
     "solution": "SI = 5040, R = 12%, T = 3 years 6 months = 3.5 years.\nP = SI × 100 / (R × T).\nP = 5040 × 100 / (12 × 3.5) = 504000 / 42.\nP = Rs.12,000.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 63,
@@ -1458,7 +1520,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹13,230",
     "solution": "P = 12000, R = 5%, T = 2 years (compound).\nA = 12000 × (1 + 5/100)² = 12000 × (21/20)².\nA = 12000 × 441/400 = 30 × 441.\nA = ₹13,230.",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 64,
@@ -1472,7 +1535,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs.4,800",
     "solution": "P = 24000, R = 5%, T = 4 years.\nSI = 24000 × 5 × 4 / 100.\nSI = Rs.4,800.",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 65,
@@ -1486,7 +1550,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹5,000",
     "solution": "For 2 years, CI − SI = P × R² / 100².\n8.82 = P × 4.2 × 4.2 / 10000.\nP = 88200 / 17.64.\nP = ₹5,000.",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 66,
@@ -1500,7 +1565,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8 years",
     "solution": "Interest on Rs 2000 at 4% for 30 years = 2000 × 4 × 30 / 100 = 2400.\nNeed the same interest 2400 on Rs 6000 at 5%.\n6000 × 5 × T / 100 = 2400, so 300T = 2400.\nT = 8 years.",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 67,
@@ -1514,7 +1580,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹15,972",
     "solution": "P = 12000, R = 10%, T = 3 years (compound annually).\nA = 12000 × (11/10)³.\nA = 12000 × 1331/1000 = 12 × 1331.\nA = ₹15,972.",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 68,
@@ -1528,7 +1595,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹5,125",
     "solution": "SI = 20000 at 10% for 4 years, so P = 20000 × 100 / (10 × 4) = 50,000.\nCI on 50,000 at 5% for 2 years: A = 50000 × (21/20)².\nA = 50000 × 441/400 = 55,125.\nCI = 55125 − 50000 = ₹5,125.",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 69,
@@ -1542,7 +1610,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4%",
     "solution": "SI equals the principal after 25 years, so SI = P.\nP = P × R × 25 / 100.\n1 = 25R / 100, so R = 100/25.\nR = 4%.",
-    "exam": "MTS - 19 July 2022 - Shift 1"
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 70,
@@ -1556,7 +1625,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹150",
     "solution": "P = 15000, R = 20%, T = 1 year.\nCompounded yearly: A = 15000 × 1.2 = 18,000.\nCompounded half-yearly: rate 10% per half, 2 periods: A = 15000 × (1.1)² = 18,150.\nDifference = 18150 − 18000 = ₹150.",
-    "exam": "MTS - 19 July 2022 - Shift 1"
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 71,
@@ -1570,7 +1640,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20%",
     "solution": "For 2 years, CI − SI = P × (R/100)².\n100 = 2500 × R² / 10000.\nR² = 100 × 10000 / 2500 = 400.\nR = 20%.",
-    "exam": "MTS - 19 July 2022 - Shift 2"
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1584,7 +1655,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "7.25 years",
     "solution": "SI = 3770, P = 13000, R = 4%.\nT = SI × 100 / (P × R).\nT = 377000 / (13000 × 4) = 377000 / 52000.\nT = 7.25 years.",
-    "exam": "MTS - 19 July 2022 - Shift 2"
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 73,
@@ -1598,7 +1670,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5000",
     "solution": "Let the sum be P; R = 4%, T = 8 years, interest = P − 3400.\nInterest = P × 4 × 8 / 100 = 8P/25.\nP − 3400 = 8P/25, so 25P − 85000 = 8P.\n17P = 85000.\nP = ₹5,000.",
-    "exam": "MTS - 19 July 2022 - Shift 3"
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 74,
@@ -1612,7 +1685,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹3,840",
     "solution": "P = 2400, T = 4 years, SI = 1152.\nR = 1152 × 100 / (2400 × 4) = 1152/96 = 12%.\nNew rate = 12 + 8 = 20%, new time = 3 years.\nSI = 2400 × 20 × 3 / 100 = 1,440.\nAmount = 2400 + 1440 = ₹3,840.",
-    "exam": "MTS - 19 July 2022 - Shift 3"
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1626,7 +1700,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7%",
     "solution": "SI = 504, P = 2400, T = 3 years.\nR = SI × 100 / (P × T).\nR = 50400 / 7200.\nR = 7% per annum.",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 76,
@@ -1640,7 +1715,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹2,500",
     "solution": "CI = P × [(1 + R/100)^T − 1], R = 16%, T = 2, CI = 864.\n(1.16)² = 1.3456, so CI = P × 0.3456.\n864 = 0.3456P.\nP = 864 × 10000 / 3456 = ₹2,500.",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 77,
@@ -1654,7 +1730,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "800, 13%",
     "solution": "SI for 1.5 years = 1164 − 1008 = 156.\nSI for 1 year = 156 ÷ 1.5 = 104, so SI for 2 years = 208.\nPrincipal = 1008 − 208 = Rs. 800.\nR = 208 × 100 / (800 × 2) = 13%.",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 78,
@@ -1668,7 +1745,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹4,000",
     "solution": "Maturity amount = 4800, R = 10%, T = 2 years (simple interest).\nAmount = P + P × 10 × 2 / 100 = P + 0.2P = 1.2P.\n1.2P = 4800.\nP = ₹4,000.",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 79,
@@ -1682,7 +1760,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹8,000",
     "solution": "P(1 + R/100)² = 14400 and P(1 + R/100)⁴ = 25920.\nDivide the second by the first: (1 + R/100)² = 25920/14400 = 9/5.\nSubstitute in the first: P × 9/5 = 14400.\nP = 14400 × 5/9 = ₹8,000.",
-    "exam": "MTS - 21 July 2022 - Shift 1"
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 80,
@@ -1696,7 +1775,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3% per annum",
     "solution": "P = 10000, T = 2 years, CI = 609.\nAmount = 10000 + 609 = 10609.\n(1 + R/100)² = 10609/10000, so 1 + R/100 = 103/100.\nR = 3% per annum.",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 81,
@@ -1710,7 +1790,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9%",
     "solution": "P = 5600, T = 2 years, SI + CI = 2061.36.\nSI = 5600 × 2R/100; CI = 5600[(1 + R/100)² − 1].\nDivide by 5600: 2061.36/5600 = 4R/100 + R²/10000, i.e. R² + 400R − 3681 = 0.\n(R − 9)(R + 409) = 0, so R = 9%.\nCheck: SI = 1008, CI = 1053.36, total 2061.36.",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 82,
@@ -1724,7 +1805,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹1,89,000",
     "solution": "Principal = 7000; it triples to 21000 in 4 years.\nSo (1 + R/100)⁴ = 3.\nCube both sides: (1 + R/100)¹² = 3³ = 27, so in 12 years the sum becomes 27 times.\nAmount after 12 years = 27 × 7000 = ₹1,89,000.",
-    "exam": "MTS - 21 July 2022 - Shift 3"
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 83,
@@ -1738,7 +1820,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20%",
     "solution": "Let the sum be P; amount after 20 years = 5P.\nSI = 5P − P = 4P.\n4P = P × R × 20 / 100.\nR = 400/20 = 20%.",
-    "exam": "MTS - 21 July 2022 - Shift 3"
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 84,
@@ -1752,7 +1835,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹6,000",
     "solution": "Amount = 26000, R = 15%, T = 2 years (simple interest).\n26000 = P + P × 15 × 2 / 100 = P + 3P/10 = 13P/10.\nP = 20000.\nSI = 26000 − 20000 = ₹6,000.",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 85,
@@ -1766,7 +1850,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹11,528",
     "solution": "P = 55000; rate 8% in year 1 and 12% in year 2 (compound).\nAmount = 55000 × 108/100 × 112/100.\nAmount = 59400 × 1.12 = 66,528.\nCI = 66528 − 55000 = ₹11,528.",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 86,
@@ -1780,7 +1865,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "12,480",
     "solution": "P = 12000, R = 8%, T = 6 months = 1/2 year.\nSI = 12000 × 8 × 1/2 / 100 = 480.\nAmount to be repaid = 12000 + 480 = 12,480.",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 87,
@@ -1794,7 +1880,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 500",
     "solution": "P = 12500, R = 20%, T = 2 years.\nFor 2 years, CI − SI = P × R² / 100².\nDifference = 12500 × 20 × 20 / 10000.\nDifference = Rs. 500.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 88,
@@ -1808,7 +1895,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 16,000",
     "solution": "CI = 2522, r = 5%, t = 3 years.\nCI = P[(1 + 5/100)³ − 1] = P[9261/8000 − 1] = 1261P/8000.\n2522 = 1261P/8000.\nP = 2 × 8000 = Rs. 16,000.",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1822,7 +1910,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50/9",
     "solution": "R = 6%, SI = P/3, time = x years.\nP/3 = P × 6 × x / 100.\n1/3 = 6x/100, so x = 100/18.\nx = 50/9 years.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 90,
@@ -1836,7 +1925,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 1,980",
     "solution": "P = 1200, R = 13%, T = 5 years.\nSI = 1200 × 13 × 5 / 100 = 12 × 65 = 780.\nAmount = 1200 + 780 = Rs. 1,980.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 91,
@@ -1850,7 +1940,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 2",
     "solution": "For the same principal and rate, SI is proportional to time.\nTime goes from 6 years to 12 years, i.e. it doubles.\nSo SI doubles.\nRatio of SI for 6 years to 12 years = 1 : 2.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 92,
@@ -1864,7 +1955,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 16,875.00",
     "solution": "P = 13500, R = 12.5%, T = 2 years.\nSI = 13500 × 12.5 × 2 / 100 = 3375.\nMaturity value = 13500 + 3375 = Rs. 16,875.00.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 93,
@@ -1878,7 +1970,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "10,123.20",
     "solution": "P = 25000, R = 12% compounded annually, T = 3 years.\nEffective rate for 2 years = 12 + 12 + (12 × 12)/100 = 25.44%.\nEffective rate for 3 years = 25.44 + 12 + (25.44 × 12)/100 = 40.4928%.\nCI = 25000 × 40.4928/100 = 10,123.20.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 94,
@@ -1892,7 +1985,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 30",
     "solution": "Interest on Re 1 is 10 paise per month.\nRs 50 is 50 times Re 1, so monthly interest = 50 × 10 paise = 500 paise = Rs 5.\nFor 6 months: 6 × 5 = Rs 30.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 95,
@@ -1906,7 +2000,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "14641",
     "solution": "P = 10000, r = 20% per annum compounded half-yearly, t = 2 years.\nRate per half-year = 10%, number of periods = 4.\nA = 10000 × (11/10)⁴ = 10000 × 14641/10000.\nA = 14641.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 96,
@@ -1920,7 +2015,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "100 ÷ y",
     "solution": "Rate = y% and time = y years, SI = y.\nSI = P × y × y / 100 = y.\nPy = 100.\nP = 100 ÷ y.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 97,
@@ -1934,7 +2030,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 33",
     "solution": "P = 2000, R = 8.25% p.a.\nDays from 9 March to 21 May = 22 + 30 + 21 = 73 days = 73/365 = 1/5 year.\nInterest = 2000 × 8.25 × (1/5) / 100 = 4 × 8.25.\nInterest = Rs 33.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 98,
@@ -1948,7 +2045,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "435",
     "solution": "Time = 3 years for each sum.\nSI on 500 at 7% = 5 × 7 × 3 = 105.\nSI on 700 at 10% = 7 × 10 × 3 = 210.\nSI on 1000 at 4% = 10 × 4 × 3 = 120.\nTotal SI = 105 + 210 + 120 = Rs 435.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 99,
@@ -1962,7 +2060,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1178",
     "solution": "P = 950, R = 6%, T = 4 years.\nSI = 950 × 6 × 4 / 100 = 9.5 × 24 = 228.\nAmount = 950 + 228 = Rs 1178.",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 100,
@@ -1976,7 +2075,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 280",
     "solution": "Price of cycle P = 3000, interest 12%, 12 installments.\nInterest = 3000 × 12/100 = 360.\nTotal amount = 3000 + 360 = 3360.\nEach installment = 3360 ÷ 12 = Rs 280.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Medium"
   }
 ];
 

@@ -734,8 +734,8 @@
   .topic-page { padding: 24px 16px 60px; }
   .tp-header { margin-bottom: 24px; }
   .tp-header h1 { font-size: 1.6rem; }
-  .tp-tabs { gap: 6px; }
-  .tp-tab { padding: 8px 14px; font-size: 0.8rem; }
+  .tp-tabs { gap: 6px; flex-wrap: wrap; overflow-x: visible; }
+  .tp-tab { padding: 8px 12px; font-size: 0.8rem; flex: 1 1 auto; justify-content: center; }
   .formula-grid { grid-template-columns: 1fr; }
   .results-stats { grid-template-columns: repeat(2, 1fr); }
   .fav-toolbar { flex-direction: column; }

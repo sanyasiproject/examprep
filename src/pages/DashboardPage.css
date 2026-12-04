@@ -234,3 +234,42 @@
   .db-stat-value { font-size: 1.3rem; }
   .db-stat-card { padding: 14px; }
 }
+
+/* Practice tab */
+.db-practice-table-wrap { overflow-x: auto; }
+
+.db-practice-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.db-practice-table th,
+.db-practice-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.db-practice-table th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.db-practice-table a { color: var(--primary-light); }
+.db-practice-table td.correct { color: #22c55e; }
+.db-practice-table td.wrong { color: #ef4444; }
+
+.db-acc { font-weight: 700; }
+.db-acc.good { color: #22c55e; }
+.db-acc.mid { color: #f59e0b; }
+.db-acc.weak { color: #ef4444; }
+
+@media (max-width: 768px) {
+  .db-tabs { flex-wrap: wrap; overflow-x: visible; }
+  .db-tab { flex: 1 1 auto; text-align: center; }
+}

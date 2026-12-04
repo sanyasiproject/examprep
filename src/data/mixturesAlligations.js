@@ -400,7 +400,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1125 kg",
     "solution": "Tin in the alloy = 25% of 750 = 187.5 kg.\nLet x kg of tin be added: tin = 187.5 + x, alloy = 750 + x.\n(187.5 + x)/(750 + x) = 70/100.\n18750 + 100x = 52500 + 70x, so 30x = 33750.\nx = 1125 kg.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -414,7 +415,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6",
     "solution": "Acid = 30% of 12 = 3.6 L; it does not change when water is added.\nLet x L of water be added: 3.6/(12 + x) = 20/100.\n12 + x = 18.\nx = 6 L.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -428,7 +430,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "19 litres",
     "solution": "Water : wine = 7 : 19, so water = 7k, wine = 19k.\nWine exceeds water by 19k - 7k = 12k = 12 L, so k = 1.\nWine = 19 × 1 = 19 litres.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 4,
@@ -442,7 +445,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 27/kg",
     "solution": "Cost of first lot = 32 × 24 = Rs. 768.\nCost of second lot = 24 × 31 = Rs. 744.\nTotal cost = 1512 for 32 + 24 = 56 kg.\nCost per kg = 1512 ÷ 56 = Rs. 27.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
@@ -456,7 +460,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "7 : 5",
     "solution": "Let the quantities be x and y with x + y = 6(x - y).\nx + y = 6x - 6y, so 7y = 5x.\nx/y = 7/5.\nRatio = 7 : 5.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -470,7 +475,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "160 percent",
     "solution": "Take milk = 2x, water = 3x; initial mixture = 5x.\nAdd m of milk: (2x + m)/3x = 10/3.\n2x + m = 10x, so m = 8x.\nMilk added as % of initial mixture = 8x/5x × 100 = 160%.",
-    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+    "exam": "GD Con - 21 Feb 2024 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 7,
@@ -484,7 +490,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "131 : 77",
     "solution": "Container A: spirit = 7/16 × 80 = 35 L, water = 45 L.\nFirst transfer of 20 L (1/4 of A): spirit 8.75 L, water 11.25 L go to B.\nA now has spirit 26.25 L, water 33.75 L; adding 20 L water makes water 53.75 L, total 80 L.\nSecond transfer of 32 L (32/80 = 2/5 of A): spirit 2/5 × 26.25 = 10.5 L, water 2/5 × 53.75 = 21.5 L.\nB: water = 11.25 + 21.5 = 32.75 L, spirit = 8.75 + 10.5 = 19.25 L.\nWater : spirit = 32.75 : 19.25 = 131 : 77.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 8,
@@ -498,7 +505,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "20",
     "solution": "Let monkeys = x, humans = y; x + y = 54.\nLegs: 4x + 2y = 148.\nSubtract 2(x + y) = 108: 2x = 40.\nx = 20 monkeys.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 9,
@@ -512,7 +520,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "137",
     "solution": "Mixture price = (100 × 7 + 150 × 20)/(7 + 20).\n= (700 + 3000)/27 = 3700/27.\n≈ 137.04, so about ₹137 per kg.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 10,
@@ -526,7 +535,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 57.5",
     "solution": "Take 3 kg of the first rice and 2 kg of the second; let its rate be P.\n45 × 3 + 2P = 50 × 5.\n135 + 2P = 250, so 2P = 115.\nP = ₹57.5 per kg.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -540,7 +550,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "175.5",
     "solution": "Take 1 kg, 1 kg and 2 kg; let the third variety cost C per kg.\nTotal cost of 4 kg at 153 = 612.\n126 + 135 + 2C = 612, so 2C = 351.\nC = 175.5.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 12,
@@ -554,7 +565,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7/3 V",
     "solution": "Milk = 2/3 v, water = 1/3 v.\nAdd m of pure milk so that milk is 90%: water stays 1/3 v and must be 10% of the new volume.\nNew volume = 10 × (1/3 v) = 10/3 v.\nm = 10/3 v - v = 7/3 v.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -568,7 +580,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1/10",
     "solution": "Fruit extract is 5/9 of the bottle; water 4/9.\nDraw off fraction f and replace it with water: extract left = 5/9 × (1 - f).\nFor half-and-half: 5/9 × (1 - f) = 1/2.\n1 - f = 9/10, so f = 1/10.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 14,
@@ -582,7 +595,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 2",
     "solution": "Alligation with mean 65:\nCheaper (55) : dearer (70) = (70 - 65) : (65 - 55).\n= 5 : 10 = 1 : 2.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 15,
@@ -596,7 +610,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 8",
     "solution": "Alligation with mean 20:\n₹12 wheat : ₹25 wheat = (25 - 20) : (20 - 12).\n= 5 : 8.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 16,
@@ -610,7 +625,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7 : 17",
     "solution": "Take 12 units of each mixture (LCM of 3 and 4).\nA: copper 4, tin 8. B: copper 3, tin 9.\nC: copper 4 + 3 = 7, tin 8 + 9 = 17.\nCopper : tin = 7 : 17.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -624,7 +640,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "260",
     "solution": "Alligation on profit %, mean 15%:\n9% part : 19% part = (19 - 15) : (15 - 9) = 4 : 6 = 2 : 3.\nWheat sold at 9% = 2/5 × 650.\n= 260 kg.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 18,
@@ -638,7 +655,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30 litres",
     "solution": "Milk = 40% of 60 = 24 L, water = 60 - 24 = 36 L.\nOnly milk is added, so water stays 36 L.\nFor 60% milk, water must be 40% of the new total: new total = 36 ÷ 0.4 = 90 L.\nNew milk = 90 - 36 = 54 L (i.e. 36 × 60/40).\nMilk to add = 54 - 24 = 30 L.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 19,
@@ -652,7 +670,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "12 : 23",
     "solution": "Alloy 1 (14 kg), copper : gold = 3 : 4 → copper = 14 × 3/7 = 6 kg, gold = 8 kg.\nAlloy 2 (21 kg), copper : gold = 2 : 5 → copper = 21 × 2/7 = 6 kg, gold = 15 kg.\nCopper = 6 + 6 = 12 kg, gold = 8 + 15 = 23 kg.\nRequired ratio = 12 : 23.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -666,7 +685,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "78 litres",
     "solution": "Mixture = 624 L with milk : water = 5 : 3, so 1 part = 624/8 = 78 L.\nMilk stays 5 parts; for milk : water = 5 : 4, water must rise from 3 parts to 4 parts.\nWater to add = (4 - 3) × 78 = 78 L.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 21,
@@ -680,7 +700,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs.90",
     "solution": "8 kg at Rs 60/kg is mixed with 4 kg of the second rice at Rs x/kg.\nMixture price = (8×60 + 4x)/(8 + 4) = 70.\n480 + 4x = 840, so 4x = 360.\nx = Rs 90 per kg.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 1"
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 22,
@@ -694,7 +715,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "60 grams",
     "solution": "Gold = 60 × 2/3 = 40 g, copper = 60 × 1/3 = 20 g.\nLet x g copper be added so gold : copper = 1 : 2.\n40/(20 + x) = 1/2 → 20 + x = 80.\nx = 60 g.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 2"
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 23,
@@ -708,7 +730,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3 : 2",
     "solution": "SP of mixture = Rs 136.40 with 10% gain.\nCP of mixture = 136.40 × 100/110 = Rs 124 per kg.\nMix x kg at Rs 120 with y kg at Rs 130: 120x + 130y = 124(x + y).\n4x = 6y, so x : y = 3 : 2.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 2"
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 24,
@@ -722,7 +745,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9 1/11 %",
     "solution": "Alcohol = 10% of 40 = 4 L, water = 36 L.\nAdding 4 L of water: total = 44 L; alcohol stays 4 L.\nAlcohol % = 4/44 × 100 = 100/11 = 9 1/11 %.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 2"
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -736,7 +760,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2 : 3",
     "solution": "Alligation with A = 80, B = 100, mean = 92.\nA share = 100 - 92 = 8, B share = 92 - 80 = 12.\nRatio A : B = 8 : 12 = 2 : 3.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 3"
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 26,
@@ -750,7 +775,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "59 : 211",
     "solution": "Bucket 1 milk : water = 4 : 1 → milk 4/5, water 1/5 of its volume.\nBucket 2 = 7 : 2 → milk 7/9, water 2/9.\nMix them in volume ratio 1 : 5.\nWater = 1×1/5 + 5×2/9 = 9/45 + 50/45 = 59/45.\nMilk = 1×4/5 + 5×7/9 = 36/45 + 175/45 = 211/45.\nWater : milk = 59 : 211.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 1"
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 27,
@@ -764,7 +790,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4 : 3",
     "solution": "Alligation with A = 120, B = 155, mean = 135.\nA share = 155 - 135 = 20, B share = 135 - 120 = 15.\nA : B = 20 : 15 = 4 : 3.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 2"
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -778,7 +805,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 : 7",
     "solution": "Alligation with prices 18 and 27, mean 25.\nShare of Rs 18 mixture = 27 - 25 = 2.\nShare of Rs 27 mixture = 25 - 18 = 7.\nRequired ratio = 2 : 7.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 4"
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 29,
@@ -792,7 +820,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5/18",
     "solution": "Milk : water = 18 : 8, total 26 parts.\nA fraction f of the mixture is taken out and replaced with water; milk becomes 18(1 - f).\nFor milk = water, milk must be half of 26, i.e. 13.\n18(1 - f) = 13 → 1 - f = 13/18.\nf = 5/18.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 2"
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 30,
@@ -806,7 +835,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6 litres",
     "solution": "Milk : water = 4 : 1 in 90 L → milk = 72 L, water = 18 L.\nAdd x L water so milk : water = 3 : 1.\n72/(18 + x) = 3 → 18 + x = 24.\nx = 6 L.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 2"
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 31,
@@ -820,7 +850,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "25 litres",
     "solution": "36 L of water; 6 L taken out and replaced by oil, done twice.\nWater left = 36 × (1 - 6/36)².\n= 36 × 5/6 × 5/6 = 25 L.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 32,
@@ -834,7 +865,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 : 3",
     "solution": "Alligation with prices 15 and 20, mean 18.\nShare of Rs 15 pulse = 20 - 18 = 2.\nShare of Rs 20 pulse = 18 - 15 = 3.\nRatio = 2 : 3.",
-    "exam": "CHSL - 31 May 2022 - Shift 3"
+    "exam": "CHSL - 31 May 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -848,7 +880,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1 : 3",
     "solution": "Alligation with prices 70 and 50, mean 55.\nShare of Rs 70 milk = 55 - 50 = 5.\nShare of Rs 50 milk = 70 - 55 = 15.\nRatio = 5 : 15 = 1 : 3.",
-    "exam": "CHSL - 25 May 2022 - Shift 3"
+    "exam": "CHSL - 25 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -862,7 +895,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 25",
     "solution": "5 kg at Rs 18/kg mixed with 2 kg at Rs x/kg gives Rs 20/kg.\n5×18 + 2x = 7×20 → 90 + 2x = 140.\n2x = 50, so x = Rs 25 per kg.",
-    "exam": "CHSL - 24 May 2022 - Shift 3"
+    "exam": "CHSL - 24 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 35,
@@ -876,7 +910,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4 : 3",
     "solution": "SP of mixture = Rs 72 at 20% profit, so CP = 72/1.2 = Rs 60 per kg.\nAlligation with 45 and 80, mean 60.\nShare of Rs 45 sugar = 80 - 60 = 20; share of Rs 80 sugar = 60 - 45 = 15.\nRatio = 20 : 15 = 4 : 3.",
-    "exam": "CHSL - 24 May 2022 - Shift 2"
+    "exam": "CHSL - 24 May 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 36,
@@ -890,7 +925,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "11.25",
     "solution": "Let total = T litres with X : Y = 5 : 3, so X = 5T/8.\n6 L of mixture is removed and replaced by Y; X becomes 5(T - 6)/8 while total stays T.\nNew ratio 5 : 7 means X = 5T/12.\n5(T - 6)/8 = 5T/12 → 12(T - 6) = 8T → T = 18 L.\nInitial X = 18 × 5/8 = 11.25 L.",
-    "exam": "CHSL - 30 May 2022 - Shift 1"
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 37,
@@ -904,7 +940,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6",
     "solution": "Let type 1 = X kg (Rs 40) and type 2 = Y kg (Rs 47.50).\nX + Y = 15 and 40X + 47.5Y = 645.\nSubstitute X = 15 - Y: 600 + 7.5Y = 645.\n7.5Y = 45, so Y = 6 kg (and X = 9 kg).\nAnswer = 6 kg.",
-    "exam": "CHSL - 30 May 2022 - Shift 2"
+    "exam": "CHSL - 30 May 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 38,
@@ -918,7 +955,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2 : 1",
     "solution": "Take x kg at Rs 75 and y kg at Rs 90 to get Rs 80 per kg.\n75x + 90y = 80(x + y).\n10y = 5x, so x : y = 2 : 1.",
-    "exam": "CHSL - 2 June 2022 - Shift 1"
+    "exam": "CHSL - 2 June 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 39,
@@ -932,7 +970,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2/7",
     "solution": "Take 10 L of liquid: water 3 L, medicine 7 L.\nReplace x L of liquid with water: water = 3 - 3x/10 + x, medicine = 7 - 7x/10.\nFor equal parts: 3 + 7x/10 = 7 - 7x/10.\n7x/5 = 4 → x = 20/7 L.\nFraction replaced = (20/7)/10 = 2/7.",
-    "exam": "CHSL - 2 June 2022 - Shift 1"
+    "exam": "CHSL - 2 June 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 40,
@@ -946,7 +985,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "28%",
     "solution": "Solution = 40 L with water = 10% = 4 L, milk = 36 L.\nAdd 10 L water: water = 14 L, total = 50 L.\nWater % = 14/50 × 100 = 28%.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 41,
@@ -960,7 +1000,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "20",
     "solution": "Let the cask hold x L of wine; 4 L is drawn and replaced by water, twice.\nWine : water = 16 : 9, so wine is 16/25 of the cask.\n((x - 4)/x)² = 16/25 → (x - 4)/x = 4/5.\n5x - 20 = 4x → x = 20 L.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -974,7 +1015,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "140",
     "solution": "460 L with milk : water = 11 : 12 → milk = 220 L, water = 240 L.\nAdd x L milk so milk : water = 3 : 2.\n(220 + x)/240 = 3/2 → 220 + x = 360.\nx = 140 L.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 43,
@@ -988,7 +1030,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1088",
     "solution": "Let A = 16x, B = 17x litres.\n132 L removed: A out = 16/33 × 132 = 64 L, B out = 17/33 × 132 = 68 L; then 132 L of B added.\nNew ratio A : B = 5 : 6: (16x - 64)/(17x - 68 + 132) = 5/6.\n6(16x - 64) = 5(17x + 64) → 96x - 384 = 85x + 320.\n11x = 704 → x = 64.\nInitial B = 17 × 64 = 1088 L.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 44,
@@ -1002,7 +1045,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "48",
     "solution": "Let the cask hold x L of wine; 6 L replaced with water twice.\nWine : water = 49 : 15, so wine fraction = 49/64.\n(1 - 6/x)² = 49/64 → 1 - 6/x = 7/8.\n6/x = 1/8 → x = 48 L.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 45,
@@ -1016,7 +1060,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "180",
     "solution": "645 L with milk : water = 21 : 22 → milk = 21 × 645/43 = 315 L, water = 330 L.\nWater stays 330 L = 2 units, so 1 unit = 165 L.\nNew milk = 3 units = 495 L.\nMilk to add = 495 - 315 = 180 L.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 46,
@@ -1030,7 +1075,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5016",
     "solution": "Let A = 11x, B = 12x.\n92 L removed in ratio 11 : 12 → 44 L of A and 48 L of B; then 92 L of B added.\n(11x - 44)/(12x - 48 + 92) = 9/10.\n110x - 440 = 108x + 396 → 2x = 836 → x = 418.\nInitial B = 12 × 418 = 5016 L.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 47,
@@ -1044,7 +1090,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "162",
     "solution": "558 L with milk : water = 15 : 16 → milk = 270 L, water = 288 L.\nAdd X L milk so milk : water = 3 : 2.\n(270 + X)/288 = 3/2 → 270 + X = 432.\nX = 162 L.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -1058,7 +1105,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "56",
     "solution": "Milk = 2/3 × 21 = 14 L, water = 7 L.\nAfter adding 4 L water: water = 11 L, total = 25 L.\nMilk % = 14/25 × 100 = 56%.",
-    "exam": "ALP - 9 Aug 2018 - Shift 2"
+    "exam": "ALP - 9 Aug 2018 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -1072,7 +1120,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "800 g",
     "solution": "Dough = 9 kg with sugar : flour = 2 : 7 → sugar 2 kg, flour 7 kg.\nAdd x kg sugar so sugar : flour = 2 : 5.\n(2 + x)/7 = 2/5 → 10 + 5x = 14.\nx = 0.8 kg = 800 g.",
-    "exam": "ALP - 13 Aug 2018 - Shift 2"
+    "exam": "ALP - 13 Aug 2018 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 50,
@@ -1086,7 +1135,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "289 g",
     "solution": "Silver is 15% of the alloy and equals 51 g.\nTotal alloy = 51/0.15 = 340 g.\nOther element = 85% of 340 = 289 g (or 340 - 51).",
-    "exam": "ALP - 17 Aug 2018 - Shift 2"
+    "exam": "ALP - 17 Aug 2018 - Shift 2",
+    "difficulty": "Easy"
   }
 ];
 

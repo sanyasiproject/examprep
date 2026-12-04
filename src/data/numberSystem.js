@@ -260,7 +260,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1176",
     "solution": "Pages 1 to 9: 9 numbers × 1 digit = 9 digits\nPages 10 to 99: 90 numbers × 2 digits = 180 digits\nPages 100 to 428: 329 numbers × 3 digits = 987 digits\nTotal = 9 + 180 + 987 = 1176 digits",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -274,7 +275,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "7",
     "solution": "A number is divisible by 9 when its digit sum is a multiple of 9.\nDigit sum of 627x5 = 6 + 2 + 7 + x + 5 = 20 + x\nThe next multiple of 9 after 20 is 27, so x = 7.\nLeast value of x = 7",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -288,7 +290,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "365",
     "solution": "Work backwards using dividend = divisor × quotient + remainder.\nLast division (by 7): 7 × 3 + 3 = 24\nDivision by 5: 5 × 24 + 1 = 121\nDivision by 3: 3 × 121 + 2 = 365\nRequired number = 365",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 4,
@@ -302,7 +305,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4",
     "solution": "Rule of 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\nIn 1234567y: odd places 1 + 3 + 5 + 7 = 16, even places 2 + 4 + 6 + y = 12 + y\nDifference = 16 − (12 + y) = 4 − y\n4 − y = 0 gives y = 4",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
@@ -316,7 +320,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "120",
     "solution": "Let the numbers be 7k and 3k.\nDifference: 7k − 3k = 4k = 48, so k = 12\nNumbers are 84 and 36\nSum = 84 + 36 = 120",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 6,
@@ -330,7 +335,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1/2",
     "solution": "Inverse variation: M = k/(N² + 3)\nWith N = 3, M = 3: 3 = k/(9 + 3), so k = 36\nWhen N² = 69: M = 36/(69 + 3) = 36/72\nM = 1/2",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 7,
@@ -344,7 +350,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1",
     "solution": "Divisible by 12 means divisible by both 4 and 3.\nRule of 4: last two digits 9c must be a multiple of 4, so c = 2 or 6.\nRule of 3: digit sum 1 + 7 + 3 + 8 + 9 + b + c = 28 + b + c must be a multiple of 3.\nc = 2: 30 + b needs b = 0, 3, 6, 9, so c − b is at most 2.\nc = 6: 34 + b needs b = 2, 5, 8; b = 5 gives c − b = 1.\nCheck: 1738596 = 12 × 144883.\nLowest positive value of c − b = 1",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 8,
@@ -358,7 +365,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8√2",
     "solution": "x + y = 28 and x² + y² = 528\n(x + y)² = x² + y² + 2xy, so 784 = 528 + 2xy\n2xy = 256, so xy = 128\n√(xy) = √128 = 8√2",
-    "exam": "CPO - 28 Jun 2024 - Shift 2"
+    "exam": "CPO - 28 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 9,
@@ -372,7 +380,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6",
     "solution": "Rule of 8: the last three digits must form a multiple of 8.\nLast three digits of 2545A are 45A.\nMultiples of 8 between 450 and 459: only 456 (= 8 × 57)\nSo A = 6",
-    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 10,
@@ -386,7 +395,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1214",
     "solution": "15 = 3 × 5, 80 = 2⁴ × 5, 20 = 2² × 5, 75 = 3 × 5²\nLCM = 2⁴ × 3 × 5² = 1200\nSame remainder 14 each time, so number = LCM + 14\nLeast number = 1200 + 14 = 1214",
-    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -400,7 +410,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "900",
     "solution": "The square must be a multiple of LCM(12, 5) = 60.\n60 = 2² × 3 × 5; the powers of 3 and 5 are odd.\nMultiply by 3 × 5 = 15 to make every power even.\nSmallest perfect square = 60 × 15 = 900 (= 30²)",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 12,
@@ -414,7 +425,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "111",
     "solution": "Product of two numbers = HCF × LCM\n4107 = 37 × LCM\nLCM = 4107 ÷ 37 = 111",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -428,7 +440,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8/5",
     "solution": "Let the fraction be x/y.\nNew fraction = (1.88x)/(1.55y) = 1504/775\nx/y = (1504/775) × (155/188)\n1504/188 = 8 and 155/775 = 1/5\nx/y = 8/5",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 14,
@@ -442,7 +455,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5460",
     "solution": "The smallest common multiple is the LCM.\n13 = 13, 15 = 3 × 5, 4 = 2², 21 = 3 × 7, 2 = 2\nLCM = 2² × 3 × 5 × 7 × 13\nLCM = 5460",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 15,
@@ -456,7 +470,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4",
     "solution": "Rule of 4: last two digits 16 are divisible by 4, so 5769116 is divisible by 4.\nRule of 3: digit sum 5 + 7 + 6 + 9 + 1 + 1 + 6 = 35, not a multiple of 3, so not divisible by 3 or 12.\nLast digit is 6, so not divisible by 5.\nLast three digits 116 are not divisible by 8.\nAnswer: 4",
-    "exam": "CGL Tier II - 2 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 16,
@@ -470,7 +485,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "11",
     "solution": "Rule of 11 for 2918245: odd-place digits (from right) 5 + 2 + 1 + 2 = 10, even-place digits 4 + 8 + 9 = 21\nDifference = 21 − 10 = 11, a multiple of 11, so divisible by 11.\nDigit sum = 31, not a multiple of 3, so not divisible by 3, 9 or 12.\nAnswer: 11",
-    "exam": "CGL Tier II - 3 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -484,7 +500,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "992",
     "solution": "Required number = multiple of LCM(3, 5, 9) + 2\nLCM(3, 5, 9) = 45\nLargest multiple of 45 with 3 digits that keeps the result ≤ 999: 45 × 22 = 990\nNumber = 990 + 2 = 992",
-    "exam": "CGL Tier II - 7 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 19,
@@ -498,7 +515,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5214341",
     "solution": "A number is divisible by 11 when (sum of digits in odd places) − (sum of digits in even places) is 0 or a multiple of 11.\n5214341: odd-place digits 5 + 1 + 3 + 1 = 10; even-place digits 2 + 4 + 4 = 10.\nDifference = 10 − 10 = 0.\nSo 5214341 is divisible by 11.",
-    "exam": "CGL Tier II - 7 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -512,7 +530,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8",
     "solution": "A number is divisible by 8 when the number formed by its last three digits is divisible by 8.\nLast three digits of 1254216 are 216.\n216 ÷ 8 = 27 exactly.\nSo 1254216 is divisible by 8.",
-    "exam": "CGL Tier II - 6 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -526,7 +545,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "135",
     "solution": "HCF of x and y is 15, so write x = 15a and y = 15b.\n36x² − 81y² = 9(4x² − 9y²) = 9 × 225(4a² − 9b²) = 2025(4a² − 9b²).\n81x² − 9y² = 9(9x² − y²) = 9 × 225(9a² − b²) = 2025(9a² − b²).\nSo 2025 is a common factor, and the HCF is a multiple of 2025.\n2025 = 135 × 15, while 120, 180 and 90 do not divide 2025.\nHence the HCF is divisible by 135.",
-    "exam": "CGL Tier II - 6 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 22,
@@ -540,7 +560,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1",
     "solution": "Let a = 0.7 and b = 0.3.\nNumerator = a³ + b³ and denominator = a² − ab + b².\nUse a³ + b³ = (a + b)(a² − ab + b²).\nSo the expression = a + b = 0.7 + 0.3 = 1.",
-    "exam": "CGL Tier II - 7 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -554,7 +575,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "56",
     "solution": "11p9q4 divisible by 24 means divisible by both 8 and 3.\nFor 8: last three digits 9q4 must be divisible by 8, so q = 0, 4 or 8; take the largest, q = 8 (984 ÷ 8 = 123).\nFor 3: digit sum 1 + 1 + p + 9 + 8 + 4 = 23 + p must be a multiple of 3, so p = 1, 4 or 7; take p = 7.\nMaximum p × q = 7 × 8 = 56.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 24,
@@ -568,7 +590,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2",
     "solution": "Divisible by 18 means divisible by both 2 and 9.\nFor 2, X must be even.\nDigit sum of 7823326867X = 7 + 8 + 2 + 3 + 3 + 2 + 6 + 8 + 6 + 7 + X = 52 + X.\nFor 9, 52 + X must be a multiple of 9, so X = 2 (54).\nX = 2 is even, so X = 2.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 25,
@@ -582,7 +605,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "259",
     "solution": "Take 6²⁵ common: 6²⁵ + 6²⁶ + 6²⁷ + 6²⁸ = 6²⁵(1 + 6 + 6² + 6³).\n1 + 6 + 36 + 216 = 259.\nSo the sum = 6²⁵ × 259.\nHence it is divisible by 259.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 26,
@@ -596,7 +620,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8",
     "solution": "Write 265 = 266 − 1.\nSo 265^4081 leaves the same remainder as (−1)^4081 = −1 when divided by 266.\nAdd 9: remainder = −1 + 9 = 8.\nRequired remainder = 8.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -610,7 +635,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "6",
     "solution": "Divisibility by 8 depends on the last three digits.\nLast three digits of 148109326 are 326.\n326 = 8 × 40 + 6, so the remainder is 6.\nSubtract 6 to get a multiple of 8: least number to subtract = 6.",
-    "exam": "CGL - 17 July 2023 - Shift 1"
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 28,
@@ -624,7 +650,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9840",
     "solution": "3 + 3² + … + 3⁸ is a G.P. with a = 3, r = 3, n = 8.\nSum = a(rⁿ − 1)/(r − 1) = 3(3⁸ − 1)/(3 − 1).\n3⁸ = 6561, so 3⁸ − 1 = 6560.\nSum = 3 × 6560/2 = 9840.",
-    "exam": "CGL - 17 July 2023 - Shift 2"
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 29,
@@ -638,7 +665,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6048",
     "solution": "Cube of the difference is 1728, so difference = 12; product = 108.\nTry numbers 18 and 6: 18 − 6 = 12 and 18 × 6 = 108.\nSum of cubes = 18³ + 6³ = 5832 + 216.\nRequired sum = 6048.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 30,
@@ -652,7 +680,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5616",
     "solution": "Difference cubed = 1728, so difference = 12; product = 108.\nThe numbers 18 and 6 satisfy both (18 − 6 = 12, 18 × 6 = 108).\n18³ = 5832 and 6³ = 216.\nDifference of cubes = 5832 − 216 = 5616.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 31,
@@ -666,7 +695,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "17",
     "solution": "Take 4¹² common: 4¹² + 4¹³ + 4¹⁴ + 4¹⁵ = 4¹²(1 + 4 + 16 + 64).\n1 + 4 + 16 + 64 = 85 = 17 × 5.\nSo the sum = 4¹² × 5 × 17.\nHence it is divisible by 17.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -680,7 +710,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "49512",
     "solution": "Divisible by 24 means divisible by both 3 and 8.\n49512: last three digits 512 = 8 × 64, so divisible by 8.\nDigit sum 4 + 9 + 5 + 1 + 2 = 21, a multiple of 3.\nSo 49512 is divisible by 24.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -694,7 +725,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "22",
     "solution": "888 = 35 × 25 + 13, so the remainder is 13.\nTo reach the next multiple of 35, add 35 − 13 = 22.\n888 + 22 = 910 = 35 × 26.\nLeast number to add = 22.",
-    "exam": "CGL - 18 July 2023 - Shift 3"
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 34,
@@ -708,7 +740,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "540",
     "solution": "Let the numbers be x and y with (x − y)² = 324 and xy = 144.\nSo x − y = 18.\n(x + y)² = (x − y)² + 4xy = 324 + 576 = 900, so x + y = 30.\nThen x = 24 and y = 6.\nx² − y² = 576 − 36 = 540.",
-    "exam": "CGL - 18 July 2023 - Shift 3"
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 35,
@@ -722,7 +755,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24983",
     "solution": "Test for 7: double the last digit and subtract it from the rest; the result must be a multiple of 7.\n24963: 2496 − 6 = 2490, not a multiple of 7.\n24973: 2497 − 6 = 2491, not a multiple of 7.\n24983: 2498 − 6 = 2492 = 7 × 356, a multiple of 7.\n24993: 2499 − 6 = 2493, not a multiple of 7.\nSo 24983 is divisible by 7 (24983 = 7 × 3569).",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 36,
@@ -736,7 +770,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "29412",
     "solution": "Divisible by 36 means divisible by both 4 and 9.\n47502: last two digits 02 not divisible by 4, so rejected.\n29412: last two digits 12 divisible by 4; digit sum 2 + 9 + 4 + 1 + 2 = 18 divisible by 9.\nSo 29412 is divisible by 36.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 37,
@@ -750,7 +785,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4",
     "solution": "132 = 3 × 4 × 11, so a number must be divisible by 3, 4 and 11.\n660 = 132 × 5, 924 = 132 × 7, 1452 = 132 × 11, 1980 = 132 × 15 — all divisible.\n754 = 2 × 13 × 29, 1526 = 2 × 7 × 109, 2045 = 5 × 409, 2170 = 2 × 5 × 7 × 31 — not divisible.\nSo 4 numbers are divisible by 132.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 38,
@@ -764,7 +800,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "89471",
     "solution": "Write 277 = 300 − 23 and 323 = 300 + 23.\nUse (a − b)(a + b) = a² − b².\n277 × 323 = 300² − 23² = 90000 − 529.\nResult = 89471.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 39,
@@ -778,7 +815,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "22",
     "solution": "Let the true dividend be D and divisor V; true quotient D/V = 25 (no remainder).\nPranjal used dividend 1.10D and divisor 1.25V.\nHis quotient = 1.10D/1.25V = (1.10/1.25) × 25.\n= 27.5/1.25 = 22.",
-    "exam": "CGL - 17 July 2023 - Shift 4"
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 40,
@@ -792,7 +830,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3",
     "solution": "A number divisible by 33 can be written as 33q.\nAfter adding 54 it becomes 33q + 54.\n33q + 54 = 3(11q + 18).\nSo the new number is surely divisible by 3.",
-    "exam": "CGL - 17 July 2023 - Shift 4"
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -806,7 +845,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "83061",
     "solution": "A number is divisible by 9 when its digit sum is divisible by 9.\n83061: 8 + 3 + 0 + 6 + 1 = 18, divisible by 9.\n29568: sum 30; 78432: sum 24; 47695: sum 31 — none divisible by 9.\nAnswer: 83061.",
-    "exam": "CGL - 20 July 2023 - Shift 2"
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -820,7 +860,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "97174",
     "solution": "Test for 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\n97174: (9 + 1 + 4) − (7 + 7) = 14 − 14 = 0, divisible.\n56923: 17 − 8 = 9; 63962: 17 − 9 = 8; 17295: 8 − 16 = −8 — not divisible.\nAnswer: 97174.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 43,
@@ -834,7 +875,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "112",
     "solution": "(x + y)² = 784, so x + y = 28.\nx² + y² = 784 − 2 × 192 = 400.\n(x − y)² = x² + y² − 2xy = 400 − 384 = 16, so x − y = 4.\nx² − y² = (x + y)(x − y) = 28 × 4 = 112.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 44,
@@ -848,7 +890,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "610",
     "solution": "484 = 2² × 11².\nFactors of 484 that are perfect squares: 1, 4, 121, 484.\nSum = 1 + 4 + 121 + 484 = 610.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 45,
@@ -862,7 +905,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "98998",
     "solution": "A number is divisible by 8 when its last three digits are divisible by 8.\n98984 (984 = 8 × 123), 98992 (992 = 8 × 124), 99008 (008 = 8 × 1) are divisible.\n98998: 998 = 8 × 124 + 6, not divisible.\nAnswer: 98998.",
-    "exam": "CGL - 19 July 2023 - Shift 4"
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -876,7 +920,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "576",
     "solution": "(x + y)³ = 1728, so x + y = 12; xy = 32.\nNumbers with sum 12 and product 32 are 8 and 4.\nx³ + y³ = 8³ + 4³ = 512 + 64 = 576.\n(Check: (x + y)³ − 3xy(x + y) = 1728 − 1152 = 576.)",
-    "exam": "CGL - 19 July 2023 - Shift 4"
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 47,
@@ -890,7 +935,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1",
     "solution": "m leaves remainder 5 when divided by 7, so take m = 7 + 5 = 12.\n3m = 36.\n36 = 7 × 5 + 1.\nRemainder = 1 (in general 3 × 5 = 15 leaves 1 on division by 7).",
-    "exam": "CGL - 19 July 2023 - Shift 4"
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -904,7 +950,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "34783",
     "solution": "A number is divisible by 3 when its digit sum is a multiple of 3.\n34623 → 18, 34716 → 21, 34782 → 24: all multiples of 3.\n34783 → 3 + 4 + 7 + 8 + 3 = 25, not a multiple of 3.\nSo 34783 is not divisible by 3.",
-    "exam": "CGL - 19 July 2023 - Shift 2"
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 49,
@@ -918,7 +965,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "24",
     "solution": "Let the number be N.\n72² = 216 × N.\nN = 5184/216.\nN = 24.",
-    "exam": "CGL - 20 July 2023 - Shift 3"
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -932,7 +980,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "27",
     "solution": "Correct division: D = 24d (quotient 24, remainder 0).\nWrong dividend = 0.9D (10% less); wrong divisor = 0.8d (20% less).\nWrong quotient = 0.9D/0.8d = (9/8) × (D/d).\n= (9/8) × 24 = 27.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 51,
@@ -946,7 +995,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "55512",
     "solution": "Divisible by 36 means divisible by both 4 and 9.\n8840: last two 40 divisible by 4, digit sum 20 not divisible by 9.\n1542: 42 not divisible by 4.\n96272: 72 divisible by 4, digit sum 26 not divisible by 9.\n55512: 12 divisible by 4, digit sum 18 divisible by 9 — so 55512.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 52,
@@ -960,7 +1010,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "35508",
     "solution": "Divisible by 33 means divisible by both 3 and 11.\n34936: digit sum 25, not divisible by 3.\n35508: digit sum 21, divisible by 3.\n11 test for 35508: (3 + 5 + 8) − (5 + 0) = 11, divisible by 11.\nSo 35508 is divisible by 33 (35508 = 33 × 1076).",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 53,
@@ -974,7 +1025,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "35",
     "solution": "Let the numbers be X and Y (X > Y): X + Y = 98 and X − Y = 28.\nAdding: 2X = 126, so X = 63.\nY = 98 − 63 = 35.\nThe smaller number is 35.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -988,7 +1040,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9592330",
     "solution": "Test for 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\n9592450: (9 + 9 + 4 + 0) − (5 + 2 + 5) = 22 − 12 = 10, not divisible.\n9592330: (9 + 9 + 3 + 0) − (5 + 2 + 3) = 21 − 10 = 11, divisible.\nAnswer: 9592330.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 55,
@@ -1002,7 +1055,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "17/30 > 11/20 > 27/50 > 7/15",
     "solution": "Convert each fraction to a decimal.\n17/30 ≈ 0.567, 11/20 = 0.55, 27/50 = 0.54, 7/15 ≈ 0.467.\nArrange from largest to smallest.\nDescending order: 17/30 > 11/20 > 27/50 > 7/15.",
-    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 56,
@@ -1016,7 +1070,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "22",
     "solution": "Between n² and (n + 1)² there are (n + 1)² − n² − 1 = 2n natural numbers.\nHere n = 11 (between 11² = 121 and 12² = 144).\nCount = 2 × 11 = 22.",
-    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 57,
@@ -1030,7 +1085,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "the sum of its digits is divisible by 3",
     "solution": "Divisibility rule of 3: a number is divisible by 3 exactly when the sum of its digits is divisible by 3.\nExample: 222 has digit sum 2 + 2 + 2 = 6, and 6 ÷ 3 = 2.\nSo 222 is divisible by 3.",
-    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 58,
@@ -1044,7 +1100,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8,00,552",
     "solution": "A number is divisible by 6 only if it is divisible by both 2 and 3.\nOptions 1 and 2 are even and have digit sum 24, so they are divisible by 6.\n8,00,552 is even but its digit sum is 8 + 0 + 0 + 5 + 5 + 2 = 20, not a multiple of 3.\nSo 8,00,552 is not divisible by 6.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 59,
@@ -1058,7 +1115,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "752563",
     "solution": "Test for 11: (sum of odd-place digits) − (sum of even-place digits) must be 0 or a multiple of 11.\n1735624: (1 + 3 + 6 + 4) − (7 + 5 + 2) = 14 − 14 = 0, divisible.\n752563: (7 + 2 + 6) − (5 + 5 + 3) = 15 − 13 = 2, not divisible.\nSo 752563 is not divisible by 11.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 60,
@@ -1072,7 +1130,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "13059",
     "solution": "Digit sum of 13051 = 1 + 3 + 0 + 5 + 1 = 10, so 13051 is not divisible by 9.\nAdding 8 makes the digit sum 18, a multiple of 9.\n13051 + 8 = 13059 = 9 × 1451.\nAmong the given options the answer is 13059 (note: 13050, digit sum 9, would be nearer if it were offered).",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 61,
@@ -1086,7 +1145,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0",
     "solution": "Number = divisor × quotient + remainder = 78 × 280 + 0 = 21840.\n21840 = 65 × 336.\nSo dividing by 65 leaves remainder 0.\n(Also, 78 × 280 = 2 × 3 × 13 × 280 contains 13 × 5 = 65.)",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1100,7 +1160,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2",
     "solution": "88 = 8 × 11, so 780x533y24 must be divisible by 8 and 11.\nFor 8: last three digits y24 must be divisible by 8, so y is even.\nFor 11: (7 + 0 + 5 + 3 + 2) − (8 + x + 3 + y + 4) = 17 − (15 + x + y) = 2 − (x + y) must be 0 or a multiple of 11.\nSo x + y = 2 (or 13); the least value is 2, e.g. x = 0, y = 2 gives 7800533224 = 88 × 88642423.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 63,
@@ -1114,7 +1175,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5336",
     "solution": "Remainder = 46.\nDivisor = 5 × remainder = 5 × 46 = 230.\nQuotient = divisor/10 = 23.\nDividend = 230 × 23 + 46 = 5290 + 46 = 5336.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 64,
@@ -1128,7 +1190,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "99968",
     "solution": "Largest five-digit number = 99999.\n99999 ÷ 88 leaves remainder 31 (88 × 1136 = 99968).\nSubtract the remainder: 99999 − 31 = 99968.\nLargest five-digit number divisible by 88 = 99968.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 1"
+    "exam": "CHSL - 04 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 65,
@@ -1142,7 +1205,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1",
     "solution": "The number leaves remainder 1 when divided by 7; take it as 8.\nIts cube is 8³ = 512.\n512 = 7 × 73 + 1.\nRemainder = 1 (in general 1³ = 1).",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 66,
@@ -1156,7 +1220,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2",
     "solution": "Divisible by 12 means divisible by both 4 and 3.\nLast two digits 16 are divisible by 4.\nDigit sum = 7 + 1 + 2 + x + 8 + 1 + 6 = 25 + x must be a multiple of 3.\nSo x = 2 (or 5, 8); among the options x = 2.",
-    "exam": "CHSL - 4 Aug 2023 - Shift 4"
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 67,
@@ -1170,7 +1235,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9792",
     "solution": "17 is prime and 36 = 2² × 3², so LCM = 17 × 36 = 612.\nGreatest four-digit number = 9999.\n9999 ÷ 612 leaves remainder 207.\n9999 − 207 = 9792 = 612 × 16.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 68,
@@ -1184,7 +1250,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "16",
     "solution": "The number leaves remainder 5 each time, so subtract 5: 256, 848, 1216.\n256 = 2⁸, 848 = 2⁴ × 53, 1216 = 2⁶ × 19.\nHCF = 2⁴ = 16.\nRequired largest number = 16.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 69,
@@ -1198,7 +1265,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "433",
     "solution": "HCF of 6, 8 and 9 = 1, so the number must leave remainder 1 on division by 6, 8 and 9.\nLCM of 6, 8 and 9 = 2³ × 3² = 72, so the number has the form 72k + 1.\n291 = 72 × 4 + 3, 575 = 72 × 7 + 71, 506 = 72 × 7 + 2 — none fit.\n433 = 72 × 6 + 1 fits.\nAnswer: 433.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 70,
@@ -1212,7 +1280,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "864",
     "solution": "The smallest number divisible by each is the LCM.\n96 = 2⁵ × 3, 108 = 2² × 3³, 144 = 2⁴ × 3².\nLCM = 2⁵ × 3³ = 32 × 27.\n= 864.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 71,
@@ -1226,7 +1295,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "900",
     "solution": "4 = 2², 6 = 2 × 3, 9 = 3², 12 = 2² × 3, 15 = 3 × 5.\nLCM = 2² × 3² × 5 = 180.\nTo make 180 a perfect square, the 5 needs a pair: multiply by 5.\nSmallest perfect square = 180 × 5 = 900 = 30².",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1240,7 +1310,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "183",
     "solution": "4 = 2², 9 = 3², 12 = 2² × 3, 15 = 3 × 5.\nLCM of 4, 9, 12 and 15 = 2² × 3² × 5 = 180.\nTo leave remainder 3 in each case, add 3.\nRequired least number = 180 + 3 = 183.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 73,
@@ -1254,7 +1325,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9",
     "solution": "Equal pieces of the greatest possible length = HCF of 20, 30 and 40 = 10 m.\nPieces from each bar: 20/10 = 2, 30/10 = 3, 40/10 = 4.\nLeast total number of pieces = 2 + 3 + 4 = 9.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 74,
@@ -1268,7 +1340,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5 cm",
     "solution": "Convert all lengths to cm: 3 m 15 cm = 315 cm, 5 m = 500 cm, 6 m 85 cm = 685 cm.\nThe greatest length that measures each exactly is their HCF.\n315 = 3² × 5 × 7, 500 = 2² × 5³, 685 = 5 × 137.\nOnly 5 is common, so HCF = 5.\nGreatest possible length = 5 cm.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 75,
@@ -1282,7 +1355,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "35700",
     "solution": "The least number divisible by all of 20, 28, 34, 60 and 75 is their LCM.\n20 = 2² × 5, 28 = 2² × 7, 34 = 2 × 17, 60 = 2² × 3 × 5, 75 = 3 × 5².\nTake the highest power of each prime: 2² × 3 × 5² × 7 × 17.\nLCM = 4 × 3 × 25 × 7 × 17 = 35700.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 76,
@@ -1296,7 +1370,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "504",
     "solution": "After doubling, the number must be a multiple of 12, 14, 16 and 18.\nLCM(12, 14, 16, 18) = 2⁴ × 3² × 7 = 1008.\nSo twice the number = 1008 (smallest case).\nRequired number = 1008/2 = 504.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 77,
@@ -1310,7 +1385,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9600",
     "solution": "LCM(15, 25, 40, 75) = 2³ × 3 × 5² = 600.\nLargest 4-digit number = 9999.\n9999 ÷ 600 leaves remainder 399.\nLargest 4-digit multiple of 600 = 9999 − 399 = 9600.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 78,
@@ -1324,7 +1400,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6 5/6",
     "solution": "First six primes: 2, 3, 5, 7, 11, 13.\nSum = 41.\nAverage = 41/6 = 6 5/6.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 79,
@@ -1338,7 +1415,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "10800",
     "solution": "LCM(9, 12, 15, 25, 27) = 2² × 3³ × 5² = 2700.\nSmallest 5-digit number = 10000.\n10000 ÷ 2700 = 3.7..., so take the next multiple, 4 × 2700.\nRequired number = 10800.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 80,
@@ -1352,7 +1430,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "17",
     "solution": "The sum must be divisible by 2, 4, 6 and 8, i.e. by LCM(2, 4, 6, 8) = 24.\n1351 ÷ 24 = 56 remainder 7.\nNumber to add = 24 − 7 = 17.\nCheck: 1351 + 17 = 1368 = 24 × 57.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 81,
@@ -1366,7 +1445,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "259",
     "solution": "The largest number dividing all three exactly is their HCF.\n1036 = 4 × 259, 1813 = 7 × 259, 3885 = 15 × 259.\n4, 7 and 15 have no common factor, so HCF = 259.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 82,
@@ -1380,7 +1460,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9",
     "solution": "LCM(18, 24, 25) = 2³ × 3² × 5² = 1800.\nSmallest 6-digit number = 100000; 100000 ÷ 1800 = 55.55...\nNext multiple: 56 × 1800 = 100800.\nSum of digits of 100800 = 1 + 0 + 0 + 8 + 0 + 0 = 9.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 3"
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 83,
@@ -1394,7 +1475,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9:06 AM",
     "solution": "The bells ring together again after LCM of the intervals 12, 18, 24, 36 and 45 seconds.\n12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3, 36 = 2² × 3², 45 = 3² × 5.\nLCM = 2³ × 3² × 5 = 360 seconds = 6 minutes.\nThey ring together again at 9:00 AM + 6 min = 9:06 AM.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 1"
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 84,
@@ -1408,7 +1490,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3",
     "solution": "Check the numbers 41 to 49 for primality.\n41, 43 and 47 are prime; 42, 44, 45, 46, 48, 49 are not.\nSo there are 3 primes between 40 and 50.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 1"
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 85,
@@ -1422,7 +1505,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "56",
     "solution": "Factors of 42: 1, 2, 3, 6, 7, 14, 21, 42.\nFactors of 56: 1, 2, 4, 7, 8, 14, 28, 56.\nGreatest common factor = 14.\nRequired value = 28²/14 = 784/14 = 56.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 3"
+    "exam": "GD Con - 10 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 86,
@@ -1436,7 +1520,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "(11, 21)",
     "solution": "Co-prime numbers have HCF 1.\n(21, 42): common factors 3, 7, 21 — not co-prime.\n(9, 63): common factors 3, 9 — not co-prime.\n(36, 15): common factor 3 — not co-prime.\n(11, 21): 11 is prime and does not divide 21, so HCF = 1 — co-prime.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 1"
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 87,
@@ -1450,7 +1535,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "23",
     "solution": "Let the four primes be a < b < c < d.\nabc = 255 = 3 × 5 × 17 and bcd = 1955 = 5 × 17 × 23.\nDividing: d/a = 1955/255 = 23/3.\nSo a = 3, b = 5, c = 17, d = 23.\nLargest prime = 23.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 4"
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 88,
@@ -1464,7 +1550,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8928",
     "solution": "A number divisible by 36 and 48 must be divisible by LCM(36, 48) = 144.\nSmallest 4-digit multiple: 1000/144 ≈ 6.94, so 7 × 144 = 1008.\nLargest 4-digit multiple: 9999/144 ≈ 69.4, so 69 × 144 = 9936.\nDifference = 9936 − 1008 = 8928.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1478,7 +1565,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "160",
     "solution": "The smallest number divisible by 8, 16, 20 and 32 is their LCM.\n8 = 2³, 16 = 2⁴, 20 = 2² × 5, 32 = 2⁵.\nLCM = 2⁵ × 5 = 160.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 2"
+    "exam": "GD Con - 11 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 90,
@@ -1492,7 +1580,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "14",
     "solution": "A number that leaves the same remainder for 73, 115 and 185 must divide their differences.\n115 − 73 = 42, 185 − 115 = 70, 185 − 73 = 112.\n42 = 2 × 3 × 7, 70 = 2 × 5 × 7, 112 = 2⁴ × 7.\nHCF(42, 70, 112) = 14, the greatest such number.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 4"
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 91,
@@ -1506,7 +1595,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5",
     "solution": "Check: 32054 → (3 + 0 + 4) − (2 + 5) = 0, so it is divisible by 11.\nDigits 3, 2, 0, 5, 4 in increasing order: 0, 2, 3, 4, 5 → 02345 = 2345.\n2345 is odd, digit sum 14 (not divisible by 3), and (2 + 4) − (3 + 5) = −2 (not divisible by 11).\n2345 ends in 5, so it is divisible by 5.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 2"
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 92,
@@ -1520,7 +1610,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2/105",
     "solution": "HCF of fractions = HCF of numerators / LCM of denominators.\nNumerators 4, 8, 2: HCF = 2.\nDenominators 5, 15, 35: LCM = 105.\nHCF = 2/105.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 2"
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 93,
@@ -1534,7 +1625,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6",
     "solution": "If the faster boy's speed is n times the slower's and they run the same way, they meet at n − 1 distinct points, repeating in a cycle of n − 1 meetings.\nThey meet at the same point at the 31st and 43rd meetings, so n − 1 must divide 43 − 31 = 12.\nn = 5: n − 1 = 4 divides 12, possible.\nn = 3: 2 divides 12; n = 4: 3 divides 12, possible.\nn = 6: 5 does not divide 12, so n = 6 is not possible.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 2"
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 94,
@@ -1548,7 +1640,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "34",
     "solution": "1020 = 2² × 3 × 5 × 17.\n850 = 2 × 5² × 17.\n1156 = 2² × 17².\nCommon factors: 2 × 17, so HCF = 34.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 95,
@@ -1562,7 +1655,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "936",
     "solution": "The number must be divisible by LCM(3, 12, 24, 36) = 72.\nLargest 3-digit number = 999; 999 ÷ 72 leaves remainder 63.\nRequired number = 999 − 63 = 936.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 2"
+    "exam": "GD Con - 17 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 96,
@@ -1576,7 +1670,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "484",
     "solution": "Number + 20 must be a common multiple of 18, 56 and 42.\n18 = 2 × 3², 56 = 2³ × 7, 42 = 2 × 3 × 7.\nLCM = 2³ × 3² × 7 = 504.\nNumber = 504 − 20 = 484.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 4"
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 97,
@@ -1590,7 +1685,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5.5",
     "solution": "X = HCF(286, 1001, 2420).\n286 = 2 × 11 × 13, 1001 = 7 × 11 × 13, 2420 = 2² × 5 × 11².\nHCF = 11, so X = 11.\nRequired value = X/2 = 11/2 = 5.5.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 4"
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 98,
@@ -1604,7 +1700,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 cm",
     "solution": "Convert to cm: 8 m 75 cm = 875, 1.75 m = 175, 12 m 20 cm = 1220.\nThe greatest length measuring all exactly is their HCF.\n875 = 5³ × 7, 175 = 5² × 7, 1220 = 2² × 5 × 61.\nHCF = 5.\nGreatest length = 5 cm.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 99,
@@ -1618,7 +1715,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4519/9990",
     "solution": "For 0.45235 with 235 recurring: fraction = (all digits − non-recurring digits)/(one 9 per recurring digit, one 0 per non-recurring digit).\n= (45235 − 45)/99900.\n= 45190/99900.\n= 4519/9990.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 100,
@@ -1632,7 +1730,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1/48",
     "solution": "HCF of fractions = HCF of numerators / LCM of denominators.\nHCF(3, 5, 15) = 1.\nLCM(8, 12, 16) = 48.\nHCF of 3/8, 5/12, 15/16 = 1/48.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 101,
@@ -1646,7 +1745,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3",
     "solution": "LCM(12, 15, 25) = 300.\nSmallest 6-digit number = 100000; 100000 ÷ 300 = 333.33, so take 334 × 300 = 100200.\nDigit sum of 100200 = 3, so dividing by 9 leaves remainder 3.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 102,
@@ -1660,7 +1760,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16826",
     "solution": "Divide each option by 16 (equivalently, check whether its last 4 digits are divisible by 16).\n16826 ÷ 16 = 1051.625, not exact (it is not even divisible by 4, since 26 is not).\n17776 = 16 × 1111, 5168 = 16 × 323, 18016 = 16 × 1126.\nOnly 16826 is not divisible by 16.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 4"
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 103,
@@ -1674,7 +1775,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "38",
     "solution": "Dividend = divisor × quotient + remainder.\nN = 42 × 120 + 0 = 5040.\n5040 = 41 × 122 + 38.\nRemainder when divided by 41 = 38.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 4"
+    "exam": "GD Con - 17 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 104,
@@ -1688,7 +1790,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "(15, 94)",
     "solution": "(15, 141): 15 = 3 × 5, 141 = 3 × 47 — common factor 3.\n(15, 94): 15 = 3 × 5, 94 = 2 × 47 — no common factor, so co-prime.\n(15, 235): 235 = 5 × 47 — common factor 5.\n(51, 141): 51 = 3 × 17 — common factor 3.\nOnly (15, 94) is co-prime.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 2"
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 105,
@@ -1702,7 +1805,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "540",
     "solution": "12 = 2² × 3, 15 = 3 × 5, 18 = 2 × 3², 27 = 3³.\nLCM = 2² × 3³ × 5 = 540.\nSmallest number divisible by all four = 540.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 2"
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 106,
@@ -1716,7 +1820,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1302",
     "solution": "Let the smaller number be x; the larger is x + 1086.\nDividing larger by smaller gives quotient 6, remainder 6: x + 1086 = 6x + 6.\n5x = 1080, so x = 216.\nLarger number = 216 + 1086 = 1302.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 2"
+    "exam": "GD Con - 24 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 107,
@@ -1730,7 +1835,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2856",
     "solution": "Divisible by 24 means divisible by both 3 and 8.\n2940: digit sum 15 (by 3) but 940 ÷ 8 is not exact.\n2856: digit sum 21 (by 3) and 856 = 8 × 107 — divisible by 24.\n1258: digit sum 16, not by 3; 1860: 860 ÷ 8 not exact.\nAnswer: 2856 (= 24 × 119).",
-    "exam": "GD Con - 23 Jan 2023 - Shift 4"
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 108,
@@ -1744,7 +1850,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "39 and 68",
     "solution": "Relatively prime means HCF = 1.\n24 and 38: HCF 2. 24 and 92: HCF 4. 24 and 68: HCF 4.\n39 = 3 × 13 and 68 = 2² × 17 share no prime, so HCF = 1.\nThe pair 39 and 68 is relatively prime.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 3"
+    "exam": "GD Con - 17 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 109,
@@ -1758,7 +1865,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 m",
     "solution": "The longest scale that measures each dimension exactly is the HCF of 16, 14 and 10.\n16 = 2⁴, 14 = 2 × 7, 10 = 2 × 5.\nHCF = 2, so the scale length is 2 m.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 1"
+    "exam": "GD Con - 23 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 110,
@@ -1772,7 +1880,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1",
     "solution": "A number is divisible by 3 when its digit sum is.\nDigit sum = 6 + 3 + 8 + a + 4 + 3 + 5 = 29 + a.\nThe next multiple of 3 after 29 is 30, so the smallest a = 1.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 111,
@@ -1786,7 +1895,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "40",
     "solution": "P = LCM(104, 78, 260).\n104 = 2³ × 13, 78 = 2 × 3 × 13, 260 = 2² × 5 × 13.\nLCM = 2³ × 3 × 5 × 13 = 1560.\nQ² = P + 40 = 1600, so Q = 40.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 112,
@@ -1800,7 +1910,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "127",
     "solution": "Remove the remainders: 1658 − 7 = 1651 and 2038 − 6 = 2032.\nThe required number is HCF(1651, 2032).\n1651 = 13 × 127, 2032 = 2⁴ × 127.\nHCF = 127.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 4"
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 113,
@@ -1814,7 +1925,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "27",
     "solution": "2310 = 2 × 3 × 5 × 7 × 11.\nSum of the prime factors = 2 + 3 + 5 + 7 + 11 = 28.\nOne less than the sum = 28 − 1 = 27.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 4"
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 114,
@@ -1828,7 +1940,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "64",
     "solution": "LCM(24, 36) = 72.\nSmallest 4-digit multiple of 72: 72 × 14 = 1008.\n1008 ÷ 40 = 25 remainder 8, so z = 8.\nz² = 64.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 115,
@@ -1842,7 +1955,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7",
     "solution": "List primes between 50 and 80: 53, 59, 61, 67, 71, 73, 79.\n(51, 57, 63, 69, 77 are composite.)\nCount = 7.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 116,
@@ -1856,7 +1970,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "900",
     "solution": "LCM(12, 25, 18) = 2² × 3² × 5² = 900.\nGreatest 3-digit multiple of 900 = 900.\nSmallest 4-digit multiple = 2 × 900 = 1800.\nDifference = 1800 − 900 = 900.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 1"
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 118,
@@ -1870,7 +1985,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3 inches",
     "solution": "Convert to inches (1 ft = 12 in): 180, 153, 195, 282.\n180 = 2² × 3² × 5, 153 = 3² × 17, 195 = 3 × 5 × 13, 282 = 2 × 3 × 47.\nOnly 3 is common, so HCF = 3.\nLongest scale = 3 inches.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 119,
@@ -1884,7 +2000,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0",
     "solution": "24³ = 13824, 25³ = 15625, 26³ = 17576, 27³ = 19683.\nN = 66708.\n66708 ÷ 102 = 654 exactly.\nRemainder = 0.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 4"
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 120,
@@ -1898,7 +2015,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "423",
     "solution": "A number leaving remainder 3 with each divisor has the form LCM × k + 3.\nLCM(4, 5, 6, 7) = 2² × 3 × 5 × 7 = 420.\nRequired number = 420 + 3 = 423.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 4"
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 121,
@@ -1912,7 +2030,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "48",
     "solution": "Subtract the remainder 4: 1780 − 4 = 1776 and 2452 − 4 = 2448.\n1776 = 2⁴ × 3 × 37, 2448 = 2⁴ × 3² × 17.\nHCF = 2⁴ × 3 = 48.\nGreatest number = 48.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 3"
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 122,
@@ -1926,7 +2045,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15",
     "solution": "LCM(3, 4, 5, 6) = 60.\n1845 ÷ 60 = 30 remainder 45.\nLeast number to add = 60 − 45 = 15.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 2"
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 123,
@@ -1940,7 +2060,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "214",
     "solution": "The number has the form LCM(5, 6, 7) × k + 4.\nLCM(5, 6, 7) = 210.\nSmallest 3-digit such number = 210 + 4 = 214.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 2"
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 124,
@@ -1954,7 +2075,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3",
     "solution": "Number = 225k + 33.\n225 = 15 × 15, so 225k leaves remainder 0 on division by 15.\n33 = 15 × 2 + 3.\nRemainder = 3.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 4"
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 125,
@@ -1968,7 +2090,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "36",
     "solution": "Let a = 18m and b = 12n.\na² − b² = 324m² − 144n² = 36(9m² − 4n²).\nSo a² − b² is always divisible by 36.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 3"
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 126,
@@ -1982,7 +2105,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "109",
     "solution": "Number = LCM(2, 3, 4) × k + 1 = 12k + 1.\nNeed the smallest such value ≥ 100.\n12 × 9 + 1 = 109 (12 × 8 + 1 = 97 is only 2 digits).\nAnswer: 109.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 1"
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 127,
@@ -1996,7 +2120,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "81",
     "solution": "Smallest number divisible by 18 and 24 = LCM(18, 24).\n18 = 2 × 3², 24 = 2³ × 3, so LCM = 2³ × 3² = 72.\nDigit sum = 7 + 2 = 9.\nSquare = 81.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 3"
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 128,
@@ -2010,7 +2135,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5:24 p.m.",
     "solution": "They are together at the start again after LCM(6, 8, 3) minutes.\n6 = 2 × 3, 8 = 2³, 3 = 3, so LCM = 2³ × 3 = 24 minutes.\nThey meet at 5:00 p.m. + 24 min = 5:24 p.m.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 129,
@@ -2024,7 +2150,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9",
     "solution": "Greatest number dividing 288 and 432 = HCF(288, 432).\n288 = 2⁵ × 3², 432 = 2⁴ × 3³.\nHCF = 2⁴ × 3² = 144.\nSum of digits = 1 + 4 + 4 = 9.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 130,
@@ -2038,7 +2165,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7",
     "solution": "Number is 42971K2; divisible by 44 means divisible by both 4 and 11.\nFor 4: last two digits K2 must be divisible by 4, so K is odd: 1, 3, 5, 7 or 9.\nFor 11: (4 + 9 + 1 + 2) − (2 + 7 + K) = 7 − K must be 0 or a multiple of 11.\nOnly K = 7 gives 7 − 7 = 0.\nSo K = 7.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 2"
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 131,
@@ -2052,7 +2180,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Any two consecutive even numbers",
     "solution": "Two numbers are coprime when their HCF is 1.\nAny two even numbers share the factor 2, so their HCF is at least 2.\nHence two consecutive even numbers can never be a coprime pair.\nAnswer: any two consecutive even numbers.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 132,
@@ -2066,7 +2195,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "210",
     "solution": "If a is divisible by both 6 and 21, a is a multiple of LCM(6, 21) = 42.\nThen 5a is a multiple of 5 × 42 = 210.\nSo 5a is always divisible by 210.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 133,
@@ -2080,7 +2210,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1",
     "solution": "Write 3²⁷ = (3³)⁹ = 27⁹.\n27 leaves remainder 1 when divided by 26.\nSo 27⁹ leaves remainder 1⁹ = 1.\nRemainder = 1.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 4"
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 134,
@@ -2094,7 +2225,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "364",
     "solution": "LCM(6, 9, 15, 18) = 90, so the number has the form 90k + 4.\nIt must also be a multiple of 7.\nk = 1: 94, k = 2: 184, k = 3: 274 — none divisible by 7.\nk = 4: 364 = 7 × 52, divisible by 7.\nRequired number = 364.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 135,
@@ -2108,7 +2240,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9",
     "solution": "Let the numbers be a and b with a − b = 9 and ab = 2430.\na² + b² = (a − b)² + 2ab = 81 + 4860 = 4941.\n(a + b)² = 4941 + 4860 = 9801, so a + b = 99.\nSolving: a = 54, b = 45.\n54 = 2 × 3³ and 45 = 3² × 5, so HCF = 3² = 9.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 136,
@@ -2122,7 +2255,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1",
     "solution": "X = HCF(1560, 2040).\n1560 = 2³ × 3 × 5 × 13 and 2040 = 2³ × 3 × 5 × 17.\nHCF = 2³ × 3 × 5 = 120, so X = 120.\nRequired value = 121 − 120 = 1.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 137,
@@ -2136,7 +2270,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "16",
     "solution": "The bells toll together every LCM(8, 10, 12) = 120 seconds = 2 minutes.\nIn 32 minutes they toll together 32 ÷ 2 = 16 times (after the start).\nAnswer: 16.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 138,
@@ -2150,7 +2285,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "93",
     "solution": "LCM(4, 5, 6, 8) = 120.\n3627 ÷ 120 leaves remainder 27 (120 × 30 = 3600).\nTo reach the next multiple of 120, add 120 − 27 = 93.\nCheck: 3627 + 93 = 3720 = 120 × 31.",
-    "exam": "CGL - 20 April 2022 - Shift 2"
+    "exam": "CGL - 20 April 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 139,
@@ -2164,7 +2300,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6",
     "solution": "3426k divisible by 6 means divisible by 2 and 3.\nFor 2, k must be even.\nDigit sum = 3 + 4 + 2 + 6 + k = 15 + k must be a multiple of 3.\nAmong the options, k = 4 gives 19 (no) and k = 6 gives 21 (yes).\nSo k = 6.",
-    "exam": "CGL - 20 April 2022 - Shift 1"
+    "exam": "CGL - 20 April 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 140,
@@ -2178,7 +2315,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8",
     "solution": "485x3678y divisible by 72 means divisible by 8 and 9.\nFor 8: last three digits 78y must be divisible by 8; only y = 4 works (784 = 8 × 98).\nFor 9: digit sum 4 + 8 + 5 + x + 3 + 6 + 7 + 8 + 4 = 45 + x must be a multiple of 9, so smallest x = 0.\n2y − 3x = 2 × 4 − 3 × 0 = 8.",
-    "exam": "CGL - 21 April 2022 - Shift 2"
+    "exam": "CGL - 21 April 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 141,
@@ -2192,7 +2330,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "(2n + 1)/3",
     "solution": "Numbers 1, 2, …, n have weights 1, 2, …, n.\nWeighted mean = (1×1 + 2×2 + … + n×n)/(1 + 2 + … + n).\nNumerator = sum of squares = n(n + 1)(2n + 1)/6.\nDenominator = n(n + 1)/2.\nMean = [n(n + 1)(2n + 1)/6] ÷ [n(n + 1)/2] = (2n + 1)/3.",
-    "exam": "CGL - 02 Dec 2022 - Shift 2"
+    "exam": "CGL - 02 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 142,
@@ -2206,7 +2345,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "25242",
     "solution": "Divisible by 42 means divisible by 2, 3 and 7.\nDigit sums: 25232 → 14, 25242 → 15, 25244 → 17, 25212 → 12.\nOnly 25242 and 25212 pass the test for 3 (and both are even).\n25242 = 42 × 601, so it is divisible by 7 as well; 25212 is not (25212 ÷ 7 is not whole).\nAnswer: 25242.",
-    "exam": "CHSL - 24 May 2022 - Shift 1"
+    "exam": "CHSL - 24 May 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 143,
@@ -2220,7 +2360,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5",
     "solution": "x leaves remainder 11 and y leaves remainder 38 when divided by 44.\nThe sum x + y leaves the same remainder as 11 + 38 = 49.\n49 ÷ 44 leaves remainder 5.\nAnswer: 5.",
-    "exam": "CHSL - 30 May 2022 - Shift 1"
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 144,
@@ -2234,7 +2375,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3",
     "solution": "Divisible by 88 means divisible by 8 and 11.\nFor 8: the last three digits 46Y must be divisible by 8; Y = 4 gives 464 = 8 × 58.\nFor 11: (5 + 8 + 4 + 4) − (X + 1 + 6) = 14 − X must be 0 or a multiple of 11.\n14 − X = 11 gives X = 3.\nSo X = 3.",
-    "exam": "CHSL - 30 May 2022 - Shift 3"
+    "exam": "CHSL - 30 May 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 145,
@@ -2248,7 +2390,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "999945",
     "solution": "Largest 6-digit number = 999999.\n999999 ÷ 81 leaves remainder 54.\nSubtract the remainder: 999999 − 54 = 999945.\nCheck: 999945 = 81 × 12345.",
-    "exam": "CHSL - 2 June 2022 - Shift 1"
+    "exam": "CHSL - 2 June 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 146,
@@ -2262,7 +2405,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1008",
     "solution": "LCM(4, 8, 12, 16) = 48.\nSmallest 4-digit number = 1000; 1000 ÷ 48 leaves remainder 40.\nNext multiple of 48 = 1000 − 40 + 48 = 1008.\nAnswer: 1008.",
-    "exam": "CHSL - 2 June 2022 - Shift 2"
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 147,
@@ -2276,7 +2420,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "136216",
     "solution": "Divisible by 36 means divisible by both 4 and 9.\nDigit sum of 136216 = 1 + 3 + 6 + 2 + 1 + 6 = 19, not a multiple of 9.\nSo 136216 is not divisible by 9, hence not by 36.\nAnswer: 136216.",
-    "exam": "CHSL - 3 June 2022 - Shift 2"
+    "exam": "CHSL - 3 June 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 148,
@@ -2290,7 +2435,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3",
     "solution": "P = 2⁵ × 3⁸ and Q = 2³ × 3^K.\nHCF takes the lower power of each prime: 2³ × 3^(min(8, K)).\nGiven HCF = 2³ × 3³, so min(8, K) = 3.\nHence K = 3.",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 149,
@@ -2304,7 +2450,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3/10",
     "solution": "Let the fraction be x/y.\n(x + 8)/(y + 12) = 1/2 gives 2x − y = −4.\n(x − 2)/(y − 2) = 1/8 gives 8x − y = 14.\nSubtracting: 6x = 18, so x = 3 and y = 10.\nFraction = 3/10.",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 150,
@@ -2318,7 +2465,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1141",
     "solution": "LCM(81, 63) = 567.\nNumbers leaving remainder 7 have the form 567k + 7 (k ≥ 1; k = 0 gives just 7, which is less than both divisors and is not counted).\nSmallest such number (k = 1) = 574.\nSecond smallest (k = 2) = 1134 + 7 = 1141.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 151,
@@ -2332,7 +2480,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "10",
     "solution": "Let the number be x.\n11 − x = 10% of x = x/10.\n110 − 10x = x, so 11x = 110.\nx = 10.",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 152,
@@ -2346,7 +2495,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15",
     "solution": "The required number divides 784 − 4 = 780 and 857 − 2 = 855 exactly.\n780 = 2² × 3 × 5 × 13.\n855 = 3² × 5 × 19.\nHCF = 3 × 5 = 15.\nRequired number = 15 (it exceeds both remainders, so it is valid).",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 153,
@@ -2360,7 +2510,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "20",
     "solution": "Let the second number be x; the first is 2x.\nAverage = (x + 2x)/2 = 30, so 3x = 60 and x = 20.\nNumbers are 40 and 20.\nDifference = 40 − 20 = 20.",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 154,
@@ -2374,7 +2525,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "84",
     "solution": "Divisible by 7 and 3 means divisible by LCM(7, 3) = 21.\nLargest two-digit number = 99; 99 = 21 × 4 + 15.\nSubtract the remainder: 99 − 15 = 84.\nAnswer: 84.",
-    "exam": "MTS - 19 July 2022 - Shift 1"
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 155,
@@ -2388,7 +2540,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "131",
     "solution": "The divisor must divide 394 − 1 = 393 and 658 − 3 = 655 exactly.\n393 = 3 × 131 and 655 = 5 × 131.\nHCF(393, 655) = 131.\nLargest such number = 131.",
-    "exam": "MTS - 19 July 2022 - Shift 3"
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 156,
@@ -2402,7 +2555,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9",
     "solution": "P varies directly as Q², so P = kQ².\nWhen Q = 4, P = 48: 48 = 16k, so k = 3.\nWhen P = 243: 243 = 3Q², so Q² = 81.\nQ = 9.",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 157,
@@ -2416,7 +2570,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "333",
     "solution": "LCM(16, 24, 28) = 336.\nIn each case the divisor minus the remainder is the same, 3.\nSo the number is 3 less than a multiple of 336.\nRequired number = 336 − 3 = 333.",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 158,
@@ -2430,7 +2585,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "K1 × K2",
     "solution": "For any two numbers, HCF × LCM = product of the numbers.\nCheck with K1 = 2, K2 = 3: HCF = 1, LCM = 6, and 1 × 6 = 2 × 3.\nSo HCF × LCM = K1 × K2.",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 159,
@@ -2444,7 +2600,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "10",
     "solution": "Remainders 1, 2, 3 for divisors 3, 4, 5: each divisor minus remainder = 2.\nSo A is 2 less than a multiple of LCM(3, 4, 5) = 60.\n60 − 2 = 58 has two digits; next is 120 − 2 = 118, the smallest three-digit one.\nSum of digits of 118 = 1 + 1 + 8 = 10.",
-    "exam": "MTS - 21 July 2022 - Shift 1"
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 160,
@@ -2458,7 +2615,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9900",
     "solution": "LCM(45, 25, 5) = 225.\nLargest 4-digit number = 9999; 9999 ÷ 225 gives quotient 44, remainder 99.\nLargest 4-digit multiple of 225 = 9999 − 99 = 9900.\nAnswer: 9900.",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 161,
@@ -2472,7 +2630,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "36",
     "solution": "Let the numbers be 3x and 5x.\nAfter subtracting 4: (3x − 4)/(5x − 4) = 4/7.\n7(3x − 4) = 4(5x − 4) gives 21x − 28 = 20x − 16, so x = 12.\nNumbers are 36 and 60; the smaller is 36.",
-    "exam": "MTS - 21 July 2022 - Shift 3"
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 162,
@@ -2486,7 +2645,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1",
     "solution": "A prime number has only two factors: 1 and itself.\nTwo different primes A1 and A2 therefore share only the factor 1.\nHCF(A1, A2) = 1.",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 163,
@@ -2500,7 +2660,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "36",
     "solution": "Let the numbers be k, 2k and 3k.\nProduct: k × 2k × 3k = 6k³ = 1296, so k³ = 216 and k = 6.\nNumbers are 6, 12 and 18.\nSum = 6 + 12 + 18 = 36.",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 164,
@@ -2514,7 +2675,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "20",
     "solution": "15² + 14² = 225 + 196 = 421.\nThe next perfect square above 421 is 21² = 441.\nNumber to add = 441 − 421 = 20.",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 165,
@@ -2528,7 +2690,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "46",
     "solution": "Let the number be 10x + y with x + y = 10.\nReversing digits increases it by 18: (10y + x) − (10x + y) = 9(y − x) = 18, so y − x = 2.\nSolving: x = 4, y = 6.\nThe number is 46.",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 166,
@@ -2542,7 +2705,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "x+1",
     "solution": "x is even, so it is a multiple of 2.\nEven and odd numbers alternate on the number line.\nSo the next consecutive odd number is x + 1.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 167,
@@ -2556,7 +2720,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8991",
     "solution": "Place value depends on position; face value is the digit itself.\nIn 229301 the 9 is in the thousands place, so its place value = 9000.\nFace value of 9 = 9.\nDifference = 9000 − 9 = 8991.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 168,
@@ -2570,7 +2735,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "58 and 379",
     "solution": "Need x + y = 437 and xy = 21982.\nTest the option pairs by their product.\n399 × 38 = 15162, 295 × 142 = 41890, 323 × 114 = 36822 — all wrong.\n58 × 379 = 21982 and 58 + 379 = 437.\nNumbers: 58 and 379.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 169,
@@ -2584,7 +2750,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "54",
     "solution": "Let the two-digit number have digits x (tens) and y (units).\nx + y = 9 and x − y = 1.\nAdding: 2x = 10, so x = 5 and y = 4.\nNumber = 54.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 170,
@@ -2598,7 +2765,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0.5 × 0.5",
     "solution": "Evaluate each option.\n0.5 = 0.5; 1/0.5 = 2; 0.5 × 0.5 = 0.25; 0.5 × 2 = 1.\nThe smallest value is 0.25.\nAnswer: 0.5 × 0.5.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 171,
@@ -2612,7 +2780,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "10",
     "solution": "1739 = 11 × 158 + 1, so the remainder is 1.\nTo reach the next multiple of 11, add 11 − 1 = 10.\nCheck: 1749 = 11 × 159.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 172,
@@ -2626,7 +2795,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "396",
     "solution": "The ground is square with 100 saplings on each side.\n4 sides × 100 = 400, but each corner sapling is counted on two sides.\nSubtract the 4 corners: 400 − 4 = 396.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 173,
@@ -2640,7 +2810,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "18 cm",
     "solution": "Convert to cm: 126 cm, 198 cm and 162 cm.\nThe greatest common measuring length is HCF(126, 198, 162).\n126 = 18 × 7, 198 = 18 × 11, 162 = 18 × 9, and 7, 11, 9 share no common factor.\nGreatest length = 18 cm.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 174,
@@ -2654,7 +2825,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8",
     "solution": "1184 = 21 × 56 + 8.\nThe remainder is 8.\nSubtracting 8 gives 1176 = 21 × 56, which is exactly divisible.\nAnswer: 8.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 175,
@@ -2668,7 +2840,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9409",
     "solution": "97 × 97 = (100 − 3)².\n= 100² − 2 × 100 × 3 + 3².\n= 10000 − 600 + 9.\n= 9409.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 176,
@@ -2682,7 +2855,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9",
     "solution": "Items actually distributed: 78 − 6 = 72, 114 − 6 = 108, 141 − 6 = 135.\n72 = 2³ × 3², 108 = 2² × 3³, 135 = 3³ × 5.\nHCF = 3² = 9.\nNumber of students = 9.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 177,
@@ -2696,7 +2870,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "175",
     "solution": "Divisor = (Dividend − Remainder) ÷ Quotient.\n= (14528 − 3) ÷ 83.\n= 14525 ÷ 83 = 175.\nDivisor = 175.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 178,
@@ -2710,7 +2885,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1296",
     "solution": "Odd natural numbers less than 72 are 1, 3, 5, …, 71.\nCount = (71 + 1)/2 = 36.\nSum of the first n odd numbers = n².\nSum = 36² = 1296.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 179,
@@ -2724,7 +2900,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "538",
     "solution": "Divisor minus remainder: 12 − 10 = 15 − 13 = 18 − 16 = 27 − 25 = 2 in every case.\nSo the number is 2 less than a multiple of LCM(12, 15, 18, 27).\nLCM = 2² × 3³ × 5 = 540.\nNumber = 540 − 2 = 538.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 180,
@@ -2738,7 +2915,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1",
     "solution": "Write 4 = 3 + 1, so 4¹³ = (3 + 1)¹³.\nEvery term of the expansion except 1¹³ contains a factor 3.\nSo 4¹³ leaves the same remainder as 1¹³ = 1.\nRemainder = 1.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 181,
@@ -2752,7 +2930,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1",
     "solution": "For divisibility by 3 the digit sum must be a multiple of 3.\nDigit sum of 267Y2 = 2 + 6 + 7 + Y + 2 = 17 + Y.\nThe next multiple of 3 after 17 is 18, so Y = 1.\nAnswer: Y = 1.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 182,
@@ -2766,7 +2945,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "810",
     "solution": "15 = 3 × 5, 18 = 2 × 3², 27 = 3³, 30 = 2 × 3 × 5.\nLCM = 2 × 3³ × 5 = 270.\nMultiples of 270: 540, 810, 1080.\nLargest 3-digit multiple = 810.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 183,
@@ -2780,7 +2960,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "162",
     "solution": "Dividend = Divisor × Quotient + Remainder.\nDivisor = (11509 − 7) ÷ 71.\n= 11502 ÷ 71 = 162.\nDivisor = 162.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 184,
@@ -2794,7 +2975,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "180",
     "solution": "Let the number be x.\n70% of 5/7 of x = 7/10 × 5/7 × x = x/2.\nx/2 = 90.\nx = 180.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 185,
@@ -2808,7 +2990,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8",
     "solution": "Check each number from 61 to 99 for factors.\nPrimes between 60 and 100: 61, 67, 71, 73, 79, 83, 89, 97.\nThat is 8 primes.\nAnswer: 8.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 186,
@@ -2822,7 +3005,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "273",
     "solution": "A + B = 34 and A − B = 8.\nAdding: 2A = 42, so A = 21.\nB = 34 − 21 = 13.\nA × B = 21 × 13 = 273.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 187,
@@ -2836,7 +3020,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3",
     "solution": "A number is divisible by 9 when its digit sum is a multiple of 9.\nDigit sum of 63789474 = 6 + 3 + 7 + 8 + 9 + 4 + 7 + 4 = 48.\n48 leaves remainder 3 on division by 9.\nSubtract 3: 63789471 is divisible by 9.\nLeast number = 3.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 188,
@@ -2850,7 +3035,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4144",
     "solution": "Sum of n terms of a GP: Sn = a(rⁿ − 1)/(r − 1).\nHere a = 16, r = 6, n = 4.\nS4 = 16 × (6⁴ − 1)/(6 − 1) = 16 × 1295/5.\n= 16 × 259 = 4144.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 189,
@@ -2864,7 +3050,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "83050",
     "solution": "Terms go 175, 180, 185, … so a = 175 and d = (185 − 175)/2 = 5; n = 151.\nSn = n/2 × [2a + (n − 1)d].\n= 151/2 × [350 + 150 × 5] = 151/2 × 1100.\n= 151 × 550 = 83050.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 190,
@@ -2878,7 +3065,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "355/990",
     "solution": "0.3585858… = 0.3 followed by the repeating block 58.\nNumerator: number from all digits after the point minus the non-repeating part = 358 − 3 = 355.\nDenominator: one 9 per repeating digit, then one 0 per non-repeating digit = 990.\nFraction = 355/990.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 191,
@@ -2892,7 +3080,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "0",
     "solution": "N leaves remainder 11 when divided by 13, so N = 13x + 11.\n26N = 26(13x + 11) = 13 × (26x + 22).\nSo 26N is a multiple of 13.\nRemainder = 0 (e.g. N = 24: 26 × 24 = 624 = 13 × 48).",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 192,
@@ -2906,7 +3095,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6:12PM",
     "solution": "The two beep together again after LCM(144, 120) seconds.\n144 = 2⁴ × 3², 120 = 2³ × 3 × 5, so LCM = 2⁴ × 3² × 5 = 720 seconds.\n720 seconds = 12 minutes.\nNext joint beep: 6:00 PM + 12 min = 6:12 PM.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 193,
@@ -2920,7 +3110,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1275",
     "solution": "GP with a = 15, common ratio r = 4, n = 4.\nSn = a(rⁿ − 1)/(r − 1).\nS4 = 15 × (4⁴ − 1)/(4 − 1) = 15 × 255/3.\n= 5 × 255 = 1275.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 194,
@@ -2934,7 +3125,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8",
     "solution": "Unit digit of (152)⁵⁷ × (143)⁸² depends on 2⁵⁷ × 3⁸².\nUnit digits of powers of 2 and 3 repeat every 4.\n57 = 4 × 14 + 1, so 2⁵⁷ ends like 2¹ = 2.\n82 = 4 × 20 + 2, so 3⁸² ends like 3² = 9.\n2 × 9 = 18, so the unit digit is 8.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 195,
@@ -2948,7 +3140,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "27",
     "solution": "The G.P. has first term a = 64 and common ratio r = 3/4.\nnth term = a × r^(n − 1), so the 4th term = 64 × (3/4)³.\n(3/4)³ = 27/64.\n4th term = 64 × 27/64 = 27.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 196,
@@ -2962,7 +3155,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1",
     "solution": "A number is divisible by 9 when its digit sum is divisible by 9.\nDigit sum of 78489656 = 7 + 8 + 4 + 8 + 9 + 6 + 5 + 6 = 53.\nThe next multiple of 9 above 53 is 54.\nSo 54 − 53 = 1 must be added.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 197,
@@ -2976,7 +3170,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "183918",
     "solution": "Series 243, 256, 269, ... has a = 243 and d = 13, so it is an A.P.\nSum of n terms = (n/2) × [2a + (n − 1)d].\nFor n = 151: (151/2) × [486 + 150 × 13] = (151/2) × [486 + 1950].\n= (151/2) × 2436 = 151 × 1218 = 183918.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 198,
@@ -2990,7 +3185,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "21",
     "solution": "The longest tape that measures all lengths exactly is HCF(42, 63, 84, 105).\n42 = 2 × 3 × 7, 63 = 3 × 3 × 7, 84 = 2 × 2 × 3 × 7, 105 = 3 × 5 × 7.\nCommon factors: 3 × 7 = 21.\nSo the greatest length is 21 m.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 199,
@@ -3004,7 +3200,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3",
     "solution": "Let N = 405q + 30.\n405 = 27 × 15, so 405q is divisible by 27.\nHence the remainder of N on division by 27 equals the remainder of 30 by 27.\n30 = 27 + 3, so the remainder is 3.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 200,
@@ -3018,7 +3215,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "23",
     "solution": "The greatest length that measures all exactly is HCF(46, 69, 92, 115).\n46 = 2 × 23, 69 = 3 × 23, 92 = 4 × 23, 115 = 5 × 23.\nThe multipliers 2, 3, 4, 5 have no common factor, so HCF = 23.\nGreatest length = 23 m.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 201,
@@ -3032,7 +3230,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "105258",
     "solution": "Series 267, 272, 277, ... is an A.P. with a = 267, d = 5.\nSum of 159 terms = (159/2) × [2 × 267 + 158 × 5].\n= (159/2) × [534 + 790] = (159/2) × 1324.\n= 159 × 662 = 105258.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 202,
@@ -3046,7 +3245,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "6",
     "solution": "Only unit digits matter: 6, 6, 7, 3, 3, 7, 1.\n6 × 6 = 36 → 6.\n7 × 3 = 21 → 1, and 3 × 7 = 21 → 1.\nProduct of unit digits → 6 × 1 × 1 × 1 = 6.\nUnit digit = 6.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 203,
@@ -3060,7 +3260,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8",
     "solution": "G.P. with a = 125 and r = 2/5.\n4th term = a × r³ = 125 × (2/5)³.\n(2/5)³ = 8/125.\n4th term = 125 × 8/125 = 8.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 204,
@@ -3074,7 +3275,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6:22 PM",
     "solution": "The clocks ring together again after LCM(60, 88) seconds.\n60 = 2² × 3 × 5, 88 = 2³ × 11.\nLCM = 2³ × 3 × 5 × 11 = 1320 seconds = 22 minutes.\nNext joint ring = 6:00 PM + 22 min = 6:22 PM.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 205,
@@ -3088,7 +3290,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6",
     "solution": "Unit digit of (257)^45 follows 7: cycle 7, 9, 3, 1 (length 4).\n45 = 4 × 11 + 1, so 7^45 ends in 7.\nUnit digit of (248)^73 follows 8: cycle 8, 4, 2, 6.\n73 = 4 × 18 + 1, so 8^73 ends in 8.\n7 × 8 = 56, so the unit digit is 6.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 206,
@@ -3102,7 +3305,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7128",
     "solution": "a = 251 and the 17th term a + 16d = 315.\n16d = 64, so d = 4.\nS24 = (24/2) × [2 × 251 + 23 × 4].\n= 12 × [502 + 92] = 12 × 594 = 7128.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 207,
@@ -3116,7 +3320,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3807",
     "solution": "Trailing zeros of n! = number of factors 5 in n!.\n15245 ÷ 5 = 3049, 3049 ÷ 5 = 609 (integer part), 609 ÷ 5 = 121.\n121 ÷ 5 = 24, 24 ÷ 5 = 4, and 4 < 5 stops.\nTotal = 3049 + 609 + 121 + 24 + 4 = 3807.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 208,
@@ -3130,7 +3335,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "61712",
     "solution": "3-digit numbers leaving remainder 3 when divided by 8: smallest 107, largest 995.\nThey form an A.P. with d = 8: 995 = 107 + (n − 1) × 8, so n − 1 = 111, n = 112.\nSum = (n/2) × (first + last) = 56 × (107 + 995).\n= 56 × 1102 = 61712.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 209,
@@ -3144,7 +3350,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "24",
     "solution": "If N = x^a × y^b × z^c..., number of factors = (a + 1)(b + 1)(c + 1)...\n1540 = 2² × 5 × 7 × 11.\nNumber of factors = (2 + 1)(1 + 1)(1 + 1)(1 + 1).\n= 3 × 2 × 2 × 2 = 24.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 210,
@@ -3158,7 +3365,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "[1 − (1/10)^n]",
     "solution": "The series 9/10 + 9/100 + 9/1000 + ... is a G.P. with a = 9/10 and r = 1/10.\nSn = a(1 − r^n)/(1 − r).\n= (9/10)(1 − (1/10)^n) ÷ (9/10).\n= 1 − (1/10)^n.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 211,
@@ -3172,7 +3380,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "28",
     "solution": "Number = 7991q + 89.\n7991 = 61 × 131, so 7991q leaves remainder 0 on division by 61.\n89 = 61 + 28, so 89 leaves remainder 28.\nNumber = 61(131q + 1) + 28, so the remainder is 28.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 212,
@@ -3186,7 +3395,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "346.5",
     "solution": "10th term: a + 9d = 27.25; 6th term: a + 5d = 23.25.\nSubtracting: 4d = 4, so d = 1 and a = 18.25.\nS14 = (14/2) × [2 × 18.25 + 13 × 1].\n= 7 × [36.5 + 13] = 7 × 49.5 = 346.5.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 213,
@@ -3200,7 +3410,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 − (1/6)^n",
     "solution": "5/6, 5/36, 5/216, ... is a G.P. with a = 5/6 and r = (5/36) ÷ (5/6) = 1/6.\nSn = a(1 − r^n)/(1 − r).\n= (5/6)(1 − (1/6)^n) ÷ (5/6).\n= 1 − (1/6)^n.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 214,
@@ -3214,7 +3425,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5",
     "solution": "n = 15k + 13.\n5n = 75k + 65.\n65 = 15 × 4 + 5, so 5n = 15(5k + 4) + 5.\nRemainder when 5n is divided by 15 = 5.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 215,
@@ -3228,7 +3440,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "98",
     "solution": "Fewest bottles means the largest bottle size = HCF(713, 759, 782).\n713 = 23 × 31, 759 = 3 × 11 × 23, 782 = 2 × 17 × 23, so HCF = 23.\nBottles = 713/23 + 759/23 + 782/23 = 31 + 33 + 34.\nLeast number of bottles = 98.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 216,
@@ -3242,7 +3455,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "146940",
     "solution": "255, 264, 273, ... is an A.P. with a = 255, d = 9.\nS155 = (155/2) × [2 × 255 + 154 × 9].\n= (155/2) × [510 + 1386] = (155/2) × 1896.\n= 155 × 948 = 146940.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 217,
@@ -3256,7 +3470,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "485/900",
     "solution": "Let x = 0.53888...\n100x = 53.888... and 1000x = 538.888...\nSubtracting: 900x = 538 − 53 = 485.\nx = 485/900.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 218,
@@ -3270,7 +3485,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3573",
     "solution": "Divisor = 11 × quotient = 22 × remainder, with remainder 9.\nDivisor = 22 × 9 = 198.\nQuotient = 198 ÷ 11 = 18.\nDividend = 198 × 18 + 9 = 3564 + 9 = 3573.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 219,
@@ -3284,7 +3500,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "10934",
     "solution": "G.P. with a = 14 and r = 5.\nSn = a(r^n − 1)/(r − 1).\nS5 = 14 × (5^5 − 1)/4 = 14 × 3124/4.\n= 14 × 781 = 10934.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 220,
@@ -3298,7 +3515,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "22",
     "solution": "The greatest length is HCF(44, 66, 88, 110).\n44 = 2² × 11, 66 = 2 × 3 × 11, 88 = 2³ × 11, 110 = 2 × 5 × 11.\nCommon factor = 2 × 11 = 22.\nGreatest length = 22 m.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 221,
@@ -3312,7 +3530,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8",
     "solution": "Write N = 9k + 2.\n13N = 117k + 26.\n117k = 9 × 13k is divisible by 9.\n26 = 9 × 2 + 8, so 13N leaves remainder 8 on division by 9.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 222,
@@ -3326,7 +3545,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "58",
     "solution": "A number divisible by both 3 and 5 is divisible by LCM(3, 5) = 15.\nCount of multiples of 15 up to 880 = integer part of 880/15.\n880/15 = 58.67, so the integer part is 58.\nThere are 58 such numbers.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 223,
@@ -3340,7 +3560,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2",
     "solution": "Write N = 17k + 6.\nN² = 289k² + 204k + 36.\n289k² + 204k = 17(17k² + 12k) is divisible by 17.\n36 = 17 × 2 + 2, so N² leaves remainder 2 on division by 17.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 224,
@@ -3354,7 +3575,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1089",
     "solution": "LCM(10, 12, 15, 24, 30) = 120.\nSmallest 4-digit number is 1000; 1000 ÷ 120 leaves remainder 40.\nSmallest 4-digit multiple of 120 = 1000 − 40 + 120 = 1080.\nAdding the required remainder 9 gives 1080 + 9 = 1089.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 225,
@@ -3368,7 +3590,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3",
     "solution": "A number and its digit sum leave the same remainder when divided by 9.\nDigit sum of 571110132 = 5 + 7 + 1 + 1 + 1 + 0 + 1 + 3 + 2 = 21.\n21 = 9 × 2 + 3.\nRequired remainder = 3.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 226,
@@ -3382,7 +3605,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "(11/4)[1 − (1/5)^n]",
     "solution": "11/5, 11/25, 11/125, ... is a G.P. with a = 11/5 and r = 1/5.\nSn = a(1 − r^n)/(1 − r).\n= (11/5)(1 − (1/5)^n) ÷ (4/5).\n= (11/4)[1 − (1/5)^n].",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 227,
@@ -3396,7 +3620,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "49500",
     "solution": "Three-digit numbers leaving remainder 5 when divided by 10: 105, 115, ..., 995.\nThis is an A.P. with d = 10; n = (995 − 105)/10 + 1 = 90.\nSum = (n/2)(first + last) = 45 × (105 + 995).\n= 45 × 1100 = 49500.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 228,
@@ -3410,7 +3635,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "16",
     "solution": "1750 = 2¹ × 5³ × 7¹.\nNumber of factors = product of (power + 1).\n= (1 + 1)(3 + 1)(1 + 1).\n= 2 × 4 × 2 = 16.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 229,
@@ -3424,7 +3650,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3965",
     "solution": "Trailing zeros of 15870! = number of factors 5 in it.\nTake integer parts: 15870 ÷ 5 = 3174, 3174 ÷ 5 = 634, 634 ÷ 5 = 126.\n126 ÷ 5 = 25, 25 ÷ 5 = 5, 5 ÷ 5 = 1.\nTotal = 3174 + 634 + 126 + 25 + 5 + 1 = 3965.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 230,
@@ -3438,7 +3665,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "48",
     "solution": "N = 6171Q + 99.\n6171 = 51 × 121, so 6171Q is divisible by 51.\n99 = 51 + 48.\nSo N = 51(121Q + 1) + 48, and the remainder is 48.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 231,
@@ -3452,7 +3680,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "69",
     "solution": "Fewest bottles means the largest bottle size = HCF(609, 667, 725).\n609 = 29 × 21, 667 = 29 × 23, 725 = 29 × 25, and 21, 23, 25 share no common factor, so HCF = 29.\nBottles = 609/29 + 667/29 + 725/29 = 21 + 23 + 25.\nLeast number of bottles = 69.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 232,
@@ -3466,7 +3695,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1 − (1/5)^n",
     "solution": "4/5, 4/25, 4/125, ... is a G.P. with a = 4/5 and r = 1/5.\nSn = a(1 − r^n)/(1 − r).\n= (4/5)(1 − (1/5)^n) ÷ (4/5).\n= 1 − (1/5)^n.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 233,
@@ -3480,7 +3710,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8",
     "solution": "n = 12Q + 4.\n8n = 96Q + 32.\n32 = 12 × 2 + 8, so 8n = 12(8Q + 2) + 8.\nRemainder when 8n is divided by 12 = 8.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 234,
@@ -3494,7 +3725,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "66.5",
     "solution": "10th term: a + 9d = 7.25; 6th term: a + 5d = 3.25.\nSubtracting: 4d = 4, so d = 1 and a = −1.75.\nS14 = (14/2) × [2 × (−1.75) + 13 × 1].\n= 7 × (−3.5 + 13) = 7 × 9.5 = 66.5.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 235,
@@ -3508,7 +3740,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "60",
     "solution": "Divisible by both 3 and 5 means divisible by LCM(3, 5) = 15.\nCount of multiples of 15 up to 910 = integer part of 910/15.\n910/15 = 60.67, so the integer part is 60.\nThere are 60 such numbers.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 236,
@@ -3522,7 +3755,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2[1 − (1/5)^n]",
     "solution": "8/5, 8/25, 8/125, ... is a G.P. with a = 8/5 and r = 1/5.\nSn = a(1 − r^n)/(1 − r).\n= (8/5)(1 − (1/5)^n) ÷ (4/5).\n= 2[1 − (1/5)^n].",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 237,
@@ -3536,7 +3770,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "10",
     "solution": "Write N = 15k + 5.\nN² = 225k² + 150k + 25.\n225k² + 150k = 15(15k² + 10k) is divisible by 15.\n25 = 15 + 10, so N² leaves remainder 10 on division by 15.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 238,
@@ -3550,7 +3785,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1087",
     "solution": "LCM(9, 12, 15, 18, 36) = 180.\n1000 ÷ 180 leaves remainder 100.\nSmallest 4-digit multiple of 180 = 1000 − 100 + 180 = 1080.\nAdding the required remainder 7 gives 1080 + 7 = 1087.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 239,
@@ -3564,7 +3800,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16",
     "solution": "1610 = 2¹ × 5¹ × 7¹ × 23¹.\nNumber of factors = product of (power + 1).\n= (1 + 1)(1 + 1)(1 + 1)(1 + 1).\n= 2 × 2 × 2 × 2 = 16.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 240,
@@ -3578,7 +3815,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 − (1/7)^n",
     "solution": "The G.P. has a = 6/7 and r = (6/49) ÷ (6/7) = 1/7.\nSn = a(1 − r^n)/(1 − r).\n= (6/7)(1 − (1/7)^n) ÷ (6/7).\n= 1 − (1/7)^n.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 241,
@@ -3592,7 +3830,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "34",
     "solution": "979 = 35 × 27 + 34, so 979 leaves remainder 34 when divided by 35.\n34 ≡ −1 (mod 35), so 979 ≡ −1 (mod 35).\n979^127 ≡ (−1)^127 = −1 (mod 35), since 127 is odd.\n−1 ≡ 35 − 1 = 34 (mod 35).\nRemainder = 34.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 242,
@@ -3606,7 +3845,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "0",
     "solution": "The smallest number leaving remainder 5 when divided by 8, 13 and 17 is LCM(8, 13, 17) + 5.\nLCM = 8 × 13 × 17 = 1768 (pairwise co-prime).\nNumber = 1768 + 5 = 1773.\nDigit sum of 1773 = 18, divisible by 9, so the remainder on division by 9 is 0.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 243,
@@ -3620,7 +3860,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "344.25",
     "solution": "10th term: a + 9d = 21.25; 6th term: a + 5d = 17.25.\nSubtracting: 4d = 4, so d = 1 and a = 12.25.\nS17 = (17/2) × [2 × 12.25 + 16 × 1] = (17/2) × 40.5.\n= 17 × 20.25 = 344.25.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 244,
@@ -3634,7 +3875,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "117",
     "solution": "Trailing zeros of 475! = number of factors 5 in it.\n475 ÷ 5 = 95.\n95 ÷ 5 = 19.\n19 ÷ 5 = 3 (integer part).\nTotal = 95 + 19 + 3 = 117.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 245,
@@ -3648,7 +3890,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6",
     "solution": "The G.P. has a = 3 and r = 18/3 = 6.\nLast term: 3 × 6^(n − 1) = 23328.\n6^(n − 1) = 7776 = 6^5.\nn − 1 = 5, so n = 6 terms.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 246,
@@ -3662,7 +3905,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "126699",
     "solution": "261, 268, 275, ... is an A.P. with a = 261, d = 7, n = 157.\nSn = (n/2) × [2a + (n − 1)d] = (157/2) × [522 + 156 × 7].\n= (157/2) × [522 + 1092] = (157/2) × 1614.\n= 157 × 807 = 126699.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 247,
@@ -3676,7 +3920,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3869",
     "solution": "Trailing zeros of 15495! = number of factors 5 in it.\nTake integer parts: 15495 ÷ 5 = 3099, 3099 ÷ 5 = 619, 619 ÷ 5 = 123.\n123 ÷ 5 = 24, 24 ÷ 5 = 4, and 4 < 5 stops.\nTotal = 3099 + 619 + 123 + 24 + 4 = 3869.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 248,
@@ -3690,7 +3935,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "49410",
     "solution": "Three-digit numbers leaving remainder 4 when divided by 10: 104, 114, ..., 994.\nThis is an A.P. with a = 104, d = 10; n = (994 − 104)/10 + 1 = 90.\nSum = (n/2)(first + last) = 45 × (104 + 994).\n= 45 × 1098 = 49410.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 249,
@@ -3704,7 +3950,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "(3/10)[1 − (1/11)^n]",
     "solution": "3/11, 3/121, 3/1331, ... is a G.P. with a = 3/11 and r = 1/11.\nSn = a(1 − r^n)/(1 − r).\n= (3/11)(1 − (1/11)^n) ÷ (10/11).\n= (3/10)[1 − (1/11)^n].",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 250,
@@ -3718,7 +3965,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "280",
     "solution": "Count how often digit 3 appears in 100 to 999, place by place.\nHundreds place: 300 to 399 gives 100 times.\nTens place: 9 choices of hundreds digit × 10 units digits = 90 times.\nUnits place: 9 × 10 = 90 times.\nTotal = 100 + 90 + 90 = 280.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 251,
@@ -3732,7 +3980,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2",
     "solution": "Since HCF = 10, write the numbers as 10x and 10y with x, y co-prime.\n10x × 10y = 1500 ⇒ xy = 15.\nCo-prime pairs with product 15: (1, 15) and (3, 5).\nSo there are 2 possible pairs: (10, 150) and (30, 50).",
-    "exam": "CGL Tier II - 2 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 252,
@@ -3746,7 +3995,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "(x − 2)(x − 3)(x − 5)",
     "solution": "Factorise: x² − 8x + 15 = (x − 3)(x − 5).\nx² − 5x + 6 = (x − 2)(x − 3).\nLCM takes every factor with its highest power: (x − 2)(x − 3)(x − 5).",
-    "exam": "CGL Tier II - 3 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 253,
@@ -3760,7 +4010,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2√6",
     "solution": "Product of the numbers = LCM × HCF = 12 × 2 = 24.\nMean proportional of a and b = √(ab).\n√24 = 2√6.",
-    "exam": "CGL - 17 July 2023 - Shift 1"
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 254,
@@ -3774,7 +4025,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "120",
     "solution": "Let HCF = x, then LCM = 20x.\nLCM − HCF = 19x = 456 ⇒ x = 24.\nHCF = 24, LCM = 480.\nOther number = (480 × 24)/96 = 11520/96 = 120.",
-    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 255,
@@ -3788,7 +4040,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "bm",
     "solution": "m × n = HCF × LCM = a × LCM.\nLCM = mn/a.\nPut n = ab: LCM = m × ab/a = bm.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 256,
@@ -3802,7 +4055,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "35",
     "solution": "Let the numbers be 5x and 7x.\nProduct = HCF × LCM ⇒ 35x² = 5 × 175 = 875.\nx² = 25 ⇒ x = 5.\nNumbers are 25 and 35, so the larger is 35.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 257,
@@ -3816,7 +4070,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "66",
     "solution": "Product = HCF × LCM.\n726 = 11 × LCM.\nLCM = 726/11 = 66.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 258,
@@ -3830,7 +4085,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "105",
     "solution": "HCF × LCM = product of the numbers = 2700.\nLet the numbers be 3x and 4x: 12x² = 2700 ⇒ x² = 225 ⇒ x = 15.\nNumbers are 45 and 60.\nSum = 45 + 60 = 105.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 259,
@@ -3844,7 +4100,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5040",
     "solution": "210 = 2 × 3 × 5 × 7.\n336 = 2⁴ × 3 × 7.\n504 = 2³ × 3² × 7.\nLCM = 2⁴ × 3² × 5 × 7 = 5040.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 260,
@@ -3858,7 +4115,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "36",
     "solution": "LCM of fractions = LCM of numerators / HCF of denominators.\nLCM of 1, 3, 4, 9 = 36.\nHCF of 3, 5, 7, 16 = 1.\nLCM = 36/1 = 36.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 261,
@@ -3872,7 +4130,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "81/2",
     "solution": "LCM of fractions = LCM of numerators / HCF of denominators.\nLCM of 3, 81, 9 = 81.\nHCF of 2, 16, 8 = 2.\nLCM = 81/2.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 262,
@@ -3886,7 +4145,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25",
     "solution": "Product = HCF × LCM.\n20000 = HCF × 800.\nHCF = 20000/800 = 25.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 263,
@@ -3900,7 +4160,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "300, 175",
     "solution": "Let the numbers be 12x and 7x; since 12 and 7 are co-prime, HCF = x.\nx = 25.\nNumbers: 12 × 25 = 300 and 7 × 25 = 175.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 264,
@@ -3914,7 +4175,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "108",
     "solution": "12 = 2² × 3, 18 = 2 × 3², 27 = 3³.\nTake the highest powers: 2² × 3³.\nLCM = 4 × 27 = 108.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 265,
@@ -3928,7 +4190,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "81",
     "solution": "3888 = 2⁴ × 3⁵.\n3969 = 3⁴ × 7².\nCommon factor with lowest power: 3⁴.\nHCF = 81.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 266,
@@ -3942,7 +4205,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "40",
     "solution": "240 = 2⁴ × 3 × 5.\n280 = 2³ × 5 × 7.\n560 = 2⁴ × 5 × 7.\nHCF = 2³ × 5 = 40.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 267,
@@ -3956,7 +4220,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2340",
     "solution": "Numbers are 13 × 12 = 156 and 15 × 12 = 180.\nSince 13 and 15 are co-prime, LCM = 12 × 13 × 15.\nLCM = 2340.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 268,
@@ -3970,7 +4235,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "-6",
     "solution": "45 = 3² × 5 and 55 = 5 × 11, so HCF = 5.\n5 = 55 × 5 + 45m = 275 + 45m.\n45m = 5 − 275 = −270.\nm = −6.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 269,
@@ -3984,7 +4250,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "60",
     "solution": "Product of the numbers = LCM × HCF = 660 × 5 = 3300.\nOther number = 3300/55 = 60.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 270,
@@ -3998,7 +4265,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "65 and 85",
     "solution": "LCM = 17 × first number ⇒ first number = 1105/17 = 65.\nProduct = LCM × HCF = 1105 × 5 = 5525.\nSecond number = 5525/65 = 85.\nNumbers are 65 and 85.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 271,
@@ -4012,7 +4280,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "77088",
     "solution": "96 = 2⁵ × 3.\n132 = 2² × 3 × 11.\n438 = 2 × 3 × 73.\nLCM = 2⁵ × 3 × 11 × 73 = 77088.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 272,
@@ -4026,7 +4295,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "0.9",
     "solution": "Write as hundredths: 15, 18, 45 (× 0.01).\n15 = 3 × 5, 18 = 2 × 3², 45 = 3² × 5.\nLCM of 15, 18, 45 = 2 × 3² × 5 = 90.\nLCM = 90 × 0.01 = 0.9.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 274,
@@ -4040,7 +4310,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "64 and 320",
     "solution": "Let HCF = h, then LCM = 5h.\nHCF × LCM = product ⇒ h × 5h = 20480.\nh² = 4096 ⇒ h = 64.\nLCM = 5 × 64 = 320.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 275,
@@ -4054,7 +4325,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "125",
     "solution": "125 = 5³.\n250 = 2 × 5³.\n750 = 2 × 3 × 5³.\nHCF = 5³ = 125.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 276,
@@ -4068,7 +4340,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "72",
     "solution": "8 = 2³, 12 = 2² × 3, 18 = 2 × 3².\nTake the highest powers: 2³ × 3².\nLCM = 8 × 9 = 72.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 277,
@@ -4082,7 +4355,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1/5",
     "solution": "Using the identity, product of the numbers = HCF × LCM = 5 × 60 = 300.\nSum of reciprocals = 1/a + 1/b = (a + b)/ab.\n= 60/300 = 1/5.\nNote: no actual pair of whole numbers fits this data (a + b = 60, ab = 300 gives non-integer roots), so the answer follows the intended formula reading.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 278,
@@ -4096,7 +4370,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "63",
     "solution": "Let the numbers be 2x and 7x.\nProduct = HCF × LCM ⇒ 14x² = 9 × 126 = 1134.\nx² = 81 ⇒ x = 9.\nNumbers are 18 and 63; the larger is 63.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 279,
@@ -4110,7 +4385,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "(1 + x²)",
     "solution": "Factor x⁶ + 1 as a sum of cubes: (x²)³ + 1 = (x² + 1)(x⁴ − x² + 1).\nFactor x⁴ − 1 as a difference of squares: (x² + 1)(x² − 1) = (x² + 1)(x − 1)(x + 1).\nThe only factor common to both is (x² + 1).\nSo the HCF is (1 + x²).",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 280,
@@ -4124,7 +4400,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2",
     "solution": "78 = 2 × 3 × 13\n84 = 2² × 3 × 7\n90 = 2 × 3² × 5\n112 = 2⁴ × 7\nOnly the prime 2 appears in all four, with lowest power 1.\nHCF = 2.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 281,
@@ -4138,7 +4415,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "15",
     "solution": "Let the numbers be 4x and 3x.\nHCF × LCM = product of the numbers, so 4x × 3x = 2700.\n12x² = 2700 ⇒ x² = 225 ⇒ x = 15.\nDifference = 4x − 3x = x = 15.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 282,
@@ -4152,7 +4430,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "11",
     "solution": "The LCM of two distinct primes is their product, so x × y = 533.\n533 = 41 × 13, and x > y, so x = 41, y = 13.\n4y − x = 4 × 13 − 41 = 52 − 41 = 11.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 283,
@@ -4166,7 +4445,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "6",
     "solution": "12 = 2² × 3\n18 = 2 × 3²\n42 = 2 × 3 × 7\nCommon primes with lowest powers: 2 and 3.\nHCF = 2 × 3 = 6.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 284,
@@ -4180,7 +4460,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "110",
     "solution": "Let the numbers be 5x, 7x and 9x (5, 7, 9 are pairwise co-prime).\nTheir HCF is x and their LCM is 5 × 7 × 9 × x = 315x.\n315x = 34650 ⇒ x = 110.\nHCF = 110.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 285,
@@ -4194,7 +4475,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "657",
     "solution": "657 = 9 × 73, so 657 is a multiple of 73.\nWhen one number divides the other, the LCM is the larger number.\nLCM(73, 657) = 657.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 286,
@@ -4208,7 +4490,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15",
     "solution": "30 = 2 × 3 × 5\n45 = 3² × 5\n150 = 2 × 3 × 5²\nCommon primes with lowest powers: 3 and 5.\nHCF = 3 × 5 = 15.",
-    "exam": "MTS - 2 May 2023 - Shift 3"
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 287,
@@ -4222,7 +4505,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "28",
     "solution": "Each piece must be as long as possible, so piece length = HCF(77, 110, 121).\n77 = 7 × 11, 110 = 2 × 5 × 11, 121 = 11², so HCF = 11.\nNumber of pieces = 77/11 + 110/11 + 121/11 = 7 + 10 + 11 = 28.",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 288,
@@ -4236,7 +4520,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "320",
     "solution": "Product of two numbers = HCF × LCM.\nProduct = 8 × 40 = 320.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 2"
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 289,
@@ -4250,7 +4535,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15",
     "solution": "LCM = 15 × HCF and LCM + HCF = 112.\n16 × HCF = 112 ⇒ HCF = 7, LCM = 105.\nOther number = (HCF × LCM)/49 = (7 × 105)/49 = 735/49 = 15.\nNote: 49 and 15 do not actually have HCF 7, so the data is inconsistent; 15 is the intended answer from HCF × LCM = product.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 2"
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 290,
@@ -4264,7 +4550,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "75",
     "solution": "HCF = product ÷ LCM = 6750 ÷ 450 = 15.\nWrite the numbers as 15a and 15b with a, b co-prime; then 15ab = 450 ⇒ ab = 30.\nThe difference equals the HCF, so a − b = 1: a = 6, b = 5.\nNumbers are 90 and 75; the smaller is 75.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 1"
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 291,
@@ -4278,7 +4565,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "13",
     "solution": "32 = 2⁵ and 40 = 2³ × 5, so LCM(32, 40) = 2⁵ × 5 = 160.\nThe LCM is 9 less than X², so X² − 9 = 160.\nX² = 169 ⇒ X = 13.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 4"
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 292,
@@ -4292,7 +4580,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "26.250",
     "solution": "35 = 5 × 7 and 42 = 2 × 3 × 7, so LCM(35, 42) = 2 × 3 × 5 × 7 = 210.\n32 = 2⁵ and 40 = 2³ × 5, so HCF(32, 40) = 2³ = 8.\nRequired value = 210/8 = 26.25.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 293,
@@ -4306,7 +4595,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "480",
     "solution": "120 = 2³ × 3 × 5\n240 = 2⁴ × 3 × 5\n480 = 2⁵ × 3 × 5\nTake the highest powers: 2⁵ × 3 × 5 = 480.\nLCM = 480 (480 is a multiple of both other numbers).",
-    "exam": "GD Con - 13 Jan 2023 - Shift 2"
+    "exam": "GD Con - 13 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 294,
@@ -4320,7 +4610,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "12/5",
     "solution": "LCM of fractions = LCM of numerators ÷ HCF of denominators.\nLCM(2, 4, 6) = 12.\nHCF(5, 15, 25) = 5.\nLCM = 12/5.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 1"
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 295,
@@ -4334,7 +4625,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "32",
     "solution": "HCF × LCM = product of the two numbers.\n32 × 192 = 64 × other number ⇒ other number = 6144/64 = 96.\nDifference = 96 − 64 = 32.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 296,
@@ -4348,7 +4640,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "320",
     "solution": "Let the missing number be x.\nProduct of the numbers = HCF × LCM, so 180x = 24 × 2400 = 57600.\nx = 57600/180 = 320.\nNote: 180 is not a multiple of 24, so the data is inconsistent; 320 is the intended answer from HCF × LCM = product.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 297,
@@ -4362,7 +4655,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "330",
     "solution": "6 = 2 × 3\n110 = 2 × 5 × 11\nTake every prime with its highest power: 2 × 3 × 5 × 11.\nLCM = 330.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 2"
+    "exam": "GD Con - 16 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 298,
@@ -4376,7 +4670,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "336",
     "solution": "Let the other number be x.\n54 × x = HCF × LCM = 6 × 3024 = 18144.\nx = 18144/54 = 336.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 4"
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 299,
@@ -4390,7 +4685,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "77",
     "solution": "HCF × LCM = m × n.\n7 × 84 = 7 × n ⇒ n = 84.\nDifference = 84 − 7 = 77.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 3"
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 300,
@@ -4404,7 +4700,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "360",
     "solution": "One number × other number = HCF × LCM.\n4218 × other = 6 × 253080 = 1518480.\nOther number = 1518480/4218 = 360.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 2"
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 301,
@@ -4418,7 +4715,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "72, 5184",
     "solution": "432 = 2⁴ × 3³\n648 = 2³ × 3⁴\n576 = 2⁶ × 3²\nHCF = lowest powers = 2³ × 3² = 72.\nLCM = highest powers = 2⁶ × 3⁴ = 64 × 81 = 5184.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 2"
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 302,
@@ -4432,7 +4730,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9",
     "solution": "192 = 2⁶ × 3 and 480 = 2⁵ × 3 × 5.\nLCM = 2⁶ × 3 × 5 = 960.\nGiven 960 = 100X + 60 ⇒ 100X = 900.\nX = 9.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 4"
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 303,
@@ -4446,7 +4745,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "256",
     "solution": "16³ = 4096 = 2¹².\n48² = 2304 = 2⁸ × 3².\nThe common factor with lowest power is 2⁸.\nHCF = 256.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 1"
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 304,
@@ -4460,7 +4760,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "113N",
     "solution": "Let N = LCM of 1 to 110.\n111 = 3 × 37, 112 = 2⁴ × 7, 114 = 2 × 3 × 19, 115 = 5 × 23: all their prime powers already divide N.\n113 is a prime not present in N.\nSo LCM of the first 115 natural numbers = 113N.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 2"
+    "exam": "GD Con - 7 Feb 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 305,
@@ -4474,7 +4775,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "45 and 81",
     "solution": "Let the numbers be 5x and 9x (5 and 9 are co-prime).\nLCM = 5 × 9 × x = 45x = 405 ⇒ x = 9.\nNumbers = 5 × 9 = 45 and 9 × 9 = 81.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 306,
@@ -4488,7 +4790,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "120",
     "solution": "Let the numbers be 4x and 5x, where x is the HCF (4 and 5 are co-prime).\nHCF = 6, so the numbers are 24 and 30.\nLCM = HCF × 4 × 5 = 6 × 20 = 120.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 3"
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 307,
@@ -4502,7 +4805,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1/252",
     "solution": "HCF of fractions = HCF of numerators ÷ LCM of denominators.\nHCF(3, 5, 7, 1) = 1.\nLCM(4, 7, 9, 12) = 2² × 3² × 7 = 252.\nHCF = 1/252.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 3"
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 308,
@@ -4516,7 +4820,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "323",
     "solution": "323 = 17 × 19, and 17 and 19 are co-prime primes.\nThe LCM of co-prime numbers equals their product.\nLCM(17, 19) = 323.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 4"
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 309,
@@ -4530,7 +4835,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "6",
     "solution": "30 = 2 × 3 × 5, 36 = 2² × 3², 40 = 2³ × 5.\nLCM = 2³ × 3² × 5 = 360.\n360 ÷ 10 = 36 = x².\nx = 6.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 2"
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 310,
@@ -4544,7 +4850,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "28",
     "solution": "2800 = 2⁴ × 5² × 7\n756 = 2² × 3³ × 7\nCommon primes with lowest powers: 2² and 7.\nHCF = 4 × 7 = 28.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 311,
@@ -4558,7 +4865,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3",
     "solution": "Let the numbers be 4x, 5x and 6x; their HCF is x.\nLCM(4, 5, 6) = 60, so LCM of the numbers = 60x.\n60x = 180 ⇒ x = 3.\nHCF = 3.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 312,
@@ -4572,7 +4880,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "21",
     "solution": "Let the numbers be 2x and 3x.\nProduct = HCF × LCM: 6x² = 21 × 126 = 2646.\nx² = 441 ⇒ x = 21.\nDifference = 3x − 2x = x = 21.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 4"
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 313,
@@ -4586,7 +4895,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "630",
     "solution": "Let the numbers be P and P + 3, with P(P + 3) = 1890.\nP² + 3P − 1890 = 0 ⇒ (P − 42)(P + 45) = 0 ⇒ P = 42.\nNumbers: 42 = 2 × 3 × 7 and 45 = 3² × 5.\nLCM = 2 × 3² × 5 × 7 = 630.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 4"
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 314,
@@ -4600,7 +4910,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3/14",
     "solution": "The numbers are multiples of the HCF 7 and divide the LCM 14, with sum 21.\nSo the numbers are 7 and 14 (7 + 14 = 21).\nSum of reciprocals = 1/7 + 1/14 = 2/14 + 1/14 = 3/14.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 315,
@@ -4614,7 +4925,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "96",
     "solution": "Greatest two-digit number divisible by 12 = 96 (12 × 8).\nSmallest two-digit number divisible by 8 = 16.\n96 = 16 × 6, so 96 is already a multiple of 16.\nLCM(96, 16) = 96.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 316,
@@ -4628,7 +4940,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5/18",
     "solution": "Both numbers are multiples of 3 that divide 18 and add up to 15.\nThe pair 6 and 9 works: HCF(6, 9) = 3, LCM(6, 9) = 18, 6 + 9 = 15.\nSum of reciprocals = 1/6 + 1/9 = 3/18 + 2/18 = 5/18.\n(Shortcut: (x + y)/(xy) = 15/(3 × 18) = 5/18.)",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 317,
@@ -4642,7 +4955,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "80",
     "solution": "If the HCF of the two numbers is 12, write them as 12a and 12b with a, b co-prime.\nThen the LCM = 12ab, which must be a multiple of 12.\nAmong the options, only 80 is not divisible by 12.\nSo 80 can never be their LCM.",
-    "exam": "CGL - 01 Dec 2022 - Shift 1"
+    "exam": "CGL - 01 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 318,
@@ -4656,7 +4970,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "80",
     "solution": "Let the numbers be 5x and 4x, where x = HCF = 4 (5 and 4 are co-prime).\nLCM = 5 × 4 × x = 5 × 4 × 4.\nLCM = 80.",
-    "exam": "CGL - 01 Dec 2022 - Shift 4"
+    "exam": "CGL - 01 Dec 2022 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 319,
@@ -4670,7 +4985,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "216",
     "solution": "LCM × HCF = product of the two numbers.\n4104 × 9 = 171 × b.\nb = (4104/171) × 9 = 24 × 9 = 216.",
-    "exam": "CGL - 05 Dec 2022 - Shift 4"
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 320,
@@ -4684,7 +5000,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1/9",
     "solution": "For any two numbers, product = HCF × LCM = 3 × 54 = 162.\nSum a + b = 18.\nSum of reciprocals = 1/a + 1/b = (a + b)/(ab) = 18/162 = 1/9.\nNote: no real pair with HCF 3 and LCM 54 has sum 18 (3a + 3b = 18 with a × b = 18 has no solution), so the formula value 1/9 is the intended answer.",
-    "exam": "CGL - 06 Dec 2022 - Shift 4"
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 321,
@@ -4698,7 +5015,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "55",
     "solution": "Let the numbers be 3x and 8x; their HCF is x and LCM is 24x.\n24x = 120 ⇒ x = 5.\nSum = 3x + 8x = 11x = 55.",
-    "exam": "CGL - 03 Dec 2022 - Shift 3"
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 322,
@@ -4712,7 +5030,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30",
     "solution": "a × b = LCM × HCF = 60 × 15 = 900.\nMean proportional of a and b = √(ab).\n√900 = 30.",
-    "exam": "CPO - 10 Nov 2022 - Shift 3"
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 323,
@@ -4726,7 +5045,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "63",
     "solution": "Product of the numbers = HCF × LCM.\n18 × b = 9 × 126 = 1134.\nb = 1134/18 = 63.\nCheck: HCF(18, 63) = 9 and LCM(18, 63) = 126.",
-    "exam": "CPO - 10 Nov 2022 - Shift 1"
+    "exam": "CPO - 10 Nov 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 324,
@@ -4740,7 +5060,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "150",
     "solution": "25 = 5², 30 = 2 × 3 × 5, 50 = 2 × 5², 75 = 3 × 5².\nTake the highest powers: 2 × 3 × 5².\nLCM = 150.",
-    "exam": "CPO - 10 Nov 2022 - Shift 2"
+    "exam": "CPO - 10 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 325,
@@ -4754,7 +5075,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "105",
     "solution": "LCM × HCF = product of the two numbers.\n840 × 7 = 56 × x.\nx = 5880/56 = 105.",
-    "exam": "CPO - 11 Nov 2022 - Shift 2"
+    "exam": "CPO - 11 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 326,
@@ -4768,7 +5090,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "105",
     "solution": "With HCF 3 and ratio 5 : 7, the numbers are 5 × 3 = 15 and 7 × 3 = 21.\nProduct of the numbers = HCF × LCM: 15 × 21 = 3 × LCM.\nLCM = 315/3 = 105.",
-    "exam": "CPO - 10 Nov 2022 - Shift 3"
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 327,
@@ -4782,7 +5105,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "644",
     "solution": "28 = 2² × 7\n92 = 2² × 23\nTake the highest powers: 2² × 7 × 23.\nLCM = 4 × 161 = 644.",
-    "exam": "CPO - 11 Nov 2022 - Shift 1"
+    "exam": "CPO - 11 Nov 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 328,
@@ -4796,7 +5120,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "60",
     "solution": "Ratio 4 : 5 is co-prime, so with HCF 3 the numbers are 4 × 3 = 12 and 5 × 3 = 15.\nLCM × HCF = product: LCM × 3 = 12 × 15 = 180.\nLCM = 60.",
-    "exam": "CPO - 9 Nov 2022 - Shift 2"
+    "exam": "CPO - 9 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 329,
@@ -4810,7 +5135,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16",
     "solution": "Let the numbers be x, 3x and 7x; their HCF is x.\nLCM(1, 3, 7) = 21, so LCM of the numbers = 21x.\n21x = 336 ⇒ x = 16.\nHCF = 16.",
-    "exam": "CPO - 9 Nov 2022 - Shift 2"
+    "exam": "CPO - 9 Nov 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 330,
@@ -4824,7 +5150,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2310",
     "solution": "LCM(a, b) = 42 = 2 × 3 × 7, so neither a nor b contains the primes 5 or 11.\nMultiplying a by 5 and b by 11 adds the new primes 5 and 11 to the LCM.\nLCM(5a, 11b) = 5 × 11 × LCM(a, b) = 55 × 42.\n= 2310.",
-    "exam": "CPO - 9 Nov 2022 - Shift 1"
+    "exam": "CPO - 9 Nov 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 331,
@@ -4838,7 +5165,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "63",
     "solution": "LCM × HCF = x × y.\n441 × 7 = 49 × y.\ny = 3087/49 = 63.",
-    "exam": "CPO - 9 Nov 2022 - Shift 3"
+    "exam": "CPO - 9 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 332,
@@ -4852,7 +5180,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "a²b²(a² − b²)",
     "solution": "a³b − ab³ = ab(a² − b²) = ab(a − b)(a + b).\na³b² − a²b³ = a²b²(a − b).\nab(a − b) = ab(a − b).\nTake each factor to its highest power: a², b², (a − b), (a + b).\nLCM = a²b²(a − b)(a + b) = a²b²(a² − b²).",
-    "exam": "CPO - 11 Nov 2022 - Shift 3"
+    "exam": "CPO - 11 Nov 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 334,
@@ -4866,7 +5195,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "24 and 40",
     "solution": "Numbers with HCF H can be written as Ha and Hb with a, b co-prime.\nThe ratio is 3 : 5 (co-prime) and H = 8.\nNumbers = 8 × 3 = 24 and 8 × 5 = 40.",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 335,
@@ -4880,7 +5210,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "108",
     "solution": "Product of two numbers = LCM × HCF.\n1296 = LCM × 12.\nLCM = 1296/12 = 108.",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 336,
@@ -4894,7 +5225,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "251",
     "solution": "1757 = 7 × 251.\n2259 = 9 × 251.\n7 and 9 have no common factor, so the HCF is the shared factor 251.\nHCF = 251.",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 337,
@@ -4908,7 +5240,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "180",
     "solution": "Ratio 2 : 5 with HCF 18 gives the numbers 2 × 18 = 36 and 5 × 18 = 90.\n36 = 2² × 3² and 90 = 2 × 3² × 5.\nLCM = 2² × 3² × 5 = 180.",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 338,
@@ -4922,7 +5255,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "x(x + 1)",
     "solution": "Consecutive numbers x and x + 1 have no common factor other than 1.\nSo their HCF is 1 and their LCM is their product.\nLCM = x(x + 1) (for example, 13 and 14 give 182).",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 339,
@@ -4936,7 +5270,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8",
     "solution": "280 = 2³ × 5 × 7\n144 = 2⁴ × 3²\nThe only common prime is 2, lowest power 2³.\nHCF = 8.",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 340,
@@ -4950,7 +5285,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4",
     "solution": "48 = 2⁴ × 3\n92 = 2² × 23\n140 = 2² × 5 × 7\nThe only common prime is 2, lowest power 2².\nHCF = 4.",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 341,
@@ -4964,7 +5300,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "42",
     "solution": "Product of two numbers = LCM × HCF.\n24 × x = 168 × 6 = 1008.\nx = 1008/24 = 42.",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 342,
@@ -4978,7 +5315,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1958.4",
     "solution": "Give all numbers two decimal places and multiply by 100: 320, 272, 128, 144.\n320 = 2⁶ × 5, 272 = 2⁴ × 17, 128 = 2⁷, 144 = 2⁴ × 3².\nLCM = 2⁷ × 3² × 5 × 17 = 97920.\nDivide back by 100: LCM = 979.2 (979.2 ÷ 3.2 = 306, ÷ 2.72 = 360, ÷ 1.28 = 765, ÷ 1.44 = 680).\nNo option equals 979.2; the intended answer 1958.4 = 2 × 979.2 comes from taking LCM(32, 272, 128, 144) = 19584 ÷ 10 without reducing the fractions, and is a common multiple of all four numbers.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 343,
@@ -4992,7 +5330,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "63",
     "solution": "Multiply every number by 100: 63, 1050, 210, 420.\n63 = 3² × 7, 1050 = 2 × 3 × 5² × 7, 210 = 2 × 3 × 5 × 7, 420 = 2² × 3 × 5 × 7.\nLCM = 2² × 3² × 5² × 7 = 6300.\nDivide back by 100: LCM = 63.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 344,
@@ -5006,7 +5345,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "32/3",
     "solution": "LCM of fractions = LCM of numerators ÷ HCF of denominators.\nLCM(2, 8, 16, 32) = 32.\nHCF(3, 9, 27, 81) = 3.\nLCM = 32/3.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 345,
@@ -5020,7 +5360,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "25",
     "solution": "HCF × LCM = product of the two numbers.\nHCF × 96 = 2400.\nHCF = 2400/96 = 25.\nNote: an HCF must divide the LCM and 25 does not divide 96, so no such pair exists; 25 is the intended formula answer.",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 346,
@@ -5034,7 +5375,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "55",
     "solution": "Let the numbers be 2x and 3x; their LCM is 6x.\n6x = 66 ⇒ x = 11.\nNumbers are 22 and 33.\nSum = 22 + 33 = 55.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 347,
@@ -5048,7 +5390,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8, 48",
     "solution": "16 = 2⁴ and 24 = 2³ × 3.\nHCF = lowest common power = 2³ = 8.\nLCM = highest powers = 2⁴ × 3 = 48.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 348,
@@ -5062,7 +5405,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "465",
     "solution": "The HCF is 31 and the other factors of the LCM are 14 and 15 (co-prime).\nSo the numbers are 31 × 14 = 434 and 31 × 15 = 465.\nThe larger number is 465.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 349,
@@ -5076,7 +5420,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "783/2",
     "solution": "LCM of fractions = LCM of numerators ÷ HCF of denominators.\nLCM(27, 29) = 27 × 29 = 783 (co-prime).\nHCF(28, 30) = 2.\nLCM = 783/2.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 350,
@@ -5090,7 +5435,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "629",
     "solution": "The HCF is 37 and the other factors of the LCM are 15 and 17 (co-prime).\nSo the numbers are 37 × 15 = 555 and 37 × 17 = 629.\nThe larger number is 629.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   }
 ];
 

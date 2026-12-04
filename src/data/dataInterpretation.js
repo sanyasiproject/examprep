@@ -246,7 +246,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "74.5%",
     "solution": "Marks of Mohan: Physics 80% of 300 = 240, Maths 60% of 300 = 180.\nMusic = 70, Hindi 95% of 100 = 95, Botany 80% of 200 = 160.\nTotal obtained = 240 + 180 + 70 + 95 + 160 = 745 out of 1000.\nPercentage = 745/1000 × 100 = 74.5%.",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 2,
@@ -260,7 +261,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "June, 3",
     "solution": "Melon sales: April 33, May 58, June 20, so melons are lowest in June.\nOrange sales in June = 17.\nDifference = 20 − 17 = 3.\nAnswer: June, 3.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -274,7 +276,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "54.78%",
     "solution": "Qualified in 2016: 42 + 22 + 26 + 30 + 27 + 19 = 166.\nAppeared in 2016: 55 + 35 + 48 + 50 + 55 + 60 = 303.\nPercentage qualified = 166/303 × 100 ≈ 54.78%.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 4,
@@ -288,7 +291,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "19% less",
     "solution": "Average of B and C each year: 100, 85, 95, 85, 145, 110; sum = 620.\nOverall average = 620/6 ≈ 103.33; 80% of it ≈ 82.67.\nCompany A total = 100 + 90 + 160 + 150 + 70 + 110 = 680; average ≈ 113.33; 90% of it = 102.\nRequired = (102 − 82.67)/102 × 100 ≈ 19% less.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 5,
@@ -302,7 +306,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6,993",
     "solution": "Total graduate-level students = 18900.\nShares of colleges A and B = 18% + 19% = 37%.\nStudents in A and B = 37/100 × 18900 = 6993.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -316,7 +321,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6.82%",
     "solution": "Total students = 5000, total girls = 1550.\nGirls in Craft = 22% of 1550 = 341.\nRequired percentage = 341/5000 × 100 = 6.82%.",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 7,
@@ -330,7 +336,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "P.G. + Ph.D.",
     "solution": "Share of 'Others' = 48%.\nPh.D. = 9% and P.G. = 39%, so together 9 + 39 = 48%.\nHence P.G. + Ph.D. equals Others.",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 8,
@@ -344,7 +351,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "87.5%",
     "solution": "2022 sales of A, B, C = 105 + 65 + 110 = 280; average = 280/3.\n2021 sales of A, C, F = 80 + 95 + 70 = 245; average = 245/3.\nAs printed, 280/245 × 100 ≈ 114.29%, which is not an option.\nThe intended comparison is the reverse: 245/280 × 100 = 87.5%.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 9,
@@ -358,7 +366,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2",
     "solution": "Type A production 2016–2021: 150, 200, 150, 200, 250, 300.\nTotal = 1250, so average = 1250/6 ≈ 208.33.\nYears above the average: 2020 (250) and 2021 (300).\nAnswer: 2 years.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -372,7 +381,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "44 : 45",
     "solution": "Graduate students of college E = 20% of 18900 = 3780.\nPost-graduate students of college E = 22% of 16800 = 3696.\nRatio PG : Graduate = 3696 : 3780 = 44 : 45.",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 12,
@@ -386,7 +396,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1.425 years",
     "solution": "Sum of age × children = 6×8 + 7×3 + 8×7 + 9×2 + 10×20 = 48 + 21 + 56 + 18 + 200 = 343.\nNumber of children = 8 + 3 + 7 + 2 + 20 = 40, so mean = 343/40 = 8.575.\nMode = age with highest frequency = 10.\nMode − Mean = 10 − 8.575 = 1.425 years.",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 13,
@@ -400,7 +411,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1990",
     "solution": "Percentage change = (new − old)/old × 100.\n1990: (39 − 31)/31 × 100 ≈ 25.8%.\n1991: (45 − 39)/39 × 100 ≈ 15.4%.\n1992: (50 − 45)/45 × 100 ≈ 11.1%.\nThe highest change is in 1990.",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 14,
@@ -414,7 +426,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6.25",
     "solution": "Average 2010 production of the four states = (30 + 25 + 50 + 55)/4 = 160/4 = 40.\nAverage 2011 production = (40 + 50 + 45 + 50)/4 = 185/4 = 46.25.\nDifference = 46.25 − 40 = 6.25.",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 15,
@@ -428,7 +441,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "42.62%",
     "solution": "Total students in section C = 12 + 6 + 8 + 35 = 61.\nStudents failing at least one exam = 12 + 6 + 8 = 26.\nPercentage = 26/61 × 100 ≈ 42.62%.",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 16,
@@ -442,7 +456,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "10 : 11",
     "solution": "Type A total = 150 + 200 + 150 + 200 + 250 + 300 = 1250.\nType B total = 100 + 125 + 200 + 250 + 300 + 400 = 1375.\nRatio = 1250 : 1375 = 10 : 11 (divide both by 125).",
-    "exam": "CHSL - 1 July 2024 - Shift 4"
+    "exam": "CHSL - 1 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -456,7 +471,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "January",
     "solution": "Check each month for equal production of all scooter types.\nIn January every type shows 25 scooters.\nSo the equal-production month is January.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 18,
@@ -470,7 +486,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1985",
     "solution": "Total scooters (thousands) 1985–1989 = 115 + 108 + 149 + 102 + 101 = 575.\nYearly average = 575/5 = 115.\nThe year with production equal to 115 thousand is 1985.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 19,
@@ -484,7 +501,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3",
     "solution": "A got 100% in Maths, Chemistry and Information Technology.\nC got 100% in Maths and Information Technology.\nDistinct subjects with a 100% score = Maths, Chemistry, IT = 3.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -498,7 +516,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4000",
     "solution": "Savings sector = 60° and equals 8000.\nSo 1° = 8000/60 ≈ 133.33.\nEducation sector = 30°, so amount = 30 × 133.33 ≈ 4000.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 21,
@@ -512,7 +531,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "122.4°",
     "solution": "Central angle = (percentage/100) × 360°.\nStore S has 34% of the books.\nAngle = 34 × 360/100 = 122.4°.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 22,
@@ -526,7 +546,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "122.22 Percent",
     "solution": "XYZ sales: 2019 = 18, 2020 = 40.\nIncrease = 40 − 18 = 22.\nPercentage increase = 22/18 × 100 ≈ 122.22%.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -540,7 +561,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "13",
     "solution": "20% of 50 marks = 10 marks, so count students with aggregate below 10.\nStudents with aggregate 10 and above = 87.\nStudents below 10 = 100 − 87 = 13.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 24,
@@ -554,7 +576,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8125",
     "solution": "Total cost in 2019-20 = Rs 6500 crores.\nFor a 25% profit, gross amount = 6500 × 125/100.\n= Rs 8125 crores.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -568,7 +591,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15,750",
     "solution": "Village D is 8% of the total and had 10,500 people.\n1% = 10500/8 = 1312.5.\nVillage A is 12%, so population = 1312.5 × 12 = 15,750.",
-    "exam": "CGL - 14 July 2023 - Shift 2"
+    "exam": "CGL - 14 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 26,
@@ -582,7 +606,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2",
     "solution": "Growth: India 30, Pakistan 20, China 50, England 40, USA 60.\nAverage = (30 + 20 + 50 + 40 + 60)/5 = 200/5 = 40.\nCountries above 40: China and USA, i.e. 2.",
-    "exam": "CGL - 17 July 2023 - Shift 1"
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 28,
@@ -596,7 +621,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "108°",
     "solution": "Total expenses = 5000 + 20000 + 15000 + 8000 + 2000 = 50000.\nHealth expenses = 15000.\nCentral angle = 15000/50000 × 360° = 108°.",
-    "exam": "CGL - 14 July 2023 - Shift 3"
+    "exam": "CGL - 14 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 29,
@@ -610,7 +636,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "400",
     "solution": "Total students in five colleges = 2080.\nDelhi + Kanpur + Guwahati = 430 + 350 + 400 = 1180, so Bombay + Madras = 900.\nLet Madras = x; Bombay = 0.8x, so 1.8x = 900 and x = 500.\nIIT Bombay = 0.8 × 500 = 400.",
-    "exam": "CGL - 14 July 2023 - Shift 3"
+    "exam": "CGL - 14 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 30,
@@ -624,7 +651,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "800",
     "solution": "Total laptops sold = 2500.\nCompany A (40%) = 0.40 × 2500 = 1000.\nCompany C (8%) = 0.08 × 2500 = 200.\nDifference = 1000 − 200 = 800.",
-    "exam": "CGL - 17 July 2023 - Shift 2"
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 31,
@@ -638,7 +666,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "94.79%",
     "solution": "Selected from Delhi = 94 + 48 + 90 + 70 + 82 = 384.\nSelected from Maharashtra = 85 + 70 + 84 + 60 + 65 = 364.\nRequired percentage = 364/384 × 100 ≈ 94.79%.",
-    "exam": "CGL - 17 July 2023 - Shift 2"
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -652,7 +681,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "18°",
     "solution": "Binding = 30%, printing = 25%.\nDifference = 5% of 360°.\n= 5 × 3.6° = 18°.",
-    "exam": "CGL - 14 July 2023 - Shift 2"
+    "exam": "CGL - 14 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 33,
@@ -666,7 +696,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "45,000",
     "solution": "Sales: A = 25000, B = 30000, C = 55000, D = 70000.\nTotal = 180000.\nAverage = 180000/4 = 45,000.",
-    "exam": "CGL - 14 July 2023 - Shift 4"
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -680,7 +711,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "568 : 499",
     "solution": "P + Q + R in 1998 = 178 + 240 + 150 = 568.\nS + T + U in 1998 = 130 + 177 + 192 = 499.\nRatio = 568 : 499.",
-    "exam": "CGL - 14 July 2023 - Shift 4"
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 35,
@@ -694,7 +726,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "31 : 38",
     "solution": "School A: biology students = 30% of 900 = 270; males = 7/15 × 270 = 126; females = 144.\nSchool D: biology students = 18% of 800 = 144; males = 5/12 × 144 = 60; females = 84.\nTotal males = 126 + 60 = 186; total females = 144 + 84 = 228.\nRatio = 186 : 228 = 31 : 38.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 36,
@@ -708,7 +741,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "27.5%",
     "solution": "Bicycle sales: 2020 = 200, 2021 = 145.\nDecrease = 200 − 145 = 55.\nPercentage decrease = 55/200 × 100 = 27.5%.",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 37,
@@ -722,7 +756,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6000 packs",
     "solution": "Flavour X: 2017 + 2018 = 20000 + 20000 = 40000, average = 20000.\nFlavour Y: 2019 + 2020 = 32000 + 20000 = 52000, average = 26000.\nDifference = 26000 − 20000 = 6000 packs.",
-    "exam": "CGL - 18 July 2023 - Shift 3"
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 38,
@@ -736,7 +771,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "66.2%",
     "solution": "Hitansh's percentages: 67, 70, 64, 55, 75.\nWeighted by maximum marks: 67 + 105 + 64 + 55 + 75 = 366 out of 550 ≈ 66.55%, which is not an option.\nThe intended reading averages the five subject percentages: (67 + 70 + 64 + 55 + 75)/5 = 331/5.\n= 66.2%.",
-    "exam": "CGL - 18 July 2023 - Shift 3"
+    "exam": "CGL - 18 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 39,
@@ -750,7 +786,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "33",
     "solution": "Maximum marks = 50, so 60% = 30 marks are needed in mathematics.\nCount students with 30 or more marks from the data.\nThat count is 33.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 40,
@@ -764,7 +801,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8200",
     "solution": "Placed in 2012 = 12.6 + 9.8 + 10.4 + 14.9 + 9.8 = 57.5 (thousand).\nPlaced in 2014 = 19.3 + 13.4 + 13.4 + 11.8 + 7.8 = 65.7 (thousand).\nDifference = 8.2 thousand = 8200.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -778,7 +816,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "74.29%",
     "solution": "Donations = 35% of the fund; scholarships = 26% of the fund.\nShare of donation fund used = 26/35 × 100.\n≈ 74.29%.",
-    "exam": "CGL - 17 July 2023 - Shift 4"
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 42,
@@ -792,7 +831,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Preeti",
     "solution": "Angela: (62.50 + 65.00 + 64.50)/3 = 64.\nMaria: (69.56 + 70.00 + 67.32)/3 = 68.96.\nSareena: (73.81 + 72.50 + 74.20)/3 = 73.50.\nPreeti: (71.30 + 75 + 77.50)/3 = 74.6.\nDeepika: (64.29 + 87.50 + 63.28)/3 = 71.69.\nHighest average is Preeti.",
-    "exam": "CGL - 17 July 2023 - Shift 4"
+    "exam": "CGL - 17 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 43,
@@ -806,7 +846,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2,30,000",
     "solution": "Total fund = Rs 10,00,000.\nDonations (35%) = Rs 3,50,000; government agencies (12%) = Rs 1,20,000.\nDifference = 3,50,000 − 1,20,000 = Rs 2,30,000.",
-    "exam": "CGL - 20 July 2023 - Shift 2"
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 44,
@@ -820,7 +861,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "72%",
     "solution": "Demand of P = 3276, demand of Q = 4550.\nRequired percentage = 3276/4550 × 100.\n= 72%.",
-    "exam": "CGL - 20 July 2023 - Shift 2"
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 45,
@@ -834,7 +876,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "69%",
     "solution": "Earphone sales: 2017 = 49.7, 2020 = 84.\nIncrease = 84 − 49.7 = 34.3.\nPercentage = 34.3/49.7 × 100 ≈ 69.01% ≈ 69%.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 46,
@@ -848,7 +891,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2015",
     "solution": "Qualified/appeared from Goa: 2012 = 810/7800 ≈ 10.38%.\n2013 = 800/7500 ≈ 10.67%; 2014 = 920/8800 ≈ 10.45%.\n2015 = 850/7200 ≈ 11.81%.\nHighest is 2015.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 47,
@@ -862,7 +906,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1,29,000",
     "solution": "Material cost + selling expenses = 15% + 28% = 43%.\nTotal expenditure = Rs 3,00,000.\nRequired amount = 0.43 × 300000 = Rs 1,29,000.",
-    "exam": "CGL - 19 July 2023 - Shift 4"
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -876,7 +921,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3 : 2",
     "solution": "Demand exceeds production for P, Q and R: 3 companies.\nProduction exceeds demand for S and T: 2 companies.\nRatio = 3 : 2.",
-    "exam": "CGL - 19 July 2023 - Shift 4"
+    "exam": "CGL - 19 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -890,7 +936,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "144°",
     "solution": "Blue dresses make up 40% of the total.\n1% = 360°/100 = 3.6°.\nCentral angle = 40 × 3.6° = 144°.",
-    "exam": "CGL - 19 July 2023 - Shift 2"
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -904,7 +951,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 2",
     "solution": "Sales of product A in 2019 = 20 thousand.\nSales of product E in 2019 = 40 thousand.\nRatio = 20 : 40 = 1 : 2.",
-    "exam": "CGL - 20 July 2023 - Shift 3"
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 51,
@@ -918,7 +966,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "50",
     "solution": "Production of X = 800; demand of W = 400.\nK% of 800 = 400, so K/100 = 400/800 = 1/2.\nK = 50.",
-    "exam": "CGL - 20 July 2023 - Shift 3"
+    "exam": "CGL - 20 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 52,
@@ -932,7 +981,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "March",
     "solution": "Percentage change = (2022 − 2021)/2021 × 100.\nJanuary: 20/35 × 100 ≈ 57.14%; March: 20/25 × 100 = 80%.\nMay: 30/45 × 100 ≈ 66.67%; July: 15/20 × 100 = 75%.\nSeptember: 10/15 × 100 ≈ 66.67%; November: 20/35 × 100 ≈ 57.14%.\nHighest percentage change is in March.",
-    "exam": "CGL - 18 July 2023 - Shift 4"
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 53,
@@ -946,7 +996,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "292.5 kg",
     "solution": "Food item C over the four periods = 280 + 295 + 280 + 315 = 1170 kg.\nAverage = 1170/4.\n= 292.5 kg.",
-    "exam": "CGL - 18 July 2023 - Shift 4"
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -960,7 +1011,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "11,480",
     "solution": "Total fruit sold = 50,000 kg.\nGrapes = 31.07%, oranges = 8.11%; difference = 22.96%.\nRequired quantity = 22.96% × 50000 = 11,480 kg.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 55,
@@ -974,7 +1026,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "E",
     "solution": "Totals: A = 84 + 71 + 95 = 250; B = 93 + 76 + 101 = 270.\nC = 99 + 79 + 71 = 249; D = 80 + 90 + 94 = 264.\nE = 88 + 93 + 90 = 271.\nE has the highest total, hence the highest average.",
-    "exam": "CGL - 19 July 2023 - Shift 1"
+    "exam": "CGL - 19 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 56,
@@ -988,7 +1041,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "16.1%",
     "solution": "Total students appeared = 1800.\nSection E sector = 58°, so appeared from E = 58/360 × 1800 = 290.\nPercentage = 290/1800 × 100 ≈ 16.1%.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 57,
@@ -1002,7 +1056,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "106",
     "solution": "Let IIT Madras = 100x; IIT Bombay (20% less) = 80x.\nBombay + Madras = 2080 − (430 + 350 + 400) = 900, so 180x = 900 and x = 5.\nBombay = 400, Madras = 500.\nApplied: 32% of 400 + 35% of 500 = 128 + 175 = 303.\nCivil: 18% of 400 + 25% of 500 = 72 + 125 = 197.\nDifference = 303 − 197 = 106.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 58,
@@ -1016,7 +1071,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "36°",
     "solution": "The smaller of housing maintenance and entertainment is 10% of annual expenditure.\n100% corresponds to 360°.\n10% = 360° × 10/100 = 36°.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 59,
@@ -1030,7 +1086,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 2",
     "solution": "BSNL SIM cards in Delhi = 10.\nAirtel SIM cards in Delhi = 20.\nRatio = 10 : 20 = 1 : 2.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 60,
@@ -1044,7 +1101,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "45 Crore",
     "solution": "Total population of seven districts = 150 crore.\nA = 13% and D = 17%, together 30%.\nA + D = 30% × 150 = 45 crore.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 61,
@@ -1058,7 +1116,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "21.18%",
     "solution": "Biology students in 2021 = 90.\nAll subjects in 2021 = 85 + 90 + 65 + 110 + 75 = 425.\nPercentage = 90/425 × 100 ≈ 21.18%.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 62,
@@ -1072,7 +1131,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "34",
     "solution": "Coolers growth total = 60 + 72 + 54 + 45 = 231, average = 231/4.\nFans growth total = 27 + 18 + 30 + 20 = 95, average = 95/4.\nDifference = (231 − 95)/4 = 136/4 = 34.",
-    "exam": "CGL - 21 July 2023 - Shift 1"
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 63,
@@ -1086,7 +1146,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8",
     "solution": "Cotton total = 114 + 120 + 121 = 355.\nKhadi total = 118 + 120 + 125 = 363.\nDifference = 363 − 355 = 8.",
-    "exam": "CGL - 21 July 2023 - Shift 1"
+    "exam": "CGL - 21 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 64,
@@ -1100,7 +1161,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "V",
     "solution": "Class V = 65 + 58 = 123; Class VI = 59 + 57 = 116.\nClass VII = 60 + 62 = 122; Class VIII = 61 + 59 = 120.\nMaximum is Class V.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 65,
@@ -1114,7 +1176,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "35 : 36",
     "solution": "Girls studying English = 50% of 70 = 35.\nGirls studying computers = 40% of 90 = 36.\nRatio = 35 : 36.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 66,
@@ -1128,7 +1191,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "C",
     "solution": "Commerce students: A = 520, B = 550, C = 515, D = 690.\nThe smallest value is 515.\nSo college C has the fewest.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 67,
@@ -1142,7 +1206,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 2 and 1 : 1",
     "solution": "Wheat = 10, rice = 20, so wheat : rice = 1 : 2.\nSugar = 5, onions = 5, so sugar : onions = 1 : 1.\nAnswer: 1 : 2 and 1 : 1.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 68,
@@ -1156,7 +1221,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Tanvi",
     "solution": "Distinction = 80% or more in a subject.\nRohit: Maths 80, Physics 80, Geography 80 → 3 distinctions.\nSajal: Maths 90, History 90 → 2 distinctions.\nTarun: History 80, Computer Science 80 → 2 distinctions.\nTanvi: only Geography 85 → exactly 1 distinction.\nAnswer: Tanvi.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 69,
@@ -1170,7 +1236,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "₹ 10,580",
     "solution": "Total spent in 1999 = Rs 46,000.\nFood share = 23%.\nFood amount = 46000 × 23/100 = Rs 10,580.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 70,
@@ -1184,7 +1251,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6.33%",
     "solution": "D-type cars: 2021 = 1975, 2022 = 2100.\nIncrease = 125.\nPercentage increase = 125/1975 × 100 ≈ 6.33%.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 71,
@@ -1198,7 +1266,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Ravi",
     "solution": "Rani: (20 + 22 + 23 + 24)/4 = 89/4.\nRavi: (24 + 22 + 24 + 20)/4 = 90/4.\nRaju: (22 + 18 + 24 + 20)/4 = 84/4; Rekha: (20 + 21 + 22 + 23)/4 = 86/4.\nRavi has the highest average.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1212,7 +1281,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "60",
     "solution": "Marks in all subjects = 70 + 60 + 40 + 50 + 80 = 300.\nNumber of subjects = 5.\nAverage = 300/5 = 60.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 73,
@@ -1226,7 +1296,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2018",
     "solution": "2018: 46 + 34 + 42 + 37 + 45 + 35 = 239.\n2019: 40 + 41 + 44 + 34 + 42 + 32 = 233.\n2020: 43 + 40 + 40 + 32 + 38 + 36 = 229.\n2021: 37 + 44 + 43 + 25 + 34 + 28 = 211.\n2022: 34 + 41 + 41 + 32 + 41 + 39 = 228.\nHighest enrolment is in 2018.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 74,
@@ -1240,7 +1311,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "172",
     "solution": "Accounts: females 10%, males 90% = 198, so females = 198/90 × 10 = 22.\nR&D: females 60%, males 40% = 100, so females = 100/40 × 60 = 150.\nTotal females = 22 + 150 = 172.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1254,7 +1326,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "322",
     "solution": "Capacity of each train = 200 + 200 + 400 + 300 + 500 = 1600.\nTrain B passengers = 190 + 183 + 348 + 215 + 414 = 1350, vacant = 250.\nTrain C passengers = 198 + 191 + 364 + 291 + 484 = 1528, vacant = 72.\nTotal vacant seats = 250 + 72 = 322.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 76,
@@ -1268,7 +1341,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25,000 kg",
     "solution": "Oranges = 15% = 15000 kg, so 1% = 1000 kg.\nMuskmelon + watermelon = 20% + 5% = 25%.\nQuantity = 25 × 1000 = 25,000 kg.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 77,
@@ -1282,7 +1356,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3950",
     "solution": "Appeared in 2021 from four states = 2900 + 4700 + 3400 + 4800 = 15800.\nAverage = 15800/4.\n= 3950.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 78,
@@ -1296,7 +1371,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "54°",
     "solution": "Two-wheeler users = 15%.\n1% = 3.6°.\nCentral angle = 15 × 3.6° = 54°.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 79,
@@ -1310,7 +1386,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "450",
     "solution": "Total teachers = 600.\nMale : female = 3 : 1, so males are 3/4 of the total.\nMale teachers = 600 × 3/4 = 450.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 80,
@@ -1324,7 +1401,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Medicine P, Company A",
     "solution": "Find the lowest production value in the data.\nThe minimum is 1.125 mn, for medicine P.\nMedicine P belongs to company A.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 81,
@@ -1338,7 +1416,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "11 : 12",
     "solution": "Schools B and D = 60 + 50 = 110.\nSchools A, C and E = 40 + 35 + 45 = 120.\nRatio = 110 : 120 = 11 : 12.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 1"
+    "exam": "CHSL - 04 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 82,
@@ -1352,7 +1431,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "September 21.3% nearly",
     "solution": "Total sales of 6 months = 600 + 700 + 700 + 500 + 450 + 800 = 3750.\nHighest sale is September = 800.\nShare = 800/3750 × 100 ≈ 21.33%.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 83,
@@ -1366,7 +1446,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Car",
     "solution": "Add each vehicle type over the three cities.\nCar = 4.5 + 3.0 + 3.0 = 10.5\nBus = 2.5 + 3.0 + 4.5 = 10\nTruck = 3.4 + 3.5 + 3.5 = 10.4\nBike = 3.2 + 3.3 + 3.4 = 9.9\nThe largest total is Car (10.5).",
-    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 84,
@@ -1380,7 +1461,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4950",
     "solution": "Machine C accepts 90%, so it rejects 10% of its cars.\n10% of total = 550, so total = 550 × 10 = 5500\nAccepted = 90% of 5500 = 4950",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 85,
@@ -1394,7 +1476,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "36.84%",
     "solution": "Students in VIIth standard = 95, in Xth standard = 60\nDifference = 95 − 60 = 35\nRequired % = 35/95 × 100 = 36.84%",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 86,
@@ -1408,7 +1491,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "28 : 57",
     "solution": "Government-job population of state E = 14 × 28\nGovernment-job population of state A = 19 × 42\nRatio = (14 × 28) : (19 × 42) = 392 : 798\nDivide by 14: 28 : 57",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 87,
@@ -1422,7 +1506,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "West Bengal",
     "solution": "Total over the years for each state:\nMaharashtra = 723 + 840 + 900 + 920 + 925 = 4308\nKarnataka = 750 + 600 + 830 + 575 + 900 = 3655\nKerala = 1035 + 940 + 1200 + 1400 + 1500 = 6075\nWest Bengal = 500 + 550 + 450 + 600 + 525 = 2625\nThe smallest total is West Bengal.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 4"
+    "exam": "CHSL - 04 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 88,
@@ -1436,7 +1521,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15%",
     "solution": "Angles: timber 36°, supervision 54°, cement 72°; sum = 162°\nAverage angle = 162°/3 = 54°\nAs a percentage of the whole = 54/360 × 100 = 15%",
-    "exam": "CHSL - 04 Aug 2023 - Shift 4"
+    "exam": "CHSL - 04 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1450,7 +1536,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "558.33",
     "solution": "Commerce students in the four colleges = 2200 + 2400 + 2250 + 3250 = 10100\nAverage per college = 10100/4 = 2525\nCollege 2 students over three streams = 1800 + 1700 + 2400 = 5900\nAverage per stream = 5900/3 = 1966.67\nDifference = 2525 − 1966.67 = 558.33",
-    "exam": "CHSL - 04 Aug 2023 - Shift 4"
+    "exam": "CHSL - 04 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 90,
@@ -1464,7 +1551,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "8000",
     "solution": "Children in P = 20% of 10000 = 2000\nChildren in Q = 30% of 20000 = 6000\nTotal = 2000 + 6000 = 8000",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 91,
@@ -1478,7 +1566,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "55.8°",
     "solution": "Total expenditure = 5250 + 6125 + 7525 + 6475 + 4200 + 5425 = 35000\nEducation = 5425\nCentral angle = 5425/35000 × 360 = 55.8°",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 92,
@@ -1492,7 +1581,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2,01,300",
     "solution": "Graduates appearing in CS in 2022 = 80% of 120000 = 96000\nGraduates appearing in ES in 2022 = 78% of 135000 = 105300\nTotal = 96000 + 105300 = 201300",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 93,
@@ -1506,7 +1596,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2005",
     "solution": "Percentage increase over the previous year:\n2003: (6.5 − 5.2)/5.2 × 100 = 25%\n2004: (7.8 − 6.5)/6.5 × 100 = 20%\n2005: (9.9 − 7.8)/7.8 × 100 = 26.92%\n2006: (10.8 − 9.9)/9.9 × 100 = 9.09%; 2007: (9.5 − 10.8)/10.8 × 100 = −12.03%; 2008: (11.4 − 9.5)/9.5 × 100 = 20%\nThe maximum is in 2005.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 94,
@@ -1520,7 +1611,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2.5%",
     "solution": "Outlay on education in 2018-19 = 8000\nOutlay on education in 2020-21 = 8200\nIncrease = 200\nRequired % = 200/8000 × 100 = 2.5%",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 95,
@@ -1534,7 +1626,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9 : 10",
     "solution": "Tourists in March = 20% of 60000 = 12000\nCountry A in March (A : B = 3 : 2) = 3/5 × 12000 = 7200\nTourists in April = 25% of 60000 = 15000\nCountry A in April (A : B = 8 : 7) = 8/15 × 15000 = 8000\nRatio = 7200 : 8000 = 9 : 10",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 96,
@@ -1548,7 +1641,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "7",
     "solution": "Phones sold by store Q in 2013 = 198\nPhones sold by store S in 2015 = 205\nDifference = 205 − 198 = 7",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 97,
@@ -1562,7 +1656,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2002, 2005",
     "solution": "Compare Q's production with P's each year.\n2002: Q = 130 > P = 120\n2005: Q = 275 > P = 240\nIn the other years Q does not exceed P, so the years are 2002 and 2005.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 98,
@@ -1576,7 +1671,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "35",
     "solution": "Boys in schools P and Q = 280 + 365 = 645\nGirls in schools P and Q = 350 + 260 = 610\nDifference = 645 − 610 = 35",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 99,
@@ -1590,7 +1686,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "100%",
     "solution": "Total yearly expenses = Rs 300000\nRent = 20% of 300000 = Rs 60000\nOthers = 10% of 300000 = Rs 30000\nRent exceeds others by (60000 − 30000)/30000 × 100 = 100%",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 100,
@@ -1604,7 +1701,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "500",
     "solution": "Figures are in hundreds.\n7AH sold in 2021 = 40 × 100 = 4000.\n7AH sold in 2022 = 45 × 100 = 4500.\nDifference = 4500 − 4000 = 500.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 101,
@@ -1618,7 +1716,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹24,75,000",
     "solution": "Total spent on sports = Rs 75,00,000\nCricket = 20% of 7500000 = 1500000\nHockey = 13% of 7500000 = 975000\nTogether = 1500000 + 975000 = Rs 24,75,000",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 102,
@@ -1632,7 +1731,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "R",
     "solution": "Earnings in 2015 (Rs crore): P = 56, Q = 55, R = 68, S = 60\nThe highest is 68, which belongs to firm R.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 103,
@@ -1646,7 +1746,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "12,000",
     "solution": "Total income = Rs 1,00,000\nShare on children's education = 12%\nAmount = 100000 × 12/100 = Rs 12,000",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 104,
@@ -1660,7 +1761,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "College A",
     "solution": "Each college's average over four years is lowest when its total is lowest.\nA = 68 + 72 + 78 + 80 = 298\nB = 78 + 86 + 91 + 87 = 342\nC = 56 + 78 + 82 + 84 = 300\nD = 78 + 82 + 85 + 87 = 332\nThe minimum total (hence average) is College A.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 105,
@@ -1674,7 +1776,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "55%",
     "solution": "Boys in section B = 30\nGirls in section E = 55\nRequired % = 30/55 × 100 = 54.54% ≈ 55%",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 106,
@@ -1688,7 +1791,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Wheat",
     "solution": "Wheat consumption over the periods: 62, 81, 116, 124, 137\nEach value is larger than the previous one.\nRice (197 → 187), coarse grains (131 → 116) and pulses (64 → 46) each fall at some point.\nSo only wheat shows a successive increase.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 107,
@@ -1702,7 +1806,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "C",
     "solution": "Total employees in each organization:\nA = 5825, B = 5703, C = 976 + 786 + 1275 + 1550 + 801 + 36 = 5424, D = 5613, E = 5625\nThe smallest total is 5424, so organization C has the minimum.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 108,
@@ -1716,7 +1821,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Notebook",
     "solution": "Percentage change from 2020 to 2021:\nGeometry: (44 − 32)/32 × 100 = 37.5%\nNotebook: (35 − 25)/25 × 100 = 40%\nCharts: (37 − 27)/27 × 100 = 37.04%\nPages: (26 − 20)/20 × 100 = 30%\nThe highest change is for Notebook.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 109,
@@ -1730,7 +1836,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2,000",
     "solution": "Total exports = Rs 14400 billion (360°)\nUK = 14400 × 125/360 = Rs 5000 billion\nAustralia = 14400 × 75/360 = Rs 3000 billion\nDifference = 5000 − 3000 = Rs 2000 billion",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 110,
@@ -1744,7 +1851,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "38 : 55",
     "solution": "Printer D on Friday and Sunday = 206 + 326 = 532\nPrinter A on Friday and Saturday = 350 + 420 = 770\nRatio = 532 : 770; divide by 14 to get 38 : 55",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 111,
@@ -1758,7 +1866,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "33.33%",
     "solution": "Sleep time in a working day = 8 hours\nWhole day = 24 hours\nRequired % = 8/24 × 100 = 33.33%",
-    "exam": "MTS - 2 May 2023 - Shift 3"
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 112,
@@ -1772,7 +1881,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "960",
     "solution": "Children = total population − (males + females)\nA = 1500 − (820 + 400) = 280\nB = 1600 − (1040 + 220) = 340\nC = 1400 − (760 + 420) = 220\nD = 1000 − (580 + 300) = 120\nTotal = 280 + 340 + 220 + 120 = 960",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 113,
@@ -1786,7 +1896,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "78%",
     "solution": "Maximum marks in six subjects = 600\nRavina's total = 80 + 78 + 84 + 70 + 85 + 70 = 467\nPercentage = 467/600 × 100 = 77.83% ≈ 78%",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 114,
@@ -1800,7 +1911,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 60,00,000",
     "solution": "Total spent on sports = Rs 1,50,00,000\nCricket + hockey share = 20% + 20% = 40%\nAmount = 15000000 × 40/100 = Rs 60,00,000",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 115,
@@ -1814,7 +1926,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "126°",
     "solution": "Magazine users in Bhopal = 35% of all users\n100% corresponds to 360°\nCentral angle = 35/100 × 360 = 126°",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 116,
@@ -1828,7 +1941,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "108°",
     "solution": "People surveyed = 4980\nFootball players = 30% of 4980 = 1494\nCentral angle = 1494/4980 × 360 = 30% of 360 = 108°",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 117,
@@ -1842,7 +1956,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "The sum of the cost incurred towards payment of royalty and the cost of editing is ₹2,76,500.",
     "solution": "Retailer's margin is 22.5% and equals ₹3,55,500\nSo 1% = 355500/22.5 = ₹15,800\nRoyalty + editing = 10% + 7.5% = 17.5%\n17.5% = 17.5 × 15800 = ₹2,76,500, which matches option 2.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 118,
@@ -1856,7 +1971,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "65",
     "solution": "School B, class 9th = 45 students\nSchool B, class 10th = 20 students\nSum = 45 + 20 = 65",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 119,
@@ -1870,7 +1986,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "60",
     "solution": "Kids who like bananas and apples = 80 + 40 = 120\nTotal kids = 10 + 80 + 40 + 20 + 50 = 200\nRequired % = 120/200 × 100 = 60%",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 120,
@@ -1884,7 +2001,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "40,000",
     "solution": "Total expenditure = Rs 2,00,000\nMedical share from the pie chart = 20%\nMedical expenses = 20% of 200000 = Rs 40,000",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 121,
@@ -1898,7 +2016,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15,500",
     "solution": "Read the food expenses from the table: 5,000, 4,500 and 6,000\nTotal = 5000 + 4500 + 6000 = Rs 15,500",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 122,
@@ -1912,7 +2031,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "12,400",
     "solution": "Incomes in 2015: 12000, 10000, 5000, 20000, 15000\nSum = 62000\nAverage = 62000/5 = Rs 12,400",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 123,
@@ -1926,7 +2046,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "92.11%",
     "solution": "Bottles sold by the 5 shops = 350\nCups sold by the 5 shops = 380\nRequired % = 350/380 × 100 = 92.11%",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 125,
@@ -1940,7 +2061,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1700",
     "solution": "Two-wheelers sold in 2019 = 1900 + 2100 + 1100 = 5100\nAverage = 5100/3 = 1700",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 127,
@@ -1954,7 +2076,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1,00,800",
     "solution": "Monthly income = Rs 84,000\nChildren's fees = 10% of 84000 = Rs 8,400 per month\nYearly fees = 8400 × 12 = Rs 1,00,800",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 128,
@@ -1968,7 +2091,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "92",
     "solution": "Angle difference between F5 and F1 = 45° − 27° = 18°\nTotal lights 1840 correspond to 360°\nDifference = 1840/360 × 18 = 92",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 129,
@@ -1982,7 +2106,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "20%",
     "solution": "From the graph, Rishi reads 60 pages and Neha reads 50 pages.\nDifference = 60 − 50 = 10\nRequired % = 10/50 × 100 = 20%",
-    "exam": "MTS - 21 July 2022 - Shift 3"
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 130,
@@ -1996,7 +2121,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "25.8",
     "solution": "Parks in all cities = 346 + 247 + 326 + 421 = 1340\nParks in Delhi = 346\nRequired % = 346/1340 × 100 = 25.8%",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 131,
@@ -2010,7 +2136,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3000",
     "solution": "Jyoti's income over 6 years = (9 + 11 + 18 + 27 + 26 + 35) × 1000 = Rs 126000\nAverage = 126000/6 = Rs 21000\nAman's income in 2006 = Rs 18000\nDifference = 21000 − 18000 = Rs 3000",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 132,
@@ -2024,7 +2151,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "126°",
     "solution": "Total books = 24 + 36 + 60 + 56 + 62 + 42 = 280\nBooks by P4 and P6 = 56 + 42 = 98\nCentral angle = 98/280 × 360 = 126°",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 133,
@@ -2038,7 +2166,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "21600",
     "solution": "Population of city R = 25% of 300000 = 75000\nAbove 60 years = 40%, so below 60 years = 60% of 75000 = 45000\nMale : female = 12 : 13\nMales below 60 = 12/25 × 45000 = 21600",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 134,
@@ -2052,7 +2181,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "25,002",
     "solution": "Total people = 5,00,040 (360°)\nService sector (42°) = 42/360 × 500040 = 58,338\nBusiness (24°) = 24/360 × 500040 = 33,336\nDifference = 58338 − 33336 = 25,002",
-    "exam": "MTS - 25 July 2022 - Shift 1"
+    "exam": "MTS - 25 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 135,
@@ -2066,7 +2196,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 1",
     "solution": "C1 + C4 sales in 2013 = 85 + 110 = 195\nC1 + C4 sales in 2012 = 95 + 100 = 195\nRatio = 195 : 195 = 1 : 1",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 136,
@@ -2080,7 +2211,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "399",
     "solution": "Books of B, D and E in July = 208 + 187 + 175 = 570\nAcademic books = 30%, so non-academic = 70%\nNon-academic = 70% of 570 = 399",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 137,
@@ -2094,7 +2226,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "47 : 58",
     "solution": "A in July + September = 156 + 220 = 376\nE in August + October = 215 + 249 = 464\nRatio = 376 : 464; divide by 8 to get 47 : 58",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 138,
@@ -2108,7 +2241,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "243",
     "solution": "C in July = 216, September = 235, October = 278\nSum = 729\nAverage = 729/3 = 243",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 139,
@@ -2122,7 +2256,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "451 : 17",
     "solution": "Total taxes = 83 + 108 + 74 + 88 + 98 = 451\nTotal bonus = 3 + 2.52 + 3.84 + 3.68 + 3.96 = 17\nRatio = 451 : 17",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 140,
@@ -2136,7 +2271,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "39.58%",
     "solution": "In 2001, fuel and transport = 133, salary = 336\nRequired % = 133/336 × 100 = 39.58%",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 141,
@@ -2150,7 +2286,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "400%",
     "solution": "Investment of company B = 2 lakh\nProfit of company B = 8 lakh\nRequired % = 8/2 × 100 = 400%",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 142,
@@ -2164,7 +2301,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "88.88%",
     "solution": "Turnover of company D = 9 lakh\nProfit of company C = 8 lakh\nRequired % = 8/9 × 100 = 88.88%",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 143,
@@ -2178,7 +2316,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "17.39%",
     "solution": "Sales in 2007 = 1150, sales in 2009 = 950\nDecrease = 200\nPercentage decrease = 200/1150 × 100 = 17.39%",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 144,
@@ -2192,7 +2331,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1350",
     "solution": "Boxing players: MP = 800, UP = 1300, Maharashtra = 1400, Gujarat = 1900\nTotal = 5400\nAverage = 5400/4 = 1350",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 145,
@@ -2206,7 +2346,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "100",
     "solution": "Add Maharashtra's players across all events.\nTotal = 30 + 29 + 7 + 14 + 20 = 100",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 146,
@@ -2220,7 +2361,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1550",
     "solution": "Brand X total = 990 + 1050 + 1080 + 780 = 3900\nBrand Z total = 740 + 780 + 860 + 1120 = 3500\nRequired difference = 3500 − 3900/2 = 3500 − 1950 = 1550",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 147,
@@ -2234,7 +2376,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "27.56%",
     "solution": "Brand Y total = 1020 + 890 + 1180 + 980 = 4070\nBrand Z in 2009 = 1120\nRequired % = 1120/4070 × 100 ≈ 27.52%, closest to the option 27.56%",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 148,
@@ -2248,7 +2391,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "0",
     "solution": "Import : export ratios of company A: 2011 3:2, 2012 5:4, 2013 5:1, 2014 3:2, 2015 7:1\nIn every year the import part is larger than the export part.\nSo exports exceed imports in 0 years.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 149,
@@ -2262,7 +2406,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2",
     "solution": "Import : export ratios of company B: 2011 1:1, 2012 3:3, 2013 5:4, 2014 1:1, 2015 7:3\nImports exceed exports only in 2013 and 2015.\nSo the number of years is 2.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 150,
@@ -2276,7 +2421,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25.71%",
     "solution": "Brand X sales: 2007 = 1050, 2009 = 780\nDecrease = 270\nPercentage decrease = 270/1050 × 100 = 25.71%",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   }
 ];
 

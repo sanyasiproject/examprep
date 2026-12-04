@@ -9,6 +9,7 @@ const TopicPage = lazy(() => import('./pages/TopicPage'));
 const FavoritesPage = lazy(() => import('./pages/FavoritesPage'));
 const MockTestPage = lazy(() => import('./pages/MockTestPage'));
 const DashboardPage = lazy(() => import('./pages/DashboardPage'));
+const SearchPage = lazy(() => import('./pages/SearchPage'));
 
 function Loading() {
   return (
@@ -49,6 +50,7 @@ function App() {
           <Route path="/favorites" element={<FavoritesPage />} />
           <Route path="/mock-test" element={<MockTestPage />} />
           <Route path="/dashboard" element={<DashboardPage />} />
+          <Route path="/search" element={<SearchPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>

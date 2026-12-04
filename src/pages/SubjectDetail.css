@@ -90,6 +90,39 @@
   flex: 1;
 }
 
+.topic-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.topic-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.topic-progress-text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.topic-progress-track {
+  display: block;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--bg-section);
+  overflow: hidden;
+}
+
+.topic-progress-fill {
+  display: block;
+  height: 100%;
+  background: #22c55e;
+}
+
 .topic-status {
   font-size: 0.7rem;
   font-weight: 600;

@@ -329,7 +329,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3 : 7",
     "solution": "Expenditure = price × quantity.\nPrice ratio coffee : tea = 3 : 4, quantity ratio = 4 : 7.\nCoffee spend : tea spend = (3 × 4) : (4 × 7) = 12 : 28.\nSimplify: 12 : 28 = 3 : 7.",
-    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1"
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -343,7 +344,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "33 : 55 : 15",
     "solution": "Let 5 × Ravi = 3 × Rita = 11 × Rahul = k.\nThen Ravi = k/5, Rita = k/3, Rahul = k/11.\nMultiply each by LCM 165: 33 : 55 : 15.\nRequired ratio = 33 : 55 : 15.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -357,7 +359,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 135",
     "solution": "Let the numbers of Rs 5, Rs 10, Rs 20 coins be 3x, 5x, 7x.\nTotal value = 15x + 50x + 140x = 205x.\n205x = 1845, so x = 9.\nValue of the Rs 5 coins (smallest amount) = 15 × 9 = Rs 135.",
-    "exam": "CHSL - 1 July 2024 - Shift 1"
+    "exam": "CHSL - 1 July 2024 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 4,
@@ -371,7 +374,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1",
     "solution": "2³ : 8^5.06 :: 8^(-4.06) : x means 2³/8^5.06 = 8^(-4.06)/x.\nx = 8^(-4.06) × 8^5.06 / 2³.\n2³ = 8, so x = 8^(-4.06 + 5.06 - 1) = 8^0.\nx = 1.",
-    "exam": "CHSL - 1 July 2024 - Shift 2"
+    "exam": "CHSL - 1 July 2024 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 5,
@@ -385,7 +389,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6 : 14 : 35",
     "solution": "A : B = 3 : 7 and B : C = 2 : 5.\nMake B equal: multiply first by 2 and second by 7.\nA : B = 6 : 14, B : C = 14 : 35.\nA : B : C = 6 : 14 : 35.",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 6,
@@ -399,7 +404,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1",
     "solution": "Let Rs 2 coins = 5x, Rs 5 coins = 2x, Rs 10 coins = z.\nCount: 7x + z = 50, so z = 50 - 7x.\nValue: 10x + 10x + 10z = 150, so 20x + 10z = 150.\n20x + 10(50 - 7x) = 150 gives -50x = -350, x = 7.\nz = 50 - 49 = 1 coin of Rs 10.",
-    "exam": "CHSL - 1 July 2024 - Shift 3"
+    "exam": "CHSL - 1 July 2024 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 7,
@@ -413,7 +419,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "60",
     "solution": "A : B = 3 : 4 and B : C = 4 : 5, so A : B : C = 3 : 4 : 5.\nLet marks be 3x, 4x, 5x.\nC - A = 5x - 3x = 2x = 30, so x = 15.\nMarks of B = 4 × 15 = 60.",
-    "exam": "CPO - 27 Jun 2024 - Shift 3"
+    "exam": "CPO - 27 Jun 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 8,
@@ -427,7 +434,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9/2",
     "solution": "4 : a = 16a : 81 (81 is the fourth proportional).\nCross-multiply: 4 × 81 = 16a², so 324 = 16a².\na² = 324/16 = 20.25.\na = 4.5 = 9/2.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 9,
@@ -441,7 +449,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "39",
     "solution": "Let the numbers be 3x and 7x.\n(3x - 11)/(7x - 11) = 7/20.\n20(3x - 11) = 7(7x - 11) gives 60x - 220 = 49x - 77.\n11x = 143, so x = 13.\nSmaller number = 3 × 13 = 39.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 10,
@@ -455,7 +464,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "23 : 19",
     "solution": "Take a = 7, b = 4.\n6a + b = 42 + 4 = 46.\n6a - b = 42 - 4 = 38.\n(6a + b) : (6a - b) = 46 : 38 = 23 : 19.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -469,7 +479,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "88",
     "solution": "Let the numbers be 5x and 6x.\n5x × 6x = 30x² = 1920, so x² = 64 and x = 8.\nSum = 11x = 11 × 8 = 88.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+    "exam": "GD Con - 29 Feb 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 12,
@@ -483,7 +494,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2",
     "solution": "Let the numbers be 7x and 8x.\n(7x + 4)/(8x + 4) = 9/10.\n10(7x + 4) = 9(8x + 4) gives 70x + 40 = 72x + 36.\n2x = 4, so x = 2.\nNumbers are 14 and 16, so difference = 16 - 14 = 2.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+    "exam": "GD Con - 29 Feb 2024 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 13,
@@ -497,7 +509,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "34",
     "solution": "Let the numbers be 7x, 8x, 9x, 10x.\n34x = 68, so x = 2.\nFirst = 14, fourth = 20.\nSum of first and fourth = 34.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 14,
@@ -511,7 +524,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "150",
     "solution": "Let the numbers be 5x, 6x, 7x.\n18x = 540, so x = 30.\nSmallest number = 5 × 30 = 150.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 15,
@@ -525,7 +539,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "45",
     "solution": "D : E = 3 : 2, so D = 3k, E = 2k.\nD - E = k = 9.\nD = 27, E = 18.\nD + E = 45.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 16,
@@ -539,7 +554,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 13,620",
     "solution": "Let income = 19x and expenditure = 13x.\n13x = 29510, so x = 2270.\nIncome = 19 × 2270 = 43130.\nSavings = 43130 - 29510 = Rs 13,620.",
-    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+    "exam": "GD Con - 21 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -553,7 +569,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7 : 11 : 10",
     "solution": "P : Q = 3 : 4 and Q : R = 4 : 7, so P : Q : R = 3 : 4 : 7.\nP + Q = 7, Q + R = 11, R + P = 10.\n(P + Q) : (Q + R) : (R + P) = 7 : 11 : 10.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 18,
@@ -567,7 +584,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "51",
     "solution": "In proportion a : b = c : d, so 39 : 117 = 17 : y.\ny = 117 × 17 / 39.\n117/39 = 3, so y = 3 × 17 = 51.",
-    "exam": "CGL - 14 July 2023 - Shift 1"
+    "exam": "CGL - 14 July 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 19,
@@ -581,7 +599,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "7 : 3",
     "solution": "Area of triangle = (1/2) × base × height, so a1/a2 = (b1 × h1)/(b2 × h2).\n5/3 = (b1/b2) × (5/7).\nb1/b2 = (5/3) × (7/5) = 35/15 = 7/3.\nRatio of bases = 7 : 3.",
-    "exam": "CGL - 17 July 2023 - Shift 1"
+    "exam": "CGL - 17 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -595,7 +614,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "12",
     "solution": "Let A have x toffees and B have y.\nA gives one to B and they become equal: x - 1 = y + 1, so x = y + 2.\nB gives one to A and A has twice B: x + 1 = 2(y - 1).\ny + 3 = 2y - 2, so y = 5 and x = 7.\nTotal = 7 + 5 = 12.",
-    "exam": "CGL - 14 July 2023 - Shift 3"
+    "exam": "CGL - 14 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 21,
@@ -609,7 +629,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "112",
     "solution": "Let red, blue, green pens be 7x, 4x, 9x.\n20x = 320, so x = 16.\nRed pens = 7 × 16 = 112.",
-    "exam": "CGL - 17 July 2023 - Shift 2"
+    "exam": "CGL - 17 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 22,
@@ -623,7 +644,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "28",
     "solution": "Mean proportional of a and b = √(ab).\n√(7 × 112) = √784.\n= 28.",
-    "exam": "CGL - 14 July 2023 - Shift 2"
+    "exam": "CGL - 14 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -637,7 +659,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "550",
     "solution": "Let boys = 11x and girls = 15x.\nGirls - boys = 4x = 200, so x = 50.\nBoys = 11 × 50 = 550.",
-    "exam": "CGL - 14 July 2023 - Shift 4"
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 24,
@@ -651,7 +674,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "(x - y)/(x + y)",
     "solution": "Third proportional n of a and b satisfies a : b = b : n, so n = b²/a.\nHere a = x² - y², b = x - y.\nn = (x - y)²/(x² - y²) = (x - y)²/((x + y)(x - y)).\nn = (x - y)/(x + y).",
-    "exam": "CGL - 18 July 2023 - Shift 1"
+    "exam": "CGL - 18 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 25,
@@ -665,7 +689,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "14 : 25",
     "solution": "For similar triangles, area ratio = (side ratio)².\nSide ratio = √(196/625).\n= 14/25, i.e. 14 : 25.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 26,
@@ -679,7 +704,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "225",
     "solution": "Mean proportional y satisfies 405 : y = y : 125.\ny² = 405 × 125 = 50625.\ny = √50625 = 225.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 27,
@@ -693,7 +719,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "25 : 18",
     "solution": "Let male workers = M and female workers = F.\n(48/100) × M = (2/3) × F.\nM/F = (2/3) × (100/48) = 200/144 = 25/18.\nM : F = 25 : 18.",
-    "exam": "CGL - 18 July 2023 - Shift 2"
+    "exam": "CGL - 18 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 28,
@@ -707,7 +734,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "0",
     "solution": "Let 50 p, 25 p, 20 p coins be 2x, 3x, 5x.\nTotal in paise: 100x + 75x + 100x = 275x = 55000, so x = 200.\n50 p coins value = 100x paise = Rs 200.\n20 p coins value = 100x paise = Rs 200.\nDifference = 200 - 200 = 0.",
-    "exam": "CGL - 17 July 2023 - Shift 3"
+    "exam": "CGL - 17 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 29,
@@ -721,7 +749,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "a = 32; c = 288",
     "solution": "If b is the mean proportional of a and c, then b² = ac.\nWith b = 96: ac = 96 × 96 = 9216.\nCheck options: 32 × 288 = 9216.\nSo a = 32 and c = 288.",
-    "exam": "CGL - 20 July 2023 - Shift 2"
+    "exam": "CGL - 20 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 30,
@@ -735,7 +764,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "288",
     "solution": "Fourth proportional x satisfies 144 : 192 = 216 : x.\n144/192 = 3/4.\n3/4 = 216/x, so x = 216 × 4/3.\nx = 288.",
-    "exam": "CGL - 18 July 2023 - Shift 4"
+    "exam": "CGL - 18 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 31,
@@ -749,7 +779,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "49",
     "solution": "Third proportional c satisfies 25 : 35 = 35 : c.\nc = 35²/25 = 1225/25.\nc = 49.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 32,
@@ -763,7 +794,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "23 : 33 : 60",
     "solution": "Let salaries be 2x, 3x, 5x.\nFather after 15% rise = 2x × 1.15 = 2.3x.\nMother after 10% rise = 3x × 1.1 = 3.3x.\nDaughter after 20% rise = 5x × 1.2 = 6x.\nRatio = 2.3 : 3.3 : 6 = 23 : 33 : 60.",
-    "exam": "CGL - 19 July 2023 - Shift 3"
+    "exam": "CGL - 19 July 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -777,7 +809,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "25 : 49",
     "solution": "For similar triangles, area ratio = square of side ratio.\nSide ratio = 5 : 7.\nArea ratio = 5² : 7² = 25 : 49.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -791,7 +824,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5",
     "solution": "Mix A, B, C (10%, 20%, 30%) in ratio 2 : 3 : x.\nWine content = 2(10) + 3(20) + x(30) = 80 + 30x (per 100 units).\nTotal quantity = 5 + x, and the mix is 23%: 80 + 30x = 23(5 + x).\n80 + 30x = 115 + 23x, so 7x = 35.\nx = 5.",
-    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1"
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 35,
@@ -805,7 +839,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 200",
     "solution": "Let shares of A, B, C be 4x, 3x, 6x.\nC - B = 6x - 3x = 3x = 600, so x = 200.\nA - B = 4x - 3x = x = Rs 200.",
-    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1"
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 36,
@@ -819,7 +854,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "25.2",
     "solution": "Fourth proportional D satisfies 1.4 : 8.4 = 4.2 : D.\n1.4/8.4 = 1/6.\nD = 4.2 × 6 = 25.2.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 37,
@@ -833,7 +869,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "81",
     "solution": "Third proportional C satisfies 25 : 45 = 45 : C.\nC = 45 × 45/25 = 2025/25.\nC = 81.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+    "exam": "CHSL - 02 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 38,
@@ -847,7 +884,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "45 : 48 : 100",
     "solution": "Let x = 3k, y = 4k, z = 5k.\nx/y = 3/4, y/z = 4/5, z/x = 5/3.\nMultiply each by LCM 60: 45 : 48 : 100.\nRequired ratio = 45 : 48 : 100.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+    "exam": "CHSL - 02 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 39,
@@ -861,7 +899,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 3",
     "solution": "Let cup = C and plate = P.\n3C + 5P = 1080 and 2C + 4P = 840, i.e. C + 2P = 420.\n3(C + 2P) - (3C + 5P) = 1260 - 1080, so P = 180.\nC = 420 - 360 = 60.\nC : P = 60 : 180 = 1 : 3.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 40,
@@ -875,7 +914,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "297",
     "solution": "Fourth proportional d satisfies 15 : 55 = 81 : d.\nd = 81 × 55/15.\n55/15 = 11/3, so d = 27 × 11 = 297.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+    "exam": "CHSL - 03 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 41,
@@ -889,7 +929,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "56",
     "solution": "Compound ratio of 3 : 4 and 6 : 7 = (3 × 6) : (4 × 7) = 18 : 28.\nSet 18/28 = 36/x.\nx = 36 × 28/18 = 56.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+    "exam": "CHSL - 03 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 42,
@@ -903,7 +944,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "50",
     "solution": "Fourth proportional D satisfies 0.24 : 0.6 = 20 : D.\nD = 20 × 0.6/0.24.\nD = 12/0.24 = 50.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+    "exam": "CHSL - 03 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 43,
@@ -917,7 +959,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs 100",
     "solution": "Let shares of A, B, C be 3x, 2x, 5x.\nC - B = 3x = 300, so x = 100.\nA - B = 3x - 2x = x = Rs 100.",
-    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+    "exam": "CHSL - 03 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 44,
@@ -931,7 +974,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "45",
     "solution": "Third proportional x satisfies 1.8 : 9 = 9 : x.\nx = 9 × 9/1.8 = 81/1.8.\nx = 45.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 1"
+    "exam": "CHSL - 04 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 45,
@@ -945,7 +989,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9/2",
     "solution": "In proportion a : b :: c : d, a/b = c/d.\n3/8 = x/12.\nx = 12 × 3/8 = 36/8.\nx = 9/2.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 3"
+    "exam": "CHSL - 04 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 46,
@@ -959,7 +1004,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "960",
     "solution": "Third proportional of a and b = b²/a.\n= 120 × 120/15.\n= 120 × 8 = 960.",
-    "exam": "CHSL - 4 Aug 2023 - Shift 4"
+    "exam": "CHSL - 4 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 47,
@@ -973,7 +1019,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "51",
     "solution": "Let the numbers be 5x and 3x.\nDifference = 2x = 34, so x = 17.\nSmaller number = 3 × 17 = 51.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 48,
@@ -987,7 +1034,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "30",
     "solution": "a : b :: c : d means a/b = c/d.\n42/36 = 35/x.\nx = 35 × 36/42.\nx = 30.",
-    "exam": "CPO - 3 Oct 2023 - Shift 1"
+    "exam": "CPO - 3 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -1001,7 +1049,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "a : 1/d",
     "solution": "a ∝ b, b ∝ 1/c and c ∝ d.\nSince c ∝ d, 1/c ∝ 1/d, so b ∝ 1/d.\nSince a ∝ b, a ∝ 1/d.\nSo a varies as 1/d, i.e. a : 1/d.",
-    "exam": "CPO - 03 Oct 2023 - Shift 2"
+    "exam": "CPO - 03 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 50,
@@ -1015,7 +1064,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "72",
     "solution": "Mean proportional of a and b is √(ab).\nLet it be m, so 32/m = m/162.\nm² = 32 × 162 = 5184.\nm = √5184 = 72.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 51,
@@ -1029,7 +1079,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "180",
     "solution": "Let plastic, wood and glass boxes be 2x, 3x and 5x.\nGlass − wood = 5x − 3x = 2x = 144, so x = 72.\nPlastic boxes = 2x = 144.\nAfter a 25% increase: 144 × 5/4 = 180.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 52,
@@ -1043,7 +1094,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 4 : 6",
     "solution": "For a fixed distance, speed is inversely proportional to time.\nTimes are 12 : 15 : 10.\nSpeeds = 1/12 : 1/15 : 1/10.\nMultiply each by 60: 5 : 4 : 6.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 53,
@@ -1057,7 +1109,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0.288",
     "solution": "Fourth proportional D satisfies 0.3 : 0.8 :: 0.108 : D.\nProduct of extremes = product of means: 0.3 × D = 0.8 × 0.108.\n0.3D = 0.0864.\nD = 0.0864/0.3 = 0.288.",
-    "exam": "CPO - 04 Oct 2023 - Shift 2"
+    "exam": "CPO - 04 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 54,
@@ -1071,7 +1124,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "x²y²",
     "solution": "Mean proportional of a and b = √(ab).\nProduct = x³y × xy³ = x⁴y⁴.\n√(x⁴y⁴) = x²y².",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 55,
@@ -1085,7 +1139,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Ram",
     "solution": "Hens-to-cows ratio for each person:\nRam = 12/5 = 2.4\nShyam = 18/9 = 2\nPreetham = 4/8 = 0.5\nVinay = 10/7 ≈ 1.43\nRam has the greatest ratio.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 56,
@@ -1099,7 +1154,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "56",
     "solution": "Fourth proportional D: 0.48 : 0.84 :: 32 : D.\n0.48 × D = 0.84 × 32 = 26.88.\nD = 26.88/0.48 = 56.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 57,
@@ -1113,7 +1169,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 6",
     "solution": "Convert each ratio to a decimal.\n2 : 5 = 0.4, 7 : 10 = 0.7.\n5 : 6 ≈ 0.83, 1 : 3 ≈ 0.33.\nGreatest is 5 : 6.",
-    "exam": "CPO - 05 Oct 2023 - Shift 2"
+    "exam": "CPO - 05 Oct 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 58,
@@ -1127,7 +1184,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0.003",
     "solution": "Mean proportional = √(0.03 × 0.0003).\nProduct = 0.000009.\n√0.000009 = 0.003.",
-    "exam": "CPO - 05 Oct 2023 - Shift 1"
+    "exam": "CPO - 05 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 59,
@@ -1141,7 +1199,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "33",
     "solution": "Fourth proportional x satisfies 22 : 66 :: 11 : x.\n22x = 66 × 11 = 726.\nx = 726/22 = 33.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 60,
@@ -1155,7 +1214,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "42",
     "solution": "Boys = 3/8 × 720 = 270; girls = 720 − 270 = 450.\nAfter 18 girls join, girls = 468.\nLet x new boys join: (270 + x)/468 = 2/3.\n270 + x = 312.\nx = 42.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 61,
@@ -1169,7 +1229,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 12,600",
     "solution": "Let income = 7x and expenditure = 3x.\n3x = 5400, so x = 1800.\nIncome = 7 × 1800 = Rs 12,600.",
-    "exam": "CPO - 05 Oct 2023 - Shift 3"
+    "exam": "CPO - 05 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 62,
@@ -1183,7 +1244,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "25",
     "solution": "Third proportional c satisfies 16 : 20 :: 20 : c.\nc = 20²/16 = 400/16.\nc = 25.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 63,
@@ -1197,7 +1259,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "961/23",
     "solution": "Third proportional c satisfies 23 : 31 :: 31 : c.\nc = 31²/23.\nc = 961/23.",
-    "exam": "CPO - 03 Oct 2023 - Shift 3"
+    "exam": "CPO - 03 Oct 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 64,
@@ -1211,7 +1274,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "7 : 1",
     "solution": "A/D = (A/B) × (B/C) × (C/D).\nA/D = 3/2 × 7/5 × 10/3.\n= 210/30 = 7.\nA : D = 7 : 1.",
-    "exam": "MTS - 2 May 2023 - Shift 3"
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 65,
@@ -1225,7 +1289,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 720",
     "solution": "Total parts = 2 + 3 = 5.\nA's share = 2/5 × 1800.\n= Rs 720.",
-    "exam": "MTS - 2 May 2023 - Shift 3"
+    "exam": "MTS - 2 May 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 66,
@@ -1239,7 +1304,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "350",
     "solution": "Let the parts be 8x and 7x.\n8x + 7x = 15x = 750, so x = 50.\nSmaller part = 7x = 350.",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 67,
@@ -1253,7 +1319,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "33",
     "solution": "Let A = 7x and B = 4x.\nA − B = 3x = 9, so x = 3.\nA + B = 11x = 33.",
-    "exam": "MTS - 03 May 2023 - Shift 1"
+    "exam": "MTS - 03 May 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 68,
@@ -1267,7 +1334,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30",
     "solution": "Cheese : sauce = 1 : 1/2 = 2 : 1.\nSauce used = 15 cups.\nCheese = 2 × 15 = 30 cups.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 4"
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 69,
@@ -1281,7 +1349,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "30, 20 and 50",
     "solution": "Let the numbers be 6x, 4x and 10x.\n36x² + 16x² + 100x² = 3800.\n152x² = 3800, so x² = 25 and x = 5.\nNumbers: 30, 20 and 50.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 70,
@@ -1295,7 +1364,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "45",
     "solution": "x is directly proportional to y, so x = ky.\n10 = 8k, so k = 5/4.\nWhen y = 36: x = 5/4 × 36 = 45.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 2"
+    "exam": "GD Con - 11 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 71,
@@ -1309,7 +1379,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "36/247",
     "solution": "17(5x − 2y) = 9(x − 2y).\n85x − 34y = 9x − 18y.\n76x = 16y, so x/y = 4/19.\n9x/13y = (9 × 4)/(13 × 19) = 36/247.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 1"
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 72,
@@ -1323,7 +1394,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "56",
     "solution": "Fourth proportional x satisfies 3 : 12 :: 14 : x.\nx = (12 × 14)/3 = 168/3.\nx = 56.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 3"
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 73,
@@ -1337,7 +1409,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "36 and 54",
     "solution": "Total parts = 2 + 3 = 5.\nFirst part = 2/5 × 90 = 36.\nSecond part = 3/5 × 90 = 54.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 2"
+    "exam": "GD Con - 24 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 74,
@@ -1351,7 +1424,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15 : 169",
     "solution": "Fourth proportional of 7, 5, 3 = (5 × 3)/7 = 15/7.\nThird proportional of 7 and 13 = 13²/7 = 169/7.\nRatio = 15/7 : 169/7 = 15 : 169.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 2"
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1365,7 +1439,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2√7",
     "solution": "Fourth proportional of a, b, c = bc/a.\n= (√8 × √21)/√6 = √(168/6).\n= √28 = 2√7.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 1"
+    "exam": "GD Con - 10 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 76,
@@ -1379,7 +1454,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "11 : 13 : 12",
     "solution": "A : B = 5 : 6 and B : C = 6 : 7, so A : B : C = 5 : 6 : 7.\nA + B = 11, B + C = 13, C + A = 12.\nRatio = 11 : 13 : 12.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 2"
+    "exam": "GD Con - 10 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 77,
@@ -1393,7 +1469,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "54",
     "solution": "Third proportional of a and b = b²/a.\n24 : 36 :: 36 : x.\nx = 36²/24 = 1296/24 = 54.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 3"
+    "exam": "GD Con - 10 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 78,
@@ -1407,7 +1484,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs 600",
     "solution": "Let each boy get x; each woman gets 3x and each man 7x.\nTotal = 7 × 7x + 3 × 3x + 5 × x = 63x.\n63x = 12600, so x = 200.\nEach woman gets 3 × 200 = Rs 600.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 1"
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 79,
@@ -1421,7 +1499,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "45",
     "solution": "3/5 = x/75.\nx = 75 × 3/5.\nx = 45.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 1"
+    "exam": "GD Con - 12 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 80,
@@ -1435,7 +1514,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "0.72",
     "solution": "Mean proportional = √(0.64 × 0.81).\n= √0.5184.\n= 0.8 × 0.9 = 0.72.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 4"
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 81,
@@ -1449,7 +1529,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 : 7",
     "solution": "Let the numbers be 3x and 8x.\n(3x + 8)/(8x + 8) = 1/2, so 6x + 16 = 8x + 8.\n2x = 8, x = 4; numbers are 12 and 32.\nSubtract 4: 8 : 28 = 2 : 7.",
-    "exam": "GD Con - 10 Jan 2023 - Shift 4"
+    "exam": "GD Con - 10 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 82,
@@ -1463,7 +1544,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "17/23",
     "solution": "Let the numbers be a > b.\na − b = 0.15(a + b).\n0.85a = 1.15b.\nb/a = 0.85/1.15 = 17/23.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 83,
@@ -1477,7 +1559,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "20",
     "solution": "In a proportion, product of extremes = product of means.\n70 = 3.5x.\nx = 70/3.5 = 20.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 84,
@@ -1491,7 +1574,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "12",
     "solution": "Adding a + b = 25 and a − b = 7: 2a = 32, a = 16.\nb = 25 − 16 = 9.\nMean proportional = √(16 × 9) = √144 = 12.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 1"
+    "exam": "GD Con - 11 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 85,
@@ -1505,7 +1589,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "16 kg",
     "solution": "Weight = k × volume.\n12 = 3k, so k = 4.\nFor 4 litres: weight = 4 × 4 = 16 kg.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 2"
+    "exam": "GD Con - 11 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 86,
@@ -1519,7 +1604,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs 4,800",
     "solution": "Geeta : Radha = 7 : 15 = 49 : 105 (×7).\nRadha : Savitha = 7 : 16 = 105 : 240 (×15).\nGeeta : Radha : Savitha = 49 : 105 : 240.\n49x = 980, so x = 20.\nSavitha = 240 × 20 = Rs 4,800.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 4"
+    "exam": "GD Con - 11 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 87,
@@ -1533,7 +1619,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "120",
     "solution": "Fourth proportional x satisfies 36 : 48 :: 90 : x.\nx = (48 × 90)/36 = 4320/36.\nx = 120.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 2"
+    "exam": "GD Con - 12 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 88,
@@ -1547,7 +1634,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9",
     "solution": "Mean proportional x satisfies x² = 3 × 27 = 81.\nx = 9.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 89,
@@ -1561,7 +1649,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8 : 3",
     "solution": "Let maths books = x and physics books = y.\n(1/4)x = (2/3)y.\nx/y = (2/3) × 4 = 8/3.\nx : y = 8 : 3.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 90,
@@ -1575,7 +1664,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15",
     "solution": "Mean proportional x satisfies x² = 9 × 25 = 225.\nx = 15.",
-    "exam": "GD Con - 11 Jan 2023 - Shift 3"
+    "exam": "GD Con - 11 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 91,
@@ -1589,7 +1679,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "60",
     "solution": "Mean proportional x satisfies x² = 4 × 900 = 3600.\nx = 60.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 4"
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 92,
@@ -1603,7 +1694,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "18",
     "solution": "Third proportional x satisfies 8 : 12 :: 12 : x.\nx = 12²/8 = 144/8.\nx = 18.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 4"
+    "exam": "GD Con - 13 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 93,
@@ -1617,7 +1709,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2 : 1",
     "solution": "Third proportional of 5 and 12 = 12²/5 = 144/5.\nFourth proportional of 5, 8, 9 = (8 × 9)/5 = 72/5.\nRatio = 144/5 : 72/5 = 2 : 1.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 3"
+    "exam": "GD Con - 12 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 94,
@@ -1631,7 +1724,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15",
     "solution": "Fourth proportional x satisfies 3 : 5 :: 9 : x.\n3x = 5 × 9 = 45.\nx = 15.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 95,
@@ -1645,7 +1739,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "352",
     "solution": "Mean proportional x satisfies x² = 256 × 484.\nx = √256 × √484 = 16 × 22.\nx = 352.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 1"
+    "exam": "GD Con - 13 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 96,
@@ -1659,7 +1754,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "70",
     "solution": "Let a = 2x and b = 7x.\nThird proportional = b²/a = 49x²/2x = 24.5x = 343.\nx = 14, so a = 28 and b = 98.\nb − a = 98 − 28 = 70.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 1"
+    "exam": "GD Con - 16 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 97,
@@ -1673,7 +1769,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1.5",
     "solution": "Mean proportional = √(0.75 × 3).\n= √2.25.\n= 1.5.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 98,
@@ -1687,7 +1784,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "33 : 20",
     "solution": "a : b = 4 : 6 = 40 : 60 (×10).\nb : c = 10 : 11 = 60 : 66 (×6).\nSo a : b : c = 40 : 60 : 66.\nc : a = 66 : 40 = 33 : 20.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 99,
@@ -1701,7 +1799,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs 14,300",
     "solution": "Jack : John = 7 : 13 = 63 : 117 (×9).\nJohn : Jonas = 9 : 11 = 117 : 143 (×13).\nJack : John : Jonas = 63 : 117 : 143.\n63x = 6300, so x = 100.\nJonas = 143 × 100 = Rs 14,300.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+    "exam": "GD Con - 17 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 100,
@@ -1715,7 +1814,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "t³",
     "solution": "Fourth proportional k satisfies s³ : s²t :: st² : k.\nk = (s²t × st²)/s³.\n= s³t³/s³ = t³.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 4"
+    "exam": "GD Con - 16 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 101,
@@ -1729,7 +1829,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9y²/5",
     "solution": "Third proportional of a and b = b²/a.\nk = (3xy)²/(5x²) = 9x²y²/(5x²).\nk = 9y²/5.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 4"
+    "exam": "GD Con - 16 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 102,
@@ -1743,7 +1844,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "(x² - y²)²",
     "solution": "Mean proportional = √[(x + y)⁴ × (x − y)⁴].\n= (x + y)² × (x − y)².\n= [(x + y)(x − y)]² = (x² − y²)².",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 103,
@@ -1757,7 +1859,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24",
     "solution": "Mean proportional of a and b = √(ab).\nMean proportional of 18 and 32 = √(18 × 32).\n= √576 = 24.",
-    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+    "exam": "GD Con - 13 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 104,
@@ -1771,7 +1874,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 8 : 14",
     "solution": "A : B = 5 : 8 and B : C = 4 : 7.\nMake B equal: multiply B : C by 2 to get 8 : 14.\nSo A : B : C = 5 : 8 : 14.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 4"
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 105,
@@ -1785,7 +1889,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2",
     "solution": "(2a + b)/(a + 4b) = 1 gives 2a + b = a + 4b.\nSo a = 3b, i.e. a/b = 3.\n(a + b)/(a - b) = (3 + 1)/(3 - 1).\n= 4/2 = 2.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 2"
+    "exam": "GD Con - 16 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 106,
@@ -1799,7 +1904,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3",
     "solution": "Subtract x from 7, 9, 11, 15 so they are in proportion.\n(7 - x)/(9 - x) = (11 - x)/(15 - x).\n(7 - x)(15 - x) = (11 - x)(9 - x).\n105 - 22x + x² = 99 - 20x + x².\n6 = 2x, so x = 3.\nCheck: 4 : 6 = 8 : 12.",
-    "exam": "GD Con - 12 Jan 2023 - Shift 4"
+    "exam": "GD Con - 12 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 107,
@@ -1813,7 +1919,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "150",
     "solution": "Let the values of Rs 1, 50 paise and 25 paise coins be 3K, 5K, 7K paise.\nCoins: 3K/100, 5K/50, 7K/25.\nTotal coins: (3K + 10K + 28K)/100 = 615.\n41K = 61500, so K = 1500.\n50 paise coins = 5 × 1500/50 = 150.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 2"
+    "exam": "GD Con - 23 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 108,
@@ -1827,7 +1934,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4/7",
     "solution": "p : q = 1 : 2, so take p = 1, q = 2.\n(2p + 3q)/(4p + 5q) = (2 + 6)/(4 + 10).\n= 8/14 = 4/7.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 2"
+    "exam": "GD Con - 24 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 109,
@@ -1841,7 +1949,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "52",
     "solution": "For a : b :: c : d, d = bc/a.\nFourth proportional to 16, 26, 32: d = 26 × 32/16.\n= 832/16 = 52.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 1"
+    "exam": "GD Con - 24 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 110,
@@ -1855,7 +1964,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 5,250",
     "solution": "Let the shares of A, B, C be 5x, 7x, 11x.\nB's share - A's share = 7x - 5x = 1500.\n2x = 1500, so x = 750.\nB's share = 7 × 750 = Rs 5,250.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 4"
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 111,
@@ -1869,7 +1979,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "-1",
     "solution": "Third proportional of 8 and 18 = 18²/8 = 81/2.\nFourth proportional of 2, 81 and (x² + 2x + 2) = 81(x² + 2x + 2)/2.\nEquate: 81/2 = 81(x² + 2x + 2)/2, so x² + 2x + 2 = 1.\nx² + 2x + 1 = 0, i.e. (x + 1)² = 0.\nx = -1.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 4"
+    "exam": "GD Con - 23 Jan 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 112,
@@ -1883,7 +1994,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 4,000",
     "solution": "Incomes of Teena and Sheena = 2x, 3x; expenditures = 3y, 5y.\nSavings: 2x - 3y = 1000 and 3x - 5y = 1000.\nMultiply by 3 and 2: 6x - 9y = 3000 and 6x - 10y = 2000.\nSubtract: y = 1000, then x = 2000.\nTeena's income = 2x = Rs 4,000.",
-    "exam": "GD Con - 23 Jan 2023 - Shift 3"
+    "exam": "GD Con - 23 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 113,
@@ -1897,7 +2009,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "b²(b - a)/(b + a)",
     "solution": "Third proportional k of (b² - a²) and (b² - ab) satisfies (b² - a²) : (b² - ab) = (b² - ab) : k.\nk = (b² - ab)²/(b² - a²).\n= b²(b - a)²/[(b - a)(b + a)].\n= b²(b - a)/(b + a).",
-    "exam": "GD Con - 17 Jan 2023 - Shift 3"
+    "exam": "GD Con - 17 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 114,
@@ -1911,7 +2024,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4",
     "solution": "Subtract x from 6, 8, 12, 20 so they are in proportion.\n(6 - x)/(8 - x) = (12 - x)/(20 - x).\n(6 - x)(20 - x) = (8 - x)(12 - x).\n120 - 26x = 96 - 20x.\n24 = 6x, so x = 4.\nCheck: 2 : 4 = 8 : 16.",
-    "exam": "GD Con - 17 Jan 2023 - Shift 3"
+    "exam": "GD Con - 17 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 115,
@@ -1925,7 +2039,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4",
     "solution": "For a : b :: c : d, d = bc/a.\nFourth proportional to 7, 4, 7: d = 4 × 7/7.\nd = 4.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 2"
+    "exam": "GD Con - 1 Feb 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 116,
@@ -1939,7 +2054,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "60",
     "solution": "Total students = 200, boys : girls = 9 : 1.\nBoys = 200 × 9/10 = 180, girls = 200 × 1/10 = 20.\nMean proportional = √(180 × 20) = √3600.\n= 60.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 117,
@@ -1953,7 +2069,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4",
     "solution": "Subtract x so that (17 - x), (30 - x), (22 - x), (40 - x) are in proportion.\n(17 - x)(40 - x) = (30 - x)(22 - x).\n680 - 57x = 660 - 52x.\n5x = 20, so x = 4.\nCheck: 13 : 26 = 18 : 36.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 118,
@@ -1967,7 +2084,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "20 : 9",
     "solution": "18% of A = 40% of B, so 18A = 40B.\nA/B = 40/18 = 20/9.\nA : B = 20 : 9.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 3"
+    "exam": "GD Con - 24 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 119,
@@ -1981,7 +2099,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2090",
     "solution": "Boys : girls = 7 : 11; let them be 7x and 11x.\n7x + 11x = 3420, so 18x = 3420.\nx = 190.\nGirls = 11 × 190 = 2090.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 4"
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 120,
@@ -1995,7 +2114,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs 1,200",
     "solution": "Let incomes of A and B be 4x, 5x and expenditures 5y, 6y.\nSavings: 4x - 5y = 200 and 5x - 6y = 300.\nMultiply by 5 and 4: 20x - 25y = 1000 and 20x - 24y = 1200.\nSubtract: y = 200, then x = 300.\nA's salary = 4x = Rs 1,200.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 4"
+    "exam": "GD Con - 6 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 121,
@@ -2009,7 +2129,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 300",
     "solution": "A + B = 3(C + D), so (A + B) : (C + D) = 3 : 1.\nOut of Rs 500: A + B = 375, C + D = 125.\nC = 1.5D gives C : D = 3 : 2, so C = 3/5 × 125 = 75, D = 50.\nB = 4C = 4 × 75 = Rs 300.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 4"
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 122,
@@ -2023,7 +2144,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 6",
     "solution": "Third proportional of P and Q = Q²/P.\nFourth proportional of P, Q, R = QR/P.\nRatio: (Q²/P) : (QR/P) = Q : R = 5 : 6 (given as 5/6).\nSo the required ratio Q : R = 5 : 6.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 123,
@@ -2037,7 +2159,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1 : 5",
     "solution": "10% of P + 5% of Q = (1/4)(15% of P + 25% of Q).\nMultiply by 4: 40%P + 20%Q = 15%P + 25%Q.\n25%P = 5%Q, so Q = 5P.\nP : Q = 1 : 5.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 124,
@@ -2051,7 +2174,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "24.2",
     "solution": "Third proportional of a and b = b²/a.\nThird proportional of 5 and 11 = 11²/5.\n= 121/5 = 24.2.",
-    "exam": "GD Con - 6 Feb 2023 - Shift 3"
+    "exam": "GD Con - 6 Feb 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 125,
@@ -2065,7 +2189,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3",
     "solution": "Subtract x from 12 and 21 so that (12 - x), (21 - x), 36 are in continued proportion.\n(12 - x)/(21 - x) = (21 - x)/36.\n36(12 - x) = (21 - x)², so 432 - 36x = 441 - 42x + x².\nx² - 6x + 9 = 0, i.e. (x - 3)² = 0.\nx = 3. Check: 9 : 18 = 18 : 36.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 1"
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 126,
@@ -2079,7 +2204,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 200",
     "solution": "Correct ratio 1/2 : 1/3 : 1/4 = 6 : 4 : 3 (sum 13).\nR's correct share = 3/13 × 936 = Rs 216.\nWrong ratio 2 : 3 : 4 (sum 9): R gets 4/9 × 936 = Rs 416.\nR's gain = 416 - 216 = Rs 200.",
-    "exam": "GD Con - 7 Feb 2023 - Shift 1"
+    "exam": "GD Con - 7 Feb 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 127,
@@ -2093,7 +2219,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "x/z",
     "solution": "Mean proportional of a and b = √(ab).\nSquares are x²/y² and y²/z².\n√(x²/y² × y²/z²) = √(x²/z²).\n= x/z.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 1"
+    "exam": "GD Con - 1 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 128,
@@ -2107,7 +2234,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "√6",
     "solution": "Mean proportional x satisfies x² = ab.\nx² = (4 + 2√3)(6 - 3√3).\n= 24 - 12√3 + 12√3 - 18 = 6.\nx = √6.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 3"
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 131,
@@ -2121,7 +2249,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "19 : 11",
     "solution": "a : b = 5 : 1, so let a = 5x, b = x.\n3a + 4b = 15x + 4x = 19x.\n3a - 4b = 15x - 4x = 11x.\nRatio = 19 : 11.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 132,
@@ -2135,7 +2264,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 160",
     "solution": "Let weekly salary = 24 units.\nRent = 5/8 × 24 = 15 units; remaining 9 units.\nFood = 1/3 × 9 = 3 units; left for other expenses = 6 units.\n6 units = Rs 40, so 1 unit = 40/6.\nSalary = 24 × 40/6 = Rs 160.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+    "exam": "GD Con - 25 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 133,
@@ -2149,7 +2279,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs 152",
     "solution": "Number ratio boys : girls : women = 4 : 5 : 6; individual share ratio = 9 : 8 : 4.\nTotal share ratio = 4 × 9 : 5 × 8 : 6 × 4 = 36 : 40 : 24 = 9 : 10 : 6.\nAll girls together get 1900 × 10/25 = Rs 760.\nThere are 5 girls, so one girl gets 760/5 = Rs 152.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 4"
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 134,
@@ -2163,7 +2294,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "6 : 21 : 28 : 10",
     "solution": "l : m = 2 : 7, m : n = 3 : 4, n : k = 14 : 5.\nMake m = 21: l : m = 6 : 21 and m : n = 21 : 28.\nMake n = 28: n : k = 14 : 5 = 28 : 10.\nSo l : m : n : k = 6 : 21 : 28 : 10.",
-    "exam": "GD Con - 24 Jan 2023 - Shift 4"
+    "exam": "GD Con - 24 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 135,
@@ -2177,7 +2309,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1 : 7",
     "solution": "8%P + 4%Q = 2/3 × (5%P + 7%Q).\nMultiply by 3: 24%P + 12%Q = 10%P + 14%Q.\n14%P = 2%Q, so Q = 7P.\nP : Q = 1 : 7.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 3"
+    "exam": "GD Con - 1 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 136,
@@ -2191,7 +2324,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1200",
     "solution": "Total students = 3000.\nBoys = 4/5 × 3000 = 2400; girls = 1/5 × 3000 = 600.\nMean proportional = √(2400 × 600) = √1440000.\n= 1200.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 2"
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 137,
@@ -2205,7 +2339,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "4",
     "solution": "Add x to each: (9 + x) : (22 + x) :: (14 + x) : (32 + x).\n(9 + x)(32 + x) = (14 + x)(22 + x).\n288 + 41x = 308 + 36x.\n5x = 20, so x = 4.\nCheck: 13 : 26 = 18 : 36.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 4"
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 138,
@@ -2219,7 +2354,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9",
     "solution": "Inverse proportion: x × y is constant.\n27 × 7 = x × 21.\nx = 189/21 = 9.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 3"
+    "exam": "GD Con - 25 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 139,
@@ -2233,7 +2369,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5",
     "solution": "Add x to each: (11 + x) : (15 + x) :: (19 + x) : (25 + x).\n(11 + x)(25 + x) = (19 + x)(15 + x).\n275 + 36x = 285 + 34x.\n2x = 10, so x = 5.\nCheck: 16 : 20 = 24 : 30.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 4"
+    "exam": "GD Con - 25 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 140,
@@ -2247,7 +2384,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "21",
     "solution": "27 : 81 :: x : 63 means 27/81 = x/63.\n1/3 = x/63.\nx = 21.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 2"
+    "exam": "GD Con - 27 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 141,
@@ -2261,7 +2399,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2 : 3 : 5",
     "solution": "A = (2/3)B and B = (3/5)C, so C = (5/3)B.\nA : B : C = (2/3)B : B : (5/3)B.\nMultiply by 3: 2 : 3 : 5.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 1"
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 142,
@@ -2275,7 +2414,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "0.66",
     "solution": "0.25 : x :: 3 : 8 means 0.25/x = 3/8.\n3x = 8 × 0.25 = 2.\nx = 2/3 ≈ 0.66.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 1"
+    "exam": "GD Con - 27 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 143,
@@ -2289,7 +2429,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "10.31",
     "solution": "Third proportional of a and b = b²/a.\na³ + b³ = 8 + 27 = 35 (with a = 2, b = 3).\na² + ab + b² = 4 + 6 + 9 = 19.\nThird proportional of 35 and 19 = 19²/35 = 361/35 ≈ 10.31.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 3"
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 144,
@@ -2303,7 +2444,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6400",
     "solution": "Third proportional x of 16 and 320: 16 : 320 :: 320 : x.\nx = 320 × 320/16.\n= 102400/16 = 6400.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 3"
+    "exam": "GD Con - 27 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 145,
@@ -2317,7 +2459,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "26.01 m",
     "solution": "Fourth proportional d = bc/a.\na = 11.6, b = 9.2, c = 32.8.\nd = 9.2 × 32.8/11.6 = 301.76/11.6.\nd ≈ 26.01 m.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 146,
@@ -2331,7 +2474,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0.28",
     "solution": "Fourth proportional k of 0.12, 0.16, 0.21: 0.12/0.16 = 0.21/k.\nk = 0.16 × 0.21/0.12.\n= 0.0336/0.12 = 0.28.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 147,
@@ -2345,7 +2489,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4",
     "solution": "Three numbers are proportional when they are in continued proportion: a : b :: b : c.\nSubtract x: (20 - x) : (24 - x) :: (24 - x) : (29 - x).\n(20 - x)(29 - x) = (24 - x)².\n580 - 49x + x² = 576 - 48x + x².\nx = 4. Check: 16 : 20 = 20 : 25.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+    "exam": "GD Con - 30 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 148,
@@ -2359,7 +2504,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Both X is 75 percent of Y and Y is 133.33 percent of X",
     "solution": "X : Y = 3 : 4, so X = (3/4)Y.\nX = 75% of Y.\nY = (4/3)X.\nY = 133.33% of X, so both statements hold.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 149,
@@ -2373,7 +2519,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3 hours 29 minutes",
     "solution": "Convert to minutes: a = 200, b = 110, c = 380.\nFourth proportional d = bc/a = 110 × 380/200.\n= 41800/200 = 209 minutes.\n= 3 hours 29 minutes.",
-    "exam": "GD Con - 27 Jan 2023 - Shift 4"
+    "exam": "GD Con - 27 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 150,
@@ -2387,7 +2534,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6 : 10 : 15",
     "solution": "Occupied seats: first = 30% of 50 = 15, second = 50% of 100 = 50, third = 100% of 150 = 150.\nIncome: 15 × 2000 = 30000, 50 × 1000 = 50000, 150 × 500 = 75000.\nRatio 30000 : 50000 : 75000 = 30 : 50 : 75.\n= 6 : 10 : 15.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 2"
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 151,
@@ -2401,7 +2549,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "40",
     "solution": "Put x = 3: 7x - 1 = 20, 9x + 5 = 32, 8x + 1 = 25.\nFourth proportional y of 20, 32, 25: 20/32 = 25/y.\ny = 32 × 25/20 = 800/20.\ny = 40.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 4"
+    "exam": "GD Con - 30 Jan 2023 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 152,
@@ -2415,7 +2564,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "43 : 83",
     "solution": "Drug 1: alcohol 2/7, water 5/7 of its quantity.\nDrug 2: alcohol 5/14, water 9/14. Drug 3: alcohol 8/21, water 13/21.\nMixing equal quantities: alcohol = 2/7 + 5/14 + 8/21 = (12 + 15 + 16)/42 = 43/42.\nWater = 5/7 + 9/14 + 13/21 = (30 + 27 + 26)/42 = 83/42.\nAlcohol : water = 43 : 83.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+    "exam": "GD Con - 31 Jan 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 153,
@@ -2429,7 +2579,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "10/3",
     "solution": "Let a/6 = b/10 = c/4 = k.\nThen a = 6k, b = 10k, c = 4k.\n(a + b + c)/a = (6k + 10k + 4k)/6k = 20k/6k.\n= 10/3.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 4"
+    "exam": "GD Con - 31 Jan 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 154,
@@ -2443,7 +2594,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "12",
     "solution": "Write a + b = 2k, b + c = 3k, c + a = 5k.\nAdding: 2(a + b + c) = 10k, so a + b + c = 5k.\nGiven a + b + c = 20, so 5k = 20 and k = 4.\nc = (a + b + c) - (a + b) = 5k - 2k = 3k.\nc = 3 × 4 = 12.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 155,
@@ -2457,7 +2609,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8 : 9 > 6 : 11",
     "solution": "Convert each ratio to a decimal.\n6 : 11 = 6/11 ≈ 0.54.\n8 : 9 = 8/9 ≈ 0.88.\nSince 0.88 > 0.54, 8 : 9 > 6 : 11.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 2"
+    "exam": "GD Con - 31 Jan 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 156,
@@ -2471,7 +2624,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "21",
     "solution": "3, x, 12 and 2x + 7 are in proportion, so 3/x = 12/(2x + 7).\nCross-multiply: 3(2x + 7) = 12x.\n6x + 21 = 12x.\nSo 6x = 21 (i.e. x = 3.5).\nThe required value 6x = 21.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 157,
@@ -2485,7 +2639,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "27",
     "solution": "Fourth proportional of a, b, c is bc/a.\nHere a = 6, b = 9, c = 18.\nFourth proportional = (9 × 18)/6 = 162/6.\n= 27.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 3"
+    "exam": "GD Con - 2 Feb 2023 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 158,
@@ -2499,7 +2654,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9",
     "solution": "Third proportional of a and b = b²/a; mean proportional = √(ab).\nA = third proportional of 8 and 24 = 24²/8 = 576/8 = 72.\nB = mean proportional of 4 and 16 = √64 = 8.\nA/B = 72/8 = 9.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 159,
@@ -2513,7 +2669,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "0.144",
     "solution": "Let the third proportional be x, so 0.1 : 0.12 = 0.12 : x.\nx = 0.12²/0.1.\n= 0.0144/0.1.\n= 0.144.",
-    "exam": "GD Con - 2 Feb 2023 - Shift 1"
+    "exam": "GD Con - 2 Feb 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 160,
@@ -2527,7 +2684,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16 : 7",
     "solution": "Let the numbers be x and y.\n28% of x = 64% of y, so 28x = 64y.\nx/y = 64/28.\n= 16/7, so the ratio is 16 : 7.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 161,
@@ -2541,7 +2699,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "0.24",
     "solution": "Mean proportional of a and b = √(ab).\n√(0.09 × 0.64) = √0.09 × √0.64.\n= 0.3 × 0.8.\n= 0.24.",
-    "exam": "GD Con - 31 Jan 2023 - Shift 1"
+    "exam": "GD Con - 31 Jan 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 162,
@@ -2555,7 +2714,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24",
     "solution": "Fourth proportional of 12, 24, 27 = (24 × 27)/12 = 54.\nThird proportional of A and 36 = 36²/A = 1296/A.\nSet them equal: 1296/A = 54.\nA = 1296/54 = 24.",
-    "exam": "CGL - 05 Dec 2022 - Shift 3"
+    "exam": "CGL - 05 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 163,
@@ -2569,7 +2729,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3 : 16",
     "solution": "Mean proportional of 1.6 and 3.6 = √(1.6 × 3.6) = √5.76 = 2.4.\nThird proportional of 5 and 8 = 8²/5 = 64/5 = 12.8.\nRatio = 2.4 : 12.8.\nMultiply by 5: 12 : 64 = 3 : 16.",
-    "exam": "CGL - 01 Dec 2022 - Shift 2"
+    "exam": "CGL - 01 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 164,
@@ -2583,7 +2744,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "156",
     "solution": "Let the mean proportional be Q, so 169 : Q = Q : 144.\nQ² = 169 × 144.\nQ = 13 × 12.\nQ = 156.",
-    "exam": "CGL - 01 Dec 2022 - Shift 1"
+    "exam": "CGL - 01 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 165,
@@ -2597,7 +2759,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 28,000",
     "solution": "A : B = 1 : 2 = 3 : 6; B : C = 3 : 4 = 6 : 8.\nC : D = 5 : 6 = 8 : 9.6.\nA : B : C : D = 3 : 6 : 8 : 9.6 = 30 : 60 : 80 : 96 (total 266).\nC's share = 80/266 × 93,100.\n= 28,000.",
-    "exam": "CGL - 02 Dec 2022 - Shift 2"
+    "exam": "CGL - 02 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 166,
@@ -2611,7 +2774,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Naresh, Rs 168",
     "solution": "Intended ratio 1/3 : 1/4 : 1/6 = 4 : 3 : 2 (total 9 parts).\nIntended shares of Rs 702: Ram 312, Ramesh 234, Naresh 156.\nMistaken ratio 3 : 4 : 6 (total 13 parts): Ram 162, Ramesh 216, Naresh 324.\nRam and Ramesh lose; Naresh gains.\nNaresh's gain = 324 - 156 = Rs 168.",
-    "exam": "CGL - 02 Dec 2022 - Shift 1"
+    "exam": "CGL - 02 Dec 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 167,
@@ -2625,7 +2789,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3",
     "solution": "Let the numbers be 2x, 3x and 5x.\nTheir LCM = 30x = 90, so x = 3.\nNumbers are 6, 9 and 15.\nHCF of 6, 9, 15 = 3.",
-    "exam": "CGL - 02 Dec 2022 - Shift 4"
+    "exam": "CGL - 02 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 168,
@@ -2639,7 +2804,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5 : 4",
     "solution": "Fourth proportional of a, b, c = bc/a.\nFor 2, 5, 6: m = (5 × 6)/2 = 15.\nFor 6, 8, 9: n = (8 × 9)/6 = 12.\nm : n = 15 : 12 = 5 : 4.",
-    "exam": "CGL - 02 Dec 2022 - Shift 3"
+    "exam": "CGL - 02 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 169,
@@ -2653,7 +2819,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "√14",
     "solution": "Mean proportional x satisfies x² = product of the two numbers.\nx² = (6 + 2√2)(3 - √2).\n= 18 - 6√2 + 6√2 - 4.\n= 14, so x = √14.",
-    "exam": "CGL - 03 Dec 2022 - Shift 2"
+    "exam": "CGL - 03 Dec 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 170,
@@ -2667,7 +2834,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 4",
     "solution": "Let C's salary be 12x.\nTax = 1/4 of 12x = 3x; savings = 1/3 of 12x = 4x.\nExpenditure = 12x - 3x - 4x = 5x.\nExpenditure : savings = 5x : 4x = 5 : 4.",
-    "exam": "CGL - 03 Dec 2022 - Shift 4"
+    "exam": "CGL - 03 Dec 2022 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 171,
@@ -2681,7 +2849,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "243/25",
     "solution": "A = k√B/C³.\nWith A = 15, B = 27, C = 2: 15 = k × 3√3/8, so k = 40/√3.\nWhen A = 9 and C = 2: 9 = (40/√3)√B/8 = 5√B/√3.\n√B = 9√3/5.\nB = 81 × 3/25 = 243/25.",
-    "exam": "CGL - 05 Dec 2022 - Shift 2"
+    "exam": "CGL - 05 Dec 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 172,
@@ -2695,7 +2864,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30, 42",
     "solution": "Let the numbers be 5x and 7x.\nAfter adding 6: (5x + 6)/(7x + 6) = 3/4.\n4(5x + 6) = 3(7x + 6), so 20x + 24 = 21x + 18.\nx = 6.\nNumbers are 30 and 42.",
-    "exam": "CGL - 05 Dec 2022 - Shift 4"
+    "exam": "CGL - 05 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 173,
@@ -2709,7 +2879,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "42",
     "solution": "English : Science : Maths = 2 : 1 : 3.\nLet the marks be 2x, x and 3x.\n2x + x + 3x = 126, so 6x = 126.\nx = 21.\nEnglish = 2 × 21 = 42.",
-    "exam": "CGL - 06 Dec 2022 - Shift 4"
+    "exam": "CGL - 06 Dec 2022 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 174,
@@ -2723,7 +2894,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "a + b",
     "solution": "Mean proportional x of two quantities satisfies x² = their product.\n(a³ + b³)/(a - b) = (a + b)(a² - ab + b²)/(a - b).\nMultiply by (a - b)(a + b)/(a² - ab + b²): the factors (a - b) and (a² - ab + b²) cancel.\nx² = (a + b)(a + b) = (a + b)².\nx = a + b.",
-    "exam": "CGL - 06 Dec 2022 - Shift 3"
+    "exam": "CGL - 06 Dec 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 175,
@@ -2737,7 +2909,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "c³",
     "solution": "c is the mean proportional of a and b, so c² = ab.\nMean proportional of a²c and b²c = √(a²c × b²c) = √(a²b²c²).\n= abc.\n= c² × c = c³.",
-    "exam": "CGL - 06 Dec 2022 - Shift 1"
+    "exam": "CGL - 06 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 176,
@@ -2751,7 +2924,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1",
     "solution": "Let x be the number subtracted from 9 and 13 so that (9 - x), (13 - x), 18 are in continued proportion.\n(9 - x)/(13 - x) = (13 - x)/18.\n18(9 - x) = (13 - x)², i.e. 162 - 18x = 169 - 26x + x².\nx² - 8x + 7 = 0, so x = 1 or 7.\nThe smallest is 1.",
-    "exam": "CGL - 03 Dec 2022 - Shift 3"
+    "exam": "CGL - 03 Dec 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 177,
@@ -2765,7 +2939,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "28.8",
     "solution": "Mean proportional = √(12.8 × 64.8).\n12.8 × 64.8 = 829.44.\n√829.44 = 28.8.",
-    "exam": "CGL - 06 Dec 2022 - Shift 2"
+    "exam": "CGL - 06 Dec 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 178,
@@ -2779,7 +2954,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "a + b : c + d",
     "solution": "a : b = c : d, i.e. a/b = c/d, which also gives a/c = b/d.\nAdd 1 to both sides: (a + b)/b = (c + d)/d.\nRearrange: (a + b)/(c + d) = b/d.\nSince b/d = a/c, a : c = (a + b) : (c + d).",
-    "exam": "CGL - 03 Dec 2022 - Shift 1"
+    "exam": "CGL - 03 Dec 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 179,
@@ -2793,7 +2969,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2 : 3 : 4",
     "solution": "a : b = 2 : 3 = 4 : 6.\nb : c = 6 : 8.\na : b : c = 4 : 6 : 8.\n= 2 : 3 : 4.",
-    "exam": "CHSL - 31 May 2022 - Shift 3"
+    "exam": "CHSL - 31 May 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 180,
@@ -2807,7 +2984,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "57.45%",
     "solution": "Cricket : football = 27 : 13.\nFootball : hockey = 26 : 14 = 13 : 7.\nCricket : football : hockey = 27 : 13 : 7 (total 47 parts).\n47x = 470, so x = 10 and cricket players = 270.\nPercentage = 270/470 × 100 ≈ 57.45%.",
-    "exam": "CHSL - 25 May 2022 - Shift 2"
+    "exam": "CHSL - 25 May 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 181,
@@ -2821,7 +2999,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "12",
     "solution": "Let the fourth proportional be x: 16 : 24 = 8 : x.\nx = (24 × 8)/16.\n= 12.",
-    "exam": "CHSL - 27 May 2022 - Shift 3"
+    "exam": "CHSL - 27 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 182,
@@ -2835,7 +3014,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9",
     "solution": "Third proportional of a and b = b²/a.\nFor 81 and 27: 27²/81.\n= 729/81.\n= 9.",
-    "exam": "CHSL - 26 May 2022 - Shift 3"
+    "exam": "CHSL - 26 May 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 183,
@@ -2849,7 +3029,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9.6",
     "solution": "Let the fourth proportional be x: 5 : 6 = 8 : x.\nProduct of extremes = product of means: 5x = 6 × 8 = 48.\nx = 48/5 = 9.6.",
-    "exam": "CHSL - 24 May 2022 - Shift 3"
+    "exam": "CHSL - 24 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 184,
@@ -2863,7 +3044,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "9",
     "solution": "Mean proportional of a and b = √(ab).\nFor 3 and 27: √(3 × 27) = √81.\n= 9.",
-    "exam": "CHSL - 24 May 2022 - Shift 2"
+    "exam": "CHSL - 24 May 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 185,
@@ -2877,7 +3059,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs 50,625",
     "solution": "Let incomes of A and B be 4x and 3x.\nA's expenditure = 5/12 × 4x = 5x/3; B's = 7/15 × 3x = 7x/5.\nDifference: 5x/3 - 7x/5 = 4x/15 = 4500.\nx = 16,875.\nB's income = 3x = Rs 50,625.",
-    "exam": "CHSL - 25 May 2022 - Shift 3"
+    "exam": "CHSL - 25 May 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 186,
@@ -2891,7 +3074,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "21 : 23 : 22",
     "solution": "P : Q = 10 : 11 and Q : R = 11 : 12, so P : Q : R = 10 : 11 : 12.\nLet P = 10x, Q = 11x, R = 12x.\nP + Q = 21x, Q + R = 23x, R + P = 22x.\nRequired ratio = 21 : 23 : 22.",
-    "exam": "CHSL - 26 May 2022 - Shift 1"
+    "exam": "CHSL - 26 May 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 187,
@@ -2905,7 +3089,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "10 : 9",
     "solution": "x : y = 1 : 2, so take x = 1 and y = 2.\n2x + 4y = 2 + 8 = 10.\nx + 4y = 1 + 8 = 9.\nRatio = 10 : 9.",
-    "exam": "CHSL - 26 May 2022 - Shift 2"
+    "exam": "CHSL - 26 May 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 188,
@@ -2919,7 +3104,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "162",
     "solution": "Fourth proportional of a, b, c = bc/a.\nHere a = 48, b = 72, c = 108.\nd = (72 × 108)/48 = 7776/48.\n= 162.",
-    "exam": "CHSL - 2 June 2022 - Shift 3"
+    "exam": "CHSL - 2 June 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 189,
@@ -2933,7 +3119,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "38 2/5",
     "solution": "Let the third proportional be x: 15 : 24 = 24 : x.\nx = 24²/15 = 576/15.\n= 192/5.\n= 38 2/5.",
-    "exam": "CHSL - 24 May 2022 - Shift 1"
+    "exam": "CHSL - 24 May 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 190,
@@ -2947,7 +3134,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "250",
     "solution": "Let black and white covers be 5x and 9x.\nWhite = 9x = 450, so x = 50.\nBlack = 5x = 5 × 50.\n= 250.",
-    "exam": "CHSL - 30 May 2022 - Shift 1"
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 191,
@@ -2961,7 +3149,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "94.5",
     "solution": "Third proportional of a and b = b²/a.\nFor 42 and 63: 63²/42 = 3969/42.\n= 189/2.\n= 94.5.",
-    "exam": "CHSL - 30 May 2022 - Shift 2"
+    "exam": "CHSL - 30 May 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 192,
@@ -2975,7 +3164,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "36",
     "solution": "Let the third proportional be x: 16 : 24 = 24 : x.\nx = 24²/16 = 576/16.\n= 36.",
-    "exam": "CHSL - 30 May 2022 - Shift 3"
+    "exam": "CHSL - 30 May 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 193,
@@ -2989,7 +3179,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "39",
     "solution": "Let the fourth proportional be x: 7/13 = 21/x.\nx = (21 × 13)/7.\n= 3 × 13 = 39.",
-    "exam": "CHSL - 2 June 2022 - Shift 1"
+    "exam": "CHSL - 2 June 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 194,
@@ -3003,7 +3194,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24",
     "solution": "Let the fourth proportional be x: 5 : 10 = 12 : x.\n5x = 10 × 12 = 120.\nx = 24.",
-    "exam": "CHSL - 2 June 2022 - Shift 2"
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 195,
@@ -3017,7 +3209,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "12",
     "solution": "Let the third proportional be x: 27 : 18 = 18 : x.\nx = 18²/27 = 324/27.\n= 12.",
-    "exam": "CHSL - 3 June 2022 - Shift 2"
+    "exam": "CHSL - 3 June 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 196,
@@ -3031,7 +3224,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "120",
     "solution": "School bus : bike : bicycle = 6 : 3 : 1.\nLet the counts be 6x, 3x and x.\n6x + 3x + x = 1200, so 10x = 1200.\nx = 120 students use bicycles.",
-    "exam": "CHSL - 3 June 2022 - Shift 3"
+    "exam": "CHSL - 3 June 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 197,
@@ -3045,7 +3239,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "12.5%",
     "solution": "Salaries A : B : C = 3/2 : 6/5 : 4/3; multiply by 30: 45 : 36 : 40.\nA + B = 45x + 36x = 81x = 40,500, so x = 500.\nA = 22,500 and C = 20,000.\nA exceeds C by 2,500.\nPercent = 2500/20000 × 100 = 12.5%.",
-    "exam": "CPO - 10 Nov 2022 - Shift 3"
+    "exam": "CPO - 10 Nov 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 198,
@@ -3059,7 +3254,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5 : 1",
     "solution": "Third proportional of 16 and 40 = 40²/16 = 1600/16 = 100.\nMean proportional of 10 and 40 = √400 = 20.\nRatio = 100 : 20.\n= 5 : 1.",
-    "exam": "CPO - 11 Nov 2022 - Shift 1"
+    "exam": "CPO - 11 Nov 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 199,
@@ -3073,7 +3269,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "49 cm, 56 cm, 63 cm",
     "solution": "Average height 56 cm, so the total = 3 × 56 = 168.\nLet the heights be 7x, 8x and 9x: 24x = 168.\nx = 7.\nHeights: 49 cm, 56 cm, 63 cm.",
-    "exam": "CPO - 11 Nov 2022 - Shift 1"
+    "exam": "CPO - 11 Nov 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 200,
@@ -3087,7 +3284,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "0.600",
     "solution": "Third proportional of a and b = b²/a.\nFor 0.024 and 0.12: 0.12²/0.024 = 0.0144/0.024.\n= 0.6.",
-    "exam": "CPO - 11 Nov 2022 - Shift 1"
+    "exam": "CPO - 11 Nov 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 201,
@@ -3101,7 +3299,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 400; Rs. 500",
     "solution": "Let incomes be 4a and 5a, and expenses be 7b and 9b.\nSavings equal Rs 50 each: 4a - 7b = 50 and 5a - 9b = 50.\nMultiply: 20a - 35b = 250 and 20a - 36b = 200; subtract: b = 50.\nThen 4a = 50 + 350 = 400, so a = 100.\nIncomes: 4 × 100 = Rs 400 and 5 × 100 = Rs 500.",
-    "exam": "CPO - 9 Nov 2022 - Shift 2"
+    "exam": "CPO - 9 Nov 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 202,
@@ -3115,7 +3314,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "33/46",
     "solution": "Let boys and girls be 3x and 4x.\nBoys rise by 10%: 3x × 110/100; girls rise by 15%: 4x × 115/100.\nNew ratio = (3 × 110)/(4 × 115) = 330/460.\n= 33/46.",
-    "exam": "CPO - 9 Nov 2022 - Shift 1"
+    "exam": "CPO - 9 Nov 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 203,
@@ -3129,7 +3329,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6 : 25",
     "solution": "p/q = 4/5, q/r = 3/4, r/s = 2/5.\np/s = (p/q) × (q/r) × (r/s).\n= 4/5 × 3/4 × 2/5 = 24/100.\n= 6/25, so p : s = 6 : 25.",
-    "exam": "CPO - 9 Nov 2022 - Shift 1"
+    "exam": "CPO - 9 Nov 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 204,
@@ -3143,7 +3344,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5 : 61 : 213 : 997",
     "solution": "Let the numbers be x, 2x, 3x and 5x.\nTwice their sum is 44: 2 × 11x = 44, so x = 2.\nNumbers are 2, 4, 6, 10.\nCubes minus 3: 8 - 3 = 5, 64 - 3 = 61, 216 - 3 = 213, 1000 - 3 = 997.\nRatio = 5 : 61 : 213 : 997.",
-    "exam": "CPO - 9 Nov 2022 - Shift 1"
+    "exam": "CPO - 9 Nov 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 205,
@@ -3157,7 +3359,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "0.12",
     "solution": "Mean proportional of a and b = √(ab).\n√(0.04 × 0.36) = √0.04 × √0.36\n= 0.2 × 0.6 = 0.12",
-    "exam": "CPO - 9 Nov 2022 - Shift 3"
+    "exam": "CPO - 9 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 206,
@@ -3171,7 +3374,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3 : 22",
     "solution": "Convert each ratio to a decimal.\n3/22 ≈ 0.136, 23/29 ≈ 0.793, 17/5 = 3.4, 5/19 ≈ 0.263\nThe smallest value is 0.136, so the lowest ratio is 3 : 22.",
-    "exam": "CPO - 11 Nov 2022 - Shift 3"
+    "exam": "CPO - 11 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 207,
@@ -3185,7 +3389,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15 : 7 > 5 : 11 > 21 : 77",
     "solution": "Bring all ratios to a common denominator: LCM of 7, 11, 77 = 77.\n15/7 = 165/77, 5/11 = 35/77, 21/77 = 21/77\nCompare numerators: 165 > 35 > 21\nSo 15 : 7 > 5 : 11 > 21 : 77.",
-    "exam": "CPO - 11 Nov 2022 - Shift 3"
+    "exam": "CPO - 11 Nov 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 208,
@@ -3199,7 +3404,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "30",
     "solution": "Let the numbers of Rs 1, Rs 2 and Rs 5 coins be 5x, 10x and 6x.\nTotal value = 5x × 1 + 10x × 2 + 6x × 5 = 5x + 20x + 30x = 55x\n55x = 275 ⇒ x = 5\nNumber of Rs 5 coins = 6 × 5 = 30",
-    "exam": "MTS - 18 July 2022 - Shift 2"
+    "exam": "MTS - 18 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 209,
@@ -3213,7 +3419,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15 : 14",
     "solution": "Take the third number as 100x.\nFirst number = 75% of 100x = 75x\nSecond number = 70% of 100x = 70x\nRatio = 75 : 70 = 15 : 14",
-    "exam": "MTS - 15 July 2022 - Shift 1"
+    "exam": "MTS - 15 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 210,
@@ -3227,7 +3434,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "7 : 9",
     "solution": "84 : 108 = 84/108\nHCF of 84 and 108 is 12.\n84 ÷ 12 = 7, 108 ÷ 12 = 9\nRatio = 7 : 9",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 211,
@@ -3241,7 +3449,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5 : 6 : 15",
     "solution": "p : q = 5 : 6 and q : r = 2 : 5\nMake q equal: multiply q : r by 3 ⇒ q : r = 6 : 15\nNow q = 6 in both.\np : q : r = 5 : 6 : 15",
-    "exam": "MTS - 15 July 2022 - Shift 2"
+    "exam": "MTS - 15 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 212,
@@ -3255,7 +3464,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "1/4",
     "solution": "(1/2) : x :: x : (1/8) means (1/2)/x = x/(1/8).\nx² = (1/2) × (1/8) = 1/16\nx = 1/4",
-    "exam": "MTS - 18 July 2022 - Shift 1"
+    "exam": "MTS - 18 July 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 213,
@@ -3269,7 +3479,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "a³ : c³",
     "solution": "a/b = b/c ⇒ b² = ac.\nTest with a = 9, b = 3, c = 1 (since 3² = 9 × 1).\na⁶ : b⁶ = 9⁶ : 3⁶ = 3¹² : 3⁶ = 3⁶ : 1\nCheck options: a³ : c³ = 729 : 1 = 3⁶ : 1\nSo a⁶ : b⁶ = a³ : c³.",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 214,
@@ -3283,7 +3494,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs 20,000",
     "solution": "Let the three parts be 24x, 15x and 40x.\n24x + 15x + 40x = 79x = 39500\nx = 500\nThird part = 40 × 500 = Rs 20,000",
-    "exam": "MTS - 15 July 2022 - Shift 3"
+    "exam": "MTS - 15 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 215,
@@ -3297,7 +3509,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs 500",
     "solution": "Ratio 1/2 : 2/5 : 3/4; multiply by LCM 20 ⇒ 10 : 8 : 15.\nSum of ratio terms = 33\nLargest share = 1100 × 15/33\n= (1100/33) × 15 = 500\nMaximum share = Rs 500",
-    "exam": "MTS - 19 July 2022 - Shift 1"
+    "exam": "MTS - 19 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 216,
@@ -3311,7 +3524,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "4",
     "solution": "Let the numbers be x/4, 5x/6 and x/3.\nSum: x/4 + 5x/6 + x/3 = (3x + 10x + 4x)/12 = 17x/12\n17x/12 = 68 ⇒ x = 48\nFirst number = 48/4 = 12\n1/3 of it = 12/3 = 4",
-    "exam": "MTS - 19 July 2022 - Shift 2"
+    "exam": "MTS - 19 July 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 217,
@@ -3325,7 +3539,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "20 : 9",
     "solution": "(6x + 5y)/(6x − 5y) = 11/5\nCross-multiply: 30x + 25y = 66x − 55y\n36x = 80y\nx/y = 80/36 = 20/9\nx : y = 20 : 9",
-    "exam": "MTS - 19 July 2022 - Shift 3"
+    "exam": "MTS - 19 July 2022 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 218,
@@ -3339,7 +3554,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "495",
     "solution": "P : Q = 4 : 5, so let P = 4x and Q = 5x.\nWith Q = 300: 5x = 300 ⇒ x = 60, so P = 240.\nR is 15% less than Q: R = 0.85 × 300 = 255\nP + R = 240 + 255 = 495",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 219,
@@ -3353,7 +3569,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8 : 9",
     "solution": "2018: steel and iron = 3y and 2y.\n2020: steel and iron = z and z (ratio 1 : 1).\nSteel 2018 : 2020 = 4 : 3 ⇒ 3y/z = 4/3 ⇒ y/z = 4/9\nIron 2018 : 2020 = 2y : z = 2 × 4 : 9\n= 8 : 9",
-    "exam": "MTS - 20 July 2022 - Shift 1"
+    "exam": "MTS - 20 July 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 220,
@@ -3367,7 +3584,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3/4",
     "solution": "A = (2/3) ÷ (4/9) = (2/3) × (9/4) = 3/2\nB = (6/11) × (33/12) = 3/2\nC = (1/3) × (9/2) = 3/2\nA × B − C = 9/4 − 3/2\n= 9/4 − 6/4 = 3/4",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 221,
@@ -3381,7 +3599,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "3 : 5",
     "solution": "Let the parrots and pigeons initially be 7x and 9x.\nAfter an hour: parrots = 7x − 8, pigeons = 9x + 6, sparrows = 10.\n(7x − 8)/(9x + 6) = 1/4 ⇒ 28x − 32 = 9x + 6\n19x = 38 ⇒ x = 2\nParrots now = 14 − 8 = 6\nParrots : sparrows = 6 : 10 = 3 : 5",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 222,
@@ -3395,7 +3614,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3 : 20",
     "solution": "A : B = 3 : 4 and B : C = 1 : 5.\nA/C = (A/B) × (B/C) = (3/4) × (1/5)\n= 3/20\nA : C = 3 : 20",
-    "exam": "MTS - 20 July 2022 - Shift 2"
+    "exam": "MTS - 20 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 223,
@@ -3409,7 +3629,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs 600",
     "solution": "Let the shares be 2y, 3y and 3y.\n2y + 3y + 3y = 8y = 2400\ny = 300\nLowest share = 2y = 600",
-    "exam": "MTS - 21 July 2022 - Shift 1"
+    "exam": "MTS - 21 July 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 224,
@@ -3423,7 +3644,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "15360",
     "solution": "Let the numbers be 2x, 3x and 5x.\n2x + 3x + 5x = 10x = 80 ⇒ x = 8\nNumbers are 16, 24 and 40.\nProduct = 16 × 24 × 40 = 15360",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 225,
@@ -3437,7 +3659,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "12 : 11",
     "solution": "Take the third number as 100.\nFirst number = 100 + 20% = 120\nSecond number = 100 + 10% = 110\nFirst : second = 120 : 110 = 12 : 11",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 226,
@@ -3451,7 +3674,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "5 : 9 : 15",
     "solution": "P = (5/6)Q ⇒ P : Q = 5 : 6\nQ = (4/5)R ⇒ Q : R = 4 : 5\nMake Q equal (12): P : Q : R = 10 : 12 : 15\n2P : 3Q : 4R = 20 : 36 : 60\nDivide by 4: 5 : 9 : 15",
-    "exam": "MTS - 21 July 2022 - Shift 3"
+    "exam": "MTS - 21 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 227,
@@ -3465,7 +3689,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24",
     "solution": "3a/2b = (6a − 3)/(3b − 2)\nCross-multiply: 9ab − 6a = 12ab − 6b\n3ab = 6b − 6a = 6(b − a)\nWith b − a = 1: 3ab = 6 ⇒ ab = 2\n12ab = 12 × 2 = 24",
-    "exam": "MTS - 20 July 2022 - Shift 3"
+    "exam": "MTS - 20 July 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 228,
@@ -3479,7 +3704,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4 : 3",
     "solution": "Let male and female faculties be M and F.\n25% of M = 1/3 of F ⇒ M/4 = F/3\nM/F = 4/3\nM : F = 4 : 3",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 229,
@@ -3493,7 +3719,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1 : 2 : 3",
     "solution": "Marks are in the ratio 1 : 2 : 3.\nA 5% grace raises every score by the same percentage, i.e. each is multiplied by 1.05.\nMultiplying all terms by the same factor does not change a ratio.\nNew ratio = 1 : 2 : 3",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 230,
@@ -3507,7 +3734,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "12",
     "solution": "Fraction painted = 1/4 (blue) + 1/2 (yellow) = 3/4\nRemaining fraction = 1 − 3/4 = 1/4\n(1/4) × Length = 3 m\nLength = 12 m",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 231,
@@ -3521,7 +3749,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "15.3 gm",
     "solution": "Gold : silver = 17 : 3, so let gold = 17x and silver = 3x.\nSilver = 2.7 g ⇒ 3x = 2.7 ⇒ x = 0.9\nGold = 17 × 0.9 = 15.3 g",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 232,
@@ -3535,7 +3764,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "3780",
     "solution": "First part = 3/5 of third ⇒ A : C = 3 : 5\nGiven B : C = 4 : 7\nMake C equal (35): A : B : C = 21 : 20 : 35\n21x + 20x + 35x = 76x = 13680 ⇒ x = 180\nFirst part = 21 × 180 = 3780",
-    "exam": "NTPC - 29 March 2021 - Shift 1"
+    "exam": "NTPC - 29 March 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 233,
@@ -3549,7 +3779,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "108000",
     "solution": "Let the lottery amount be x.\nWinning share = x/3\nDonated = 1/6 of x/3 = x/18\nx/18 = 6000 ⇒ x = 108000",
-    "exam": "NTPC - 3 April 2021 - Shift 2"
+    "exam": "NTPC - 3 April 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 234,
@@ -3563,7 +3794,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "720",
     "solution": "Apples: 10 dozen = 120, plus 1/2 of it = 60 ⇒ 180\nMangoes: 15 dozen = 180, plus 1/3 of it = 60 ⇒ 240\nOranges: 20 dozen = 240, plus 1/4 of it = 60 ⇒ 300\nTotal fruits = 180 + 240 + 300 = 720",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 235,
@@ -3577,7 +3809,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1/3 : 1/2 : 1",
     "solution": "Let 3A = 2B = C = k.\nA = k/3, B = k/2, C = k\nA : B : C = 1/3 : 1/2 : 1\n(equivalently 2 : 3 : 6)",
-    "exam": "NTPC - 30 March 2021 - Shift 2"
+    "exam": "NTPC - 30 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 236,
@@ -3591,7 +3824,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 600 crore",
     "solution": "Let the shares of A, B, C be 2x, 3x, 4x.\nC − A = 4x − 2x = 2x = 400\nx = 200\nB's share = 3x = Rs 600 crore",
-    "exam": "NTPC - 31 March 2021 - Shift 2"
+    "exam": "NTPC - 31 March 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 237,
@@ -3605,7 +3839,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "21 : 29",
     "solution": "Convert each ratio to a decimal.\n7/15 ≈ 0.47, 15/23 ≈ 0.65, 17/25 = 0.68, 21/29 ≈ 0.72\nThe largest is 0.72, so the greatest ratio is 21 : 29.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 238,
@@ -3619,7 +3854,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "7 : 2",
     "solution": "Angles are 2x, 3x and 7x.\nGreatest angle = 7x, smallest = 2x\nGreatest : smallest = 7 : 2",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 239,
@@ -3633,7 +3869,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "15 & 18",
     "solution": "Let the numbers be 5x and 6x.\n(5x + 6)/(6x + 6) = 7/8\n40x + 48 = 42x + 42 ⇒ 2x = 6 ⇒ x = 3\nNumbers = 15 and 18",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 240,
@@ -3647,7 +3884,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "7 : 1",
     "solution": "Angles are x, 4x and 7x (sum 12x = 180° ⇒ x = 15°).\nSmallest = x, greatest = 7x\nGreatest : smallest = 7 : 1",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 241,
@@ -3661,7 +3899,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2 : 3",
     "solution": "Let the 1.5% and 2.5% medicines be mixed in ratio a : b.\nBy alligation, a : b = (2.5 − 2.1) : (2.1 − 1.5)\n= 0.4 : 0.6 = 2 : 3\nCheck: (2 × 1.5 + 3 × 2.5)/5 = 10.5/5 = 2.1%\nRatio = 2 : 3",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 242,
@@ -3675,7 +3914,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "16, 80, 128 & 144",
     "solution": "Ratio 1 : 5 : 8 : 9, sum of terms = 23.\n23x = 368 ⇒ x = 16\nShares = 16, 5 × 16, 8 × 16, 9 × 16\n= 16, 80, 128, 144",
-    "exam": "NTPC - 11 April 2021 - Shift 1"
+    "exam": "NTPC - 11 April 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 243,
@@ -3689,7 +3929,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "51",
     "solution": "Fourth proportional x satisfies 9 : 17 = 27 : x.\n9x = 17 × 27\nx = (17 × 27)/9 = 17 × 3 = 51",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 244,
@@ -3703,7 +3944,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "116",
     "solution": "Let the numbers be 19x, 21x, 23x.\n3 × 23x − (19x + 21x) = 69x − 40x = 29x = 841\nx = 29\nThird − first = 23x − 19x = 4x = 116",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 245,
@@ -3717,7 +3959,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "84",
     "solution": "Let the numbers be 11x, 13x, 15x.\n3 × 15x − (11x + 13x) = 45x − 24x = 21x = 441\nx = 21\nThird − first = 15x − 11x = 4x = 84",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 246,
@@ -3731,7 +3974,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "100",
     "solution": "Let the numbers be 15x, 17x, 19x.\n3 × 19x − (15x + 17x) = 57x − 32x = 25x = 625\nx = 25\nThird − first = 19x − 15x = 4x = 100",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 247,
@@ -3745,7 +3989,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "156 : 175",
     "solution": "Let males and females be 24x and 25x.\nMales after 30% rise = 24x × 1.3 = 31.2x\nFemales after 40% rise = 25x × 1.4 = 35x\n31.2 : 35 = 312 : 350 = 156 : 175",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 248,
@@ -3759,7 +4004,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "23 : 26",
     "solution": "Let males and females be 23x and 24x.\nMales after 20% rise = 23x × 1.2 = 27.6x\nFemales after 30% rise = 24x × 1.3 = 31.2x\n27.6 : 31.2 = 23 × 1.2 : 26 × 1.2 = 23 : 26",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 249,
@@ -3773,7 +4019,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3120",
     "solution": "Correct shares of X, Y, Z: 12x, 13x, 14x.\nErroneous shares: 13x, 11x, 15x.\nY's loss = 13x − 11x = 2x = 160 ⇒ x = 80\nTotal = 12x + 13x + 14x = 39x\n= 39 × 80 = Rs 3120",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 250,
@@ -3787,7 +4034,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "45, 60, 75",
     "solution": "Let the numbers of Re 1, 50 p and 25 p coins be 3x, 4x, 5x.\nValue = 3x × 1 + 4x × 0.5 + 5x × 0.25 = 3x + 2x + 1.25x = 6.25x\n6.25x = 93.75 ⇒ x = 15\nCoins = 45, 60, 75",
-    "exam": "ALP - 17 Aug 2018 - Shift 2"
+    "exam": "ALP - 17 Aug 2018 - Shift 2",
+    "difficulty": "Medium"
   }
 ];
 

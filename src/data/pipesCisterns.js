@@ -175,7 +175,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "1200",
     "solution": "Let the capacity be C litres.\nFilling rates: C/36 and C/45 litres per minute; waste pipe removes 40 litres per minute.\nAll three together fill it in 60 minutes, so C/36 + C/45 − 40 = C/60.\nMultiply by 180: 5C + 4C − 3C = 7200, so 6C = 7200.\nC = 1200 litres.",
-    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1"
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 2,
@@ -189,7 +190,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "42",
     "solution": "Work is constant, so pumps × days × hours stays equal.\n14 × 18 × 8 = P × 4 × 12.\nP = 2016 ÷ 48 = 42 pumps.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+    "exam": "GD Con - 29 Feb 2024 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -203,7 +205,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3",
     "solution": "Take capacity = LCM(140, 63) = 1260 units.\nInlet rate = 1260/140 = 9 units/h; outlet rate = 1260/63 = 20 units/h.\nRequired net rate = 1260/105 = 12 units/h.\n8 × 9 − 20y = 12, so 72 − 20y = 12.\n20y = 60, y = 3.",
-    "exam": "CGL - 14 July 2023 - Shift 3"
+    "exam": "CGL - 14 July 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 4,
@@ -217,7 +220,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "10 2/7",
     "solution": "Take capacity = LCM(18, 24) = 72 units.\nA fills 4 units/h, B fills 3 units/h.\nTogether: 7 units/h.\nTime = 72/7 = 10 2/7 hours.",
-    "exam": "CGL - 14 July 2023 - Shift 4"
+    "exam": "CGL - 14 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 5,
@@ -231,7 +235,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "90",
     "solution": "Take capacity = LCM(120, 54) = 1080 units.\nInlet rate = 9 units/h; outlet rate = 20 units/h.\nNet rate = 8 × 9 − 3 × 20 = 72 − 60 = 12 units/h.\nTime = 1080/12 = 90 hours.",
-    "exam": "CGL - 20 July 2023 - Shift 1"
+    "exam": "CGL - 20 July 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -245,7 +250,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3 hours 36 minutes",
     "solution": "Take capacity = 18 units (LCM of 3/2, 9/2 and 6).\nA + B = 18 ÷ 1.5 = 12 units/h; C empties 18 ÷ 4.5 = 4 units/h.\nA − C = 18/6 = 3, so A = 3 + 4 = 7 units/h.\nB = 12 − 7 = 5 units/h.\nB alone: 18/5 = 3.6 h = 3 hours 36 minutes.",
-    "exam": "CGL - 19 July 2023 - Shift 2"
+    "exam": "CGL - 19 July 2023 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -259,7 +265,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "9 minutes",
     "solution": "Take capacity = LCM(12, 18, 36) = 36 units.\nA = 3, B = 2 units/min fill; C = 1 unit/min empties.\nNet rate = 3 + 2 − 1 = 4 units/min.\nTime = 36/4 = 9 minutes.",
-    "exam": "CGL - 20 July 2023 - Shift 4"
+    "exam": "CGL - 20 July 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 8,
@@ -273,7 +280,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20 3/4",
     "solution": "Inlet time 9/2 h, outlet time 36/5 h; take capacity = 36 units.\nInlet adds 8 units/h, outlet removes 5 units/h, so each 2-hour cycle adds 3 units.\nThe tank fills during an inlet hour once level + 8 reaches 36, i.e. level ≥ 28.\nAfter 10 cycles (20 h) the level is 30 units (after 9 cycles it is 27, and 27 + 8 < 36).\nRemaining 6 units take 6/8 = 3/4 h.\nTotal = 20 3/4 hours.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 9,
@@ -287,7 +295,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "92/11 hours",
     "solution": "Take capacity = LCM(15, 20, 40) = 120 units.\nS1 = 8, S2 = 6 units/h fill; S3 empties 3 units/h.\nIn the first 2 hours S1 and S2 fill 2 × 14 = 28 units.\nRemaining = 92 units at net rate 8 + 6 − 3 = 11 units/h.\nTime after S3 opens = 92/11 hours.",
-    "exam": "CGL - 21 July 2023 - Shift 2"
+    "exam": "CGL - 21 July 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 10,
@@ -301,7 +310,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "24 hours",
     "solution": "Downstream speed = 6 + 2.5 = 8.5 km/h.\nUpstream speed = 6 − 2.5 = 3.5 km/h.\nTime downstream = 59.5/8.5 = 7 h; time upstream = 59.5/3.5 = 17 h.\nTotal time = 7 + 17 = 24 hours.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -315,7 +325,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "8.4",
     "solution": "Take capacity = LCM(3.6, 6.3) = 25.2 units.\nInlet rate = 25.2/3.6 = 7 units/h; outlet rate = 25.2/6.3 = 4 units/h.\nNet rate = 7 − 4 = 3 units/h.\nTime = 25.2/3 = 8.4 hours.",
-    "exam": "CPO - 04 Oct 2023 - Shift 1"
+    "exam": "CPO - 04 Oct 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 12,
@@ -329,7 +340,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "38 10/49 h",
     "solution": "Take capacity = LCM(12, 16) = 48 units; rates 4 and 3, total 7 units/h.\nWithout leak: 48/7 h. With leak: 48/7 + 3/2 = 117/14 h.\nNet rate with leak = 48 ÷ (117/14) = 672/117 = 224/39 units/h.\nLeak rate = 7 − 224/39 = 49/39 units/h.\nLeak empties the tank in 48 ÷ (49/39) = 1872/49 = 38 10/49 hours.",
-    "exam": "CPO - 04 Oct 2023 - Shift 3"
+    "exam": "CPO - 04 Oct 2023 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 13,
@@ -343,7 +355,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "30",
     "solution": "Take total air = LCM(45, 90) = 90 units.\nFirst puncture leaks 2 units/min, second leaks 1 unit/min.\nTogether: 3 units/min.\nTime = 90/3 = 30 minutes.",
-    "exam": "CGL - 21 April 2022 - Shift 2"
+    "exam": "CGL - 21 April 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 14,
@@ -357,7 +370,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "30 h",
     "solution": "Take capacity = LCM(5, 6) = 30 units.\nPipe alone fills 30/5 = 6 units/h.\nPipe with leak fills 30/6 = 5 units/h.\nLeak rate = 6 − 5 = 1 unit/h.\nLeak empties the full container in 30/1 = 30 hours.",
-    "exam": "CHSL - 30 May 2022 - Shift 1"
+    "exam": "CHSL - 30 May 2022 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 15,
@@ -371,7 +385,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "100 minutes",
     "solution": "Manoj's rate = 5/4 litres/min; Swathi's rate = 4/5 litres/min.\nCombined rate = 5/4 + 4/5 = 41/20 litres/min.\nTime for 205 litres = 205 ÷ (41/20) = 205 × 20/41.\n= 100 minutes.",
-    "exam": "CHSL - 3 June 2022 - Shift 1"
+    "exam": "CHSL - 3 June 2022 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 16,
@@ -385,7 +400,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "60 hrs",
     "solution": "Take tank capacity = LCM(15, 20) = 60 units.\nPipe A alone fills 60/15 = 4 units/hour.\nWith the leak, net filling rate = 60/20 = 3 units/hour.\nLeak empties 4 − 3 = 1 unit/hour.\nLeak alone empties the full tank in 60/1 = 60 hours.",
-    "exam": "CHSL - 2 June 2022 - Shift 2"
+    "exam": "CHSL - 2 June 2022 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 17,
@@ -399,7 +415,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3 1/3",
     "solution": "Take capacity = LCM(6, 8) = 24 units.\nA fills 24/6 = 4 units/hour, B fills 24/8 = 3 units/hour.\nIn the first 2 hours both fill 2 × 7 = 14 units.\nRemaining = 24 − 14 = 10 units, filled by B alone.\nTime = 10/3 = 3 1/3 hours.",
-    "exam": "MTS - 21 July 2022 - Shift 2"
+    "exam": "MTS - 21 July 2022 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 18,
@@ -413,7 +430,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "18",
     "solution": "Take capacity = LCM(12, 16, 24) = 48 units.\nA = +4, B = +3, C = −2 units/hour.\nAll three for 4 hours: (4 + 3 − 2) × 4 = 20 units.\nRemaining 48 − 20 = 28 units filled by A and C at 4 − 2 = 2 units/hour, taking 14 hours.\nTotal time = 4 + 14 = 18 hours.",
-    "exam": "CGL - 23 Aug 2021 - Shift 1"
+    "exam": "CGL - 23 Aug 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 19,
@@ -427,7 +445,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "12 2/5",
     "solution": "Take capacity = LCM(10, 16) = 80 units.\nA fills 8 units/hour, B fills 5 units/hour; they work alternately, B first.\nEach 2-hour cycle fills 8 + 5 = 13 units.\n6 cycles (12 hours) fill 78 units, leaving 2 units.\nIt is B's turn: 2/5 hour more.\nTotal = 12 + 2/5 = 12 2/5 hours.",
-    "exam": "CGL - 20 Aug 2021 - Shift 2"
+    "exam": "CGL - 20 Aug 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -441,7 +460,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "34",
     "solution": "Let A fill 2Q units/hour.\nB is 3 times as fast as A: B = 6Q units/hour.\nC is 3/2 times as fast as B: C = 9Q units/hour.\nTogether: 2Q + 6Q + 9Q = 17Q per hour, so capacity = 4 × 17Q = 68Q.\nA alone needs 68Q/2Q = 34 hours.",
-    "exam": "CGL - 24 Aug 2021 - Shift 3"
+    "exam": "CGL - 24 Aug 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -455,7 +475,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "24",
     "solution": "Take capacity = LCM(36, 45, 15) = 180 units.\nA empties 5 units/min, B empties 4 units/min, C fills 12 units/min.\nB and C together for 15 minutes: (12 − 4) × 15 = 120 units in the tank.\nA alone empties these 120 units in 120/5 = 24 minutes.",
-    "exam": "CHSL - 19 April 2021 - Shift 2"
+    "exam": "CHSL - 19 April 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 22,
@@ -469,7 +490,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "16",
     "solution": "B empties 2/3 of the tank in 20 hours, so the full tank in 20 × 3/2 = 30 hours.\nTake capacity = LCM(10, 30, 40) = 120 units.\nA = +12, B = −4, and A − B − C together = 120/40 = +3 units/hour.\nSo C empties 12 − 4 − 3 = 5 units/hour.\n2/3 of the tank = 80 units; C needs 80/5 = 16 hours.",
-    "exam": "GD Con - 26 Nov 2021 - Shift 2"
+    "exam": "GD Con - 26 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 23,
@@ -483,7 +505,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "2 2/5 hours",
     "solution": "Take capacity = LCM(16, 24, 4) = 48 units.\nA empties 48/16 = 3 units/hour, B empties 48/24 = 2 units/hour, C fills 48/4 = 12 units/hour.\nNet filling rate = 12 − 3 − 2 = 7 units/hour.\n35% of 48 = 16.8 units.\nTime = 16.8/7 = 2.4 hours = 2 2/5 hours.",
-    "exam": "GD Con - 17 Nov 2021 - Shift 1"
+    "exam": "GD Con - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 24,
@@ -497,7 +520,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "6 9/11",
     "solution": "Take capacity = LCM(10, 15, 18) = 90 units.\nA = 9, B = 6, C = 5 units/hour.\nA and C work for 5 hours: (9 + 5) × 5 = 70 units.\nRemaining 20 units are filled by B and C at 11 units/hour: 20/11 = 1 9/11 hours.\nTotal = 5 + 1 9/11 = 6 9/11 hours.",
-    "exam": "GD Con - 22 Nov 2021 - Shift 3"
+    "exam": "GD Con - 22 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 25,
@@ -511,7 +535,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "15 Hours",
     "solution": "As printed (A 18 h, B 24 h, C 6 h): net = 1/6 − 1/18 − 1/24 = 5/72 per hour, so 2/3 takes 9.6 hours, which is not an option; the intended data is A = 15 h and B = 18 h.\nTake capacity = LCM(15, 18, 6) = 90 units.\nA empties 6, B empties 5, C fills 15 units/hour; net = 15 − 6 − 5 = 4 units/hour.\nTwo-thirds of the tank = 90 × 2/3 = 60 units.\nTime = 60/4 = 15 hours.",
-    "exam": "GD Con - 7 Dec 2021 - Shift 3"
+    "exam": "GD Con - 7 Dec 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 26,
@@ -525,7 +550,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5",
     "solution": "Take capacity = LCM(12, 18, 8) = 72 units.\nA fills 6, B fills 4, C empties 9 units/hour.\nA and B for 4 1/2 hours: 10 × 9/2 = 45 units in the tank.\nC alone empties 45 units in 45/9 = 5 hours.",
-    "exam": "GD Con - 3 Dec 2021 - Shift 2"
+    "exam": "GD Con - 3 Dec 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -539,7 +565,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "30 minutes",
     "solution": "Take capacity = LCM(20, 60) = 60 units.\nThe tap fills 60/20 = 3 units/min; the leak empties 60/60 = 1 unit/min.\nNet rate = 3 − 1 = 2 units/min.\nTime to fill = 60/2 = 30 minutes.",
-    "exam": "NTPC - 9 April 2021 - Shift 1"
+    "exam": "NTPC - 9 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -553,7 +580,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "1",
     "solution": "Take capacity = LCM(5, 6) = 30 units: P fills 6 units/hour, Q fills 5 units/hour.\nA tank of twice the capacity holds 60 units.\nRead literally (P runs x hours, Q runs 6 hours): 6x + 30 = 60 gives x = 5, which is not an option; the intended reading is that P is closed x hours before the tank fills.\nThen P runs (6 − x) hours and Q runs 6 hours: 6(6 − x) + 5 × 6 = 60.\n36 − 6x + 30 = 60, so 6x = 6.\nx = 1.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 29,
@@ -567,7 +595,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "810",
     "solution": "A, B and C together fill 1/270 of the cistern per hour.\nIn 90 hours they fill 90/270 = 1/3; 2/3 remains.\nA and B fill that 2/3 in 270 hours, so the full cistern in 270 × 3/2 = 405 hours.\nC's rate = 1/270 − 1/405 = (3 − 2)/810 = 1/810.\nC alone fills the cistern in 810 hours.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 30,
@@ -581,7 +610,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "930",
     "solution": "Take capacity = LCM(155, 93, 62) = 930 units.\nA = 930/155 = 6, B = 930/93 = 10 units/min (filling).\nC works as an emptying pipe: 930/62 = 15 units/min.\nNet rate = 6 + 10 − 15 = 1 unit/min.\nTime = 930/1 = 930 minutes.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 31,
@@ -595,7 +625,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "70",
     "solution": "Take capacity = LCM(840, 1050) = 4200 units.\nA fills 4200/840 = 5 units/min; B empties 4200/1050 = 4 units/min.\nNet rate = 1 unit/min, so time = 4200 minutes.\n4200/60 = 70 hours.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 32,
@@ -609,7 +640,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "36",
     "solution": "Take capacity = LCM(120, 144, 180) = 720 units.\nA = 6, B = 5, C = 4 units/hour.\nAll three for 24 hours: 15 × 24 = 360 units.\nRemaining 720 − 360 = 360 units filled by A and C at 10 units/hour.\nTime after B is closed = 360/10 = 36 hours.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -623,7 +655,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "384",
     "solution": "Take capacity = LCM(64, 96, 128) = 384 units.\nA empties 6, B fills 4, C fills 3 units/min.\nNet rate = −6 + 4 + 3 = 1 unit/min.\nTime to fill = 384/1 = 384 minutes.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 34,
@@ -637,7 +670,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "324",
     "solution": "Take capacity = LCM(54, 81, 108) = 324 units.\nA empties 6, B fills 4, C fills 3 units/min.\nNet rate = −6 + 4 + 3 = 1 unit/min.\nTime to fill = 324/1 = 324 minutes.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 35,
@@ -651,7 +685,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "336",
     "solution": "Take capacity = LCM(56, 84, 112) = 336 units.\nA empties 6, B fills 4, C fills 3 units/min.\nNet rate = −6 + 4 + 3 = 1 unit/min.\nTime to fill = 336/1 = 336 minutes.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 36,
@@ -665,7 +700,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "414",
     "solution": "Let the full cistern = 1. A + B + C fill 1/138 per hour.\nIn 46 hours they fill 46/138 = 1/3, leaving 2/3.\nA + B fill 2/3 in 138 hours, so A + B = 2/(3 × 138) = 1/207 per hour.\nC = 1/138 − 1/207 = (3 − 2)/414 = 1/414 per hour.\nC alone fills the cistern in 414 hours.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+    "exam": "UP SI - 22 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 37,
@@ -679,7 +715,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "33",
     "solution": "Take capacity = LCM(110, 132, 165) = 660 units.\nA = 6, B = 5, C = 4 units/hour.\nAll three for 22 hours: 15 × 22 = 330 units.\nRemaining 330 units filled by A and C at 10 units/hour.\nTime = 330/10 = 33 hours.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 38,
@@ -693,7 +730,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2 1/2 hours",
     "solution": "Take capacity = LCM(8, 6) = 24 units.\nA fills 3 units/hour, B fills 4 units/hour.\nBoth for 2 hours: 2 × 7 = 14 units.\nRemaining 24 − 14 = 10 units are filled by B alone.\nTime = 10/4 = 2 1/2 hours.",
-    "exam": "CGL - 6 March 2020 - Shift 2"
+    "exam": "CGL - 6 March 2020 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 39,
@@ -707,7 +745,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "3 hours 20 minutes",
     "solution": "Take capacity = LCM(4, 10) = 20 units.\nFilling pipe = +5 units/hour, draining pipe = −2 units/hour; net = 3 units/hour.\nThe cistern is half empty, so 10 units remain to fill.\nTime = 10/3 = 3 1/3 hours = 3 hours 20 minutes.",
-    "exam": "ALP - 13 Aug 2018 - Shift 3"
+    "exam": "ALP - 13 Aug 2018 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 40,
@@ -721,7 +760,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2 hours",
     "solution": "Take capacity = LCM(3, 4, 8) = 24 units.\nA = +8, B = +6, C = −3 units/hour; net = 11 units/hour.\nThe cistern is already 1/12 full: 24/12 = 2 units.\nRemaining = 22 units.\nTime = 22/11 = 2 hours.",
-    "exam": "ALP - 9 Aug 2018 - Shift 2"
+    "exam": "ALP - 9 Aug 2018 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 41,
@@ -735,7 +775,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "24/11",
     "solution": "Take capacity = LCM(4, 10, 6) = 60 litres.\nA = +15, B = +6, C = −10 litres/hour; net = 11 litres/hour.\n3/5 is already full, so 2/5 × 60 = 24 litres remain.\nTime = 24/11 hours.",
-    "exam": "ALP - 10 Aug 2018 - Shift 2"
+    "exam": "ALP - 10 Aug 2018 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -749,7 +790,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "271 hours",
     "solution": "Take capacity = LCM(28, 35) = 140 litres.\nA empties 5 litres/hour, B fills 4 litres/hour; they open alternately, starting with A.\nEach 2-hour cycle removes 5 − 4 = 1 litre.\nAfter 135 cycles (270 hours), 135 litres are gone and 5 litres remain.\nA's next hour empties those 5 litres: total = 270 + 1 = 271 hours.",
-    "exam": "ALP - 13 Aug 2018 - Shift 1"
+    "exam": "ALP - 13 Aug 2018 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 43,
@@ -763,7 +805,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "64",
     "solution": "Per hour: A fills 1/32, C fills 1/48, B drains 1/24.\nNet = 1/32 + 1/48 − 1/24 = (3 + 2 − 4)/96 = 1/96.\nTime to fill 2/3 of the cistern = 2/3 × 96 = 64 hours.",
-    "exam": "ALP - 14 Aug 2018 - Shift 2"
+    "exam": "ALP - 14 Aug 2018 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 44,
@@ -777,7 +820,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "8 hours",
     "solution": "Without the leak the pipe fills 1/2 of the sump per hour.\nWith the leak it takes 2 2/3 = 8/3 hours, so the net rate is 3/8 per hour.\nLeak rate = 1/2 − 3/8 = 1/8 per hour.\nThe leak alone drains the full sump in 8 hours.",
-    "exam": "ALP - 17 Aug 2018 - Shift 1"
+    "exam": "ALP - 17 Aug 2018 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 45,
@@ -791,7 +835,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2 h 30 min",
     "solution": "One tanker fills the cistern in 4 hours, i.e. 25% per hour.\nThe first half (50%) by one tanker takes 50/25 = 2 hours.\nThen 4 tankers work: 4 × 25% = 100% per hour.\nThe second half takes 50/100 = 0.5 hour.\nTotal = 2 h + 30 min = 2 h 30 min.",
-    "exam": "ALP - 20 Aug 2018 - Shift 2"
+    "exam": "ALP - 20 Aug 2018 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -805,7 +850,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "12 hours",
     "solution": "A and B together fill 1/8 of the tank per hour.\nIn the first 2 hours they fill 2/8 = 1/4.\nA alone fills the remaining 3/4 in 11 − 2 = 9 hours.\nA's rate = (3/4)/9 = 1/12 per hour.\nA alone fills the tank in 12 hours.",
-    "exam": "ALP - 14 Aug 2018 - Shift 3"
+    "exam": "ALP - 14 Aug 2018 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 47,
@@ -819,7 +865,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "9 min",
     "solution": "Take capacity = 225 units (a common multiple of 37.5 and 45).\nP fills 225/37.5 = 6 units/min, B fills 225/45 = 5 units/min.\nP runs the full 30 minutes; B is turned off after x minutes.\n30 × 6 + 5x = 225, so 5x = 45.\nx = 9 minutes.",
-    "exam": "ALP - 13 Aug 2018 - Shift 2"
+    "exam": "ALP - 13 Aug 2018 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -833,7 +880,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "70 hours",
     "solution": "Let A's rate be x; then B = 2x and C = 4x.\nTogether: x + 2x + 4x = 7x.\nThey fill the pool in 10 hours, so capacity = 70x.\nA alone needs 70x/x = 70 hours.",
-    "exam": "ALP - 9 Aug 2018 - Shift 1"
+    "exam": "ALP - 9 Aug 2018 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 49,
@@ -847,7 +895,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "12",
     "solution": "Let the faster pipe fill the tank in Q hours and the slower in 2Q hours.\nTogether they fill 1/Q + 1/(2Q) = 3/(2Q) per hour.\nWith drain C (1/8 per hour) the net is 3/(2Q) − 1/8 = 1/8, so 3/(2Q) = 1/4.\nQ = 6, so the slower pipe takes 2Q = 12 hours.",
-    "exam": "ALP - 17 Aug 2018 - Shift 2"
+    "exam": "ALP - 17 Aug 2018 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 50,
@@ -861,7 +910,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "16 days 16 hours",
     "solution": "Take capacity = LCM(25, 40, 16) = 400 units.\nA = +16, B = +10, C = −25 units/hour.\nNet rate = 16 + 10 − 25 = 1 unit/hour.\nTime = 400 hours = 16 days 16 hours (16 × 24 = 384, plus 16).",
-    "exam": "ALP - 17 Aug 2018 - Shift 2"
+    "exam": "ALP - 17 Aug 2018 - Shift 2",
+    "difficulty": "Hard"
   }
 ];
 

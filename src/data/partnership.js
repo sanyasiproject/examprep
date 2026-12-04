@@ -169,7 +169,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹2,748",
     "solution": "A : B = 3 : 4 = 9 : 12 and B : C = 12 : 13.\nSo A : B : C = 9 : 12 : 13, total 34 parts.\nOne part = 7786 ÷ 34 = 229.\nB's share = 12 × 229 = ₹2,748.",
-    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1"
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -183,7 +184,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "20,000",
     "solution": "Let P = 4x and Q = 9x.\nAfter Q adds 5000: 4x/(9x + 5000) = 2/5.\n20x = 18x + 10000, so x = 5000.\nP's investment = 4 × 5000 = Rs 20,000.",
-    "exam": "CHSL - 2 July 2024 - Shift 4"
+    "exam": "CHSL - 2 July 2024 - Shift 4",
+    "difficulty": "Medium"
   },
   {
     "id": 3,
@@ -197,7 +199,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "18",
     "solution": "Profit ratio = capital × time.\nAjay : Vijay = (5000 × 12) : (2500 × x) = 4 : 3.\n60000 × 3 = 4 × 2500x, so 180000 = 10000x.\nx = 18 months.",
-    "exam": "CPO - 27 Jun 2024 - Shift 2"
+    "exam": "CPO - 27 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 4,
@@ -211,7 +214,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs. 1600",
     "solution": "A: 2500 for 8 months, then 2000 (after 20% withdrawal) for 4 months = 20000 + 8000 = 28000.\nB: 2500 for 8 months, then 3000 for 4 months = 20000 + 12000 = 32000.\nA : B = 28000 : 32000 = 7 : 8.\nB's share = 1400 × 8/7 = Rs. 1600.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 5,
@@ -225,7 +229,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 4750",
     "solution": "A : B = (3 × 18) : (4 × 15) = 54 : 60 = 9 : 10.\nDistributed profit = 1800 × 19/9 = 3800.\nThis is 80% of the total (20% went to charity).\nTotal profit = 3800 × 100/80 = Rs. 4750.",
-    "exam": "CPO - 27 Jun 2024 - Shift 1"
+    "exam": "CPO - 27 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -239,7 +244,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "₹4,800",
     "solution": "J : P = 5 : 8 = 15 : 24 and P : K = 3 : 2 = 24 : 16.\nJ : P : K = 15 : 24 : 16, total 55 parts.\nOne part = 17600 ÷ 55 = 320.\nJeevan gets 15 × 320 = ₹4,800.",
-    "exam": "CPO - 28 Jun 2024 - Shift 1"
+    "exam": "CPO - 28 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 7,
@@ -253,7 +259,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 3000",
     "solution": "Let B = a, so A = a + 1000; C = 5000 for 6 months.\nCapital-months: A = 12(a + 1000), B = 12a, C = 5000 × 6 = 30000.\nB : C = 6 : 5, so 12a/30000 = 6/5.\n12a = 36000, a = 3000.\nCheck: 48000 : 36000 : 30000 = 8 : 6 : 5. B invested Rs. 3000.",
-    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+    "exam": "GD Con - 29 Feb 2024 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 8,
@@ -267,7 +274,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2,52,000 and 1,56,800",
     "solution": "A invests for 12 months, B for 12 − 5 = 7 months.\nA : B = 75000 × 12 : 80000 × 7 = 900000 : 560000 = 45 : 28.\nOne part = 408800 ÷ 73 = 5600.\nA = 45 × 5600 = ₹2,52,000; B = 28 × 5600 = ₹1,56,800.",
-    "exam": "CGL Tier II - 7 March 2023 - Shift 1"
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 9,
@@ -281,7 +289,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹1,65,000",
     "solution": "First profit split 150000 : 250000 = 3 : 5.\nA gets 3/8 × 600000 = 2,25,000; B gets 3,75,000.\nNew investments: A = 2,25,000 + 50,000 = 2,75,000; B = 3,75,000 + 50,000 = 4,25,000.\nNew ratio = 275 : 425 = 11 : 17.\nA's share of 4,20,000 = 11/28 × 420000 = ₹1,65,000.",
-    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 10,
@@ -295,7 +304,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "2,40,625",
     "solution": "A : B = 7 : 1, total 8 parts.\nOne part = 275000 ÷ 8 = 34375.\nA's share = 7 × 34375 = ₹2,40,625.",
-    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 11,
@@ -309,7 +319,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "₹600",
     "solution": "A invests for 9 months, B for 12 months, C for 12 − 7 = 5 months.\nA : B : C = 25000 × 9 : 50000 × 12 : 30000 × 5 = 225000 : 600000 : 150000 = 3 : 8 : 2.\nTotal 13 parts.\nC's share = 3900 × 2/13 = ₹600.",
-    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1"
+    "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 12,
@@ -323,7 +334,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs 5000",
     "solution": "A takes 20% for managing: 20% of 10000 = 2000.\nRemaining profit = 10000 − 2000 = 8000.\nCapital ratio A : B = 30000 : 50000 = 3 : 5.\nB's share = 5/8 × 8000 = Rs 5000.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+    "exam": "CHSL - 02 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -337,7 +349,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "108 : 75 : 143",
     "solution": "The 3-year period runs April 2022 to April 2025 = 36 months.\nKapil: 30,00,000 for 36 months; Kunal joins 6 months later: 25,00,000 for 30 months.\nSaloni joins Feb 2023 (10 months in) with 55,00,000 for 26 months.\nRatio = 30 × 36 : 25 × 30 : 55 × 26 = 1080 : 750 : 1430.\nDivide by 10: 108 : 75 : 143.",
-    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+    "exam": "CHSL - 02 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
   },
   {
     "id": 14,
@@ -351,7 +364,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "6,400",
     "solution": "Profit ratio Anam : Bikash = 3 : 2, so total = 5 units.\nAnam's 3 units = Rs 3,840, so 1 unit = 3840/3 = Rs 1,280.\nTotal profit = 5 × 1280 = Rs 6,400.",
-    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+    "exam": "CHSL - 04 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 15,
@@ -365,7 +379,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs.324",
     "solution": "Mohan's capital-months = 3000 × 12 = 36000.\nSohan's capital-months = 4000 × 6 = 24000.\nProfit ratio Mohan : Sohan = 36000 : 24000 = 3 : 2.\nMohan's share = 540 × 3/5 = Rs 324.",
-    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+    "exam": "GD Con - 16 Jan 2023 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 16,
@@ -379,7 +394,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "Rs.25,00,000",
     "solution": "Profit ratio A : B : C = 2 : 3 : 5; write shares as 2x, 3x, 5x.\nB's share 3x = 7,50,000, so x = 2,50,000.\nTotal profit = 10x = Rs 25,00,000.",
-    "exam": "GD Con - 1 Feb 2023 - Shift 4"
+    "exam": "GD Con - 1 Feb 2023 - Shift 4",
+    "difficulty": "Easy"
   },
   {
     "id": 17,
@@ -393,7 +409,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹12,300",
     "solution": "Yearly salary = 9600 × 12 = Rs 1,15,200.\nYearly expenditure = income − savings = 115200 − 15000 = Rs 1,00,200.\nExpenditure is also 6250 × 4 + 6500 × 4 + 4x = 51000 + 4x.\n51000 + 4x = 100200, so 4x = 49200.\nx = Rs 12,300.",
-    "exam": "GD Con - 25 Jan 2023 - Shift 2"
+    "exam": "GD Con - 25 Jan 2023 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 18,
@@ -407,7 +424,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "4 : 3",
     "solution": "Investments 50000 : 30000 : 40000 = 5 : 3 : 4 (same period), so profits are 5x, 3x, 4x.\n5x + 3x + 4x = 18000, so x = 1500.\nRahim's profit = 4x = 6000; Robert's profit = 3x = 4500.\nRatio = 6000 : 4500 = 4 : 3.",
-    "exam": "GD Con - 30 Jan 2023 - Shift 2"
+    "exam": "GD Con - 30 Jan 2023 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 19,
@@ -421,7 +439,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "21",
     "solution": "Profit share ∝ investment × time.\nLet investments of A and B be 7x and 5x, profits 2y and 5y, and B's period a months.\nFor A: 7x × 6 = 2y, so x/y = 2/42 = 1/21.\nFor B: 5x × a = 5y, so x/y = 1/a.\nEquating: 1/a = 1/21, so a = 21 months.",
-    "exam": "CGL Tier II - 3 Feb 2022"
+    "exam": "CGL Tier II - 3 Feb 2022",
+    "difficulty": "Hard"
   },
   {
     "id": 20,
@@ -435,7 +454,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2,80,320",
     "solution": "Work in thousands of rupees and add up the monthly capital.\nA: 40 × 12 + 4 + 8 + 12 + 16 + 20 + 24 = 564.\nB: 48 × 12 + 4 + 8 + 12 + 16 + 20 + 24 = 660.\nC: 80 × 12 − 4 − 8 − 12 − 16 − 20 − 24 = 876.\nRatio 564 : 660 : 876, total 2100.\nC's share = (876/2100) × 6,72,000 = Rs 2,80,320.",
-    "exam": "CGL - 12 April 2022 - Shift 3"
+    "exam": "CGL - 12 April 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 21,
@@ -449,7 +469,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "73,000",
     "solution": "Let the total capital be 300 units.\nA invests 1/3 of 300 = 100 units.\nB invests 1/4 of the remaining 200 = 50 units; C invests 300 − 150 = 150 units.\nRatio A : B : C = 100 : 50 : 150 = 2 : 1 : 3 (total 6).\n6 units = 2,19,000, so 1 unit = 36,500.\nA's share = 2 × 36500 = Rs 73,000.",
-    "exam": "CGL - 13 April 2022 - Shift 1"
+    "exam": "CGL - 13 April 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 22,
@@ -463,7 +484,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "108000",
     "solution": "Let total capital be 300; A invests 1/3 of it = 100.\nB invests 300 − 100 = 200.\nRatio A : B = 1 : 2 (total 3 parts).\n3 parts = 1,62,000, so 1 part = 54,000.\nB's share = 2 × 54000 = Rs 1,08,000.",
-    "exam": "CGL - 12 April 2022 - Shift 2"
+    "exam": "CGL - 12 April 2022 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 23,
@@ -477,7 +499,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "62000",
     "solution": "Let total investment be 6x.\nA = 33 1/3% of 6x = 2x.\nB = 25% of the rest (4x) = x; C = 6x − 3x = 3x.\nProfit ratio = 2x : x : 3x, total 6x = 1,86,000, so x = 31,000.\nA's share = 2x = Rs 62,000.",
-    "exam": "CGL - 13 April 2022 - Shift 3"
+    "exam": "CGL - 13 April 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 24,
@@ -491,7 +514,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "81 : 48 : 22",
     "solution": "Given 4P : 6Q : 18R = 9 : 8 : 11.\n4P = 9 gives P = 9/4; 6Q = 8 gives Q = 8/6; 18R = 11 gives R = 11/18.\nMultiply each by 36 (LCM of 4, 6, 18).\nP : Q : R = 81 : 48 : 22.",
-    "exam": "CGL - 20 April 2022 - Shift 3"
+    "exam": "CGL - 20 April 2022 - Shift 3",
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -505,7 +529,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "3",
     "solution": "Let A work alone for x months; then B invests for (12 − x) months and C (joining 3 months after B) for (9 − x) months.\nRatio = 65000 × 12 : 50000 × (12 − x) : 55000 × (9 − x).\nDivide by 5000: 156 : (120 − 10x) : (99 − 11x); total = 375 − 21x.\nA gets half: 156/(375 − 21x) = 1/2.\n312 = 375 − 21x, so 21x = 63 and x = 3 months.",
-    "exam": "CGL - 21 April 2022 - Shift 1"
+    "exam": "CGL - 21 April 2022 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 26,
@@ -519,7 +544,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "10,880",
     "solution": "X: 40000 × 6 + 60000 × 6 = 6,00,000.\nY: 38000 × 6 + 30000 × 6 = 4,08,000.\nZ: 30000 × 6 + 45000 × 6 = 4,50,000.\nRatio = 600 : 408 : 450 = 100 : 68 : 75 (total 243).\nY's share = 38880 × 68/243 = Rs 10,880.",
-    "exam": "CGL - 21 April 2022 - Shift 3"
+    "exam": "CGL - 21 April 2022 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 27,
@@ -533,7 +559,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "Rs. 20000",
     "solution": "Sunil: 20000 × 9 = 1,80,000.\nGopal: 30000 × 12 = 3,60,000.\nRatio S : G = 1 : 2 (total 3 parts).\n3 parts = 60,000, so Sunil's share = 60000/3 × 1 = Rs 20,000.",
-    "exam": "NTPC - 18 April 2021 - Shift 1"
+    "exam": "NTPC - 18 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -547,7 +574,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "2",
     "solution": "Mohan's capital-months = 1,00,000 × 12 = 12,00,000.\nLet Sohan invest Rs. 40,000 for x months: 40000x.\nProfit ratio 3 : 1, so 12,00,000 = 3 × 40000x = 120000x.\nx = 10 months.\nSohan joined after 12 − 10 = 2 months.",
-    "exam": "NTPC - 16 April 2021 - Shift 1"
+    "exam": "NTPC - 16 April 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 29,
@@ -561,7 +589,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "Rs. 12,000",
     "solution": "Let Feroz invest x; Amit = (3/4)x; Jalal = 4 × (3/4)x = 3x.\nMultiply by 4: Feroz : Amit : Jalal = 4 : 3 : 12 (total 19).\nJalal's share = 19000 × 12/19 = Rs 12,000.",
-    "exam": "NTPC - 12 April 2021 - Shift 1"
+    "exam": "NTPC - 12 April 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 30,
@@ -575,7 +604,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "16740",
     "solution": "Let capitals of A, B, C be 3x, 2x, 6x.\nA: 3x × 12 = 36x; B: 2x × 12 = 24x.\nC: 6x × 6 + 3x × 6 = 54x (half withdrawn after 6 months).\nRatio 36 : 24 : 54 = 6 : 4 : 9 (total 19).\n19 units = 53010, so 1 unit = 2790.\nA's profit = 6 × 2790 = Rs 16,740.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+    "exam": "UP SI - 25 Nov 2021 - Shift 3",
+    "difficulty": "Hard"
   },
   {
     "id": 31,
@@ -589,7 +619,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "₹4,000",
     "solution": "Let C subscribe x; B = x + 6000; A = x + 8000.\nx + (x + 6000) + (x + 8000) = 50000, so 3x = 36000 and x = 12000.\nA = 20000, B = 18000, C = 12000; ratio 10 : 9 : 6 (total 25).\nA's share = 10000 × 10/25 = Rs 4,000.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 1"
+    "exam": "UP SI - 25 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -603,7 +634,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "160000",
     "solution": "Profit ratio = investment ratio = 15000 : 20000 : 25000 = 3 : 4 : 5.\nInvestments are 3x, 4x, 5x with 12x = 2,40,000, so x = 20,000.\nA = 3x = 60,000 and C = 5x = 1,00,000.\nA and C together = Rs 1,60,000.",
-    "exam": "UP SI - 2 Dec 2021 - Shift 1"
+    "exam": "UP SI - 2 Dec 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -617,7 +649,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "28800",
     "solution": "A: 8x × 12 = 96x; B: 5x × 12 = 60x.\nC: 6x × 6 + 3x × 6 = 54x.\nRatio 96 : 60 : 54 = 16 : 10 : 9 (total 35).\nC's profit = 112000 × 9/35 = Rs 28,800.",
-    "exam": "UP SI - 16 Nov 2021 - Shift 1"
+    "exam": "UP SI - 16 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 34,
@@ -631,7 +664,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "41250",
     "solution": "Let capitals be 2x, 3x, 4x.\nA: 2x × 12 = 24x; B: 3x × 12 = 36x.\nC: 4x × 6 + 2x × 6 = 36x.\nRatio 24 : 36 : 36 = 2 : 3 : 3 (total 8).\nC's profit = 110000 × 3/8 = Rs 41,250.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 2"
+    "exam": "UP SI - 13 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 35,
@@ -645,7 +679,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "20000",
     "solution": "Same period, so investment ratio = profit ratio.\n20400 : 25500 : 30600 = 4 : 5 : 6 (total 15).\nA = 30000 × 4/15 = 8,000; C = 30000 × 6/15 = 12,000.\nA + C = Rs 20,000.",
-    "exam": "UP SI - 13 Nov 2021 - Shift 3"
+    "exam": "UP SI - 13 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 36,
@@ -659,7 +694,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "16000",
     "solution": "Let total capital = 3, so Ashok (A) = 1 and B + C = 2.\nBharat's capital = Ashok + Chand: B = 1 + C.\n1 + C + C = 2, so C = 0.5 and B = 1.5.\nRatio A : B : C = 1 : 1.5 : 0.5 = 2 : 3 : 1 (total 6).\nChand's profit = 96000 × 1/6 = Rs 16,000.",
-    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+    "exam": "UP SI - 17 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 37,
@@ -673,7 +709,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "9",
     "solution": "Let Boopathy join after x months, so he invests for (12 − x) months.\nEqual profit: 21000 × 12 = 84000 × (12 − x).\n12 − x = 252000/84000 = 3.\nx = 9 months.",
-    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+    "exam": "UP SI - 29 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 38,
@@ -687,7 +724,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "5 : 6 : 3",
     "solution": "Let Manoj and Naveen invest 5x and 6x; Sekar invests 6x for 6 months.\nManoj: 5x × 12 = 60x; Naveen: 6x × 12 = 72x; Sekar: 6x × 6 = 36x.\nRatio 60 : 72 : 36 = 5 : 6 : 3.",
-    "exam": "UP SI - 20 Nov 2021 - Shift 2"
+    "exam": "UP SI - 20 Nov 2021 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 39,
@@ -701,7 +739,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "20000",
     "solution": "Let total capital be X and Amit's share Y.\nSruthi = X/3, so Sandeep + Amit = 2X/3; Sandeep = X/3 + Y.\nX/3 + Y + Y = 2X/3, so 2Y = X/3 and Y = X/6.\nSandeep = X/3 + X/6 = X/2.\nRatio Sruthi : Sandeep : Amit = X/3 : X/2 : X/6 = 2 : 3 : 1.\nAmit's profit = 120000 × 1/6 = Rs 20,000.",
-    "exam": "UP SI - 1 Dec 2021 - Shift 1"
+    "exam": "UP SI - 1 Dec 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 40,
@@ -715,7 +754,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "5",
     "solution": "Let Bala join after X months, investing for (12 − X) months.\nEqual profit: 21000 × 12 = 36000 × (12 − X).\n12 − X = 252000/36000 = 7.\nX = 5 months.",
-    "exam": "UP SI - 21 Nov 2021 - Shift 3"
+    "exam": "UP SI - 21 Nov 2021 - Shift 3",
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -729,7 +769,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "8 : 6 : 3",
     "solution": "Abu and Dhana invest in the ratio 4 : 3; Suman invests the same as Dhana (3 parts).\nAbu and Dhana stay 12 months; Suman stays 12 − 6 = 6 months.\nRatio = 4 × 12 : 3 × 12 : 3 × 6 = 48 : 36 : 18.\nSimplified: 8 : 6 : 3.",
-    "exam": "UP SI - 27 Nov 2021 - Shift 2"
+    "exam": "UP SI - 27 Nov 2021 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -743,7 +784,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "5",
     "solution": "Let Ganesh join after n months, investing for (12 − n) months.\nEqual profit: 35000 × 12 = 60000 × (12 − n).\n420000 = 720000 − 60000n, so 60000n = 300000.\nn = 5.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Easy"
   },
   {
     "id": 43,
@@ -757,7 +799,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "Rs. 2100",
     "solution": "A: 16000 × 12 − 2000 × 4 = 1,84,000.\nB: 12000 × 12 − 1000 × 4 = 1,40,000.\nC: 15000 × 7 = 1,05,000.\nRatio 184 : 140 : 105 (total 429).\nC's share = 8580 × 105/429 = Rs 2,100.",
-    "exam": "UP SI - 22 Nov 2021 - Shift 1"
+    "exam": "UP SI - 22 Nov 2021 - Shift 1",
+    "difficulty": "Hard"
   },
   {
     "id": 44,
@@ -771,7 +814,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "4",
     "solution": "Let B join after d months, investing for (12 − d) months.\n(75000 × 12) : (37500 × (12 − d)) = 3 : 1.\n900000 = 3 × 37500 × (12 − d) = 112500 × (12 − d).\n12 − d = 8, so d = 4 months.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 1"
+    "exam": "UP SI - 25 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 45,
@@ -785,7 +829,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "17000",
     "solution": "Let total capital = 3, so Varun = 1 and Ragav + Nagesh = 2.\nRagav = Varun + Nagesh = 1 + N.\n1 + N + N = 2, so N = 0.5 and Ragav = 1.5.\nRatio Varun : Ragav : Nagesh = 1 : 1.5 : 0.5 = 2 : 3 : 1 (total 6).\nNagesh's profit = 102000 × 1/6 = Rs 17,000.",
-    "exam": "UP SI - 23 Nov 2021 - Shift 2"
+    "exam": "UP SI - 23 Nov 2021 - Shift 2",
+    "difficulty": "Hard"
   },
   {
     "id": 46,
@@ -799,7 +844,8 @@ export const practiceQuestions = [
     "correct": 0,
     "answer": "7",
     "solution": "Let Ramu join after T months, investing for (12 − T) months.\nEqual profit: 25000 × 12 = 60000 × (12 − T).\n300000 = 720000 − 60000T, so 60000T = 420000.\nT = 7 months.",
-    "exam": "UP SI - 25 Nov 2021 - Shift 1"
+    "exam": "UP SI - 25 Nov 2021 - Shift 1",
+    "difficulty": "Medium"
   },
   {
     "id": 47,
@@ -813,7 +859,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "2,800",
     "solution": "Let A's share be x; B = x − 500; C = x + 300.\nx + (x − 500) + (x + 300) = 8200.\n3x − 200 = 8200, so 3x = 8400.\nA's share = Rs 2,800.",
-    "exam": "CPO - 23 Nov 2020 - Shift 2"
+    "exam": "CPO - 23 Nov 2020 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -827,7 +874,8 @@ export const practiceQuestions = [
     "correct": 2,
     "answer": "16,400",
     "solution": "A : B = 92500 : 112500 = 37 : 45.\nB's 45 parts = 9000, so 1 part = 200.\nTotal profit = (37 + 45) × 200 = Rs 16,400.",
-    "exam": "CPO - 23 Nov 2020 - Shift 2"
+    "exam": "CPO - 23 Nov 2020 - Shift 2",
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -841,7 +889,8 @@ export const practiceQuestions = [
     "correct": 1,
     "answer": "17,400",
     "solution": "Let C = x; B = x + 4500; A = x + 8000.\n3x + 12500 = 75500, so x = 21000.\nA = 29000, B = 25500, C = 21000; ratio 58 : 51 : 42 (total 151).\nA's share = 45300 × 58/151 = Rs 17,400.",
-    "exam": "CPO - 25 Nov 2020 - Shift 2"
+    "exam": "CPO - 25 Nov 2020 - Shift 2",
+    "difficulty": "Medium"
   },
   {
     "id": 50,
@@ -855,7 +904,8 @@ export const practiceQuestions = [
     "correct": 3,
     "answer": "1 : 1",
     "solution": "Umar: 10000 × 12 = 1,20,000.\nAvinash: 15000 × 8 = 1,20,000.\nProfit ratio = 120000 : 120000 = 1 : 1.",
-    "exam": "ALP - 9 Aug 2018 - Shift 1"
+    "exam": "ALP - 9 Aug 2018 - Shift 1",
+    "difficulty": "Easy"
   }
 ];
 
