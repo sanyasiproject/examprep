@@ -35,7 +35,12 @@ import * as dataInterpretationData from '../data/dataInterpretation';
 import * as trigonometryData from '../data/trigonometry';
 import * as algebraData from '../data/algebra';
 import * as geometryData from '../data/geometry';
+import * as partnershipData from '../data/partnership';
+import * as agesData from '../data/ages';
+import * as averageData from '../data/average';
 import { subjects } from '../data/subjects';
+import PracticeQuestions from '../components/PracticeQuestions';
+import { usePracticeProgress } from '../utils/usePracticeProgress';
 import './TopicPage.css';
 
 const topicDataMap = {
@@ -74,6 +79,9 @@ const topicDataMap = {
   'trigonometry': trigonometryData,
   'algebra': algebraData,
   'geometry': geometryData,
+  'partnership': partnershipData,
+  'ages': agesData,
+  'average': averageData,
 };
 
 const FAVORITES_KEY = 'examprep_favorites';
@@ -95,9 +103,14 @@ function saveFavorites(favs) {
 function TopicPage() {
   const { topicId } = useParams();
   const data = topicDataMap[topicId] || {};
-  const { theory = [], formulas = [], wordList = [], sampleQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
+  const { theory = [], formulas = [], wordList = [], sampleQuestions = [], practiceQuestions = [], easyMcqQuestions = [], mcqQuestions = [] } = data;
 
   const isVocab = topicId === 'vocabulary';
+
+  const practiceProgress = usePracticeProgress(topicId);
+  const solvedSet = new Set(practiceProgress.solved);
+  const unsolvedPractice = practiceQuestions.filter(q => !solvedSet.has(q.id));
+  const solvedPractice = practiceQuestions.filter(q => solvedSet.has(q.id));
 
   const allTopics = subjects.flatMap(s => s.topics.map(t => ({ ...t, subjectId: s.id, subjectName: s.name })));
   const topicMeta = allTopics.find(t => t.id === topicId);
@@ -108,9 +121,11 @@ function TopicPage() {
       ? { id: 'wordlist', label: 'Word List', icon: '📖' }
       : { id: 'formulas', label: 'Formulas', icon: '📝' },
     { id: 'examples', label: 'Solved Examples', icon: '💡' },
-    { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
-    { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
-  ];
+    practiceQuestions.length > 0 && { id: 'practice', label: `Practice Questions (${unsolvedPractice.length})`, icon: '🧮' },
+    practiceQuestions.length > 0 && { id: 'solved', label: `Solved (${solvedPractice.length})`, icon: '✅' },
+    easyMcqQuestions.length > 0 && { id: 'easy-mcq', label: 'Easy & Medium MCQs', icon: '📋' },
+    mcqQuestions.length > 0 && { id: 'mcq', label: 'Medium & Hard MCQs', icon: '🎯' },
+  ].filter(Boolean);
 
   const [activeTab, setActiveTab] = useState('theory');
   const [expandedTheory, setExpandedTheory] = useState(0);
@@ -363,6 +378,26 @@ function TopicPage() {
               </div>
             ))}
           </div>
+        )}
+
+        {activeTab === 'solved' && (
+          <PracticeQuestions
+            key={`${topicId}-solved`}
+            questions={solvedPractice}
+            progress={practiceProgress}
+            mode="solved"
+            emptyText="Nothing here yet. In Practice Questions, answer questions and use “Move to Solved”, “Move correct to Solved” or “Move all attempted to Solved”."
+          />
+        )}
+
+        {activeTab === 'practice' && (
+          <PracticeQuestions
+            key={topicId}
+            questions={unsolvedPractice}
+            progress={practiceProgress}
+            mode="practice"
+            emptyText="All practice questions are in Solved. Use “Back to Practice” there to try them again."
+          />
         )}
 
         {(activeTab === 'easy-mcq' || activeTab === 'mcq') && (() => {

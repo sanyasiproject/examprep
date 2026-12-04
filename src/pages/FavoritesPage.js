@@ -31,6 +31,9 @@ import * as dataInterpretationData from '../data/dataInterpretation';
 import * as trigonometryData from '../data/trigonometry';
 import * as algebraData from '../data/algebra';
 import * as geometryData from '../data/geometry';
+import * as partnershipData from '../data/partnership';
+import * as agesData from '../data/ages';
+import * as averageData from '../data/average';
 import * as simpleCompoundInterestData from '../data/simpleCompoundInterest';
 import * as percentageData from '../data/percentage';
 import * as profitLossData from '../data/profitLoss';
@@ -71,6 +74,9 @@ const topicDataMap = {
   'trigonometry': trigonometryData,
   'algebra': algebraData,
   'geometry': geometryData,
+  'partnership': partnershipData,
+  'ages': agesData,
+  'average': averageData,
   'simple-compound-interest': simpleCompoundInterestData,
   'percentage': percentageData,
   'profit-loss': profitLossData,

@@ -36,6 +36,9 @@ import * as dataInterpretationData from '../data/dataInterpretation';
 import * as trigonometryData from '../data/trigonometry';
 import * as algebraData from '../data/algebra';
 import * as geometryData from '../data/geometry';
+import * as partnershipData from '../data/partnership';
+import * as agesData from '../data/ages';
+import * as averageData from '../data/average';
 import './MockTestPage.css';
 
 const topicDataMap = {
@@ -74,11 +77,17 @@ const topicDataMap = {
   'trigonometry': trigonometryData,
   'algebra': algebraData,
   'geometry': geometryData,
+  'partnership': partnershipData,
+  'ages': agesData,
+  'average': averageData,
 };
+
+// Topics that have at least one MCQ
+const hasMcqs = t => t.available && (topicDataMap[t.id]?.easyMcqQuestions?.length || topicDataMap[t.id]?.mcqQuestions?.length) > 0;
 
 const availableTopics = subjects
   .flatMap(s => s.topics)
-  .filter(t => t.available && topicDataMap[t.id]);
+  .filter(t => hasMcqs(t));
 
 function shuffle(arr) {
   const a = [...arr];
@@ -276,7 +285,7 @@ function MockTestPage() {
             </button>
           </div>
           <div className="mt-topic-groups">
-            {subjects.filter(s => s.topics.some(t => t.available && topicDataMap[t.id])).map(subject => (
+            {subjects.filter(s => s.topics.some(t => hasMcqs(t))).map(subject => (
               <div key={subject.id} className="mt-subject-group">
                 <div className="mt-subject-header">
                   <span className="mt-subject-icon" style={{ background: subject.color + '20', color: subject.color }}>{subject.icon}</span>
@@ -284,7 +293,7 @@ function MockTestPage() {
                   <button
                     className="mt-subject-toggle"
                     onClick={() => {
-                      const ids = subject.topics.filter(t => t.available && topicDataMap[t.id]).map(t => t.id);
+                      const ids = subject.topics.filter(t => hasMcqs(t)).map(t => t.id);
                       const allSelected = ids.every(id => selectedTopics.includes(id));
                       if (allSelected) {
                         setSelectedTopics(prev => prev.filter(id => !ids.includes(id)));
@@ -293,11 +302,11 @@ function MockTestPage() {
                       }
                     }}
                   >
-                    {subject.topics.filter(t => t.available && topicDataMap[t.id]).every(t => selectedTopics.includes(t.id)) ? 'Deselect' : 'Select All'}
+                    {subject.topics.filter(t => hasMcqs(t)).every(t => selectedTopics.includes(t.id)) ? 'Deselect' : 'Select All'}
                   </button>
                 </div>
                 <div className="mt-topic-grid">
-                  {subject.topics.filter(t => t.available && topicDataMap[t.id]).map(topic => (
+                  {subject.topics.filter(t => hasMcqs(t)).map(topic => (
                     <button
                       key={topic.id}
                       className={`mt-topic-chip ${selectedTopics.includes(topic.id) ? 'selected' : ''}`}

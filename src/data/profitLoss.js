@@ -532,1608 +532,2781 @@ Profit% = (900/5600) x 100 = 16.07% (approximately).`,
   }
 ];
 
-export const easyMcqQuestions = [
-  {
-    id: 1,
-    difficulty: "Medium",
-    question: "A shopkeeper bought an article for Rs. 400 and sold it for Rs. 480. Find the profit percentage.",
-    options: ["15%", "20%", "25%", "10%"],
-    correct: 1,
-    explanation: "Profit = 480 - 400 = 80. Profit% = (80/400) x 100 = 20%."
-  },
-  {
-    id: 2,
-    difficulty: "Medium",
-    question: "A trader bought goods for Rs. 3500 and sold them for Rs. 3150. Find the loss percentage.",
-    options: ["8%", "12%", "10%", "15%"],
-    correct: 2,
-    explanation: "Loss = 3500 - 3150 = 350. Loss% = (350/3500) x 100 = 10%."
-  },
-  {
-    id: 3,
-    difficulty: "Medium",
-    question: "An article was bought for Rs. 250 and sold at a profit of Rs. 50. What is the selling price?",
-    options: ["Rs. 300", "Rs. 200", "Rs. 275", "Rs. 350"],
-    correct: 0,
-    explanation: "SP = CP + Profit = 250 + 50 = Rs. 300."
-  },
-  {
-    id: 4,
-    difficulty: "Medium",
-    question: "If the cost price of 15 articles equals the selling price of 12 articles, find the profit percentage.",
-    options: ["20%", "15%", "30%", "25%"],
-    correct: 3,
-    explanation: "Shortcut: P% = (15-12)/12 x 100 = 3/12 x 100 = 25%."
-  },
-  {
-    id: 5,
-    difficulty: "Medium",
-    question: "A man sold an article at 10% profit. Had he sold it for Rs. 60 more, his profit would have been 25%. Find the cost price.",
-    options: ["Rs. 350", "Rs. 450", "Rs. 500", "Rs. 400"],
-    correct: 3,
-    explanation: "Difference in profit% = 25% - 10% = 15% of CP = 60. CP = 60 x 100/15 = Rs. 400."
-  },
-  {
-    id: 6,
-    difficulty: "Easy",
-    question: "A toy costing Rs. 600 is sold for Rs. 540. What is the loss percentage?",
-    options: ["12%", "8%", "15%", "10%"],
-    correct: 3,
-    explanation: "Loss = 600 - 540 = 60. Loss% = (60/600) x 100 = 10%."
-  },
-  {
-    id: 7,
-    difficulty: "Medium",
-    question: "The marked price of a shirt is Rs. 1000 and a discount of 15% is offered. Find the selling price.",
-    options: ["Rs. 800", "Rs. 850", "Rs. 900", "Rs. 750"],
-    correct: 1,
-    explanation: "SP = MP x (100 - 15)/100 = 1000 x 85/100 = Rs. 850."
-  },
-  {
-    id: 8,
-    difficulty: "Medium",
-    question: "Two successive discounts of 20% and 10% are equivalent to a single discount of:",
-    options: ["30%", "32%", "26%", "28%"],
-    correct: 3,
-    explanation: "Equivalent discount = 20 + 10 - (20x10)/100 = 30 - 2 = 28%."
-  },
-  {
-    id: 9,
-    difficulty: "Easy",
-    question: "A shopkeeper offers a 'Buy 3 Get 1 Free' deal. What is the effective discount percentage?",
-    options: ["33.33%", "30%", "25%", "20%"],
-    correct: 2,
-    explanation: "Customer gets 4 items but pays for 3. Effective discount = 1/4 x 100 = 25%."
-  },
-  {
-    id: 10,
-    difficulty: "Medium",
-    question: "A sells an article to B at 20% profit and B sells it to C for Rs. 1440 at 20% profit. What is A's cost price?",
-    options: ["Rs. 1000", "Rs. 1100", "Rs. 900", "Rs. 1200"],
-    correct: 0,
-    explanation: "B's CP = 1440/1.2 = 1200. A's CP = 1200/1.2 = Rs. 1000."
-  },
-  {
-    id: 11,
-    difficulty: "Medium",
-    question: "A dealer professes to sell goods at cost price but uses 900 grams weight instead of 1 kg. His gain percentage is:",
-    options: ["11.11%", "9%", "10%", "12.5%"],
-    correct: 0,
-    explanation: "Gain% = (1000 - 900)/900 x 100 = 100/900 x 100 = 11.11%."
-  },
-  {
-    id: 12,
-    difficulty: "Medium",
-    question: "An article is marked 40% above cost price and a discount of 15% is given. Find the profit percentage.",
-    options: ["25%", "21%", "17%", "19%"],
-    correct: 3,
-    explanation: "SP factor = 1.4 x 0.85 = 1.19. Profit% = 19%."
-  },
-  {
-    id: 13,
-    difficulty: "Easy",
-    question: "A and B start a business with investments of Rs. 6000 and Rs. 9000 respectively. If the profit at the end of the year is Rs. 5000, what is A's share?",
-    options: ["Rs. 3000", "Rs. 2500", "Rs. 2000", "Rs. 1500"],
-    correct: 2,
-    explanation: "Ratio = 6000:9000 = 2:3. A's share = (2/5) x 5000 = Rs. 2000."
-  },
-  {
-    id: 14,
-    difficulty: "Medium",
-    question: "The selling price of an article is Rs. 920. If the profit percentage is 15%, find the cost price.",
-    options: ["Rs. 800", "Rs. 780", "Rs. 820", "Rs. 750"],
-    correct: 0,
-    explanation: "CP = SP x 100/(100 + P%) = 920 x 100/115 = Rs. 800."
-  },
-  {
-    id: 15,
-    difficulty: "Easy",
-    question: "If an article is sold at Rs. 450 with a loss of 10%, what is the cost price?",
-    options: ["Rs. 475", "Rs. 525", "Rs. 490", "Rs. 500"],
-    correct: 3,
-    explanation: "CP = SP x 100/(100 - L%) = 450 x 100/90 = Rs. 500."
-  },
-  {
-    id: 16,
-    difficulty: "Medium",
-    question: "A shopkeeper marks his goods 30% above cost price but allows a 10% discount. His profit percentage is:",
-    options: ["17%", "20%", "15%", "22%"],
-    correct: 0,
-    explanation: "SP factor = 1.3 x 0.9 = 1.17. Profit% = 17%."
-  },
-  {
-    id: 17,
-    difficulty: "Medium",
-    question: "A trader gains 12% after allowing a discount of 20%. What is his markup percentage?",
-    options: ["32%", "35%", "38%", "40%"],
-    correct: 3,
-    explanation: "1.12 = (1 + M/100) x 0.8. (1 + M/100) = 1.12/0.8 = 1.4. Markup = 40%."
-  },
-  {
-    id: 18,
-    difficulty: "Medium",
-    question: "A bought an article for Rs. 200 and sold it for Rs. 170. What is the loss?",
-    options: ["Rs. 20", "Rs. 25", "Rs. 35", "Rs. 30"],
-    correct: 3,
-    explanation: "Loss = CP - SP = 200 - 170 = Rs. 30."
-  },
-  {
-    id: 19,
-    difficulty: "Medium",
-    question: "10 pens worth Rs. 15 each are exchanged for notebooks worth Rs. 25 each in a barter. How many notebooks are received?",
-    options: ["6", "8", "5", "4"],
-    correct: 0,
-    explanation: "Value of 10 pens = 10 x 15 = Rs. 150. Notebooks = 150/25 = 6."
-  },
-  {
-    id: 20,
-    difficulty: "Medium",
-    question: "A sold an article at 20% profit and B sold the same type at 20% loss. If B's selling price is Rs. 160 less than A's and both had the same CP, find the cost price.",
-    options: ["Rs. 350", "Rs. 450", "Rs. 500", "Rs. 400"],
-    correct: 3,
-    explanation: "SP_A = CP x 1.2, SP_B = CP x 0.8. Difference = 0.4 x CP = 160. CP = Rs. 400."
-  },
-  {
-    id: 21,
-    difficulty: "Medium",
-    question: "A shopkeeper bought 5 kg of rice at Rs. 40/kg and 5 kg at Rs. 60/kg. He mixed them and sold the mixture at Rs. 55/kg. Find his profit percentage.",
-    options: ["8%", "10%", "12%", "15%"],
-    correct: 1,
-    explanation: "Total CP = 5x40 + 5x60 = 200 + 300 = 500. Total SP = 10 x 55 = 550. Profit = 50. P% = (50/500) x 100 = 10%."
-  },
-  {
-    id: 22,
-    difficulty: "Medium",
-    question: "A man sold an article for Rs. 750 at 25% profit. At what price should he sell it to earn 40% profit?",
-    options: ["Rs. 840", "Rs. 900", "Rs. 800", "Rs. 780"],
-    correct: 0,
-    explanation: "CP = 750 x 100/125 = Rs. 600. For 40% profit: SP = 600 x 140/100 = Rs. 840."
-  },
-  {
-    id: 23,
-    difficulty: "Medium",
-    question: "Three successive discounts of 10%, 20%, and 10% on a marked price of Rs. 2000 give a selling price of:",
-    options: ["Rs. 1200", "Rs. 1296", "Rs. 1350", "Rs. 1400"],
-    correct: 1,
-    explanation: "SP = 2000 x 0.9 x 0.8 x 0.9 = 2000 x 0.648 = Rs. 1296."
-  },
-  {
-    id: 24,
-    difficulty: "Medium",
-    question: "A invests Rs. 8000 for 12 months and B invests Rs. 12000 for 8 months. If total profit is Rs. 5000, find B's share.",
-    options: ["Rs. 3000", "Rs. 2500", "Rs. 2000", "Rs. 3500"],
-    correct: 1,
-    explanation: "A = 8000x12 = 96000. B = 12000x8 = 96000. Ratio = 1:1. B's share = 5000/2 = Rs. 2500."
-  },
-  {
-    id: 25,
-    difficulty: "Easy",
-    question: "The cost price of an article is Rs. 500. If it is sold at 12% loss, what is the selling price?",
-    options: ["Rs. 460", "Rs. 440", "Rs. 450", "Rs. 430"],
-    correct: 1,
-    explanation: "SP = 500 x (100-12)/100 = 500 x 88/100 = Rs. 440."
-  },
-  {
-    id: 26,
-    difficulty: "Medium",
-    question: "A man purchases 10 articles for Rs. 8 and sells 8 articles for Rs. 10. His profit percentage is:",
-    options: ["25%", "56.25%", "20%", "48%"],
-    correct: 1,
-    explanation: "CP per article = 8/10 = 0.8. SP per article = 10/8 = 1.25. Profit = 0.45. P% = (0.45/0.8) x 100 = 56.25%."
-  },
-  {
-    id: 27,
-    difficulty: "Medium",
-    question: "A dealer uses a weight of 960 grams instead of 1 kg and also marks up by 10%. What is his actual gain percentage?",
-    options: ["14.58%", "15.63%", "12.5%", "11.11%"],
-    correct: 0,
-    explanation: "Gain = (1000/960) x 1.1 - 1 = (25/24) x 1.1 - 1 = 27.5/24 - 1 = 3.5/24 = 0.14583. Gain% = 14.58%."
-  },
-  {
-    id: 28,
-    difficulty: "Medium",
-    question: "Two articles are sold at Rs. 600 each. On one the gain is 25% and on the other the loss is 25%. The overall result is:",
-    options: ["6.25% loss", "No profit no loss", "6.25% profit", "5% loss"],
-    correct: 0,
-    explanation: "Same SP, same percentage profit and loss: Net Loss% = x^2/100 = 625/100 = 6.25% loss."
-  },
-  {
-    id: 29,
-    difficulty: "Easy",
-    question: "A person bought an article for Rs. 600 and sold it for Rs. 720. What is the profit percentage?",
-    options: ["25%", "15%", "20%", "30%"],
-    correct: 2,
-    explanation: "Profit = 720 - 600 = 120. P% = (120/600) x 100 = 20%."
-  },
-  {
-    id: 30,
-    difficulty: "Medium",
-    question: "A shopkeeper earns a profit of 20% on the selling price. What is his profit percentage on the cost price?",
-    options: ["20%", "22%", "30%", "25%"],
-    correct: 3,
-    explanation: "If SP = 100, profit = 20, CP = 80. Profit% on CP = (20/80) x 100 = 25%."
-  },
-  {
-    id: 31,
-    difficulty: "Medium",
-    question: "An article was sold at a loss of 15%. If it were sold for Rs. 75 more, there would have been a gain of 10%. Find the cost price.",
-    options: ["Rs. 300", "Rs. 350", "Rs. 250", "Rs. 400"],
-    correct: 0,
-    explanation: "Difference = 10% - (-15%) = 25% of CP = 75. CP = 75 x 100/25 = Rs. 300."
-  },
-  {
-    id: 32,
-    difficulty: "Medium",
-    question: "A man buys an article for Rs. 1000 and marks it at Rs. 1500. What is the markup percentage?",
-    options: ["60%", "40%", "35%", "50%"],
-    correct: 3,
-    explanation: "Markup = (1500 - 1000)/1000 x 100 = 500/1000 x 100 = 50%."
-  },
-  {
-    id: 33,
-    difficulty: "Medium",
-    question: "A shopkeeper has a fixed cost of Rs. 5000 per month. Each unit costs Rs. 20 to make and is sold for Rs. 45. How many units must he sell to break even?",
-    options: ["250", "200", "100", "150"],
-    correct: 1,
-    explanation: "Contribution per unit = 45 - 20 = 25. BEP = 5000/25 = 200 units."
-  },
-  {
-    id: 34,
-    difficulty: "Medium",
-    question: "Goods are purchased for Rs. 450. One-third is sold at 10% loss. At what profit% should the rest be sold to gain 20% on the whole?",
-    options: ["32%", "30%", "25%", "35%"],
-    correct: 3,
-    explanation: "Total desired SP = 450 x 1.2 = 540. SP of 1/3 = 150 x 0.9 = 135. Remaining SP needed = 540 - 135 = 405. CP of remaining = 300. P% = (105/300) x 100 = 35%."
-  },
-  {
-    id: 35,
-    difficulty: "Medium",
-    question: "A 'Buy 5 Get 2 Free' offer is given. What is the effective discount percentage?",
-    options: ["28.57%", "40%", "25%", "33.33%"],
-    correct: 0,
-    explanation: "Customer pays for 5 but gets 7. Effective discount = 2/7 x 100 = 28.57%."
-  },
-  {
-    id: 36,
-    difficulty: "Medium",
-    question: "A bicycle is bought for Rs. 1500 and sold for Rs. 1800. What is the profit?",
-    options: ["Rs. 200", "Rs. 250", "Rs. 300", "Rs. 350"],
-    correct: 2,
-    explanation: "Profit = SP - CP = 1800 - 1500 = Rs. 300."
-  },
-  {
-    id: 37,
-    difficulty: "Medium",
-    question: "A trader mixes 5 kg of rice at Rs. 30/kg with 5 kg at Rs. 50/kg and sells at Rs. 44/kg. Find the profit percentage.",
-    options: ["8%", "10%", "12%", "15%"],
-    correct: 1,
-    explanation: "Total CP = 5x30 + 5x50 = 150 + 250 = 400. Total SP = 10 x 44 = 440. Profit = 40. P% = (40/400) x 100 = 10%."
-  },
-  {
-    id: 38,
-    difficulty: "Medium",
-    question: "A man sells an article at 5% profit. If he had bought it at 5% less and sold it for Rs. 1 less, he would have gained 10%. Find the cost price.",
-    options: ["Rs. 100", "Rs. 200", "Rs. 250", "Rs. 300"],
-    correct: 1,
-    explanation: "Let CP = x. SP = 1.05x. New CP = 0.95x. New SP = 1.05x - 1. For 10% profit: 1.05x - 1 = 0.95x x 1.1 = 1.045x. So 0.005x = 1. x = Rs. 200."
-  },
-  {
-    id: 39,
-    difficulty: "Easy",
-    question: "An article costing Rs. 800 is sold at 15% profit. What is the selling price?",
-    options: ["Rs. 900", "Rs. 960", "Rs. 920", "Rs. 880"],
-    correct: 2,
-    explanation: "SP = 800 x (100+15)/100 = 800 x 115/100 = Rs. 920."
-  },
-  {
-    id: 40,
-    difficulty: "Medium",
-    question: "A person bought two watches for Rs. 1000 each. He sold one at 10% profit and the other at 10% loss. What is the net result?",
-    options: ["No profit no loss", "1% profit", "2% loss", "1% loss"],
-    correct: 0,
-    explanation: "SP1 = 1000 x 1.1 = 1100. SP2 = 1000 x 0.9 = 900. Total CP = 2000, Total SP = 2000. No profit no loss. Note: The x^2/100 loss formula applies only when both are sold at the SAME SP, not same CP."
-  },
-  {
-    id: 41,
-    difficulty: "Medium",
-    question: "A wholesaler sells goods to a retailer at 20% profit. The retailer sells to a customer at 25% profit. If the customer pays Rs. 1500, what is the wholesaler's cost price?",
-    options: ["Rs. 1200", "Rs. 1050", "Rs. 1000", "Rs. 1100"],
-    correct: 2,
-    explanation: "Retailer's CP = 1500/1.25 = 1200. Wholesaler's CP = 1200/1.2 = Rs. 1000."
-  },
-  {
-    id: 42,
-    difficulty: "Medium",
-    question: "A merchant offers a discount of 10% on purchases above Rs. 500. A customer buys goods worth Rs. 800. How much does the customer pay?",
-    options: ["Rs. 750", "Rs. 720", "Rs. 760", "Rs. 700"],
-    correct: 1,
-    explanation: "Since 800 > 500, 10% discount applies. Customer pays = 800 x 0.9 = Rs. 720."
-  },
-  {
-    id: 43,
-    difficulty: "Medium",
-    question: "A, B, C enter into a partnership. A invests Rs. 10000 for 8 months, B invests Rs. 15000 for 6 months, C invests Rs. 20000 for 4 months. What is the profit sharing ratio?",
-    options: ["2:3:4", "8:9:8", "4:3:2", "4:5:4"],
-    correct: 1,
-    explanation: "A = 10000x8 = 80000, B = 15000x6 = 90000, C = 20000x4 = 80000. Ratio = 80:90:80 = 8:9:8."
-  },
-  {
-    id: 44,
-    difficulty: "Easy",
-    question: "A vendor bought oranges at 5 for Rs. 10 and sold them at 4 for Rs. 12. What is his profit percentage?",
-    options: ["40%", "60%", "50%", "45%"],
-    correct: 2,
-    explanation: "CP per orange = 10/5 = Rs. 2. SP per orange = 12/4 = Rs. 3. Profit = 1. P% = (1/2) x 100 = 50%."
-  },
-  {
-    id: 45,
-    difficulty: "Medium",
-    question: "After getting a discount of 20% on the marked price, a customer pays Rs. 960. What is the marked price?",
-    options: ["Rs. 1200", "Rs. 1100", "Rs. 1150", "Rs. 1250"],
-    correct: 0,
-    explanation: "SP = MP x 0.8 = 960. MP = 960/0.8 = Rs. 1200."
-  },
-  {
-    id: 46,
-    difficulty: "Medium",
-    question: "A man gained 10% by selling an article for a certain price. If he sells it for Rs. 90 more, his gain is 25%. Find the cost price.",
-    options: ["Rs. 500", "Rs. 700", "Rs. 650", "Rs. 600"],
-    correct: 3,
-    explanation: "Extra 15% of CP = 90. CP = 90 x 100/15 = Rs. 600."
-  },
-  {
-    id: 47,
-    difficulty: "Medium",
-    question: "The cost price of 30 articles is equal to the selling price of 25 articles. The profit percentage is:",
-    options: ["25%", "15%", "10%", "20%"],
-    correct: 3,
-    explanation: "P% = (30-25)/25 x 100 = 5/25 x 100 = 20%."
-  },
-  {
-    id: 48,
-    difficulty: "Easy",
-    question: "A person bought a table for Rs. 2000 and spent Rs. 500 on its repair. He then sold it for Rs. 3000. His profit percentage is:",
-    options: ["25%", "20%", "30%", "15%"],
-    correct: 1,
-    explanation: "Total CP = 2000 + 500 = 2500. SP = 3000. Profit = 500. P% = (500/2500) x 100 = 20%."
-  },
-  {
-    id: 49,
-    difficulty: "Medium",
-    question: "A trader marks his goods at 25% above cost price and then allows a 25% discount. What is his loss percentage?",
-    options: ["No loss", "5%", "5.25%", "6.25%"],
-    correct: 3,
-    explanation: "When markup = discount = x%, Loss% = x^2/100 = 625/100 = 6.25%."
-  },
-  {
-    id: 50,
-    difficulty: "Medium",
-    question: "A sells a bicycle to B at 10% profit. B sells it to C at 20% profit for Rs. 1320. What did A pay for it?",
-    options: ["Rs. 1050", "Rs. 1000", "Rs. 950", "Rs. 900"],
-    correct: 1,
-    explanation: "B's CP = 1320/1.2 = 1100. A's CP = 1100/1.1 = Rs. 1000."
-  },
-  {
-    id: 51,
-    difficulty: "Medium",
-    question: "A man sold a watch for Rs. 1140 and incurred a loss of 5%. At what price should he sell to earn 10% profit?",
-    options: ["Rs. 1250", "Rs. 1350", "Rs. 1320", "Rs. 1200"],
-    correct: 2,
-    explanation: "CP = 1140/0.95 = Rs. 1200. For 10% profit: SP = 1200 x 1.1 = Rs. 1320."
-  },
-  {
-    id: 52,
-    difficulty: "Medium",
-    question: "A and B invest Rs. 12000 and Rs. 18000 respectively. A is a working partner and gets 10% of the profit as salary. If total profit is Rs. 30000, find B's share.",
-    options: ["Rs. 16200", "Rs. 10800", "Rs. 15000", "Rs. 12000"],
-    correct: 0,
-    explanation: "A's salary = 10% of 30000 = 3000. Remaining = 27000. Ratio = 12:18 = 2:3. B's share = (3/5) x 27000 = Rs. 16200."
-  },
-  {
-    id: 53,
-    difficulty: "Easy",
-    question: "The cost price of 8 articles is equal to the selling price of 6 articles. The profit percentage is:",
-    options: ["25%", "30%", "20%", "33.33%"],
-    correct: 3,
-    explanation: "P% = (8-6)/6 x 100 = 2/6 x 100 = 33.33%."
-  },
-  {
-    id: 54,
-    difficulty: "Medium",
-    question: "A person first gains 20% on an investment and then loses 20%. What is the net change?",
-    options: ["No change", "2% loss", "4% gain", "4% loss"],
-    correct: 3,
-    explanation: "Net change = 20 + (-20) + (20 x (-20))/100 = 0 - 4 = -4%. Net loss = 4%."
-  },
-  {
-    id: 55,
-    difficulty: "Medium",
-    question: "An article is sold for Rs. 1200 after allowing two successive discounts of 20% and 25% on the marked price. Find the marked price.",
-    options: ["Rs. 2200", "Rs. 2000", "Rs. 1800", "Rs. 2500"],
-    correct: 1,
-    explanation: "SP = MP x 0.8 x 0.75 = MP x 0.6. 1200 = 0.6 x MP. MP = Rs. 2000."
-  },
-  {
-    id: 56,
-    difficulty: "Medium",
-    question: "A dealer buys goods at 20% off the listed price. He sells at the listed price. His profit percentage is:",
-    options: ["20%", "30%", "25%", "15%"],
-    correct: 2,
-    explanation: "CP = 0.8 x LP. SP = LP. Profit = 0.2 x LP. P% = (0.2LP/0.8LP) x 100 = 25%."
-  },
-  {
-    id: 57,
-    difficulty: "Medium",
-    question: "An article is sold at Rs. 500 making a profit of 25%. What is the cost price?",
-    options: ["Rs. 425", "Rs. 400", "Rs. 380", "Rs. 450"],
-    correct: 1,
-    explanation: "CP = 500 x 100/125 = Rs. 400."
-  },
-  {
-    id: 58,
-    difficulty: "Medium",
-    question: "A man purchased an article and sells it at 10% loss. Had he purchased it for 20% less and sold for Rs. 55 more, he would have earned 40% profit. Find the original CP.",
-    options: ["Rs. 250", "Rs. 500", "Rs. 350", "Rs. 400"],
-    correct: 0,
-    explanation: "Let CP = x. SP = 0.9x. New CP = 0.8x. New SP = 0.9x + 55. For 40% profit: 0.9x + 55 = 0.8x x 1.4 = 1.12x. So 55 = 0.22x. x = Rs. 250."
-  },
-  {
-    id: 59,
-    difficulty: "Medium",
-    question: "A dishonest dealer sells goods at 10% above cost price and uses a weight of 800 grams for every kilogram. His actual profit percentage is:",
-    options: ["32.5%", "35%", "37.5%", "40%"],
-    correct: 2,
-    explanation: "Gain = (1000/800) x 1.1 - 1 = 1.25 x 1.1 - 1 = 1.375 - 1 = 0.375. Gain% = 37.5%."
-  },
-  {
-    id: 60,
-    difficulty: "Easy",
-    question: "A person incurs a 5% loss by selling a watch for Rs. 1140. What was the cost price?",
-    options: ["Rs. 1250", "Rs. 1180", "Rs. 1200", "Rs. 1150"],
-    correct: 2,
-    explanation: "CP = 1140 x 100/(100-5) = 1140 x 100/95 = Rs. 1200."
-  },
-  {
-    id: 61,
-    difficulty: "Medium",
-    question: "The cost price of an article is Rs. 400. It is marked at Rs. 600. If a discount of 15% is given, what is the profit percentage?",
-    options: ["25.5%", "27.5%", "30%", "22.5%"],
-    correct: 1,
-    explanation: "SP = 600 x 0.85 = 510. Profit = 510 - 400 = 110. P% = (110/400) x 100 = 27.5%."
-  },
-  {
-    id: 62,
-    difficulty: "Medium",
-    question: "A manufacturer sells at 15% profit to a wholesaler. The wholesaler sells at 20% profit to a retailer. If the retailer pays Rs. 2760, what is the manufacturing cost?",
-    options: ["Rs. 2000", "Rs. 2200", "Rs. 1800", "Rs. 2400"],
-    correct: 0,
-    explanation: "Wholesaler's CP = 2760/1.2 = 2300. Manufacturer's CP = 2300/1.15 = Rs. 2000."
-  },
-  {
-    id: 63,
-    difficulty: "Easy",
-    question: "A man sold an article for Rs. 960 at a profit of 20%. What was the cost price?",
-    options: ["Rs. 800", "Rs. 780", "Rs. 850", "Rs. 820"],
-    correct: 0,
-    explanation: "CP = 960 x 100/120 = Rs. 800."
-  },
-  {
-    id: 64,
-    difficulty: "Medium",
-    question: "By selling an article for Rs. 585, a trader loses 10%. At what price should he sell to gain 10%?",
-    options: ["Rs. 700", "Rs. 650", "Rs. 660", "Rs. 715"],
-    correct: 3,
-    explanation: "CP = 585/0.9 = Rs. 650. For 10% gain: SP = 650 x 1.1 = Rs. 715."
-  },
-  {
-    id: 65,
-    difficulty: "Medium",
-    question: "An article is marked 35% above cost price. What discount percentage should be allowed to make a profit of 8%?",
-    options: ["20%", "15%", "25%", "27%"],
-    correct: 0,
-    explanation: "1.08 = 1.35 x (1 - d/100). (1-d/100) = 1.08/1.35 = 0.8. d = 20%."
-  },
-  {
-    id: 66,
-    difficulty: "Easy",
-    question: "A profit of Rs. 150 is made on an article with cost price Rs. 750. What is the profit percentage?",
-    options: ["25%", "18%", "15%", "20%"],
-    correct: 3,
-    explanation: "P% = (150/750) x 100 = 20%."
-  },
-  {
-    id: 67,
-    difficulty: "Medium",
-    question: "A shopkeeper purchased an item for Rs. 1000 inclusive of 12% GST. What is the base price before GST (approximately)?",
-    options: ["Rs. 900.50", "Rs. 892.86", "Rs. 880", "Rs. 910"],
-    correct: 1,
-    explanation: "Base price = 1000/1.12 = Rs. 892.86 (approximately)."
-  },
-  {
-    id: 68,
-    difficulty: "Medium",
-    question: "In an exchange, 15 kg of sugar worth Rs. 40/kg is traded for tea at Rs. 100/kg. How many kg of tea is received?",
-    options: ["5 kg", "6 kg", "8 kg", "4 kg"],
-    correct: 1,
-    explanation: "Value of sugar = 15 x 40 = Rs. 600. Tea received = 600/100 = 6 kg."
-  },
-  {
-    id: 69,
-    difficulty: "Medium",
-    question: "A man sells an article at 20% profit. Had he sold for Rs. 200 more, the profit would have been 30%. Find the cost price.",
-    options: ["Rs. 1800", "Rs. 2500", "Rs. 2000", "Rs. 1500"],
-    correct: 2,
-    explanation: "Difference of 10% on CP = 200. CP = 200 x 100/10 = Rs. 2000."
-  },
-  {
-    id: 70,
-    difficulty: "Medium",
-    question: "A shopkeeper gives Buy 4 Get 1 Free and marks his goods at 50% above CP. His effective profit% is:",
-    options: ["20%", "15%", "30%", "25%"],
-    correct: 0,
-    explanation: "Revenue = 4 x 1.5 x CP = 6CP. Cost = 5 x CP = 5CP. Profit = CP. P% = (CP/5CP) x 100 = 20%."
-  },
-  {
-    id: 71,
-    difficulty: "Easy",
-    question: "The cost price of 40 articles is equal to the selling price of 35 articles. The profit percentage is:",
-    options: ["10%", "12.5%", "15%", "14.29%"],
-    correct: 3,
-    explanation: "P% = (40-35)/35 x 100 = 5/35 x 100 = 14.29%."
-  },
-  {
-    id: 72,
-    difficulty: "Medium",
-    question: "After successive profits of 20% and 10%, an article is sold for Rs. 1320. Find the cost price.",
-    options: ["Rs. 900", "Rs. 1000", "Rs. 1100", "Rs. 950"],
-    correct: 1,
-    explanation: "CP x 1.2 x 1.1 = 1320. CP x 1.32 = 1320. CP = Rs. 1000."
-  },
-  {
-    id: 73,
-    difficulty: "Medium",
-    question: "A shopkeeper sold an article at 15% gain. Had he sold it for Rs. 27 more, his gain would have been 18%. The cost price is:",
-    options: ["Rs. 1000", "Rs. 800", "Rs. 950", "Rs. 900"],
-    correct: 3,
-    explanation: "3% of CP = 27. CP = 27/0.03 = Rs. 900."
-  },
-  {
-    id: 74,
-    difficulty: "Medium",
-    question: "A person buys two articles for Rs. 500 each. He sells one at 20% profit and the other at 10% loss. What is the overall profit or loss?",
-    options: ["3% profit", "5% profit", "10% profit", "8% profit"],
-    correct: 1,
-    explanation: "SP1 = 500 x 1.2 = 600. SP2 = 500 x 0.9 = 450. Total CP = 1000, Total SP = 1050. Profit% = 50/1000 x 100 = 5%."
-  },
-  {
-    id: 75,
-    difficulty: "Medium",
-    question: "Successive discounts of 10%, 10%, and 20% are equivalent to a single discount of:",
-    options: ["36%", "35.2%", "40%", "42.4%"],
-    correct: 1,
-    explanation: "Equivalent = 1 - (0.9 x 0.9 x 0.8) = 1 - 0.648 = 0.352 = 35.2%."
-  },
-  {
-    id: 76,
-    difficulty: "Easy",
-    question: "An article is sold at Rs. 360 at a loss of 10%. What should be the selling price to gain 15%?",
-    options: ["Rs. 420", "Rs. 500", "Rs. 460", "Rs. 440"],
-    correct: 2,
-    explanation: "CP = 360/0.9 = Rs. 400. For 15% gain: SP = 400 x 1.15 = Rs. 460."
-  },
-  {
-    id: 77,
-    difficulty: "Medium",
-    question: "A and B are partners. A invests Rs. 20000 for the first 6 months and then increases to Rs. 30000 for the remaining 6 months. B invests Rs. 25000 for 10 months. Find the profit-sharing ratio.",
-    options: ["6:5", "5:6", "3:2", "12:10"],
-    correct: 0,
-    explanation: "A = 20000x6 + 30000x6 = 120000 + 180000 = 300000. B = 25000x10 = 250000. Ratio = 300000:250000 = 6:5."
-  },
-  {
-    id: 78,
-    difficulty: "Medium",
-    question: "A single discount equivalent to two successive discounts of 25% and 20% is:",
-    options: ["45%", "42%", "38%", "40%"],
-    correct: 3,
-    explanation: "Equivalent = 25 + 20 - (25x20)/100 = 45 - 5 = 40%."
-  },
-  {
-    id: 79,
-    difficulty: "Easy",
-    question: "A person buys an article for Rs. 350 and sells it for Rs. 420. His profit percentage is:",
-    options: ["15%", "25%", "20%", "18%"],
-    correct: 2,
-    explanation: "Profit = 420 - 350 = 70. P% = (70/350) x 100 = 20%."
-  },
-  {
-    id: 80,
-    difficulty: "Medium",
-    question: "A dealer uses a weight of 950 grams for 1 kg. He also sells at 5% above cost price. His actual gain% is approximately:",
-    options: ["9.5%", "10.53%", "12%", "8.5%"],
-    correct: 1,
-    explanation: "Gain = (1000/950) x 1.05 - 1 = (20/19) x 1.05 - 1 = 21/19 - 1 = 2/19 = 0.1053. Gain% = 10.53%."
-  },
-  {
-    id: 81,
-    difficulty: "Medium",
-    question: "A trader gains 15% after allowing a 15% discount. His markup percentage is approximately:",
-    options: ["30%", "32.5%", "35.29%", "36%"],
-    correct: 2,
-    explanation: "1.15 = (1+M/100) x 0.85. (1+M/100) = 1.15/0.85 = 1.3529. Markup = 35.29%."
-  },
-  {
-    id: 82,
-    difficulty: "Medium",
-    question: "200 bulbs are purchased at Rs. 10 each. 5 are fused. The remaining are sold at Rs. 12 each. Find the profit percentage.",
-    options: ["20%", "15%", "17%", "14%"],
-    correct: 2,
-    explanation: "Total CP = 200 x 10 = 2000. SP = 195 x 12 = 2340. Profit = 340. P% = (340/2000) x 100 = 17%."
-  },
-  {
-    id: 83,
-    difficulty: "Medium",
-    question: "The marked price of a TV is Rs. 25000. Two successive discounts of 10% and 5% are offered. What is the effective price paid?",
-    options: ["Rs. 21375", "Rs. 21000", "Rs. 21250", "Rs. 21500"],
-    correct: 0,
-    explanation: "SP = 25000 x 0.9 x 0.95 = 25000 x 0.855 = Rs. 21375."
-  },
-  {
-    id: 84,
-    difficulty: "Easy",
-    question: "If SP = Rs. 1440 and profit = 20%, find CP.",
-    options: ["Rs. 1250", "Rs. 1100", "Rs. 1200", "Rs. 1300"],
-    correct: 2,
-    explanation: "CP = SP x 100/(100+20) = 1440 x 100/120 = Rs. 1200."
-  },
-  {
-    id: 85,
-    difficulty: "Medium",
-    question: "A buys an article for Rs. 1600 and sells at a price which gives him 15% profit on the selling price. What is the selling price (approximately)?",
-    options: ["Rs. 1840", "Rs. 1920", "Rs. 1760", "Rs. 1882.35"],
-    correct: 3,
-    explanation: "Profit on SP: SP - CP = 0.15 x SP. 0.85 x SP = 1600. SP = 1600/0.85 = Rs. 1882.35."
-  },
-  {
-    id: 86,
-    difficulty: "Medium",
-    question: "A man bought a flat for Rs. 800000 and spent Rs. 200000 on renovation. He sold it for Rs. 1200000. What is his profit percentage?",
-    options: ["30%", "25%", "20%", "15%"],
-    correct: 2,
-    explanation: "Total CP = 800000 + 200000 = 1000000. SP = 1200000. Profit = 200000. P% = (200000/1000000) x 100 = 20%."
-  },
-  {
-    id: 87,
-    difficulty: "Medium",
-    question: "If by selling an article for Rs. 390, a shopkeeper gains 30%, find the cost price.",
-    options: ["Rs. 280", "Rs. 350", "Rs. 310", "Rs. 300"],
-    correct: 3,
-    explanation: "CP = 390 x 100/130 = Rs. 300."
-  },
-  {
-    id: 88,
-    difficulty: "Easy",
-    question: "A man buys an article for Rs. 100 and sells it for Rs. 115. His profit percentage is:",
-    options: ["12%", "18%", "15%", "10%"],
-    correct: 2,
-    explanation: "Profit = 115 - 100 = 15. P% = (15/100) x 100 = 15%."
-  },
-  {
-    id: 89,
-    difficulty: "Medium",
-    question: "A dealer marks an article 60% above cost price and allows two successive discounts of 20% and 10%. His profit or loss percentage is:",
-    options: ["15.2% profit", "12% loss", "15.2% loss", "12% profit"],
-    correct: 0,
-    explanation: "SP factor = 1.6 x 0.8 x 0.9 = 1.152. Profit% = 15.2%."
-  },
-  {
-    id: 90,
-    difficulty: "Medium",
-    question: "A, B, and C invest in ratio 3:5:7. If C's share of profit is Rs. 1400, find the total profit.",
-    options: ["Rs. 2800", "Rs. 3500", "Rs. 2100", "Rs. 3000"],
-    correct: 3,
-    explanation: "C's ratio = 7/15 of total. 7/15 x Total = 1400. Total = 1400 x 15/7 = Rs. 3000."
-  },
-  {
-    id: 91,
-    difficulty: "Medium",
-    question: "The cost price of an article is Rs. 500. After allowing a discount of 10% on the marked price, a trader still earns 35% profit. The marked price is:",
-    options: ["Rs. 700", "Rs. 750", "Rs. 800", "Rs. 675"],
-    correct: 1,
-    explanation: "SP = 500 x 1.35 = 675. MP x 0.9 = 675. MP = 675/0.9 = Rs. 750."
-  },
-  {
-    id: 92,
-    difficulty: "Easy",
-    question: "An article costing Rs. 200 is sold at 30% profit. Find the selling price.",
-    options: ["Rs. 240", "Rs. 270", "Rs. 260", "Rs. 230"],
-    correct: 2,
-    explanation: "SP = 200 x 130/100 = Rs. 260."
-  },
-  {
-    id: 93,
-    difficulty: "Medium",
-    question: "A shopkeeper buys 80 articles for Rs. 40 each and sells them at Rs. 50 each. But 10 articles were damaged and could not be sold. Find his overall profit percentage.",
-    options: ["12.5%", "9.375%", "15%", "10%"],
-    correct: 1,
-    explanation: "Total CP = 80 x 40 = 3200. SP = 70 x 50 = 3500. Profit = 300. P% = (300/3200) x 100 = 9.375%."
-  },
-  {
-    id: 94,
-    difficulty: "Medium",
-    question: "A sells goods to B at 10% profit. B sells to C at 20% profit. If A's cost price is Rs. 500, what does C pay?",
-    options: ["Rs. 650", "Rs. 660", "Rs. 680", "Rs. 700"],
-    correct: 1,
-    explanation: "B's CP = 500 x 1.1 = 550. C's price = 550 x 1.2 = Rs. 660."
-  },
-  {
-    id: 95,
-    difficulty: "Medium",
-    question: "A shopkeeper earns 25% profit after giving 10% discount on the marked price. The ratio of marked price to cost price is:",
-    options: ["25:18", "28:19", "25:16", "5:4"],
-    correct: 0,
-    explanation: "SP = MP x 0.9 = CP x 1.25. MP/CP = 1.25/0.9 = 125/90 = 25/18. Ratio = 25:18."
-  },
-  {
-    id: 96,
-    difficulty: "Medium",
-    question: "A man sold goods for Rs. 2340 and his loss was 10%. What was the cost price?",
-    options: ["Rs. 2500", "Rs. 2600", "Rs. 2700", "Rs. 2800"],
-    correct: 1,
-    explanation: "CP = 2340 x 100/90 = Rs. 2600."
-  },
-  {
-    id: 97,
-    difficulty: "Medium",
-    question: "A man sells an article at 5% profit. If he had sold it for Rs. 15 more, his profit would have been 8%. Find the cost price.",
-    options: ["Rs. 500", "Rs. 550", "Rs. 400", "Rs. 600"],
-    correct: 0,
-    explanation: "3% of CP = 15. CP = 15/0.03 = Rs. 500."
-  },
-  {
-    id: 98,
-    difficulty: "Medium",
-    question: "A shopkeeper marks goods 50% above cost and gives 30% discount. What is his profit or loss percentage?",
-    options: ["5% profit", "10% loss", "5% loss", "10% profit"],
-    correct: 0,
-    explanation: "SP factor = 1.5 x 0.7 = 1.05. Profit% = 5%."
-  },
-  {
-    id: 99,
-    difficulty: "Easy",
-    question: "If the selling price is doubled, the profit triples. What is the ratio of cost price to profit?",
-    options: ["1:1", "2:1", "3:1", "1:2"],
-    correct: 0,
-    explanation: "Let CP = C, SP = S, P = S - C. New profit = 2S - C = 3P = 3(S-C). Solving: 2S - C = 3S - 3C, so 2C = S. Thus P = S - C = C. Ratio of CP to Profit = C:C = 1:1."
-  },
-  {
-    id: 100,
-    difficulty: "Medium",
-    question: "A person buys 100 items at Rs. 50 each. He wants at least 20% profit on total investment. If 20 items are unsaleable, at what minimum price per item must he sell the remaining?",
-    options: ["Rs. 75", "Rs. 80", "Rs. 70", "Rs. 65"],
-    correct: 0,
-    explanation: "Total CP = 100 x 50 = 5000. Required SP total = 5000 x 1.2 = 6000. Items to sell = 80. SP per item = 6000/80 = Rs. 75."
+export const practiceQuestions = [
+  {
+    "id": 1,
+    "question": "Sohan sells sugar at the cost price but uses false weights, thus gaining 28% profit. How many grams of sugar is he giving for 3.2 kg of sugar?",
+    "options": [
+      "1500",
+      "1900",
+      "2200",
+      "2500"
+    ],
+    "correct": 3,
+    "answer": "2500",
+    "solution": "28% = 7/25, so if CP of the sugar given is 25 units, SP is 32 units.\nSince he charges cost price, 32 units correspond to the claimed 3.2 kg = 3200 g.\n1 unit = 100 g.\nActual sugar given = 25 units = 2500 g.",
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1"
+  },
+  {
+    "id": 2,
+    "question": "The difference between a discount of 27% and two successive discounts of 20% and 10% on a certain bill was ₹56. Find the amount of the bill.",
+    "options": [
+      "₹1,866",
+      "₹5,500",
+      "₹5,600",
+      "₹1,120"
+    ],
+    "correct": 2,
+    "answer": "₹5,600",
+    "solution": "Successive discounts of 20% and 10% = 20 + 10 - (20 × 10)/100 = 28%.\nDifference from the single 27% discount = 1%.\n1% of bill = ₹56.\nBill = 56 × 100 = ₹5,600.",
+    "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1"
+  },
+  {
+    "id": 3,
+    "question": "Two offers were being made to Swaroop for a watch with a marked price of ₹1,600. Either two successive discounts of 20%, or two discounts of 30% and 10% after each other is offered. If Swaroop opted for the better plan over the other, how much more must he have saved?",
+    "options": [
+      "₹35",
+      "₹16",
+      "₹30",
+      "₹22"
+    ],
+    "correct": 1,
+    "answer": "₹16",
+    "solution": "Two successive 20% discounts = 20 + 20 - 4 = 36%, price = 0.64 × 1600 = 1024.\nDiscounts of 30% and 10% = 30 + 10 - 3 = 37%, price = 0.63 × 1600 = 1008.\nSaving by choosing the better plan = 1024 - 1008 = ₹16.",
+    "exam": "CHSL - 2 July 2024 - Shift 4"
+  },
+  {
+    "id": 4,
+    "question": "A shopkeeper decides to raise the marked price of an article by 40%. How much percentage discount should he allow to be able to sell the article at the original marked price?",
+    "options": [
+      "26 3/7 %",
+      "24 3/7 %",
+      "31 2/7 %",
+      "28 4/7 %"
+    ],
+    "correct": 3,
+    "answer": "28 4/7 %",
+    "solution": "Let the original marked price = 100.\nRaised marked price = 100 × 1.4 = 140.\nTo sell at the original marked price, SP = 100, so discount = 140 - 100 = 40.\nDiscount % = 40/140 × 100 = 200/7 = 28 4/7%.",
+    "exam": "CHSL - 1 July 2024 - Shift 1"
+  },
+  {
+    "id": 5,
+    "question": "A shopkeeper marks up the price of the oil by 40% and uses a faulty machine which measures 15% less. If the shopkeeper gives a discount of 32%, the profit/loss percentage is:",
+    "options": [
+      "15% Loss",
+      "25% Profit",
+      "18% Loss",
+      "12% Profit"
+    ],
+    "correct": 3,
+    "answer": "12% Profit",
+    "solution": "Let CP = 100, so MP = 140.\nDiscount 32%: SP = 140 × 0.68 = 95.2.\nFaulty machine gives only 85% quantity, so the real cost of goods sold = 85.\nProfit = 95.2 - 85 = 10.2.\nProfit % = 10.2/85 × 100 = 12%.",
+    "exam": "CHSL - 1 July 2024 - Shift 1"
+  },
+  {
+    "id": 6,
+    "question": "Ravi sells his goods at a 25% loss on cost price but uses 45% less weight. What is his percentage profit or loss?",
+    "options": [
+      "Profit, 47 9/10 %",
+      "Loss, 36 4/11 %",
+      "Loss, 47 9/10 %",
+      "Profit, 36 4/11 %"
+    ],
+    "correct": 3,
+    "answer": "Profit, 36 4/11 %",
+    "solution": "Let CP of 1000 kg = 1000 units; SP is 75% of CP = 750 units.\nFalse weight 45% less: he actually gives 550 kg, costing 550 units.\nProfit = 750 - 550 = 200 units.\nProfit % = 200/550 × 100 = 400/11 = 36 4/11%.",
+    "exam": "CHSL - 1 July 2024 - Shift 2"
+  },
+  {
+    "id": 7,
+    "question": "If the selling price of 100 pens is equal to the cost price of 140 pens, find the profit percentage.",
+    "options": [
+      "30%",
+      "45%",
+      "40%",
+      "36%"
+    ],
+    "correct": 2,
+    "answer": "40%",
+    "solution": "Let CP of one pen = X, SP of one pen = Y.\nSP of 100 pens = CP of 140 pens: 100Y = 140X, so Y = 7X/5.\nProfit per pen = 7X/5 - X = 2X/5.\nProfit % = (2X/5) ÷ X × 100 = 40%.",
+    "exam": "CHSL - 1 July 2024 - Shift 3"
+  },
+  {
+    "id": 8,
+    "question": "A shopkeeper gives a 10% discount and still earns 10% profit. The marked price of the item is how many times (correct to 2 decimal places) the cost price?",
+    "options": [
+      "1.28",
+      "1.24",
+      "1.22",
+      "1.20"
+    ],
+    "correct": 2,
+    "answer": "1.22",
+    "solution": "Let CP = x and MP = y.\n10% discount: SP = 0.9y.\n10% profit: SP = 1.1x.\n0.9y = 1.1x, so y/x = 11/9 ≈ 1.22.",
+    "exam": "CHSL - 1 July 2024 - Shift 3"
+  },
+  {
+    "id": 9,
+    "question": "If the selling price of 40 articles is equal to the cost price of 50 articles, then the percentage gain is:",
+    "options": [
+      "25%",
+      "20%",
+      "30%",
+      "35%"
+    ],
+    "correct": 0,
+    "answer": "25%",
+    "solution": "Let CP of 1 article = 1 and SP of 1 article = x.\nCP of 50 = SP of 40: 50 = 40x, so x = 1.25.\nProfit % = (1.25 - 1)/1 × 100 = 25%.",
+    "exam": "CHSL - 1 July 2024 - Shift 4"
+  },
+  {
+    "id": 10,
+    "question": "A grocer purchased 10 kg of rice for ₹700. He spends some amount on transportation and then sells it for ₹1,400. If the percentage of profit made by the grocer is 30%, then what is the amount (in ₹) he spends on transportation? (Round off to the nearest integer)",
+    "options": [
+      "300",
+      "380",
+      "377",
+      "350"
+    ],
+    "correct": 2,
+    "answer": "377",
+    "solution": "Let transport cost = x; total CP = 700 + x.\n30% profit: 1400 = 1.3(700 + x).\n700 + x = 1400/1.3 = 1076.92.\nx = 376.92 ≈ ₹377.",
+    "exam": "CPO - 27 Jun 2024 - Shift 3"
+  },
+  {
+    "id": 11,
+    "question": "A doll is marked for ₹2,500. A customer pays ₹1,800 for it. If the customer got a series of two discounts and the rate of the first discount is 10%, then the rate of the second discount is:",
+    "options": [
+      "15%",
+      "25%",
+      "18%",
+      "20%"
+    ],
+    "correct": 3,
+    "answer": "20%",
+    "solution": "Price after first 10% discount = 2500 × 0.9 = 2250.\nCustomer pays 1800, so second discount = 2250 - 1800 = 450.\nSecond discount % = 450/2250 × 100 = 20%.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 12,
+    "question": "The marked price of an article is 35% more than its cost price. If a discount of 15% is given, what will be the profit percentage?",
+    "options": [
+      "12 3/4 %",
+      "10 1/4 %",
+      "14 3/4 %",
+      "13 2/3 %"
+    ],
+    "correct": 2,
+    "answer": "14 3/4 %",
+    "solution": "Let CP = x; MP = 1.35x.\nAfter 15% discount, SP = 1.35x × 0.85 = 1.1475x.\nProfit % = (1.1475x - x)/x × 100 = 14.75% = 14 3/4%.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 13,
+    "question": "A merchant bought two watches for ₹9,000 each. He sold one watch at a loss of 10%. At what price (in ₹) should he sell the other watch to earn a profit of 18% overall?",
+    "options": [
+      "14,310",
+      "14130",
+      "13410",
+      "13140"
+    ],
+    "correct": 3,
+    "answer": "13140",
+    "solution": "Total CP of two watches = 2 × 9000 = 18000.\nFirst watch sold at 10% loss: SP = 8100.\nRequired total SP for 18% profit = 18000 × 1.18 = 21240.\nSP of second watch = 21240 - 8100 = Rs. 13140.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 14,
+    "question": "A dishonest dealer sells his goods at 20% loss on the cost price but uses a faulty weight that weighs 25% less. His profit or loss percentage (rounded off to 2 decimal places) is:",
+    "options": [
+      "6.67%, profit",
+      "3.33%, profit",
+      "3.33%, loss",
+      "6.67%, loss"
+    ],
+    "correct": 0,
+    "answer": "6.67%, profit",
+    "solution": "Selling at 20% loss: SP = 80% of the price of goods given.\nWeight 25% less: goods given cost 75% of what is charged for.\nSP : CP = 80 : 75 = 16 : 15.\nProfit % = 1/15 × 100 = 6.67% (profit).",
+    "exam": "CPO - 27 Jun 2024 - Shift 3"
+  },
+  {
+    "id": 15,
+    "question": "Aarav owns a watch worth ₹10,000. He sells it to Bhavin at a profit of 15%. After some days, Bhavin sells it back to Aarav at 15% loss. Find the percentage profit or loss faced by Aarav.",
+    "options": [
+      "17.25% loss",
+      "18.75% loss",
+      "18.25% profit",
+      "17.25% profit"
+    ],
+    "correct": 3,
+    "answer": "17.25% profit",
+    "solution": "Aarav sells to Bhavin at 15% profit: 10000 × 1.15 = 11500, profit 1500.\nBhavin sells back at 15% loss: 11500 × 0.85 = 9775.\nAarav gains 10000 - 9775 = 225 on getting the watch back.\nTotal profit = 1500 + 225 = 1725.\nProfit % = 1725/10000 × 100 = 17.25%.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 16,
+    "question": "The cost price of 36 articles is the same as the selling price of N articles. If the profit is 20%, then the value of N is:",
+    "options": [
+      "40",
+      "30",
+      "25",
+      "42"
+    ],
+    "correct": 1,
+    "answer": "30",
+    "solution": "Let CP of 1 article = 1; with 20% profit SP of 1 article = 1.2.\nCP of 36 articles = SP of N articles: 36 = 1.2N.\nN = 36/1.2 = 30.",
+    "exam": "CPO - 27 Jun 2024 - Shift 1"
+  },
+  {
+    "id": 17,
+    "question": "A dishonest dealer professes to sell his goods at cost price but uses a false weight of 950 grams instead of 1 kilogram. His gain percentage is:",
+    "options": [
+      "6 5/19 %",
+      "7 5/19 %",
+      "4 5/19",
+      "5 5/19 %"
+    ],
+    "correct": 3,
+    "answer": "5 5/19 %",
+    "solution": "He charges for 1000 g but gives 950 g.\nSP : CP = 1000 : 950.\nGain % = 50/950 × 100 = 100/19 = 5 5/19%.",
+    "exam": "CPO - 28 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 18,
+    "question": "On the tag price, a seller offers a 10% discount and a cashback of ₹250. He still earns 10% profit. If the cost price is ₹1,200, then the tag price (rounded off to 2 decimal places) is ₹______.",
+    "options": [
+      "1774.44",
+      "1777.44",
+      "1744.44",
+      "1447.44"
+    ],
+    "correct": 2,
+    "answer": "1744.44",
+    "solution": "Let tag price = x; CP = 1200.\nProfit of 10% on CP = 120, so SP = 1320.\nSP = 0.9x - 250 = 1320, so 0.9x = 1570.\nx = 1570/0.9 = ₹1744.44.",
+    "exam": "CPO - 28 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 19,
+    "question": "The marked price of an article is Rs. 9900. If a discount of 25 percent is given, then what is the selling price of the article?",
+    "options": [
+      "Rs. 7425",
+      "Rs. 7555",
+      "Rs. 7825",
+      "Rs. 7215"
+    ],
+    "correct": 0,
+    "answer": "Rs. 7425",
+    "solution": "MP = 9900, discount = 25%.\nDiscount = 0.25 × 9900 = 2475.\nSP = 9900 - 2475 = Rs. 7425.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 20,
+    "question": "The selling price of a table is Rs. 7686. If the profit percentage is 22 percent, then what is the cost price of the table?",
+    "options": [
+      "Rs. 6400",
+      "Rs. 6500",
+      "Rs. 6000",
+      "Rs. 6300"
+    ],
+    "correct": 3,
+    "answer": "Rs. 6300",
+    "solution": "Let CP = x; profit 22% so SP = 1.22x.\n1.22x = 7686.\nx = 7686/1.22 = Rs. 6300.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 21,
+    "question": "A person sells pencils at a profit of 30 percent. If he reduces its selling price by Rs. 200, then he suffers a loss of 10 percent. What was the initial selling price of the pencil?",
+    "options": [
+      "Rs. 550",
+      "Rs. 650",
+      "Rs. 600",
+      "Rs. 700"
+    ],
+    "correct": 1,
+    "answer": "Rs. 650",
+    "solution": "Let CP = y.\nSP at 30% profit = 1.3y; SP at 10% loss = 0.9y.\nDifference: 1.3y - 0.9y = 0.4y = 200, so y = 500.\nInitial SP = 1.3 × 500 = Rs. 650.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 22,
+    "question": "After a discount of 25 percent an article is sold for Rs. 5550. What is the marked price of the article?",
+    "options": [
+      "Rs. 7500",
+      "Rs. 7200",
+      "Rs. 7000",
+      "Rs. 7400"
+    ],
+    "correct": 3,
+    "answer": "Rs. 7400",
+    "solution": "After 25% discount, SP = 75% of MP.\n0.75 × MP = 5550.\nMP = 5550 × 4/3 = Rs. 7400.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 23,
+    "question": "Saurabh purchased a ring at 26% less than the marked price and sold it at 10% more than the marked price. Find the approximate profit earned by him.",
+    "options": [
+      "48.6%",
+      "45.2%",
+      "46.7%",
+      "49.9%"
+    ],
+    "correct": 0,
+    "answer": "48.6%",
+    "solution": "Let MP = x.\nCP = x - 26% of x = 0.74x.\nSP = x + 10% of x = 1.10x.\nProfit = 1.10x - 0.74x = 0.36x.\nProfit % = 0.36/0.74 × 100 ≈ 48.65% ≈ 48.6%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 24,
+    "question": "The cost price of an article is 60 percent of the marked price. What will be the profit percentage after allowing a discount of 4 percent on the marked price?",
+    "options": [
+      "50 percent",
+      "40 percent",
+      "30 percent",
+      "60 percent"
+    ],
+    "correct": 3,
+    "answer": "60 percent",
+    "solution": "Let MP = x; CP = 60% of MP = 0.6x.\n4% discount: SP = 0.96x.\nProfit = 0.96x - 0.6x = 0.36x.\nProfit % = 0.36x/0.6x × 100 = 60%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 25,
+    "question": "Cost price of an article is Rs. 440. If the profit percentage is 18 percent, then what is the profit?",
+    "options": [
+      "Rs. 82.5",
+      "Rs. 78.2",
+      "Rs. 75.6",
+      "Rs. 79.2"
+    ],
+    "correct": 3,
+    "answer": "Rs. 79.2",
+    "solution": "CP = Rs. 440, profit % = 18.\nProfit = 18% of 440 = 0.18 × 440 = Rs. 79.2.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 26,
+    "question": "By selling an article for ₹2352, one gains ₹752. What is the gain percent?",
+    "options": [
+      "41%",
+      "47%",
+      "33%",
+      "35%"
+    ],
+    "correct": 1,
+    "answer": "47%",
+    "solution": "CP = SP - gain = 2352 - 752 = 1600.\nProfit % = 752/1600 × 100 = 47%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 27,
+    "question": "The cost of manufacture of a tape recorder is ₹3500. The manufacturer fixes the marked price 30% above the cost price and allows a discount in such as to get a profit of 5%. Find the discount percentage.",
+    "options": [
+      "17.5%",
+      "19.23%",
+      "15.14%",
+      "21.15%"
+    ],
+    "correct": 1,
+    "answer": "19.23%",
+    "solution": "CP = 3500; MP = 3500 × 1.3 = 4550.\nFor 5% profit, SP = 3500 × 1.05 = 3675.\nDiscount = 4550 - 3675 = 875.\nDiscount % = 875/4550 × 100 ≈ 19.23%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 28,
+    "question": "If the ratio of marked price and selling price of an article is 3: 2, then what is the discount percentage?",
+    "options": [
+      "100 percent",
+      "33.33 percent",
+      "50 percent",
+      "75 percent"
+    ],
+    "correct": 1,
+    "answer": "33.33 percent",
+    "solution": "MP : SP = 3 : 2, so take MP = 3x, SP = 2x.\nDiscount = 3x - 2x = x.\nDiscount % = x/3x × 100 = 33.33%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 29,
+    "question": "Ankit sells a chair at a loss of 25 percent. If he sells it for Rs. 900 more, then he earns a profit of 5 percent. What should be the selling price of the chair to earn a profit of 40 percent?",
+    "options": [
+      "Rs. 4500",
+      "Rs. 4800",
+      "Rs. 4000",
+      "Rs. 4200"
+    ],
+    "correct": 3,
+    "answer": "Rs. 4200",
+    "solution": "Let CP = x; SP at 25% loss = 0.75x.\nSelling for 900 more gives 5% profit: 0.75x + 900 = 1.05x.\n0.3x = 900, so x = 3000.\nSP for 40% profit = 1.4 × 3000 = Rs. 4200.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 30,
+    "question": "If price of papaya is increased by 40 percent, then by what percentage consumption of papaya should be decreased so that the expenditure incurred on papaya gets decreased by 10 percent?",
+    "options": [
+      "32.7 percent",
+      "35.7 percent",
+      "36.7 percent",
+      "38.7 percent"
+    ],
+    "correct": 1,
+    "answer": "35.7 percent",
+    "solution": "Let price = 100 and consumption = 1, so expenditure = 100.\nNew price = 140; target expenditure = 90 (10% less).\nNew consumption = 90/140 of the original.\nDecrease = (140 - 90)/140 × 100 = 50/140 × 100 ≈ 35.7%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 31,
+    "question": "If a trader marks the price of an article 50 percent more than the cost price and allows a discount of 30 percent, then what is his profit percentage?",
+    "options": [
+      "15 percent",
+      "5 percent",
+      "10 percent",
+      "8 percent"
+    ],
+    "correct": 1,
+    "answer": "5 percent",
+    "solution": "Let CP = 100; MP is 50% more = 150.\n30% discount: SP = 150 × 0.7 = 105.\nProfit % = (105 - 100)/100 × 100 = 5%.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 32,
+    "question": "A chair is bought for Rs. 1500 and is sold at 25 percent loss. What is the selling price of the chair?",
+    "options": [
+      "Rs. 1225",
+      "Rs. 1250",
+      "Rs. 1175",
+      "Rs. 1125"
+    ],
+    "correct": 3,
+    "answer": "Rs. 1125",
+    "solution": "CP = 1500, loss = 25%.\nSP = 1500 × 75/100 = Rs. 1125.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 33,
+    "question": "A shopkeeper allows a discount of 18% on the marked price of an article such that the selling price is Rs. 574. Find the marked price of the article.",
+    "options": [
+      "Rs. 850",
+      "Rs. 780",
+      "Rs. 840",
+      "Rs. 700"
+    ],
+    "correct": 3,
+    "answer": "Rs. 700",
+    "solution": "Let MP = x; discount 18%, so SP = 0.82x.\n0.82x = 574.\nx = 574/0.82 = Rs. 700.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 34,
+    "question": "P sells a laptop to Q at a profit of 50 percent and Q sells it to R at a profit of 60 percent. What is the ratio of cost prices of P and R?",
+    "options": [
+      "12 : 13",
+      "12 : 17",
+      "5 : 12",
+      "13 : 5"
+    ],
+    "correct": 2,
+    "answer": "5 : 12",
+    "solution": "P sells to Q at 50% profit: Q's cost = 1.5 × P's cost.\nQ sells to R at 60% profit: R's cost = 1.6 × Q's cost.\nR's cost = 1.5 × 1.6 × P's cost = 2.4 × P's cost.\nP's cost : R's cost = 1 : 2.4 = 5 : 12.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 35,
+    "question": "On selling a book at 16/25 of the marked price there is a loss. What will be the ratio of marked price and selling price of the book?",
+    "options": [
+      "16 : 15",
+      "8 : 3",
+      "25 : 16",
+      "3 : 8"
+    ],
+    "correct": 2,
+    "answer": "25 : 16",
+    "solution": "SP = 16/25 of MP.\nMP/SP = 25/16.\nMP : SP = 25 : 16.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 36,
+    "question": "If 70 percent of total articles are sold at a profit of 20 percent and remaining articles are sold at a loss of 10 percent, then what will be the overall profit percentage?",
+    "options": [
+      "15 percent",
+      "11 percent",
+      "12 percent",
+      "8 percent"
+    ],
+    "correct": 1,
+    "answer": "11 percent",
+    "solution": "Let there be x articles each costing y; total CP = xy.\n70% sold at 20% profit: SP = 0.7x × 1.2y = 0.84xy.\n30% sold at 10% loss: SP = 0.3x × 0.9y = 0.27xy.\nTotal SP = 1.11xy, profit = 0.11xy.\nProfit % = 0.11xy/xy × 100 = 11%.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 37,
+    "question": "The selling price of an article is Rs. 1690. If discount of 35 percent is given, then what will be the marked price of the article?",
+    "options": [
+      "2800",
+      "2600",
+      "2500",
+      "2700"
+    ],
+    "correct": 1,
+    "answer": "2600",
+    "solution": "Discount 35%, so SP = 0.65 × MP.\n0.65 × MP = 1690.\nMP = 1690/0.65 = Rs. 2600.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 38,
+    "question": "A man buys 35 pens for a rupee. How many pens should he sell for a rupee to earn a profit of 40 percent?",
+    "options": [
+      "34",
+      "25",
+      "27",
+      "37"
+    ],
+    "correct": 1,
+    "answer": "25",
+    "solution": "CP per pen = 1/35 rupee.\nFor 40% profit, SP per pen = 1.4/35 = 1/25 rupee.\nPens sold for Re 1 = 1 ÷ (1/25) = 25.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 39,
+    "question": "A bike is sold for ₹87,500 by allowing a discount of 44% on its marked price. The marked price (in ₹) of the bike is:",
+    "options": [
+      "1,56,100",
+      "1,58,225",
+      "1,56,250",
+      "1,55,500"
+    ],
+    "correct": 2,
+    "answer": "1,56,250",
+    "solution": "SP = Rs 87500, discount = 44%.\nSP is (100 - 44)% = 56% of MP.\nMP = 87500 ÷ 0.56 = Rs 1,56,250.",
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1"
+  },
+  {
+    "id": 40,
+    "question": "A man buys a machine for Rs.5,000. After one year, he sells it for Rs.6000. After two years, again he buys the same machine at Rs.8,000 and sells it for Rs.10,000. Find his overall profit percentage for both the transactions.",
+    "options": [
+      "20.23%",
+      "23.08%",
+      "18.75%",
+      "15.23%"
+    ],
+    "correct": 1,
+    "answer": "23.08%",
+    "solution": "First sale: CP 5000, SP 6000, profit = 1000.\nSecond sale: CP 8000, SP 10000, profit = 2000.\nTotal profit = 3000 on total CP = 13000.\nOverall profit % = 3000/13000 × 100 = 300/13 ≈ 23.08%.",
+    "exam": "CGL Tier II - 2 March 2023 - Shift 1"
+  },
+  {
+    "id": 41,
+    "question": "The cost of 3 kg of rice is ₹180. The cost of 8 kg of rice is equal to that of 5 kg of pulse. The cost of 15 kg of pulses is equal to that of 2 kg of tea. The cost of 3 kg of tea is equal to that of 6 kg of walnuts. What is the cost (in ₹) of 10 kg of walnuts?",
+    "options": [
+      "2400",
+      "3200",
+      "2800",
+      "3600"
+    ],
+    "correct": 3,
+    "answer": "3600",
+    "solution": "Chain the equalities: 8 kg rice = 5 kg pulse, 15 kg pulse = 2 kg tea, 3 kg tea = 6 kg walnuts.\nScaling: 72 kg rice = 45 kg pulse = 6 kg tea = 12 kg walnuts.\nRice costs Rs 180 per 3 kg = Rs 60/kg, so 72 kg rice = Rs 4320.\n12 kg walnuts = Rs 4320, so 1 kg walnuts = Rs 360.\n10 kg walnuts = 360 × 10 = Rs 3600.",
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1"
+  },
+  {
+    "id": 42,
+    "question": "Find the single equivalent discount for successive discounts of 12%, 18% and 25% on the marked price of a car",
+    "options": [
+      "35.28%",
+      "42.65%",
+      "40.25%",
+      "45.88%"
+    ],
+    "correct": 3,
+    "answer": "45.88%",
+    "solution": "Two successive discounts x and y equal x + y - xy/100.\n12% and 18%: 12 + 18 - 216/100 = 27.84%.\n27.84% and 25%: 27.84 + 25 - (27.84 × 25)/100 = 52.84 - 6.96 = 45.88%.",
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1"
+  },
+  {
+    "id": 43,
+    "question": "Products pass successively through the hands of three traders and each of them sells his goods at a profit of 30% of his cost price. If the last trader sold the products for Rs.300, then how much did the first trader pay for them?",
+    "options": [
+      "Rs.330.55 (approx)",
+      "Rs.136.55 (approx)",
+      "Rs.240.55 (approx)",
+      "Rs.137.55 (approx)"
+    ],
+    "correct": 1,
+    "answer": "Rs.136.55 (approx)",
+    "solution": "Let the first trader pay x.\nEach of the three sales adds 30%, so x × (13/10)³ = 300.\n(13/10)³ = 2197/1000.\nx = 300 × 1000/2197 = 300000/2197 ≈ Rs 136.55.",
+    "exam": "CGL Tier II - 3 March 2023 - Shift 1"
+  },
+  {
+    "id": 44,
+    "question": "At a clearance sale, a shopkeeper gives 45% discount. If a customer paid ₹330 during the sale, then what is the marked price of that shirt ?",
+    "options": [
+      "₹550",
+      "₹600",
+      "₹500",
+      "₹650"
+    ],
+    "correct": 1,
+    "answer": "₹600",
+    "solution": "Discount = 45%, customer pays SP = Rs 330.\nSP = 55% of MP.\nMP = 330 × 100/55 = Rs 600.",
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1"
+  },
+  {
+    "id": 45,
+    "question": "If two LED TVs and one mobile phone cost ₹31,000, while two mobile phones and one LED TV cost ₹35,000, then the value of one mobile phone is:",
+    "options": [
+      "Rs. 13,500",
+      "Rs.12,500",
+      "Rs.13,000",
+      "Rs.12,000"
+    ],
+    "correct": 2,
+    "answer": "Rs.13,000",
+    "solution": "2 LED + 1 Mobile = 31000 ...(1)\n1 LED + 2 Mobile = 35000 ...(2)\nDouble (2): 2 LED + 4 Mobile = 70000.\nSubtract (1): 3 Mobile = 39000.\n1 Mobile = Rs 13000.",
+    "exam": "CGL Tier II - 7 March 2023 - Shift 1"
+  },
+  {
+    "id": 46,
+    "question": "A dishonest dealer marks up his goods by 50% and then gives a discount of 20% on the marked price. Apart from this, he uses a faulty balance which reads 1kg for 900 gm. What is his net profit percentage (rounded off to the nearest integer)?",
+    "options": [
+      "24",
+      "27",
+      "36",
+      "33"
+    ],
+    "correct": 3,
+    "answer": "33",
+    "solution": "Write each effect as a CP : SP style ratio.\nMark-up 50%: 2 : 3. Discount 20%: 5 : 4. Faulty balance (900 g for 1 kg): 900 : 1000.\nCombined: (2 × 5 × 900) : (3 × 4 × 1000) = 9000 : 12000 = 3 : 4.\nNet profit % = 1/3 × 100 ≈ 33.33% (printed as 33).",
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1"
+  },
+  {
+    "id": 47,
+    "question": "Successive discounts of 10% and 10% are equivalent to a single discount of:",
+    "options": [
+      "18%",
+      "19%",
+      "20%",
+      "21%"
+    ],
+    "correct": 1,
+    "answer": "19%",
+    "solution": "Successive discounts x and y equal x + y - xy/100.\nWith 10% and 10%: 10 + 10 - 100/100 = 20 - 1 = 19%.",
+    "exam": "CGL Tier II - 6 March 2023 - Shift 1"
+  },
+  {
+    "id": 48,
+    "question": "B purchased 15 kg apples at the rate of ₹180 per kg from a wholesaler who uses a weight of 950 grams for the kg weight. B sold all these apples at ₹180 per kg but used a weight of 750 grams for the kg weight. Find the percentage profit earned by B in the transaction (correct to 2 places of decimal).",
+    "options": [
+      "22.55%",
+      "25.75",
+      "33.33%",
+      "26.67%"
+    ],
+    "correct": 3,
+    "answer": "26.67%",
+    "solution": "Combine the buying and selling weight effects as ratios.\nSP/CP = (950/1000) × (1000/750) = 950/750 = 95/75 ≈ 1.2667.\nProfit % = (1.2667 - 1) × 100 ≈ 26.67%.",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 49,
+    "question": "A merchant fixes the sale price of his goods at 42% above the cost price. He sells his goods at a 15% discount marked price. His percentage of profit (rounded off to the nearest integer) is:",
+    "options": [
+      "21%",
+      "42%",
+      "35%",
+      "27%"
+    ],
+    "correct": 0,
+    "answer": "21%",
+    "solution": "Let CP = 100; MP is 42% higher = 142.\nDiscount 15%: SP = 0.85 × 142 = 120.7.\nProfit = 120.7 - 100 = 20.7.\nProfit % = 20.7% ≈ 21%.",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 50,
+    "question": "A table was bought for ₹3,000 and sold for ₹3,200. Find the gain or loss in terms of money.",
+    "options": [
+      "Gain ₹200",
+      "Loss ₹200",
+      "Gain ₹100",
+      "Loss ₹150"
+    ],
+    "correct": 0,
+    "answer": "Gain ₹200",
+    "solution": "CP = Rs 3000, SP = Rs 3200.\nSP > CP, so it is a gain.\nGain = 3200 - 3000 = Rs 200.",
+    "exam": "CGL - 17 July 2023 - Shift 3"
+  },
+  {
+    "id": 51,
+    "question": "After allowing a discount of 15%, the value of a washing machine is ₹29,750. If no discount is allowed, then the shopkeeper gains 12%. The cost price of the washing machine is:",
+    "options": [
+      "Rs.31,250",
+      "Rs.31,500",
+      "Rs.31,750",
+      "Rs.32,000"
+    ],
+    "correct": 0,
+    "answer": "Rs.31,250",
+    "solution": "SP = Rs 29750 after 15% discount, so 85% of MP = 29750.\nMP = 29750 ÷ 0.85 = Rs 35000.\nWith no discount, SP = MP = 35000 and gain is 12%.\nCP = 35000 × 100/112 = Rs 31250.",
+    "exam": "CGL - 17 July 2023 - Shift 3"
+  },
+  {
+    "id": 52,
+    "question": "If the selling price of an article is doubled, then the profit becomes four times. What was the original profit percentage?",
+    "options": [
+      "75%",
+      "100%",
+      "50%",
+      "25%"
+    ],
+    "correct": 2,
+    "answer": "50%",
+    "solution": "Let SP = S, profit = P, so CP = S - P.\nDoubling SP makes profit 4P: 2S - 4P = S - P (CP unchanged).\nSo S = 3P and CP = 3P - P = 2P.\nProfit % = P/2P × 100 = 50%.",
+    "exam": "CGL - 17 July 2023 - Shift 4"
+  },
+  {
+    "id": 53,
+    "question": "A dealer marks his goods at 20% above the cost price and allows a discount of 15% on the marked price. What is his gain or loss percentage?",
+    "options": [
+      "4% gain",
+      "2% loss",
+      "2% gain",
+      "4% loss"
+    ],
+    "correct": 2,
+    "answer": "2% gain",
+    "solution": "Let CP = 100; MP = 120.\nDiscount 15%: SP = 120 × 85/100 = 102.\nProfit = 102 - 100 = 2.\nProfit % = 2%, a gain.",
+    "exam": "CGL - 17 July 2023 - Shift 4"
+  },
+  {
+    "id": 54,
+    "question": "A seller professes to sell his fruits at cost price but still gains 5 5/19 %. How much does he give for 1 kg?",
+    "options": [
+      "905 gm",
+      "5 gm",
+      "900 gm",
+      "950 gm"
+    ],
+    "correct": 3,
+    "answer": "950 gm",
+    "solution": "The dealer charges the 1000 g price (Rs 1000) but gives only x g.\nGain % = (1000 - x)/x × 100 = 100/19.\nSo (1000 - x)/x = 1/19, giving 19000 - 19x = x.\n20x = 19000, x = 950 g.",
+    "exam": "CGL - 20 July 2023 - Shift 2"
+  },
+  {
+    "id": 55,
+    "question": "A shopkeeper offers three schemes as given below to sell a particular type of product. Which of the following schemes offer(s) the maximum discount percentage?\nA. Buy 6, get 4 free\nB. Buy 5, get 5 free\nC. Two successive discounts of 18% and 24%",
+    "options": [
+      "Only B",
+      "Only B and C",
+      "Only A and C",
+      "Only A"
+    ],
+    "correct": 0,
+    "answer": "Only B",
+    "solution": "Scheme A: 4 free out of 10 = 40% discount.\nScheme B: 5 free out of 10 = 50% discount.\nScheme C: successive 18% and 24% = 18 + 24 - 432/100 = 37.68%.\nThe largest discount is in Scheme B only.",
+    "exam": "CGL - 20 July 2023 - Shift 2"
+  },
+  {
+    "id": 56,
+    "question": "A shopkeeper sold a pair of headphones for ₹5,520 at a gain of 20%. What would have been the gain or loss percent if it had been sold for ₹4,370?",
+    "options": [
+      "Gain 15%",
+      "Loss 5%",
+      "Gain 2%",
+      "Loss 10%"
+    ],
+    "correct": 1,
+    "answer": "Loss 5%",
+    "solution": "Selling at Rs 5520 gives 20% gain, so 1.2 × CP = 5520.\nCP = Rs 4600.\nNew SP = Rs 4370, loss = 4600 - 4370 = 230.\nLoss % = 230/4600 × 100 = 5%.",
+    "exam": "CGL - 20 July 2023 - Shift 1"
+  },
+  {
+    "id": 57,
+    "question": "The marked price of a frock is ₹4,500. It is to be sold at ₹2,400 at two successive discounts. If the first discount is 20%, then the second discount will be:",
+    "options": [
+      "40%",
+      "30%",
+      "66 1/3 %",
+      "33 1/3 %"
+    ],
+    "correct": 3,
+    "answer": "33 1/3 %",
+    "solution": "MP = Rs 4500; after 20% discount price = 4500 × 0.8 = 3600.\nFinal SP = Rs 2400, so second discount = 3600 - 2400 = 1200.\nSecond discount % = 1200/3600 × 100 = 33 1/3%.",
+    "exam": "CGL - 20 July 2023 - Shift 1"
+  },
+  {
+    "id": 58,
+    "question": "Adtiya buy 300 mangoes for RS. 1,100. Some of the mangoes are rotten and are thrown away. He sells the remaining mangoes at Rs. 5 each and makes a profit of Rs. 150. Find the percentage of mangoes thrown away.",
+    "options": [
+      "16 1/2 %",
+      "15 2/3 %",
+      "16 2/3 %",
+      "16 1/3 %"
+    ],
+    "correct": 2,
+    "answer": "16 2/3 %",
+    "solution": "300 mangoes cost Rs 1100; let X be rotten.\nRemaining (300 - X) sold at Rs 5 each: SP = 1500 - 5X.\nProfit: 1500 - 5X - 1100 = 150, so 5X = 250, X = 50.\nRotten % = 50/300 × 100 = 16 2/3%.",
+    "exam": "CGL - 19 July 2023 - Shift 4"
+  },
+  {
+    "id": 59,
+    "question": "A dealer marks an article 60% above the cost price and sells it to a customer allowing two successive discounts of 10% and 20% on the marked price. If he gains ₹1,064 in the transaction, the cost price (in ₹) of the article is :",
+    "options": [
+      "8400",
+      "7000",
+      "6300",
+      "7200"
+    ],
+    "correct": 1,
+    "answer": "7000",
+    "solution": "Let CP = 100 units; MP = 160 units.\nAfter 10% and 20% discounts: SP = 160 × 0.9 × 0.8 = 115.2 units.\nGain = 15.2 units = Rs 1064, so 1 unit = Rs 70.\nCP = 100 × 70 = Rs 7000.",
+    "exam": "CGL - 19 July 2023 - Shift 4"
+  },
+  {
+    "id": 60,
+    "question": "The marked price on a book is ₹1,000. In a book fair, it is available for sale with a discount scheme offering two successive discounts of 12% and 8%. What is the final selling price (in ₹) of the book for a customer (rounded off to the nearest integer)?",
+    "options": [
+      "810",
+      "790",
+      "825",
+      "800"
+    ],
+    "correct": 0,
+    "answer": "810",
+    "solution": "Successive 12% and 8% discounts: 12 + 8 - 96/100 = 19.04%.\nSP ≈ 1000 × (1 - 0.1904) = 809.6.\nTo the nearest option, SP ≈ Rs 810.",
+    "exam": "CGL - 18 July 2023 - Shift 4"
+  },
+  {
+    "id": 61,
+    "question": "A and B invested money in a business in the ratio of 7 : 5. If 15% of the total profit goes for charity, and A's share in the profit is Rs.5,950, then what is the total profit?",
+    "options": [
+      "Rs.12,500",
+      "Rs.12,000",
+      "Rs.10,500",
+      "Rs. 11,750"
+    ],
+    "correct": 1,
+    "answer": "Rs.12,000",
+    "solution": "A and B share the distributed profit in 7 : 5; A gets Rs 5950.\nDistributed profit = 5950 × 12/7 = Rs 10200.\nThis is 85% of total profit (15% went to charity).\nTotal profit = 10200 × 100/85 = Rs 12000.",
+    "exam": "CGL - 18 July 2023 - Shift 4"
+  },
+  {
+    "id": 62,
+    "question": "A shopkeeper purchases six small cold drink bottles for ₹100. For how much should he sell one such bottle to get a profit of 20%?",
+    "options": [
+      "₹22",
+      "₹20",
+      "₹21",
+      "₹23"
+    ],
+    "correct": 1,
+    "answer": "₹20",
+    "solution": "6 bottles cost Rs 100; profit wanted = 20%.\nSP of 6 bottles = 100 × 1.2 = Rs 120.\nSP per bottle = 120/6 = Rs 20.",
+    "exam": "CGL - 18 July 2023 - Shift 4"
+  },
+  {
+    "id": 63,
+    "question": "The cost of 50 dozens of bananas is ₹2,400 and the transport cost per banana is ₹0.25. The selling price is ₹10 for a pair of bananas. What is the profit percentage (rounded off up to one decimal place)?",
+    "options": [
+      "14.5%",
+      "17.6%",
+      "15.4%",
+      "16.7%"
+    ],
+    "correct": 1,
+    "answer": "17.6%",
+    "solution": "50 dozen = 600 bananas cost Rs 2400, so Rs 4 each.\nAdd transport Rs 0.25: CP = Rs 4.25 per banana.\nSP = Rs 10 per pair = Rs 5 per banana.\nProfit = 0.75; profit % = 0.75/4.25 × 100 ≈ 17.6%.",
+    "exam": "CGL - 20 July 2023 - Shift 3"
+  },
+  {
+    "id": 64,
+    "question": "A retailer announces a discount of 30% for selling an air-conditioner marked at Rs. 92,000. The cost price of the air-conditioner is 70% below the marked price. He offers a further discount of 20% if the buyer presents his membership card of the retailer's store. The profit of the retailer with the membership card scheme is what percentage of the profit of the retailer without the membership card scheme?",
+    "options": [
+      "62%",
+      "65%",
+      "70%",
+      "74%"
+    ],
+    "correct": 1,
+    "answer": "65%",
+    "solution": "MP = Rs 92000; CP is 70% below MP = 30% of 92000 = Rs 27600.\nWithout card: SP = 70% of 92000 = 64400, profit = 36800.\nWith extra 20% card discount: SP = 64400 × 0.8 = 51520, profit = 23920.\nRequired % = 23920/36800 × 100 = 65%.",
+    "exam": "CGL - 20 July 2023 - Shift 3"
+  },
+  {
+    "id": 65,
+    "question": "A grocer claims that he is selling sugar at ₹48/kg, which costs him ₹50/kg, but he is giving 900 g instead of 1000 g. What will be the approximate percentage profit?",
+    "options": [
+      "7.5%",
+      "5.5%",
+      "8.5%",
+      "6.7%"
+    ],
+    "correct": 3,
+    "answer": "6.7%",
+    "solution": "Sugar costs Rs 50/kg, so 900 g costs Rs 45.\nHe charges Rs 48 for those 900 g.\nProfit = 48 - 45 = 3.\nProfit % = 3/45 × 100 ≈ 6.7%.",
+    "exam": "CGL - 19 July 2023 - Shift 1"
+  },
+  {
+    "id": 66,
+    "question": "A dealer purchased a washing machine for ₹9,000. He allows a discount of 10% on its marked price and still gains 10%. Find the marked price of the machine.",
+    "options": [
+      "₹11,000",
+      "₹12,000",
+      "₹13,000",
+      "₹10,000"
+    ],
+    "correct": 0,
+    "answer": "₹11,000",
+    "solution": "CP = Rs 9000, discount 10%, profit 10%.\nMP/CP = (100 + profit%)/(100 - discount%) = 110/90.\nMP = 9000 × 110/90 = Rs 11000.",
+    "exam": "CGL - 19 July 2023 - Shift 1"
+  },
+  {
+    "id": 67,
+    "question": "The cost price and selling price of rice are the same. Due to a faulty weighing machine, the seller earns a 15% profit. If Rs, x is the cost price of 1000 gm of rice and the machine is changed to show 1000 gm instead of 950 gm, what should be the selling price (in RS) now to get the same percentage of profit?",
+    "options": [
+      "1.0295x",
+      "1.0259x",
+      "1.0925x",
+      "1.0950x"
+    ],
+    "correct": 2,
+    "answer": "1.0925x",
+    "solution": "1000 g of rice costs Rs x; the machine shows 1000 g but gives 950 g.\nCost of 950 g = 0.95x.\nWith 15% profit, SP = 0.95x × 1.15 = 1.0925x.",
+    "exam": "CGL - 20 July 2023 - Shift 4"
+  },
+  {
+    "id": 68,
+    "question": "A dealer's cost price for each fan he would like to sell is ₹2,000. After allowing a discount of 20% on its marked price, he gains 20%. His marked price of the fan is:",
+    "options": [
+      "₹ 5000",
+      "₹ 2500",
+      "₹ 3000",
+      "₹ 4000"
+    ],
+    "correct": 2,
+    "answer": "₹ 3000",
+    "solution": "CP = Rs 2000, gain 20%: SP = 2000 × 1.2 = Rs 2400.\nDiscount 20% on MP, so SP = 80% of MP.\nMP = 2400 × 100/80 = Rs 3000.",
+    "exam": "CGL - 20 July 2023 - Shift 4"
+  },
+  {
+    "id": 69,
+    "question": "The marked price of a geyser is ₹9,400 and the shopkeeper allows a discount 4% on it. Find the selling price of the geyser.",
+    "options": [
+      "₹9,024",
+      "₹9,124",
+      "₹9,324",
+      "₹39,224"
+    ],
+    "correct": 0,
+    "answer": "₹9,024",
+    "solution": "MP = Rs 9400, discount 4%.\nSP = 9400 × 96/100 = Rs 9024.",
+    "exam": "CGL - 19 July 2023 - Shift 3"
+  },
+  {
+    "id": 70,
+    "question": "To earn a 12% profit, a shopkeeper sells a television for Rs. 22,400. What should be the selling price (in) of the television if he wants a double profit?",
+    "options": [
+      "24,000",
+      "24,800",
+      "24,600",
+      "25,000"
+    ],
+    "correct": 1,
+    "answer": "24,800",
+    "solution": "SP of Rs 22400 gives 12% profit, so 112% of CP = 22400.\nCP = 22400 × 100/112 = Rs 20000.\nDouble profit = 24%: new SP = 20000 × 1.24 = Rs 24800.",
+    "exam": "CGL - 21 July 2023 - Shift 2"
+  },
+  {
+    "id": 71,
+    "question": "Three successive discounts of 25% each on the marked price of an item are together equivalent to a single discount (correct up to 2 decimal places) of:",
+    "options": [
+      "62.35%",
+      "60.25%",
+      "56.45%",
+      "57.81%"
+    ],
+    "correct": 3,
+    "answer": "57.81%",
+    "solution": "Combine two discounts with x + y - xy/100.\n25% and 25%: 50 - 625/100 = 43.75%.\n43.75% and 25%: 68.75 - 10.9375 = 57.8125%.\nCheck: 1 - 0.75³ = 1 - 0.421875 = 0.578125.\nSingle discount ≈ 57.81%.",
+    "exam": "CGL - 21 July 2023 - Shift 2"
+  },
+  {
+    "id": 72,
+    "question": "A sold an article to B at 25% profit and B further sold it to C by earning a certain profit. If the cost price of C is 30% more than the cost price of A, then find the profit percentage earned by B.",
+    "options": [
+      "5 1/2 %",
+      "4",
+      "5",
+      "4 1/2 %"
+    ],
+    "correct": 1,
+    "answer": "4",
+    "solution": "Let A's CP = 100 units.\nA sells to B at 25% profit: B's CP = 125.\nC pays 30% more than A's cost: 130.\nB's profit % = (130 - 125)/125 × 100 = 4%.",
+    "exam": "CGL - 21 July 2023 - Shift 1"
+  },
+  {
+    "id": 73,
+    "question": "The marked price of a television set is ₹18,000. A shopkeeper allows a discount of 40% and gets a profit of 10%. What is the cost price of the television set? (in Rs)",
+    "options": [
+      "9,531 5/11",
+      "8,181 1/11",
+      "7,821 3/11",
+      "9,818 2/11"
+    ],
+    "correct": 3,
+    "answer": "9,818 2/11",
+    "solution": "MP = Rs 18000, discount 40% = 7200.\nSP = 18000 - 7200 = Rs 10800.\nFor a 10% gain, CP = 10800 × 100/110 = 108000/11.\nCP = Rs 9818 2/11.",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+  },
+  {
+    "id": 74,
+    "question": "Ten refrigerators and four mobile phones together cost ₹2,10,000 while six refrigerators and two mobile phones together cost ₹1,22,000. The cost (in ₹) of one refrigerator and two mobile phones is:",
+    "options": [
+      "37000",
+      "35200",
+      "34500",
+      "36000"
+    ],
+    "correct": 0,
+    "answer": "37000",
+    "solution": "Let refrigerator = R, mobile = M.\n10R + 4M = 210000 ...(1); 6R + 2M = 122000 ...(2)\nDouble (2): 12R + 4M = 244000; subtract (1): 2R = 34000, R = 17000.\nFrom (2): 2M = 122000 - 102000 = 20000, M = 10000.\nR + 2M = 17000 + 20000 = Rs 37000.",
+    "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1"
+  },
+  {
+    "id": 75,
+    "question": "Ramachandran sold his computer at three successive discounts of 18%,12% and 5%. If the marked price of the computer if Rs 36000, then find the net selling price of the computer. (Correct to two places of decimals)",
+    "options": [
+      "Rs 24,786.72",
+      "Rs 24,678.72",
+      "Rs 24,687.72",
+      "Rs 24,876.72"
+    ],
+    "correct": 1,
+    "answer": "Rs 24,678.72",
+    "solution": "MP = Rs 36000, successive discounts 18%, 12%, 5%.\nSP = 36000 × 0.82 × 0.88 × 0.95.\nSP = Rs 24678.72.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 76,
+    "question": "A Publishers Supplies books to a book-seller at a 20% discount on the list price of Rs. 1,574.80. If the book-seller sells books at the list price and if his expenses for the freight etc. are Rs.45.40, determine his profit.",
+    "options": [
+      "Rs.285.34",
+      "Rs.269.56",
+      "Rs.273.50",
+      "Rs.282.22"
+    ],
+    "correct": 1,
+    "answer": "Rs.269.56",
+    "solution": "List price = Rs 1574.80; publisher's discount 20% = 314.96.\nCost to seller = 1574.80 - 314.96 = 1259.84.\nAdd freight Rs 45.40: total cost = 1305.24.\nHe sells at list price 1574.80.\nProfit = 1574.80 - 1305.24 = Rs 269.56.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 77,
+    "question": "A man buys a toy car for Rs 225 and sells it for Rs 210. Find his loss percentage (round up to two decimal places).",
+    "options": [
+      "4.44%",
+      "93.33%",
+      "3.33%",
+      "6.67%"
+    ],
+    "correct": 3,
+    "answer": "6.67%",
+    "solution": "CP = 225, SP = 210.\nLoss = 225 - 210 = 15.\nLoss % = 15/225 × 100 ≈ 6.67%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 78,
+    "question": "A laptop is marked at a price 20% above its cost price. At what discount percentage should it be sold to make a 5% profit.",
+    "options": [
+      "11.5%",
+      "12.5%",
+      "13.5%",
+      "10.5%"
+    ],
+    "correct": 1,
+    "answer": "12.5%",
+    "solution": "Let CP = 100x; MP = 120% of CP = 120x.\nFor 5% profit, SP = 105x.\nDiscount = 120x - 105x = 15x.\nDiscount % = 15x/120x × 100 = 12.5%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 79,
+    "question": "A shopkeeper marks his goods at 80% more than their cost price and allows at discount of 48% on the marked price. His loss percentage is :",
+    "options": [
+      "2 1/2 %",
+      "7 1/7 %",
+      "6 2/5 %",
+      "3 1/5 %"
+    ],
+    "correct": 2,
+    "answer": "6 2/5 %",
+    "solution": "Let CP = 100; MP is 80% more = 180.\nDiscount 48%: SP = 180 × 52/100 = 93.6.\nLoss = 100 - 93.6 = 6.4.\nLoss % = 6.4% = 6 2/5%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 80,
+    "question": "A dishonest shopkeeper professes to sell grains at the cost price, but he uses a weight of 920 gm for 1 kg weight. Find his gain percentage (round up to two decimal places).",
+    "options": [
+      "7.90%",
+      "8.70%",
+      "8.50%",
+      "7.80%"
+    ],
+    "correct": 1,
+    "answer": "8.70%",
+    "solution": "Let 1 g cost 1 unit; he gives 920 g but charges for 1000 g at cost price.\nCP = 920, SP = 1000.\nProfit % = 80/920 × 100 ≈ 8.70%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 81,
+    "question": "In a show room, the marked prices of various items are displayed in such a manner that after giving a 10% discount to the customers, the owner of the show room earns a profit of 20%. What is the ratio of the marked price and cost price of each item?",
+    "options": [
+      "3:4",
+      "4:3",
+      "5:2",
+      "2:5"
+    ],
+    "correct": 1,
+    "answer": "4:3",
+    "solution": "Discount 10%, profit 20%.\nMP/CP = (100 + 20)/(100 - 10) = 120/90 = 4/3.\nRequired ratio MP : CP = 4 : 3.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 82,
+    "question": "Manoj marked his goods 30% above the cost price and gave a 12% discount to the customers. The profit or loss percentage is:",
+    "options": [
+      "14.8% loss",
+      "15.4% profit",
+      "14.4% profit",
+      "15% loss"
+    ],
+    "correct": 2,
+    "answer": "14.4% profit",
+    "solution": "Mark-up x = 30%, discount d = 12%.\nNet profit % = x - d - xd/100.\n= 30 - 12 - 360/100 = 18 - 3.6 = 14.4%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 83,
+    "question": "A shopkeeper marked a product, 40% above the cost price and sold the product for ₹ 3,780 by giving a discount of 10%. The profit percentage of the shopkeeper is:",
+    "options": [
+      "30%",
+      "26%",
+      "42%",
+      "14%"
+    ],
+    "correct": 1,
+    "answer": "26%",
+    "solution": "Let CP = 100 units; MP = 140 units.\n10% discount: SP = 140 × 0.9 = 126 units = Rs 3780.\nCP = 3780 × 100/126 = Rs 3000.\nProfit = 780; profit % = 780/3000 × 100 = 26%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 84,
+    "question": "Amisha announced a festival discount of 30 % on all items in her gift shop. Gurmeet bought a gift for himself. He got a discount of ₹ 1,110. What was the marked price of the gift?",
+    "options": [
+      "₹ 3,650",
+      "₹ 3,750",
+      "₹ 3,850",
+      "₹ 3,700"
+    ],
+    "correct": 3,
+    "answer": "₹ 3,700",
+    "solution": "Discount amount = ₹1,110 and discount rate = 30% of marked price.\nSo 30% of MP = 1110.\nMP = 1110 ÷ 0.3 = ₹3,700.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 85,
+    "question": "S sells an item costing ₹ 37,800 to P with 8% profit. P sells it to Q with a 4% loss. At what price (in ₹) does P sell the item? (Correct to a nearest rupee)",
+    "options": [
+      "39,919",
+      "39,119",
+      "39,191",
+      "39,911"
+    ],
+    "correct": 2,
+    "answer": "39,191",
+    "solution": "S's cost = ₹37,800; S sells to P at 8% profit.\nP's cost = 37800 × 108/100 = ₹40,824.\nP sells to Q at 4% loss.\nQ's price = 40824 × 96/100 = ₹39,191.04 ≈ ₹39,191.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 86,
+    "question": "The marked price of the cupboard is Rs. 15,750, which is 50% above its cost price. It is sold at a discount of 40% What is the profit/loss percentage?",
+    "options": [
+      "Profit, 10%",
+      "Loss, 10%",
+      "Loss, 20%",
+      "Profit, 20%"
+    ],
+    "correct": 1,
+    "answer": "Loss, 10%",
+    "solution": "Marked price = ₹15,750, which is 150% of cost price.\nCP = 15750 ÷ 1.5 = ₹10,500.\nAfter 40% discount, SP = 60% of 15750 = ₹9,450.\nLoss = 10500 − 9450 = ₹1,050.\nLoss% = 1050/10500 × 100 = 10%.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 87,
+    "question": "If a man purchases kismis at ₹320 per kg and sells it at ₹6 per 25 grams. then his profit/loss percentage is:",
+    "options": [
+      "20% loss",
+      "25% loss",
+      "25% profit",
+      "20% profit"
+    ],
+    "correct": 1,
+    "answer": "25% loss",
+    "solution": "CP = ₹320 per kg.\nSP = ₹6 per 25 g; 1 kg = 40 × 25 g, so SP = 6 × 40 = ₹240 per kg.\nLoss = 320 − 240 = ₹80 per kg.\nLoss% = 80/320 × 100 = 25%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 88,
+    "question": "The ratio of cost price (CP) and marked price (MP) of an article is 4 : 7. A discount of 20% is given on MP and the shopkeeper made a profit of ₹ 80. Find the CP of the article.",
+    "options": [
+      "₹ 190",
+      "₹ 170",
+      "₹ 200",
+      "₹ 180"
+    ],
+    "correct": 2,
+    "answer": "₹ 200",
+    "solution": "Take CP = 4x and MP = 7x.\nAfter 20% discount, SP = 0.8 × 7x = 5.6x.\nProfit = 5.6x − 4x = 1.6x = 80, so x = 50.\nCP = 4 × 50 = ₹200.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 89,
+    "question": "A shopkeeper marked a product, 5% above the cost price and sold the product for ₹1890 by giving a discount of 10%. The cost price of the product is:",
+    "options": [
+      "₹ 1,701",
+      "₹2,100",
+      "₹ 2,000",
+      "₹ 2,205"
+    ],
+    "correct": 2,
+    "answer": "₹ 2,000",
+    "solution": "Let CP = 100 units; MP is 5% above, i.e. 105 units.\nAfter 10% discount, SP = 0.9 × 105 = 94.5 units.\n94.5 units = ₹1,890, so 1 unit = ₹20.\nCP = 100 units = ₹2,000.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 90,
+    "question": "Mohan purchased trousers for ₹ 765, after a discount of 15% was offered on its marked price. What is the marked price (in ₹) of the trousers?",
+    "options": [
+      "885",
+      "855",
+      "900",
+      "870"
+    ],
+    "correct": 2,
+    "answer": "900",
+    "solution": "Price paid (SP) = ₹765 after a 15% discount on MP.\nSo 85% of MP = 765.\nMP = 765 × 100/85 = ₹900.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 91,
+    "question": "What price should a trandeskman mark on an article which costs him Rs. 153 to gain 20% after allowing a discount of 15%?",
+    "options": [
+      "Rs. 416",
+      "Rs. 116",
+      "Rs. 216",
+      "Rs. 316"
+    ],
+    "correct": 2,
+    "answer": "Rs. 216",
+    "solution": "CP = ₹153, desired gain 20%, discount 15%.\nMP/CP = (100 + 20)/(100 − 15) = 120/85.\nMP = 153 × 120/85 = 153 × 24/17 = ₹216.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 92,
+    "question": "A tailor buy lining clothes for a wholesale mechant and cheats him by using a measurement tape which is 5 cm longer than the normal tape. The tailor offers the customers at cost price while stitching different garments and uses measuring tape, which is 5 cm shorter than normal tape. The gain per cent is:",
+    "options": [
+      "15%",
+      "10 10/25 %",
+      "10%",
+      "10 10/19 %"
+    ],
+    "correct": 3,
+    "answer": "10 10/19 %",
+    "solution": "Buying tape is 5 cm too long, so for the price of 100 cm he gets 105 cm.\nSelling tape is 5 cm short, so he gives 95 cm for the price of 100 cm.\nShortcut for a cm extra on buying and a cm short on selling: gain% = 2a/(100 − a) × 100.\nWith a = 5: gain% = 10/95 × 100 = (105 − 95)/95 × 100 = 1000/95 = 200/19 = 10 10/19 %.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 93,
+    "question": "A bag is listed at Rs. 1,500 and a discount of 20% is offered. if the customer wanted to get the bag at a net price of Rs. 1104, what additional discount must be offered to the customer?",
+    "options": [
+      "8%",
+      "4%",
+      "5%",
+      "10%"
+    ],
+    "correct": 0,
+    "answer": "8%",
+    "solution": "MP of bag = ₹1,500; after 20% discount price = 1500 × 0.8 = ₹1,200.\nCustomer wants to pay ₹1,104.\nExtra discount needed = 1200 − 1104 = ₹96.\nAdditional discount% = 96/1200 × 100 = 8%.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 94,
+    "question": "Shobha purchased a saree for Rs. 5,130 after availing of two successive discounts of 10% and 5% What is the marked price of the saree?",
+    "options": [
+      "Rs.6,000",
+      "Rs.5,400",
+      "Rs.5,000",
+      "Rs.5,200"
+    ],
+    "correct": 0,
+    "answer": "Rs.6,000",
+    "solution": "Price after successive discounts of 10% and 5% = ₹5,130.\nMP × 0.90 × 0.95 = 5130.\nMP × 0.855 = 5130.\nMP = 5130 ÷ 0.855 = ₹6,000.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 95,
+    "question": "A vendor earns 10% on an investment but loses 10% on another investment. What will be the combined loss or gain if the two investments are in the ratio 1 : 3?",
+    "options": [
+      "4% loss",
+      "5% gain",
+      "4% gain",
+      "5% loss"
+    ],
+    "correct": 3,
+    "answer": "5% loss",
+    "solution": "Investments are in ratio 1 : 3; total = 4 parts.\nProfit on first = 10% of 1 = 0.1.\nLoss on second = 10% of 3 = 0.3.\nNet loss = 0.3 − 0.1 = 0.2.\nLoss% = 0.2/4 × 100 = 5%.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 96,
+    "question": "A profit earned by selling an article for ₹1,032 is equal to the loss incurred when the same article is sold for ₹ 648. What should be the selling price of the article if the profit is 30%?",
+    "options": [
+      "₹ 2520",
+      "₹ 1050",
+      "₹ 1,092",
+      "₹ 998"
+    ],
+    "correct": 2,
+    "answer": "₹ 1,092",
+    "solution": "Profit at ₹1,032 equals loss at ₹648, so CP is their average.\nCP = (1032 + 648)/2 = ₹840.\nFor 30% profit, SP = 840 × 1.3.\nSP = 840 + 252 = ₹1,092.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 97,
+    "question": "The price of a certain mobile set is discounted by 10% and the reduced price is then discounted by 10%. This series of successive discounts is equivalent to a single discount of:",
+    "options": [
+      "17%",
+      "16%",
+      "19%",
+      "18%"
+    ],
+    "correct": 2,
+    "answer": "19%",
+    "solution": "Equivalent of two successive discounts a% and b% = a + b − ab/100.\nHere a = b = 10.\nSingle discount = 10 + 10 − 100/100 = 19%.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 98,
+    "question": "A trader allows a 40% discount on his goods, but he loses 30% on them. Find the percentage of the marked price above the cost price.",
+    "options": [
+      "15 2/3%",
+      "15 1/3%",
+      "16 2/3%",
+      "16 1/3%"
+    ],
+    "correct": 2,
+    "answer": "16 2/3%",
+    "solution": "Let CP = 100.\nLoss 30% gives SP = 70.\nDiscount 40% means SP = 60% of MP, so MP = 70/0.6 = 350/3.\nMP is above CP by 350/3 − 100 = 50/3.\nRequired % = 50/3 % = 16 2/3 %.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 99,
+    "question": "Catch Cola 300 ML with MRP Rs 20 is displayed in a Hyper Market with an Offer 'BUY 2 GET 1 FREE'. With this offer, the Hyper Market is giving what per cent discount?",
+    "options": [
+      "50%",
+      "33.33%",
+      "20%",
+      "40%"
+    ],
+    "correct": 1,
+    "answer": "33.33%",
+    "solution": "MRP per bottle = ₹20; buy 2 get 1 free.\nCustomer receives 3 items (MRP 3 × 20 = ₹60) but pays for 2 (₹40).\nDiscount = ₹20 on ₹60.\nDiscount% = 20/60 × 100 = 33.33%.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 100,
+    "question": "If a craftsman were to sell a table at ₹1,300, he would lose 35%. To gain 30%, he would sell it for:",
+    "options": [
+      "₹2,600",
+      "₹2,500",
+      "₹2,300",
+      "₹2,400"
+    ],
+    "correct": 0,
+    "answer": "₹2,600",
+    "solution": "At SP ₹1,300 the loss is 35%, so 65% of CP = 1300.\nCP = 1300/0.65 = ₹2,000.\nThe required SP (30% gain) is 130% of CP.\nSP = 1300 × 130/65 = ₹2,600.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 101,
+    "question": "Supriya made a profit of 8% by selling a t-shirt after offering a discount of 10%. If the marked price of the t-shirt is Rs. 1,080, then find its cost price (in Rs.) for Supriya.",
+    "options": [
+      "920",
+      "940",
+      "880",
+      "900"
+    ],
+    "correct": 3,
+    "answer": "900",
+    "solution": "Let CP = x; profit 8% gives SP = 1.08x.\nDiscount 10% means SP = 0.9 × MP.\nMP = 1.08x/0.9 = 1.2x.\n1.2x = 1080, so x = ₹900.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 102,
+    "question": "The successive discounts of 15% and 20% is equivalent to a single discount of:",
+    "options": [
+      "25%",
+      "28%",
+      "32%",
+      "35%"
+    ],
+    "correct": 2,
+    "answer": "32%",
+    "solution": "Successive discounts 15% and 20%.\nEquivalent = 15 + 20 − (15 × 20)/100.\n= 35 − 3 = 32%.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 103,
+    "question": "Akash bought an old phone for ₹3,450 and spent ₹450 on its repair. He sold it for ₹5,070. His profit percent is:",
+    "options": [
+      "40%",
+      "20%",
+      "10%",
+      "30%"
+    ],
+    "correct": 3,
+    "answer": "30%",
+    "solution": "Total cost = 3450 + 450 = ₹3,900.\nSP = ₹5,070.\nProfit = 5070 − 3900 = ₹1,170.\nProfit% = 1170/3900 × 100 = 30%.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 104,
+    "question": "A merchant advertise 10% off on the items bought from his store. Find the discount got by a customer who bought a bag worth Rs 560, an exercise book worth 190, and a pen worth 145.",
+    "options": [
+      "59",
+      "69.50",
+      "65",
+      "67.50"
+    ],
+    "correct": 1,
+    "answer": "69.50",
+    "solution": "As printed, total = 560 + 190 + 145 = ₹895, giving a discount of ₹89.50, which is not an option.\nThe intended prices are ₹90 for the exercise book and ₹45 for the pen.\nTotal price = 560 + 90 + 45 = ₹695.\nDiscount at 10% = 695 × 10/100 = ₹69.50.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 105,
+    "question": "A shopkeeper professes to sell sugar costing 40 Rs/kg at 42 R/kg but gives only 550 grams of sugar in place of 600 grams using the faulty weighing machine. His profit percentage (correct to 2 decimal places) is:",
+    "options": [
+      "14.54%",
+      "15.54%",
+      "15.45%",
+      "16.45%"
+    ],
+    "correct": 0,
+    "answer": "14.54%",
+    "solution": "Cost ₹40/kg, claimed SP ₹42/kg; he gives 550 g in place of 600 g.\nCost of goods given ∝ 40 × 550; money received ∝ 42 × 600.\nCP : SP = 22000 : 25200 = 55 : 63.\nProfit% = (63 − 55)/55 × 100 = 14.54%.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 106,
+    "question": "A retailer buys 50 pens at the marked price of 44 pens. If he sells these pens at a discount of 1% on the marked price, what is the profit percent?",
+    "options": [
+      "10%",
+      "12.5%",
+      "12%",
+      "15%"
+    ],
+    "correct": 1,
+    "answer": "12.5%",
+    "solution": "Cost of 50 pens = MP of 44 pens, so CP/MP = 44/50 = 22/25.\nHe sells at 1% discount: MP/CP = (100 + P)/(100 − 1).\n25/22 = (100 + P)/99.\n100 + P = 99 × 25/22 = 112.5.\nProfit = 12.5%.",
+    "exam": "CHSL - 04 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 107,
+    "question": "An item with a marked price of ₹3,800 was sold for ₹3,496, after a discount of y% was offered. What was the value of y?",
+    "options": [
+      "7.5%",
+      "8.5%",
+      "8%",
+      "7%"
+    ],
+    "correct": 2,
+    "answer": "8%",
+    "solution": "MP = ₹3,800 and SP = ₹3,496.\nSP as % of MP = 3496/3800 × 100 = 92%.\nDiscount = 100 − 92 = 8%.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 108,
+    "question": "A dishonest dealer announces selling his articles with 22% loss, but uses 35% lighter weights. What is the percentage of his profit or loss?",
+    "options": [
+      "20% loss",
+      "13% profit",
+      "13% loss",
+      "20% profit"
+    ],
+    "correct": 3,
+    "answer": "20% profit",
+    "solution": "Let CP = ₹1 per g; claimed 1 kg, but weight is 35% lighter, so he gives 650 g.\nActual cost = ₹650.\nHe sells at 22% loss on 1 kg: SP = 78% of 1000 = ₹780.\nProfit = 780 − 650 = ₹130.\nProfit% = 130/650 × 100 = 20%.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 109,
+    "question": "The first shirt is sold at twice the selling price of the second shirt. The first shirt is sold at 8% profit and the second shirt is sold at a 3% loss. What is the overall percentage profit on the shirts (Rounded off to two decimal place)?",
+    "options": [
+      "4.86%",
+      "4.07%",
+      "4.60%",
+      "3.86%"
+    ],
+    "correct": 1,
+    "answer": "4.07%",
+    "solution": "For CP 100 each: first shirt SP = 108 (8% profit), second SP = 97 (3% loss).\nFirst SP must be twice second SP, so scale: first CP = 100 × 194 = 19400 → SP 20952; second CP = 100 × 108 = 10800 → SP 10476.\nTotal CP = 19400 + 10800 = 30200.\nTotal SP = 20952 + 10476 = 31428.\nProfit% = 1228/30200 × 100 ≈ 4.07%.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 110,
+    "question": "If the price item is increased by 70% and then allows a scheme discount of 5% and 20% on this marked price. If price is paid in cash and additional discount of 20% is allowed then what is his gain percentage?",
+    "options": [
+      "2.25%",
+      "4.36%",
+      "3.25%",
+      "3.36%"
+    ],
+    "correct": 3,
+    "answer": "3.36%",
+    "solution": "Let original price (CP) = 100; increased by 70% gives 170.\nDiscounts 5% and 20%: 5 + 20 − 1 = 24% combined.\nCombine 24% with the extra 20%: 24 + 20 − 4.8 = 39.2%.\nSP = 170 × 60.8/100 = 103.36.\nGain% = 103.36 − 100 = 3.36%.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 111,
+    "question": "Sukhvir purchased some perishable items for sale but 30% of those items could not be sold and went bad. However, Sukhvir managed to sell the rest of the items at a price that helped him earn an overall profit of 19%. At what percentage above the cost price of each item purchased by Sukhvir did he sell each of the items that did not go bad?",
+    "options": [
+      "49%",
+      "70%",
+      "63%",
+      "75%"
+    ],
+    "correct": 1,
+    "answer": "70%",
+    "solution": "Let 100 items cost ₹1 each, total CP = ₹100.\nOverall profit 19%, so total SP = ₹119.\n30 items go bad, so 70 items fetch ₹119.\nCP of those 70 items = ₹70; profit = 119 − 70 = ₹49.\nMarkup on each item sold = 49/70 × 100 = 70%.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 112,
+    "question": "An item with a marked price of ₹1,940 was sold at a discount of 15%. At what price (in ₹) was the item sold?",
+    "options": [
+      "1659",
+      "1639",
+      "1649",
+      "1654"
+    ],
+    "correct": 2,
+    "answer": "1649",
+    "solution": "MP = ₹1,940, discount 15%.\nSP = 1940 × 85/100.\nSP = ₹1,649.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 113,
+    "question": "If the marked price is 75% more than the cost price and a discount of 40% is allowed on the marked price, then the percentage profit is:",
+    "options": [
+      "6%",
+      "7%",
+      "8%",
+      "5%"
+    ],
+    "correct": 3,
+    "answer": "5%",
+    "solution": "Let CP = 100x; MP is 75% more = 175x.\nAfter 40% discount, SP = 60% of 175x = 105x.\nProfit = 5x.\nProfit% = 5x/100x × 100 = 5%.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 114,
+    "question": "If the difference between the selling prices of an article at profits of 10% and 7% is ₹6, then the cost price (in ₹) of the article is:",
+    "options": [
+      "175",
+      "150",
+      "200",
+      "100"
+    ],
+    "correct": 2,
+    "answer": "200",
+    "solution": "Let CP = 100x.\nSP at 10% profit − SP at 7% profit = 10x − 7x = 3x.\n3x = 6, so x = 2.\nCP = 100 × 2 = ₹200.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 115,
+    "question": "Rakhi purchased a basket, a wallet and a belt. She got discounts of 5%, 8% and 10% on the basket, the wallet and the belt, respectively, on their respective marked prices of ₹80, ₹150 and ₹350. How much amount (in ₹) did she pay in total?",
+    "options": [
+      "529",
+      "51",
+      "280",
+      "519"
+    ],
+    "correct": 0,
+    "answer": "529",
+    "solution": "Basket: 80 × 95/100 = ₹76.\nWallet: 150 × 92/100 = ₹138.\nBelt: 350 × 90/100 = ₹315.\nTotal paid = 76 + 138 + 315 = ₹529.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 116,
+    "question": "Avi sold a house to Bhargav at a gain of 10% and Bhargav sold it to Chetan at a gain of 20%. If Chetan paid ₹2,64,00,000 for it, then at what price must Avi have purchased it?",
+    "options": [
+      "₹2,00,00,000",
+      "₹2,30,00,000",
+      "₹2,50,00,000",
+      "₹1,75,00,000"
+    ],
+    "correct": 0,
+    "answer": "₹2,00,00,000",
+    "solution": "Chetan paid ₹2,64,00,000, which is Bhargav's cost plus 20%.\nBhargav's cost = 26400000 × 100/120 = ₹2,20,00,000.\nThat is Avi's SP at 10% gain.\nAvi's cost = 22000000 × 100/110 = ₹2,00,00,000.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 117,
+    "question": "A dealer sells his goods at 10% loss on the cost price but uses 25% less weight. What is his profit percentage?",
+    "options": [
+      "35%",
+      "20%",
+      "25%",
+      "15%"
+    ],
+    "correct": 1,
+    "answer": "20%",
+    "solution": "Let cost of 1000 g = 1000x.\nSelling at 10% loss, he charges 900x for what he calls 1000 g.\nHe actually gives 25% less, i.e. 750 g, costing 750x.\nProfit = 900x − 750x = 150x.\nProfit% = 150x/750x × 100 = 20%.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 118,
+    "question": "After deducing a commission of 20%, a DVD set costs ₹9,080. Its marked price is:",
+    "options": [
+      "Rs. 11,200",
+      "Rs. 11,350",
+      "Rs. 10,000",
+      "Rs. 10,100"
+    ],
+    "correct": 1,
+    "answer": "Rs. 11,350",
+    "solution": "After 20% commission (discount), price = ₹9,080.\nSo 80% of MP = 9080.\nMP = 9080 × 100/80 = ₹11,350.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 119,
+    "question": "By selling 42 m of cloth, Vijay gains the selling price of 7 m of cloth. Find the profit percentage.",
+    "options": [
+      "15%",
+      "30%",
+      "20%",
+      "25%"
+    ],
+    "correct": 2,
+    "answer": "20%",
+    "solution": "Let SP of 1 m = ₹1; SP of 42 m = ₹42.\nProfit = SP of 7 m = ₹7.\nCP = 42 − 7 = ₹35.\nProfit% = 7/35 × 100 = 20%.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 120,
+    "question": "Ramesh gives fifteen per cent additional discount along with a discount of 25% on the marked price of a sofa set. If the selling price of the sofa set is ₹12,750, then find the marked price of the sofa set.",
+    "options": [
+      "₹20,000",
+      "₹23,000",
+      "₹22,000",
+      "₹24,000"
+    ],
+    "correct": 0,
+    "answer": "₹20,000",
+    "solution": "Let MP = 100x.\nAfter 25% discount: 75x.\nAfter further 15% discount: 0.85 × 75x = 63.75x.\n63.75x = 12750, so x = 200.\nMP = 100 × 200 = ₹20,000.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 121,
+    "question": "A vendor marked the selling price of a table at ₹5,670 after adding 35% profit to its cost price. Since the sale was very low at this price level, he decided to sell the table with 12% profit. Find the new selling price (in ₹).",
+    "options": [
+      "4,810",
+      "4,750",
+      "4,704",
+      "4,608"
+    ],
+    "correct": 2,
+    "answer": "4,704",
+    "solution": "₹5,670 is CP plus 35%, so CP = 5670/1.35 = ₹4,200.\nNew SP at 12% profit = 4200 × 1.12.\nNew SP = ₹4,704.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 122,
+    "question": "If a shopkeeper allows a discount of 10% to his customers and still gains 30%, then the marked price of an article which costs ₹450 is:",
+    "options": [
+      "₹700",
+      "₹650",
+      "₹500",
+      "₹750"
+    ],
+    "correct": 1,
+    "answer": "₹650",
+    "solution": "CP = ₹450, profit 30%, discount 10%.\nMP/CP = (100 + 30)/(100 − 10) = 130/90.\nMP = 450 × 130/90 = ₹650.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 123,
+    "question": "The price of a land passing through three hands rises on the whole by 65%. The first and second sellers earned 20% and 25% profit, respectively. Find the profit percentage earned by the third seller.",
+    "options": [
+      "10%",
+      "20%",
+      "25%",
+      "15%"
+    ],
+    "correct": 0,
+    "answer": "10%",
+    "solution": "Let original price = X; final price = 1.65X.\nAfter three sales: X × 1.20 × 1.25 × (1 + P/100) = 1.65X.\n1.5 × (1 + P/100) = 1.65.\n1 + P/100 = 1.1, so P = 10%.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 124,
+    "question": "On an item, there is an 18% discount on the marked price of ₹26,000. After giving an additional season's discount, the item is sold at ₹16,000. How much was the season's discount correct upto two places of decimal?",
+    "options": [
+      "22.45%",
+      "24.95%",
+      "24.65%",
+      "35.25%"
+    ],
+    "correct": 1,
+    "answer": "24.95%",
+    "solution": "Price after 18% discount = 26000 × 0.82 = ₹21,320.\nFinal price = ₹16,000.\nSeason's discount = 21320 − 16000 = ₹5,320.\nDiscount% = 5320/21320 × 100 ≈ 24.95%.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 125,
+    "question": "The cost price of pulses is 12% less than the selling price. Using a faulty weighing machine, shopkeeper is able to earn 25% profit. How much per cent of the faulty machine shows more weight as compared to the actual weight (Rounded off to the nearest integer)?",
+    "options": [
+      "13%",
+      "15%",
+      "10%",
+      "14%"
+    ],
+    "correct": 2,
+    "answer": "10%",
+    "solution": "Let SP (per true unit) = 100x; CP is 12% less = 88x.\nWith the faulty machine he earns 25% on actual cost: revenue = 1.25 × 88x = 110x.\nSo the machine charges for 110 units' worth while giving 100.\nIt shows (110x − 100x)/100x × 100 = 10% more weight.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 126,
+    "question": "What is the difference between a single discount of 35% on ₹700 and two successive discounts of 18% and 12% on the same amount (correct to two places of decimals)?",
+    "options": [
+      "₹51.20",
+      "₹50.12",
+      "₹52.10",
+      "₹49.80"
+    ],
+    "correct": 1,
+    "answer": "₹50.12",
+    "solution": "Single 35% discount on ₹700 = ₹245.\nTwo successive discounts 18% and 12%: 18 + 12 − 216/100 = 27.84%.\nDiscount = 700 × 27.84/100 = ₹194.88.\nDifference = 245 − 194.88 = ₹50.12.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 127,
+    "question": "A person sold two cars for ₹60,000 each. On one, he gained 20% while on the other, he lost 20%. Find the percentage of his gain or loss.",
+    "options": [
+      "Gain 4%",
+      "Loss 4%",
+      "Loss 2%",
+      "No profit and no loss"
+    ],
+    "correct": 1,
+    "answer": "Loss 4%",
+    "solution": "Both cars have the same SP, one at 20% gain and one at 20% loss.\nIn such a case there is always a net loss of x²/100 %.\nLoss% = 20²/100 = 400/100 = 4%.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 128,
+    "question": "Mihir buys a book for ₹625. However, because of a certain urgency, he sells it for ₹550. Find his loss percentage.",
+    "options": [
+      "12%",
+      "14%",
+      "10%",
+      "15%"
+    ],
+    "correct": 0,
+    "answer": "12%",
+    "solution": "CP = ₹625, SP = ₹550.\nLoss = 625 − 550 = ₹75.\nLoss% = 75/625 × 100 = 12%.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 129,
+    "question": "Rupu's income is 20% more than Madhu's income. Madhu's income is less than Rupu's income by:",
+    "options": [
+      "17 2/3%",
+      "20%",
+      "18 2/3%",
+      "16 2/3%"
+    ],
+    "correct": 3,
+    "answer": "16 2/3%",
+    "solution": "Let Madhu's income = 100; Rupu's = 120.\nMadhu earns 20 less than Rupu.\nRequired % = 20/120 × 100 = 50/3 = 16 2/3 %.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 130,
+    "question": "By selling a table for ₹1,596, Aarav loses 24%. At what price (in ₹) should he sell it to gain 24%?",
+    "options": [
+      "3196",
+      "3024",
+      "1979",
+      "2604"
+    ],
+    "correct": 3,
+    "answer": "2604",
+    "solution": "Loss of 24% means 76% of CP = ₹1,596.\n1% of CP = 1596/76 = ₹21.\nFor 24% gain, SP = 124% of CP = 21 × 124.\nSP = ₹2,604.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 131,
+    "question": "An article is sold at a discount of 25% and an additional discount of 28% is allowed on cash payment. If Ramendra purchased the article by paying ₹10,800 in cash, then what was the marked price of the article?",
+    "options": [
+      "₹19,800",
+      "₹20,800",
+      "₹20,000",
+      "₹18,000"
+    ],
+    "correct": 2,
+    "answer": "₹20,000",
+    "solution": "Let MP = x.\nAfter discounts of 25% and 28%: x × 0.75 × 0.72 = 10800.\nx × 0.54 = 10800.\nx = ₹20,000.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 132,
+    "question": "A shopkeeper marked the price as ₹15,000 on an article, and a successive discount of 5%, 10% and 20% was allowed on it. What is the selling price?",
+    "options": [
+      "₹10,260",
+      "₹13,520",
+      "₹11,520",
+      "₹9,850"
+    ],
+    "correct": 0,
+    "answer": "₹10,260",
+    "solution": "Combine 5% and 10%: 5 + 10 − 0.5 = 14.5%.\nCombine 14.5% and 20%: 14.5 + 20 − 2.9 = 31.6%.\nSP = 15000 × (100 − 31.6)/100 = 15000 × 0.684.\nSP = ₹10,260.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 133,
+    "question": "In a store, Arun has two options to buy a mobile phone, either he can pay the full amount of Rs.2,500 or he may buy at an instalment scheme, i.e. Rs.520 in down payment and four equal instalments, rate of interest being charged at 25% p.a. simple interest. Arun buys a mobile phone on the instalment scheme. What is the monthly instalment for Arun?",
+    "options": [
+      "Rs.510",
+      "Rs.530",
+      "Rs.550",
+      "Rs.520"
+    ],
+    "correct": 3,
+    "answer": "Rs.520",
+    "solution": "Amount still owed = 2500 − 520 = ₹1,980, repaid in 4 equal monthly instalments x at 25% p.a. simple interest.\nValue of the debt after 4 months = 1980 + 1980 × 25/100 × 4/12 = 1980 + 165 = ₹2,145.\nInstalments earn interest for 3, 2, 1 and 0 months: total 6 months.\nValue of instalments = 4x + x × 25/100 × 6/12 = 4x + 0.125x = 4.125x.\n4.125x = 2145, so x = ₹520.",
+    "exam": "CPO - 05 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 134,
+    "question": "Ankita sold three toys. The first toy was sold for ₹1,500 at a profit of 25%; the second toy was sold for ₹2,800 at a loss of 50% and the third toy was sold for ₹3,500 at a profit of 25%. Find her total profit or loss percentage.",
+    "options": [
+      "15.25% loss",
+      "15.25% profit",
+      "18.75% profit",
+      "18.75% loss"
+    ],
+    "correct": 3,
+    "answer": "18.75% loss",
+    "solution": "Case I: CP = 1500 × 100/125 = Rs 1200\nCase II: CP = 2800 × 100/50 = Rs 5600\nCase III: CP = 3500 × 100/125 = Rs 2800\nTotal SP = 1500 + 2800 + 3500 = Rs 7800; total CP = 1200 + 5600 + 2800 = Rs 9600\nCP > SP, so loss = 1800\nLoss% = 1800/9600 × 100 = 18.75%",
+    "exam": "CPO - 05 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 135,
+    "question": "A shopkeeper sells sugar at ₹40 per kg, which he purchased at ₹36 per kg. His weighing machine is faulty and it weighs only 800 gm while selling. His percentage profit (correct to 2 decimal places) is:",
+    "options": [
+      "37.58%",
+      "40%",
+      "39.28%",
+      "38.89%"
+    ],
+    "correct": 3,
+    "answer": "38.89%",
+    "solution": "He sells 800 g at the price of 1000 g = Rs 40\nCP of 1000 g = Rs 36, so CP of 800 g = 36 × 800/1000 = Rs 28.8\nProfit on 800 g = 40 - 28.8 = Rs 11.2\nProfit% = 11.2/28.8 × 100 = 38.89%",
+    "exam": "CPO - 05 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 136,
+    "question": "A shopkeeper increases the cost price of an item by 50% and offers a discount of 40% on this marked price. What is his loss percentage?",
+    "options": [
+      "15%",
+      "20%",
+      "10%",
+      "5%"
+    ],
+    "correct": 2,
+    "answer": "10%",
+    "solution": "Let CP = 100; marked price = 150 (50% above CP)\nDiscount 40%, so SP = 150 × 60/100 = 90\nSP < CP by 10\nResult = 10/100 × 100 = 10% (a loss of 10%)",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 137,
+    "question": "An item with a marked price of ₹z was sold for ₹6,622, after a discount of 12% was offered. What was the value of z?",
+    "options": [
+      "₹7,425",
+      "₹7,500",
+      "₹7,525",
+      "₹7,575"
+    ],
+    "correct": 2,
+    "answer": "₹7,525",
+    "solution": "SP = MP × (100 - discount)/100\n6622 = z × 88/100\nz = 6622 × 100/88 = ₹7,525",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 138,
+    "question": "Mahesh agreed to sell rice with 24% loss, as the rice got rotten. However, he cheated customers and gave only 19 gm of rice in place of 50 gm of rice. What is the percentage of his profit or loss?",
+    "options": [
+      "100% loss",
+      "100%/3 loss",
+      "100%/3 profit",
+      "100% profit"
+    ],
+    "correct": 3,
+    "answer": "100% profit",
+    "solution": "Let CP of 50 g rice = 25 units; at 24% loss, SP = 19 units\nHe gives only 19 g but charges for 50 g\nCP of goods given ∝ 25 × 19, SP received ∝ 19 × 50\nProfit = 19 × 50 - 25 × 19 = 25 × 19\nProfit% = (25 × 19)/(25 × 19) × 100 = 100%",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 139,
+    "question": "A can do 1/5 of a piece of work in 20 days, B can do 30% of the same work in 36 days, while C can do 80% of the same work in 160 days. B and C together started and worked for x days. After x days B left the work, and A joined C and both completed the remaining work in (x - 41) days. If the ratio between the work done by (B + C) together to the work done by (A + C) together is 19 : 6, then what fraction of the same work can be completed by C alone in 2x days?",
+    "options": [
+      "57/100",
+      "13/25",
+      "19/25",
+      "6/25"
+    ],
+    "correct": 0,
+    "answer": "57/100",
+    "solution": "A alone: 20 × 5 = 100 days; B alone: 36 × 10/3 = 120 days; C alone: 160 × 10/8 = 200 days\nTotal work = LCM(100, 120, 200) = 600; efficiencies A = 6, B = 5, C = 3\n(B + C) work x days, then (A + C) work (x - 41) days to finish: 8x + 9(x - 41) = 600\n17x = 969, so x = 57\nC alone in 2x = 114 days does 114 × 3 = 342 units\nFraction = 342/600 = 57/100",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 140,
+    "question": "A shopkeeper allows a discount of 15% on an article and still makes a profit of 20%. What does the shopkeeper pay for an article whose marked price is ₹7,200?",
+    "options": [
+      "₹6,120",
+      "₹5,120",
+      "₹6,100",
+      "₹5,100"
+    ],
+    "correct": 3,
+    "answer": "₹5,100",
+    "solution": "CP/MP = (100 - D)/(100 + P)\nCP/7200 = 85/120\nCP = 7200 × 85/120 = ₹5,100",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 141,
+    "question": "A vendor bought a book marked at ₹850 at successive discounts of 20% and 10%, respectively. He spent ₹55 on transport and sold the book for ₹980. What will be his profit percentage (rounded off to 2 decimal places)?",
+    "options": [
+      "45.65%",
+      "45.25%",
+      "50.65%",
+      "46.93%"
+    ],
+    "correct": 3,
+    "answer": "46.93%",
+    "solution": "Price after discounts = 850 × 0.8 × 0.9 = ₹612\nTotal cost = 612 + 55 (transport) = ₹667\nProfit = 980 - 667 = ₹313\nProfit% = 313/667 × 100 ≈ 46.93%",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 142,
+    "question": "Mayur sold a watch at a profit of 7%. If he had sold it for ₹1,329 more, he would have gained 57%. Find the cost price (in ₹) of the watch.",
+    "options": [
+      "2580",
+      "2658",
+      "2420",
+      "2856"
+    ],
+    "correct": 1,
+    "answer": "2658",
+    "solution": "Extra ₹1,329 raises profit from 7% to 57%\n50% of CP = ₹1,329\nCP = 1329 × 2 = ₹2,658",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 143,
+    "question": "The price of a treadmill is marked at ₹1,250. A shopkeeper earns a profit of 14% after allowing a discount of 14% on the marked price. Find the cost price (to the nearest rupee) of the treadmill.",
+    "options": [
+      "₹845",
+      "₹840",
+      "₹1,043",
+      "₹943"
+    ],
+    "correct": 3,
+    "answer": "₹943",
+    "solution": "CP/MP = (100 - D)/(100 + P) = 86/114\nCP = 1250 × 86/114\nCP = 107500/114 ≈ ₹943",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 144,
+    "question": "Aditya sold article X at a profit of 23% and article Y at a loss of 13%. He earned a profit of ₹180 in the entire transaction. If article X costs ₹90 less than article Y, then what is the price of article Y (in ₹)?",
+    "options": [
+      "2,100",
+      "2,007",
+      "2,020",
+      "2,050"
+    ],
+    "correct": 1,
+    "answer": "2,007",
+    "solution": "Let CP of Y = y, so CP of X = y - 90\nNet profit: 0.23(y - 90) - 0.13y = 180\n0.10y - 20.7 = 180\n0.1y = 200.7, so y = ₹2,007",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 145,
+    "question": "A shopkeeper earns 20% profit on his goods. He lost 20% of his goods during a theft. What is his profit or loss percent?",
+    "options": [
+      "4% loss",
+      "4% gain",
+      "6% gain",
+      "6% loss"
+    ],
+    "correct": 0,
+    "answer": "4% loss",
+    "solution": "Effects +20% (profit) and -20% (goods lost)\nNet % = 20 - 20 + (20 × -20)/100 = -4%\nNegative sign means a loss of 4%",
+    "exam": "MTS - 2 May 2023 - Shift 3"
+  },
+  {
+    "id": 146,
+    "question": "Manny bought an AC for ₹12000 and paid ₹400 for transportation. Then he sold it for ₹14000. Find his profit%.",
+    "options": [
+      "12.90%",
+      "13.1%",
+      "13%",
+      "12.80%"
+    ],
+    "correct": 0,
+    "answer": "12.90%",
+    "solution": "Total cost = 12000 + 400 = ₹12,400\nProfit = 14000 - 12400 = ₹1,600\nProfit% = 1600/12400 × 100 ≈ 12.90%",
+    "exam": "MTS - 2 May 2023 - Shift 3"
+  },
+  {
+    "id": 147,
+    "question": "The cost price of the box of pens is Rs.400. The shopkeeper gave 10% of discount on the cost price. What will be the selling price?",
+    "options": [
+      "Rs. 300",
+      "Rs. 360",
+      "Rs. 350",
+      "Rs. 380"
+    ],
+    "correct": 1,
+    "answer": "Rs. 360",
+    "solution": "SP = 400 × (100 - 10)/100\nSP = 4 × 90 = Rs 360",
+    "exam": "MTS - 2 May 2023 - Shift 3"
+  },
+  {
+    "id": 148,
+    "question": "A person sold an article at a loss of 4%. Had he sold it at a gain of 1%, he would have received Rs.42.5 more. To gain 18%, what must be his selling price?",
+    "options": [
+      "Rs. 756",
+      "Rs.900",
+      "Rs.1003",
+      "Rs. 850"
+    ],
+    "correct": 2,
+    "answer": "Rs.1003",
+    "solution": "Let CP = 100x; SP at 4% loss = 96x, SP at 1% gain = 101x\n101x - 96x = 42.5, so x = 8.5\nCP = 850\nSP for 18% gain = 850 × 1.18 = Rs 1003",
+    "exam": "MTS - 03 May 2023 - Shift 1"
+  },
+  {
+    "id": 149,
+    "question": "Successive discount of 15% and 35% is equivalent to a single discount of:",
+    "options": [
+      "42.28%",
+      "12.5%",
+      "44.75%",
+      "33.33%"
+    ],
+    "correct": 2,
+    "answer": "44.75%",
+    "solution": "Equivalent of successive discounts a and b = a + b - ab/100\n= 35 + 15 - (35 × 15)/100\n= 50 - 5.25 = 44.75%",
+    "exam": "MTS - 03 May 2023 - Shift 1"
+  },
+  {
+    "id": 150,
+    "question": "A man buys 21 mangoes for a rupee. How many mangoes had he sold for a rupee so that there is a loss of 30 percent?",
+    "options": [
+      "30",
+      "40",
+      "35",
+      "25"
+    ],
+    "correct": 0,
+    "answer": "30",
+    "solution": "CP of 21 mangoes = Re 1; for a 30% loss, SP of 21 mangoes = Re 0.70\nSo Re 1 buys (sells) 21/0.7 mangoes\n21/0.7 = 30 mangoes for a rupee",
+    "exam": "MTS - 03 May 2023 - Shift 1"
+  },
+  {
+    "id": 151,
+    "question": "The marked price of a mobile phone was ₹10,000. The shop owner offered a 10% discount, but on further request by the customer, he sold it at ₹8500 after giving a cash discount. How much is this cash discount in percentage (up to 2 decimal places)?",
+    "options": [
+      "6.25%",
+      "5.25%",
+      "6.65%",
+      "5.56%"
+    ],
+    "correct": 3,
+    "answer": "5.56%",
+    "solution": "After 10% discount: 10000 × 0.9 = ₹9,000\nLet second discount = x%: 9000 × (100 - x)/100 = 8500\n100 - x = 850/9\nx = 50/9 ≈ 5.56%",
+    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+  },
+  {
+    "id": 152,
+    "question": "A retailer announces a discount of 40% for selling a food processor marked at ₹86,000. The cost price of the food processor is 60% below the marked price. He offers a further discount of 10% if the buyer presents his membership card of the retailer's store. The profit of the retailer with the membership card scheme is what percentage of the profit of the retailer without the membership card scheme?",
+    "options": [
+      "70%",
+      "67%",
+      "82%",
+      "73%"
+    ],
+    "correct": 0,
+    "answer": "70%",
+    "solution": "CP = 86000 × 40/100 = 34,400\nAfter 40% discount: 86000 × 0.6 = 51,600; profit without card = 51600 - 34400 = 17,200\nWith extra 10% card discount: 51600 × 0.9 = 46,440; profit = 46440 - 34400 = 12,040\n12040 = 17200 × x/100\nx = 70%",
+    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+  },
+  {
+    "id": 153,
+    "question": "An article marked at ₹2,000 is sold with two successive discounts of 20% and 10%. Find the selling price.",
+    "options": [
+      "₹1,640",
+      "₹1,540",
+      "₹1,240",
+      "₹1,440"
+    ],
+    "correct": 3,
+    "answer": "₹1,440",
+    "solution": "SP = 2000 × 80/100 × 90/100\n= 1600 × 0.9 = ₹1,440",
+    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+  },
+  {
+    "id": 154,
+    "question": "A dealer buys 50 chairs for ₹50,000 but 20 of them are damaged. He decides to sell each of the damaged chairs at 3/4th of the selling price of a normal chair. What should be the selling price of the normal chair so that he may make a profit of 35% on the whole transaction?",
+    "options": [
+      "₹1,125",
+      "₹5,000",
+      "₹6,750",
+      "₹1,500"
+    ],
+    "correct": 3,
+    "answer": "₹1,500",
+    "solution": "Required total SP = 50000 × 135/100 = ₹67,500\nLet normal chair price = x; 20 damaged sell at 3x/4 each = 15x\n30 good chairs = 30x\n15x + 30x = 45x = 67500\nx = ₹1,500",
+    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+  },
+  {
+    "id": 155,
+    "question": "A dealer professes to sell his goods at cost price. If by using false weights he gain 5 5/19 %, then find the error in weight of 1 kg.",
+    "options": [
+      "50 g",
+      "55g",
+      "45 g",
+      "60 g"
+    ],
+    "correct": 0,
+    "answer": "50 g",
+    "solution": "Let the error be x g per kg, so he gives 1000 - x g\nGain% = x/(1000 - x) × 100 = 5 5/19 = 100/19\nx/(1000 - x) = 1/19\n19x = 1000 - x, so 20x = 1000\nx = 50 g",
+    "exam": "GD Con - 17 Jan 2023 - Shift 1"
+  },
+  {
+    "id": 156,
+    "question": "15% of the marked price of an item is equal to 25% of its cost price. If a discount of 25% is given on the sale of the item, then what will be the profit percentage?",
+    "options": [
+      "22.5%",
+      "20%",
+      "17.5%",
+      "25%"
+    ],
+    "correct": 3,
+    "answer": "25%",
+    "solution": "15% of MP = 25% of CP, so MP/CP = 25/15 = 5/3\nLet MP = 100x, CP = 60x\nSP after 25% discount = 75x\nProfit = 75x - 60x = 15x\nProfit% = 15x/60x × 100 = 25%",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 157,
+    "question": "Vinay purchased two bottles for a total of ₹100, and he sells these two bottles at the rate of ₹100 per bottle. What is the overall profit percentage that Vinay had on selling the two bottles?",
+    "options": [
+      "50%",
+      "100%",
+      "200%",
+      "80%"
+    ],
+    "correct": 1,
+    "answer": "100%",
+    "solution": "CP = Rs 100, SP = Rs 200\nProfit = 200 - 100 = Rs 100\nProfit% = 100/100 × 100 = 100%",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 158,
+    "question": "The selling price of a desktop is 9 times of the profit earned on selling this desktop. What is the profit percentage?",
+    "options": [
+      "10%",
+      "12.5%",
+      "11.11%",
+      "8.33%"
+    ],
+    "correct": 1,
+    "answer": "12.5%",
+    "solution": "SP = 9 × (SP - CP)\nSP = 9SP - 9CP, so 9CP = 8SP\nCP : SP = 8 : 9; let CP = 8x, SP = 9x\nProfit = x\nProfit% = x/8x × 100 = 12.5%",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 159,
+    "question": "On selling 15 balls for ₹450, there is a loss equal to the cost price of 5 balls. The cost price of a ball is:",
+    "options": [
+      "₹23",
+      "₹54",
+      "₹45",
+      "₹32"
+    ],
+    "correct": 2,
+    "answer": "₹45",
+    "solution": "Let CP of one ball = x\nCP of 15 balls = 15x; loss = CP of 5 balls = 5x\nSP = 15x - 5x = 10x = 450\nx = ₹45",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 160,
+    "question": "The ratio of the cost price and the selling price is 5 : 3. What is the loss percentage?",
+    "options": [
+      "35%",
+      "40%",
+      "25%",
+      "30%"
+    ],
+    "correct": 1,
+    "answer": "40%",
+    "solution": "CP : SP = 5 : 3; let CP = 5x, SP = 3x\nLoss = 2x\nLoss% = 2x/5x × 100 = 40%",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 161,
+    "question": "Nalini purchased 20 dozen of apples at Rs. 48 per dozen. She sold 8 dozen of them at 10% profit and the remaining 12 dozen at 20% profit. What is the overall profit percentage gained in this transaction?",
+    "options": [
+      "10%",
+      "45%",
+      "16%",
+      "22%"
+    ],
+    "correct": 2,
+    "answer": "16%",
+    "solution": "Total CP = 20 × 48 = Rs 960\n8 dozen: CP 384, SP = 384 × 1.10 = 422.4\n12 dozen: CP 576, SP = 576 × 1.20 = 691.2\nTotal SP = 1113.6; profit = 153.6\nProfit% = 153.6/960 × 100 = 16%",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 162,
+    "question": "When a watch is sold at 7/11 of the marked price, there is a loss of 20%. What is the ratio of the marked price to the cost price of this watch?",
+    "options": [
+      "44 : 35",
+      "31 : 25",
+      "41 : 25",
+      "38 : 35"
+    ],
+    "correct": 0,
+    "answer": "44 : 35",
+    "solution": "Let MP = 110x; SP = 7/11 × 110x = 70x\nLoss 20%, so CP = 70x × 100/80 = 87.5x\nMP : CP = 110x : 87.5x\n= 44 : 35",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 163,
+    "question": "Kapila bought 100 frocks at the rate of Rs. 320 each. Travel expenditure was Rs. 1000. If she increased the price of the frock by Rs 1.50 each and labor expenditure was Rs. 500 and she wants to make a profit of 10%, then what will be the selling price of each frock?",
+    "options": [
+      "₹385.45",
+      "₹370.15",
+      "₹390.80",
+      "₹336.50"
+    ],
+    "correct": 1,
+    "answer": "₹370.15",
+    "solution": "Cost of frocks = 320 × 100 = ₹32,000\nAdd travel ₹1,000 and labour ₹500: total = ₹33,500\nCost per frock = 33500/100 = ₹335\nRaised by ₹1.50: ₹336.50\nFor 10% profit: 336.50 × 110/100 = ₹370.15",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 164,
+    "question": "Ritika bought each set of 10 shirts at Rs. 8000 and sold at Rs. 9000 for each set of 12 shirts. Find out the profit or loss percentage.",
+    "options": [
+      "7% Profit",
+      "7.25% Profit",
+      "8% Loss",
+      "6.25% Loss"
+    ],
+    "correct": 3,
+    "answer": "6.25% Loss",
+    "solution": "CP of 1 shirt = 8000/10 = Rs 800\nSP of 1 shirt = 9000/12 = Rs 750\nLoss = 50\nLoss% = 50/800 × 100 = 6.25%",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 165,
+    "question": "The cost prices of a table and a chair are ₹400 and ₹1,200. respectively. The table and the chair are sold at a profit of 50% and 20% respectively. What is the overall profit percentage gained?",
+    "options": [
+      "24.5%",
+      "22.5%",
+      "27.5%",
+      "23.5%"
+    ],
+    "correct": 2,
+    "answer": "27.5%",
+    "solution": "Table: CP 400, SP at 50% profit = 600\nChair: CP 1200, SP at 20% profit = 1440\nTotal SP = 2040, total CP = 1600\nProfit% = 440/1600 × 100 = 27.5%",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 166,
+    "question": "By selling an article for ₹1,200, a shopkeeper suffered a loss of 20%. What was the cost price of that article?",
+    "options": [
+      "₹1,500",
+      "₹1,020",
+      "₹1,000",
+      "₹1,180"
+    ],
+    "correct": 0,
+    "answer": "₹1,500",
+    "solution": "Let CP = x; at 20% loss, SP = 80% of x\n0.8x = 1200\nx = 1200 × 100/80 = ₹1,500",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 167,
+    "question": "While purchasing an item costing ₹600, Rashi had to pay sales tax at 5%. What amount did Rashi have to pay as sales tax?",
+    "options": [
+      "₹30",
+      "₹60",
+      "₹45",
+      "₹15"
+    ],
+    "correct": 0,
+    "answer": "₹30",
+    "solution": "Sales tax = 5% of the sale amount ₹600\n= 5/100 × 600 = ₹30",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 168,
+    "question": "The marked price of an article is ₹20,000, and while selling, the shopkeeper offers two successive discounts of 12% and d%. If the selling price of the article is ₹16,720, then what is the value of d?",
+    "options": [
+      "8",
+      "10",
+      "4",
+      "5"
+    ],
+    "correct": 3,
+    "answer": "5",
+    "solution": "SP = MP × (100 - D1)/100 × (100 - D2)/100\n16720 = 20000 × 88/100 × (100 - x)/100\n16720 = 176 × (100 - x)\n100 - x = 95\nx = 5%",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 169,
+    "question": "If a person purchases an item at ₹3,000 and he sells it at 10% profit, then find the selling price of the item.",
+    "options": [
+      "₹3,100",
+      "₹3,200",
+      "₹3,400",
+      "₹3,300"
+    ],
+    "correct": 3,
+    "answer": "₹3,300",
+    "solution": "SP = CP × (100 + profit%)/100\n= 3000 × 110/100\n= ₹3,300",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 170,
+    "question": "Vijay sold a watch at a loss of 50%. If the loss is ₹2,400, then what is the selling price of the watch?",
+    "options": [
+      "₹3,600",
+      "₹2,400",
+      "₹4,800",
+      "₹1,200"
+    ],
+    "correct": 1,
+    "answer": "₹2,400",
+    "solution": "Let CP = x; at 50% loss, SP = x/2\nLoss = x - x/2 = x/2 = 2400\nx = 4800\nSP = 4800/2 = ₹2,400",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 171,
+    "question": "A merchant bought 60 sheep at ₹120 per sheep. He sold 40 of them at ₹150 each. Another 10 of the sheep died. What should be the selling price of the remaining sheep, if he wants a total profit of ₹800?",
+    "options": [
+      "₹150",
+      "₹180",
+      "₹250",
+      "₹200"
+    ],
+    "correct": 3,
+    "answer": "₹200",
+    "solution": "CP of 60 sheep = 60 × 120 = ₹7,200\nRequired SP = 7200 + 800 = ₹8,000\nSP of 40 sheep = 40 × 150 = ₹6,000\nRemaining 10 sheep must fetch 8000 - 6000 = ₹2,000\nPrice per sheep = 2000/10 = ₹200",
+    "exam": "MTS - 19 July 2022 - Shift 1"
+  },
+  {
+    "id": 172,
+    "question": "By selling 120 mangoes, a shopkeeper gains the selling price of 20 mangoes. Find his profit percentage.",
+    "options": [
+      "20%",
+      "25%",
+      "10%",
+      "12%"
+    ],
+    "correct": 0,
+    "answer": "20%",
+    "solution": "Let SP of each mango = Re 1, so SP of 120 = Rs 120\nProfit = SP of 20 mangoes = Rs 20\nCP of 120 = 120 - 20 = Rs 100\nProfit% = 20/100 × 100 = 20%",
+    "exam": "MTS - 19 July 2022 - Shift 2"
+  },
+  {
+    "id": 173,
+    "question": "A person bought an article and sold it at a loss of 15%. If he would have sold it for ₹50 more, he could have gained 10%. What was the original cost price of the article?",
+    "options": [
+      "₹260",
+      "₹280",
+      "₹160",
+      "₹200"
+    ],
+    "correct": 3,
+    "answer": "₹200",
+    "solution": "Let CP = 100x; SP at 15% loss = 85x, SP at 10% gain = 110x\n110x - 85x = 25x = 50\nx = 2\nCP = 100 × 2 = ₹200",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 174,
+    "question": "A dealer bought an item at a discount of 10% on its original price. He sold it for an amount 35% more than the original price. What percentage of profit did he get?",
+    "options": [
+      "42.5%",
+      "50%",
+      "62.5%",
+      "57.5%"
+    ],
+    "correct": 1,
+    "answer": "50%",
+    "solution": "Let original price = 100\nCP = 10% less = 90; SP = 35% more = 135\nProfit = 135 - 90 = 45\nProfit% = 45/90 × 100 = 50%",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 175,
+    "question": "40 chairs are bought at the marked price of 36 chairs. If these 40 chairs are sold after giving a discount of 1%, then find the profit percentage?",
+    "options": [
+      "7.25%",
+      "5%",
+      "12.5%",
+      "10%"
+    ],
+    "correct": 3,
+    "answer": "10%",
+    "solution": "Let MP of one chair = x; MP of 40 chairs = 40x\nCP of 40 chairs = MP of 36 chairs = 36x\nSP of 40 chairs after 1% discount = 40x × 0.99 = 39.6x\nProfit = 39.6x - 36x = 3.6x\nProfit% = 3.6x/36x × 100 = 10%",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 176,
+    "question": "On selling 18 pens at ₹660, there is a profit equal to the cost price of 4 pens. What is the cost price of one pen (in ₹)?",
+    "options": [
+      "33",
+      "45",
+      "30",
+      "22"
+    ],
+    "correct": 2,
+    "answer": "30",
+    "solution": "SP of 18 pens = 660, so SP of one pen = 110/3\nProfit on 18 pens = CP of 4 pens: 18(sp - cp) = 4cp\n18sp = 22cp, so 9sp = 11cp\n9 × 110/3 = 330 = 11cp\ncp = 30",
+    "exam": "MTS - 20 July 2022 - Shift 1"
+  },
+  {
+    "id": 177,
+    "question": "Vishal and Param each sold their article at ₹1,818 but Vishal incurred a loss of 10%, while Param gained by 1%. What is the ratio of the cost price of Vishal's article to that of Param's article?",
+    "options": [
+      "101:90",
+      "3:4",
+      "85:89",
+      "81:75"
+    ],
+    "correct": 0,
+    "answer": "101:90",
+    "solution": "Vishal (10% loss): CP = 1818 × 100/90 = 2020\nParam (1% gain): CP = 1818 × 100/101 = 1800\nRatio = 2020 : 1800\n= 101 : 90",
+    "exam": "MTS - 20 July 2022 - Shift 1"
+  },
+  {
+    "id": 178,
+    "question": "The selling price of a plate is 140% of its cost price. What will be the profit percentage?",
+    "options": [
+      "35%",
+      "28.57%",
+      "40%",
+      "25%"
+    ],
+    "correct": 2,
+    "answer": "40%",
+    "solution": "Let CP = x; SP = 140% of x = 1.4x\nProfit = 1.4x - x = 0.4x\nProfit% = 0.4x/x × 100 = 40%",
+    "exam": "MTS - 20 July 2022 - Shift 2"
+  },
+  {
+    "id": 179,
+    "question": "The marked price of a pen is 25% more than its cost price. The pen is sold for ₹220 after a discount of ₹30. What is the profit percentage?",
+    "options": [
+      "10%",
+      "15%",
+      "20%",
+      "17.5%"
+    ],
+    "correct": 0,
+    "answer": "10%",
+    "solution": "Let CP = x; marked price = 1.25x.\nSP = 1.25x - 30 = 220, so 1.25x = 250 and x = 200.\nProfit = 220 - 200 = 20.\nProfit% = 20/200 × 100 = 10%.",
+    "exam": "MTS - 20 July 2022 - Shift 2"
+  },
+  {
+    "id": 180,
+    "question": "The ratio of the selling price to the cost price of a computer is 7:5. What is the profit percentage?",
+    "options": [
+      "60%",
+      "10%",
+      "40%",
+      "20%"
+    ],
+    "correct": 2,
+    "answer": "40%",
+    "solution": "Take SP = 7y and CP = 5y.\nProfit = 7y - 5y = 2y.\nProfit% = 2y/5y × 100 = 40%.",
+    "exam": "MTS - 21 July 2022 - Shift 1"
+  },
+  {
+    "id": 181,
+    "question": "A shopkeeper offers two successive discounts of 15% and 20% on an article and is still able to earn a 70% profit. If he offers a single discount of 30%, what will his profit percentage be?",
+    "options": [
+      "70%",
+      "75%",
+      "65%",
+      "50%"
+    ],
+    "correct": 1,
+    "answer": "75%",
+    "solution": "Let MRP = 100.\nAfter successive discounts of 15% and 20%: SP = 100 × 0.85 × 0.80 = 68.\nThis gives 70% profit, so CP = 68/1.70 = 40.\nWith a single 30% discount, SP = 70.\nNew profit% = (70 - 40)/40 × 100 = 75%.",
+    "exam": "MTS - 21 July 2022 - Shift 1"
+  },
+  {
+    "id": 182,
+    "question": "A mobile phone is sold at a profit of 80%. The nominal profit is approximate what percentage of the selling price of the mobile phone?",
+    "options": [
+      "33.33%",
+      "28.56%",
+      "44.44%",
+      "36.66%"
+    ],
+    "correct": 2,
+    "answer": "44.44%",
+    "solution": "Let CP = 100; with 80% profit, SP = 180.\nProfit = 180 - 100 = 80.\nProfit as a percentage of SP = 80/180 × 100 = 44.44% (approx.).",
+    "exam": "MTS - 21 July 2022 - Shift 1"
+  },
+  {
+    "id": 183,
+    "question": "The cost price of two fans is the same. One fan is sold at a loss of 20% and the other fan is sold at loss of 60%. What will be the overall loss percentage?",
+    "options": [
+      "40%",
+      "38%",
+      "25%",
+      "35%"
+    ],
+    "correct": 0,
+    "answer": "40%",
+    "solution": "Let each fan cost 100; total CP = 200.\nSP at 20% loss = 80; SP at 60% loss = 40; total SP = 120.\nLoss = 200 - 120 = 80.\nLoss% = 80/200 × 100 = 40%.",
+    "exam": "MTS - 21 July 2022 - Shift 2"
+  },
+  {
+    "id": 184,
+    "question": "David purchased an item and marked his price up by 10%. He sold the same item by giving a discount of 5% and he made a profit ₹12.87. What is the actual cost price of the item?",
+    "options": [
+      "₹220",
+      "₹280",
+      "₹286",
+      "₹256"
+    ],
+    "correct": 2,
+    "answer": "₹286",
+    "solution": "Let CP = 100x; marked price = 110x.\nSP after 5% discount = 0.95 × 110x = 104.5x.\nProfit = 4.5x = 12.87, so x = 2.86.\nCP = 100 × 2.86 = Rs 286.",
+    "exam": "MTS - 21 July 2022 - Shift 2"
+  },
+  {
+    "id": 185,
+    "question": "Anil buys a motorcycle for ₹84,000 and sells it at a loss of 12%. What is the selling price of the motorcycle?",
+    "options": [
+      "₹80,000",
+      "₹68,852",
+      "₹78,520",
+      "₹73,920"
+    ],
+    "correct": 3,
+    "answer": "₹73,920",
+    "solution": "CP = 84000, loss = 12%.\nSP = 84000 × 88/100.\nSP = 73,920.",
+    "exam": "MTS - 21 July 2022 - Shift 2"
+  },
+  {
+    "id": 186,
+    "question": "In what ratio, should rice at ₹60 per kg be mixed with rice at ₹42 per kg such that by selling the mixture at ₹56 per kg there is a gain of 12%?",
+    "options": [
+      "4 : 5",
+      "6 : 7",
+      "2 : 3",
+      "2 : 5"
+    ],
+    "correct": 0,
+    "answer": "4 : 5",
+    "solution": "Mixture sold at 56 with 12% profit, so its cost = 56/1.12 = 50 per kg.\nBy alligation with costs 60 and 42 around mean 50:\nRice 1 share = 50 - 42 = 8; Rice 2 share = 60 - 50 = 10.\nRatio = 8 : 10 = 4 : 5.",
+    "exam": "MTS - 21 July 2022 - Shift 2"
+  },
+  {
+    "id": 187,
+    "question": "The marked price of an item is 25% more than its selling price. The selling price of the same item is 20% more than its cost price. The market price of that item is what percentage more than its cost price?",
+    "options": [
+      "45%",
+      "35%",
+      "50%",
+      "40%"
+    ],
+    "correct": 2,
+    "answer": "50%",
+    "solution": "Let CP = C; SP = 1.2C.\nMarked price is 25% above SP: MP = 1.25 × 1.2C = 1.5C.\nIncrease over CP = 1.5C - C = 0.5C.\nPercentage = 0.5C/C × 100 = 50%.",
+    "exam": "MTS - 21 July 2022 - Shift 3"
+  },
+  {
+    "id": 188,
+    "question": "A retailer buys a used laptop for ₹22,500. His overhead expenses are ₹1,500. He sells the laptop for ₹30,000. The profit percentage of the retailer is:",
+    "options": [
+      "50%",
+      "25%",
+      "10%",
+      "52%"
+    ],
+    "correct": 1,
+    "answer": "25%",
+    "solution": "SP = 30,000 and CP = 24,000.\nProfit = 30,000 - 24,000 = 6,000.\nProfit% = 6,000/24,000 × 100 = 25%.",
+    "exam": "MTS - 21 July 2022 - Shift 3"
+  },
+  {
+    "id": 189,
+    "question": "A shopkeeper marks up his price by 12% and then allows a 12% discount. What is his profit or loss percentage?",
+    "options": [
+      "1.44% loss",
+      "1.2% profit",
+      "6% profit",
+      "4% loss"
+    ],
+    "correct": 0,
+    "answer": "1.44% loss",
+    "solution": "Let CP = 100; marked up 12%, MP = 112.\nAfter 12% discount, SP = 112 × 0.88 = 98.56.\nLoss = 100 - 98.56 = 1.44.\nLoss% = 1.44% (loss).",
+    "exam": "MTS - 21 July 2022 - Shift 3"
+  },
+  {
+    "id": 190,
+    "question": "The cost price of a chair is three times of the profit earned on selling the chair. What is the approximate profit percentage gained through the sale?",
+    "options": [
+      "45%",
+      "33.33%",
+      "25%",
+      "20%"
+    ],
+    "correct": 1,
+    "answer": "33.33%",
+    "solution": "Let profit = P; then CP = 3P.\nSP = CP + P = 4P.\nProfit% = P/3P × 100 = 33.33%.",
+    "exam": "MTS - 20 July 2022 - Shift 3"
+  },
+  {
+    "id": 191,
+    "question": "The marked price of a cup is 20% more than its cost price. What can be the maximum discount given while selling the cup so that there is no loss incurred? [Give your answer correct to 2 decimal place.]",
+    "options": [
+      "14.28%",
+      "14.4%",
+      "16.67%",
+      "20%"
+    ],
+    "correct": 2,
+    "answer": "16.67%",
+    "solution": "Let CP = 100; MP = 120.\nNo profit, no loss means SP = CP = 100.\nDiscount = 120 - 100 = 20.\nDiscount% = 20/120 × 100 = 16.67%.",
+    "exam": "MTS - 20 July 2022 - Shift 3"
+  },
+  {
+    "id": 192,
+    "question": "What is the difference between a discount of 35% and two successive discounts of 30% and 5% on a bill on ₹10,00,000?",
+    "options": [
+      "₹15,500",
+      "₹15,000",
+      "₹14,000",
+      "₹16,500"
+    ],
+    "correct": 1,
+    "answer": "₹15,000",
+    "solution": "Single discount of 35% on 10,00,000 = 3,50,000.\nSuccessive 30% and 5% is equivalent to 30 + 5 - (30 × 5)/100 = 33.5%.\nThat discount = 33.5% of 10,00,000 = 3,35,000.\nDifference = 3,50,000 - 3,35,000 = 15,000.",
+    "exam": "MTS - 25 July 2022 - Shift 1"
+  },
+  {
+    "id": 193,
+    "question": "The profit earned when a painting is sold for ₹1,200 is 15 times the loss incurred when it is sold for ₹240. At what price should the painting be sold to make a profit of 40%?",
+    "options": [
+      "₹300",
+      "₹480",
+      "₹420",
+      "₹360"
+    ],
+    "correct": 2,
+    "answer": "₹420",
+    "solution": "Let CP = x. Profit at 1200 is 15 times the loss at 240.\n1200 - x = 15(x - 240).\n1200 - x = 15x - 3600, so 16x = 4800 and x = 300.\nFor 40% profit, SP = 300 × 1.4 = 420.",
+    "exam": "MTS - 25 July 2022 - Shift 1"
+  },
+  {
+    "id": 194,
+    "question": "The cost price of a notebook is ₹120. It is sold at a profit of 40%. What is the nominal profit made on the sale of each notebook?",
+    "options": [
+      "₹36",
+      "₹48",
+      "₹24",
+      "₹40"
+    ],
+    "correct": 1,
+    "answer": "₹48",
+    "solution": "CP of a notebook = 120.\nProfit at 40% = 0.4 × 120.\nProfit = 48 per notebook.",
+    "exam": "MTS - 25 July 2022 - Shift 1"
+  },
+  {
+    "id": 195,
+    "question": "An article was sold for Rs. 2100 at a profit of 25%. What is its cost price?",
+    "options": [
+      "Rs. 1,620",
+      "Rs. 1,640",
+      "Rs. 1,660",
+      "Rs. 1,680"
+    ],
+    "correct": 3,
+    "answer": "Rs. 1,680",
+    "solution": "SP = 2100 at 25% profit, so SP = 125% of CP.\nCP = 2100 × 100/125.\nCP = 1680.",
+    "exam": "NTPC - 9 April 2021 - Shift 1"
+  },
+  {
+    "id": 196,
+    "question": "Ritesh sold a pen for Rs. 36 with a profit of 20%. If it were sold for Rs. 33, then what could be the percentage of profit or loss?",
+    "options": [
+      "10% Profit",
+      "15% Profit",
+      "12% Loss",
+      "18% Loss"
+    ],
+    "correct": 0,
+    "answer": "10% Profit",
+    "solution": "At SP = 36 the profit is 20%, so 36 = 120% of CP.\nCP = 36 × 100/120 = 30.\nNew SP = 33, profit = 3.\nProfit% = 3/30 × 100 = 10% profit.",
+    "exam": "NTPC - 12 April 2021 - Shift 1"
+  },
+  {
+    "id": 197,
+    "question": "A shop keeper purchased 10 kg of rice and 20 kg of sugar at Rs.75 and Rs. 85 per kg respectively. On selling, he gained 20% on rice and 10% on sugar. What was the total sale price?",
+    "options": [
+      "Rs. 2,695",
+      "Rs. 2,770",
+      "Rs. 2,800",
+      "Rs. 2,750"
+    ],
+    "correct": 1,
+    "answer": "Rs. 2,770",
+    "solution": "Rice: 10 kg at 75 per kg, 20% gain: SP = 75 × 1.2 × 10 = 900.\nSugar: 20 kg at 85 per kg, 10% gain: SP = 85 × 1.1 × 20 = 1870.\nTotal SP = 900 + 1870 = 2770.",
+    "exam": "NTPC - 9 April 2021 - Shift 1"
+  },
+  {
+    "id": 200,
+    "question": "A trader bought 10 kg of tea at Rs.400 per kg. He sold half the quantity at 20% loss and remaining at 10% profit. What was his net profit or loss in percentage?",
+    "options": [
+      "5% loss",
+      "5% gain",
+      "10% loss",
+      "10% gain"
+    ],
+    "correct": 0,
+    "answer": "5% loss",
+    "solution": "Total CP = 10 kg × 400 = 4000.\nHalf (5 kg) at 20% loss: 320 per kg, SP = 1600.\nOther 5 kg at 10% profit: 440 per kg, SP = 2200.\nTotal SP = 3800, loss = 200.\nLoss% = 200/4000 × 100 = 5% loss.",
+    "exam": "NTPC - 9 April 2021 - Shift 1"
   }
 ];
 
-export const mcqQuestions = [
-  {
-    id: 1,
-    difficulty: "Hard",
-    question: "A merchant marks his goods 50% above cost price and allows a 20% discount. If he still makes a profit of Rs. 60, find the cost price.",
-    options: ["Rs. 250", "Rs. 400", "Rs. 300", "Rs. 350"],
-    correct: 2,
-    explanation: "SP factor = 1.5 x 0.8 = 1.2. Profit = 20% of CP = 60. CP = 60/0.2 = Rs. 300."
-  },
-  {
-    id: 2,
-    difficulty: "Very Hard",
-    question: "A dishonest dealer buys goods using a weight of 1100g for 1 kg and sells using 900g for 1 kg, all at cost price. His gain percentage is:",
-    options: ["11.11%", "10%", "20%", "22.22%"],
-    correct: 3,
-    explanation: "He buys 1100g worth at price of 1000g and sells 900g worth at price of 1000g. Gain% = (1100/900 - 1) x 100 = (200/900) x 100 = 22.22%."
-  },
-  {
-    id: 3,
-    difficulty: "Very Hard",
-    question: "A trader has 1000 kg of rice, part sold at 8% profit and rest at 18% profit. He gains 14% on the whole. How much was sold at 18% profit?",
-    options: ["400 kg", "500 kg", "600 kg", "700 kg"],
-    correct: 2,
-    explanation: "Using alligation: (18-14):(14-8) = 4:6 = 2:3. Ratio of 8% to 18% = 2:3. At 18% = 1000 x 3/5 = 600 kg."
-  },
-  {
-    id: 4,
-    difficulty: "Hard",
-    question: "A trader sold an article at a loss of 8%. Had he sold it for Rs. 108 more, he would have earned 10% profit. Find the cost price.",
-    options: ["Rs. 500", "Rs. 700", "Rs. 650", "Rs. 600"],
-    correct: 3,
-    explanation: "Difference = 10% - (-8%) = 18% of CP = 108. CP = 108/0.18 = Rs. 600."
-  },
-  {
-    id: 5,
-    difficulty: "Very Hard",
-    question: "A shopkeeper uses a false weight of 960g for 1 kg, marks up by 20%, and gives 4% discount. His actual gain percentage is:",
-    options: ["18%", "16%", "22%", "20%"],
-    correct: 3,
-    explanation: "Gain = (1000/960) x 1.2 x 0.96 - 1 = (25/24) x 1.152 - 1 = 1.2 - 1 = 0.2. Gain% = 20%."
-  },
-  {
-    id: 6,
-    difficulty: "Hard",
-    question: "A man buys 3 articles at Rs. 600 each. He sells the first at 15% profit, the second at 10% loss, and the third at 20% profit. His overall profit percentage is:",
-    options: ["25/3%", "10%", "15%", "8.33%"],
-    correct: 3,
-    explanation: "Total CP = 1800. SP1 = 690, SP2 = 540, SP3 = 720. Total SP = 1950. Profit = 150. P% = (150/1800) x 100 = 8.33%."
-  },
-  {
-    id: 7,
-    difficulty: "Very Hard",
-    question: "An article passes through successive profits of 20% and 25%. If the final selling price is Rs. 2400, what is the original cost price?",
-    options: ["Rs. 1400", "Rs. 1500", "Rs. 1800", "Rs. 1600"],
-    correct: 3,
-    explanation: "CP x 1.2 x 1.25 = 2400. CP x 1.5 = 2400. CP = Rs. 1600."
-  },
-  {
-    id: 8,
-    difficulty: "Hard",
-    question: "A, B, and C invest Rs. 50000, Rs. 25000, and Rs. 25000 respectively. B is a working partner and receives 20% of the profit as commission. If B's total income is Rs. 8000, what is the total profit?",
-    options: ["Rs. 16000", "Rs. 15000", "Rs. 18000", "Rs. 20000"],
-    correct: 3,
-    explanation: "Ratio = 50:25:25 = 2:1:1. Let P = total. B's commission = 0.2P. Remaining = 0.8P. B's share from remaining = (1/4) x 0.8P = 0.2P. B total = 0.2P + 0.2P = 0.4P = 8000. P = Rs. 20000."
-  },
-  {
-    id: 9,
-    difficulty: "Hard",
-    question: "A trader bought articles at 2 for Rs. 10 and the same number at 3 for Rs. 10. He mixes them and sells at 5 for Rs. 20. Find the gain or loss percentage.",
-    options: ["4% gain", "4% loss", "No gain no loss", "2% loss"],
-    correct: 1,
-    explanation: "Let he buy 6 of each. Cost of first 6 = 6 x 5 = 30. Cost of second 6 = 6 x 10/3 = 20. Total CP = 50. Total 12 articles at 5 for 20: SP = 12 x 4 = 48. Loss = 2. Loss% = (2/50) x 100 = 4%."
-  },
-  {
-    id: 10,
-    difficulty: "Very Hard",
-    question: "Two articles are sold at Rs. 4000 each. One is sold at 25% profit and the other at 25% loss. What is the total cost price of both?",
-    options: ["Rs. 8000", "Rs. 8533.33", "Rs. 7500", "Rs. 8266.67"],
-    correct: 1,
-    explanation: "CP1 = 4000/1.25 = 3200. CP2 = 4000/0.75 = 5333.33. Total CP = Rs. 8533.33."
-  },
-  {
-    id: 11,
-    difficulty: "Hard",
-    question: "A manufacturer sells to a wholesaler at 20% profit, wholesaler to retailer at 12% profit, retailer to customer at 25% profit. If the customer pays Rs. 3360, what is the manufacturing cost?",
-    options: ["Rs. 2000", "Rs. 2200", "Rs. 1800", "Rs. 2500"],
-    correct: 0,
-    explanation: "CP = 3360 / (1.2 x 1.12 x 1.25) = 3360 / 1.68 = Rs. 2000."
-  },
-  {
-    id: 12,
-    difficulty: "Very Hard",
-    question: "A merchant marked an article 50% above cost. He sold it after giving two successive discounts of 20% and d%. If his net profit was 8%, find d.",
-    options: ["8%", "12%", "10%", "15%"],
-    correct: 2,
-    explanation: "1.08 = 1.5 x 0.8 x (1 - d/100). 1.08 = 1.2 x (1 - d/100). (1 - d/100) = 0.9. d = 10%."
-  },
-  {
-    id: 13,
-    difficulty: "Hard",
-    question: "A sells an item at 10% profit. If he had bought it for 10% less and sold it for Rs. 128 more, he would have earned 40% profit. Find the original CP.",
-    options: ["Rs. 600", "Rs. 800", "Rs. 720", "Rs. 900"],
-    correct: 1,
-    explanation: "Let CP = x. SP = 1.1x. New CP = 0.9x. New SP = 1.1x + 128. For 40%: 1.1x + 128 = 0.9x x 1.4 = 1.26x. 128 = 0.16x. x = Rs. 800."
-  },
-  {
-    id: 14,
-    difficulty: "Hard",
-    question: "P and Q enter a partnership. P invests Rs. 25000 for 8 months and Q invests Rs. 20000 for 10 months. They share 60% equally and the rest in capital-time ratio. If total profit is Rs. 10000, find P's share.",
-    options: ["Rs. 5200", "Rs. 4800", "Rs. 5000", "Rs. 5500"],
-    correct: 2,
-    explanation: "Equal share: 60% of 10000 = 6000, each gets 3000. Capital-time: P = 25000x8 = 200000, Q = 20000x10 = 200000. Ratio = 1:1. Remaining = 4000, each gets 2000. P total = 3000 + 2000 = Rs. 5000."
-  },
-  {
-    id: 15,
-    difficulty: "Very Hard",
-    question: "A dealer buys 200 kg of wheat at Rs. 10/kg. He sells 50 kg at 20% profit, 100 kg at 10% profit, and 50 kg at 10% loss. What is his overall profit percentage?",
-    options: ["9%", "8%", "8.5%", "7.5%"],
-    correct: 3,
-    explanation: "Total CP = 2000. SP1 = 50x12 = 600. SP2 = 100x11 = 1100. SP3 = 50x9 = 450. Total SP = 2150. Profit = 150. P% = (150/2000) x 100 = 7.5%."
-  },
-  {
-    id: 16,
-    difficulty: "Hard",
-    question: "A shopkeeper marked the price of an item at Rs. 1800 and gave a discount of 12%. If he still made 10% profit, what was the cost price?",
-    options: ["Rs. 1540", "Rs. 1480", "Rs. 1440", "Rs. 1500"],
-    correct: 2,
-    explanation: "SP = 1800 x 0.88 = 1584. CP = 1584/1.1 = Rs. 1440."
-  },
-  {
-    id: 17,
-    difficulty: "Very Hard",
-    question: "A and B enter partnership. A invests Rs. 15000 for 8 months then withdraws half for 4 months. B invests Rs. 12000 for 6 months then doubles for 6 months. Find the profit sharing ratio.",
-    options: ["150:216", "5:6", "3:4", "25:36"],
-    correct: 3,
-    explanation: "A = 15000x8 + 7500x4 = 120000 + 30000 = 150000. B = 12000x6 + 24000x6 = 72000 + 144000 = 216000. Ratio = 150:216 = 25:36."
-  },
-  {
-    id: 18,
-    difficulty: "Hard",
-    question: "A sold an article to B at 25% profit. B sold it to C at 20% profit. C sold it to D for Rs. 2250 at 25% loss. What was A's cost price?",
-    options: ["Rs. 1500", "Rs. 1800", "Rs. 2500", "Rs. 2000"],
-    correct: 3,
-    explanation: "C's CP = 2250/0.75 = 3000. B's CP = 3000/1.2 = 2500. A's CP = 2500/1.25 = Rs. 2000."
-  },
-  {
-    id: 19,
-    difficulty: "Very Hard",
-    question: "A shopkeeper sells goods at 10% above cost and uses 900 grams for every kilogram. His actual gain percentage is:",
-    options: ["21.1%", "22.22%", "20%", "18.5%"],
-    correct: 1,
-    explanation: "Gain = (1000/900) x 1.1 - 1 = (10/9) x 1.1 - 1 = 11/9 - 1 = 2/9 = 0.2222. Gain% = 22.22%."
-  },
-  {
-    id: 20,
-    difficulty: "Hard",
-    question: "Fixed cost of producing an item is Rs. 30000. Variable cost per item is Rs. 40 and SP per item is Rs. 100. To earn Rs. 30000 profit, how many items must be sold?",
-    options: ["500", "750", "800", "1000"],
-    correct: 3,
-    explanation: "Contribution per unit = 100 - 40 = 60. Units = (30000+30000)/60 = 60000/60 = 1000."
-  },
-  {
-    id: 21,
-    difficulty: "Hard",
-    question: "A person sells a table at 8% loss. If he had sold it for Rs. 900 more, he would have made 10% profit. What is the cost price?",
-    options: ["Rs. 6000", "Rs. 4000", "Rs. 4500", "Rs. 5000"],
-    correct: 3,
-    explanation: "18% of CP = 900. CP = 900/0.18 = Rs. 5000."
-  },
-  {
-    id: 22,
-    difficulty: "Very Hard",
-    question: "Two dealers A and B sell the same article. A makes 20% profit and B makes 25% profit. If A's SP is Rs. 300 less than B's and both had the same CP, find the CP.",
-    options: ["Rs. 4000", "Rs. 5000", "Rs. 6000", "Rs. 3000"],
-    correct: 2,
-    explanation: "SP_A = 1.2 x CP, SP_B = 1.25 x CP. Difference = 0.05 x CP = 300. CP = Rs. 6000."
-  },
-  {
-    id: 23,
-    difficulty: "Hard",
-    question: "A shopkeeper buys goods worth Rs. 4000. He sells half at 10% profit and the rest at 15% loss. His overall result is:",
-    options: ["Rs. 100 loss", "2.5% loss", "No profit no loss", "Rs. 100 profit"],
-    correct: 1,
-    explanation: "SP1 = 2000 x 1.1 = 2200. SP2 = 2000 x 0.85 = 1700. Total SP = 3900. Loss = 100. L% = (100/4000) x 100 = 2.5%."
-  },
-  {
-    id: 24,
-    difficulty: "Very Hard",
-    question: "A retailer buys shoes for Rs. 800. He marks at a certain price and gives 25% discount, still making 20% profit. What is the marked price?",
-    options: ["Rs. 1280", "Rs. 1200", "Rs. 1350", "Rs. 1400"],
-    correct: 0,
-    explanation: "SP = 800 x 1.2 = 960. MP x 0.75 = 960. MP = 960/0.75 = Rs. 1280."
-  },
-  {
-    id: 25,
-    difficulty: "Hard",
-    question: "12 kg of tea at Rs. 80/kg is mixed with 18 kg at Rs. 50/kg. At what rate per kg should the mixture be sold to earn 20% profit?",
-    options: ["Rs. 72", "Rs. 76.80", "Rs. 68", "Rs. 74.40"],
-    correct: 3,
-    explanation: "Total CP = 12x80 + 18x50 = 960 + 900 = 1860. Total = 30 kg. CP/kg = 62. For 20% profit: SP/kg = 62 x 1.2 = Rs. 74.40."
-  },
-  {
-    id: 26,
-    difficulty: "Very Hard",
-    question: "A trader buys 80 items at Rs. 120 each. He sells 48 at 30% profit and the rest at X% loss. If overall profit is 14%, find X.",
-    options: ["8%", "10%", "12%", "15%"],
-    correct: 1,
-    explanation: "Total CP = 9600. Required SP = 9600 x 1.14 = 10944. SP of 48 at 30% profit = 48 x 156 = 7488. SP of 32 = 10944 - 7488 = 3456. CP of 32 = 3840. Loss = 384. X = (384/3840) x 100 = 10%."
-  },
-  {
-    id: 27,
-    difficulty: "Hard",
-    question: "A shop offers 'Buy 3 Get 1 Free' on items marked 40% above cost price. The shopkeeper's actual profit percentage is:",
-    options: ["10%", "3%", "5%", "8%"],
-    correct: 2,
-    explanation: "Customer pays for 3 at MP: 3 x 1.4CP = 4.2CP. Cost of 4 items = 4CP. Profit = 0.2CP. P% = (0.2/4) x 100 = 5%."
-  },
-  {
-    id: 28,
-    difficulty: "Very Hard",
-    question: "A man sells 320 mangoes at the cost price of 400 mangoes. What is his profit percentage?",
-    options: ["20%", "30%", "15%", "25%"],
-    correct: 3,
-    explanation: "SP of 320 = CP of 400. Let CP per mango = 1. Revenue = 400. Cost = 320. Profit = 80. P% = (80/320) x 100 = 25%."
-  },
-  {
-    id: 29,
-    difficulty: "Hard",
-    question: "A trader marks goods at 80% above cost and gives successive discounts of 25% and 20%. His profit or loss percentage is:",
-    options: ["6% profit", "8% profit", "8% loss", "10% profit"],
-    correct: 1,
-    explanation: "SP factor = 1.8 x 0.75 x 0.8 = 1.08. Profit% = 8%."
-  },
-  {
-    id: 30,
-    difficulty: "Very Hard",
-    question: "The CP of 50 articles equals the SP of 40 articles. If a 10% discount is then offered on the SP, find the profit percentage after discount.",
-    options: ["11.25%", "10%", "15%", "12.5%"],
-    correct: 3,
-    explanation: "Without discount: P% = (50-40)/40 x 100 = 25%. SP = 1.25CP. After 10% discount: New SP = 1.25CP x 0.9 = 1.125CP. Profit% = 12.5%."
-  },
-  {
-    id: 31,
-    difficulty: "Hard",
-    question: "Three partners invest Rs. 50000, Rs. 25000, and Rs. 25000. B is working partner and gets 20% commission. Remaining is shared by investment ratio. If B's total income is Rs. 8000, what is total profit?",
-    options: ["Rs. 16000", "Rs. 18000", "Rs. 20000", "Rs. 24000"],
-    correct: 2,
-    explanation: "Ratio = 2:1:1. B's commission = 0.2P. Remaining = 0.8P. B's share = (1/4) x 0.8P = 0.2P. B total = 0.2P + 0.2P = 0.4P = 8000. P = Rs. 20000."
-  },
-  {
-    id: 32,
-    difficulty: "Very Hard",
-    question: "A person earns 15% on investment A and loses 10% on investment B. Total investment is Rs. 25000 and net profit is Rs. 500. How much was invested in A?",
-    options: ["Rs. 10000", "Rs. 12000", "Rs. 15000", "Rs. 8000"],
-    correct: 1,
-    explanation: "Let A = x. 0.15x - 0.1(25000-x) = 500. 0.15x - 2500 + 0.1x = 500. 0.25x = 3000. x = Rs. 12000."
-  },
-  {
-    id: 33,
-    difficulty: "Hard",
-    question: "100 kg of sugar: part at Rs. 30/kg, rest at Rs. 42/kg. He mixes and sells at Rs. 37.20/kg. How much was at Rs. 42/kg?",
-    options: ["60 kg", "70 kg", "50 kg", "80 kg"],
-    correct: 0,
-    explanation: "Let x kg at 42, (100-x) at 30. 42x + 30(100-x) = 3720. 12x + 3000 = 3720. 12x = 720. x = 60 kg."
-  },
-  {
-    id: 34,
-    difficulty: "Hard",
-    question: "A sells goods to B at 30% profit and B sells to C at 20% profit. If C pays Rs. 3120, how much did A pay?",
-    options: ["Rs. 1800", "Rs. 2200", "Rs. 2000", "Rs. 2400"],
-    correct: 2,
-    explanation: "B's CP = 3120/1.2 = 2600. A's CP = 2600/1.3 = Rs. 2000."
-  },
-  {
-    id: 35,
-    difficulty: "Very Hard",
-    question: "A TV is marked at Rs. 20000. A customer gets successive discounts of 15%, 10%, and 5%. What is the effective single discount?",
-    options: ["30%", "27.33%", "28.5%", "27.325%"],
-    correct: 3,
-    explanation: "Effective factor = 0.85 x 0.9 x 0.95 = 0.72675. Effective discount = 1 - 0.72675 = 0.27325 = 27.325%."
-  },
-  {
-    id: 36,
-    difficulty: "Very Hard",
-    question: "A sells 40% of his goods at 15% profit and the remaining at 20% loss. His net loss percentage is:",
-    options: ["8%", "6%", "5%", "10%"],
-    correct: 1,
-    explanation: "Let total CP = 100. Profit on 40% = 40 x 0.15 = 6. Loss on 60% = 60 x 0.20 = 12. Net = 6-12 = -6. Loss = 6%."
-  },
-  {
-    id: 37,
-    difficulty: "Very Hard",
-    question: "On selling an article at two-thirds of the marked price, a trader suffers a loss of 10%. The article was marked above cost price by:",
-    options: ["30%", "40%", "35%", "25%"],
-    correct: 2,
-    explanation: "SP = (2/3) x MP = 0.9 x CP. MP = 0.9CP x 3/2 = 1.35CP. Markup = 35%."
-  },
-  {
-    id: 38,
-    difficulty: "Hard",
-    question: "In a barter deal, 20 chairs worth Rs. 500 each are exchanged for tables worth Rs. 800 each plus Rs. 2000 in cash. How many tables are received?",
-    options: ["8", "10", "12", "9"],
-    correct: 1,
-    explanation: "Value of chairs = 20 x 500 = 10000. Value of tables = 10000 - 2000 = 8000. Tables = 8000/800 = 10."
-  },
-  {
-    id: 39,
-    difficulty: "Very Hard",
-    question: "A shopkeeper gives 25% discount on marked price and still earns 25% profit. If cost is Rs. 4800, what is the marked price?",
-    options: ["Rs. 6400", "Rs. 7200", "Rs. 7500", "Rs. 8000"],
-    correct: 3,
-    explanation: "SP = 4800 x 1.25 = 6000. MP x 0.75 = 6000. MP = 6000/0.75 = Rs. 8000."
-  },
-  {
-    id: 40,
-    difficulty: "Hard",
-    question: "A invested Rs. 30000: part at 8% profit and rest at 12% loss. If net loss is 2%, how much was at 12% loss?",
-    options: ["Rs. 12000", "Rs. 18000", "Rs. 15000", "Rs. 20000"],
-    correct: 2,
-    explanation: "Let x at 8%, (30000-x) at 12% loss. 0.08x - 0.12(30000-x) = -600. 0.08x - 3600 + 0.12x = -600. 0.2x = 3000. x = 15000 at 8%. At 12% loss = Rs. 15000."
-  },
-  {
-    id: 41,
-    difficulty: "Very Hard",
-    question: "A shopkeeper offers successive discounts of 30%, 20%, and 10% on the marked price. If the customer pays Rs. 504, find the marked price.",
-    options: ["Rs. 1200", "Rs. 1000", "Rs. 1100", "Rs. 1250"],
-    correct: 1,
-    explanation: "SP = MP x 0.7 x 0.8 x 0.9 = MP x 0.504. 504 = 0.504 x MP. MP = Rs. 1000."
-  },
-  {
-    id: 42,
-    difficulty: "Hard",
-    question: "Two items are sold at Rs. 4950 each, gaining 10% on one and losing 10% on the other. The overall loss percentage is:",
-    options: ["2%", "0.5%", "1%", "1.5%"],
-    correct: 2,
-    explanation: "When two items are sold at same SP with x% profit and x% loss: Loss% = x^2/100 = 100/100 = 1%."
-  },
-  {
-    id: 43,
-    difficulty: "Very Hard",
-    question: "A starts a business with Rs. 50000. After 3 months, B joins with Rs. 70000. If the annual profit is Rs. 61500, find A's share.",
-    options: ["Rs. 40500", "Rs. 36000", "Rs. 27000", "Rs. 30000"],
-    correct: 3,
-    explanation: "A = 50000 x 12 = 600000. B = 70000 x 9 = 630000. Ratio = 600:630 = 20:21. A's share = (20/41) x 61500 = Rs. 30000."
-  },
-  {
-    id: 44,
-    difficulty: "Hard",
-    question: "An article marked at Rs. 2500 is sold with successive discounts of 20% and 15%. If the seller makes 2% profit, find the cost price (approximately).",
-    options: ["Rs. 1700", "Rs. 1650", "Rs. 1667", "Rs. 1600"],
-    correct: 2,
-    explanation: "SP = 2500 x 0.8 x 0.85 = 1700. CP = 1700/1.02 = Rs. 1666.67, approximately Rs. 1667."
-  },
-  {
-    id: 45,
-    difficulty: "Very Hard",
-    question: "A dealer buys goods listed at Rs. 10000 with successive discounts of 20% and 10%. He marks them at Rs. 10000 and sells at 10% discount. His profit percentage is:",
-    options: ["22%", "20%", "25%", "18%"],
-    correct: 2,
-    explanation: "CP = 10000 x 0.8 x 0.9 = 7200. SP = 10000 x 0.9 = 9000. Profit = 1800. P% = (1800/7200) x 100 = 25%."
-  },
-  {
-    id: 46,
-    difficulty: "Hard",
-    question: "Three partners invest in ratio 5:4:3. If A's share is Rs. 3500 more than C's, find the total profit.",
-    options: ["Rs. 21000", "Rs. 24000", "Rs. 18000", "Rs. 15000"],
-    correct: 0,
-    explanation: "A - C = (5-3)/12 x P = 2/12 x P = P/6. P/6 = 3500. P = Rs. 21000."
-  },
-  {
-    id: 47,
-    difficulty: "Very Hard",
-    question: "A man buys a radio for Rs. 1600 and sells it at 25% profit. With that money, he buys another and sells at 20% loss. His overall gain or loss is:",
-    options: ["No gain no loss", "Rs. 100 loss", "Rs. 200 gain", "Rs. 100 gain"],
-    correct: 0,
-    explanation: "SP1 = 1600 x 1.25 = 2000. Buys second at 2000, sells at 0.8 x 2000 = 1600. Total invested = 1600. Total returned = 1600. No gain, no loss."
-  },
-  {
-    id: 48,
-    difficulty: "Hard",
-    question: "A shopkeeper makes 5% profit even after giving a 30% discount. What is his markup percentage?",
-    options: ["40%", "38%", "45%", "50%"],
-    correct: 3,
-    explanation: "1.05 = (1+M/100) x 0.7. (1+M/100) = 1.05/0.7 = 1.5. Markup = 50%."
-  },
-  {
-    id: 49,
-    difficulty: "Very Hard",
-    question: "A dealer sells goods at 6% loss on cost price but uses a weight of 840g instead of 1 kg. His actual profit or loss percentage is approximately:",
-    options: ["11.9% profit", "10% profit", "6% loss", "5% loss"],
-    correct: 0,
-    explanation: "Effect = (1000/840) x 0.94 - 1 = (25/21) x 0.94 - 1 = 23.5/21 - 1 = 2.5/21 = 0.119. Profit% = 11.9%."
-  },
-  {
-    id: 50,
-    difficulty: "Hard",
-    question: "An article bought at Rs. 5000 is sold at 20% loss. What should have been the selling price to earn 25% profit?",
-    options: ["Rs. 6000", "Rs. 6500", "Rs. 6250", "Rs. 5500"],
-    correct: 2,
-    explanation: "CP = 5000. For 25% profit: SP = 5000 x 1.25 = Rs. 6250."
-  },
-  {
-    id: 51,
-    difficulty: "Very Hard",
-    question: "A man buys 500 oranges at Rs. 3 each. 50 are rotten. He sells the rest at Rs. 4 each. What is his profit percentage?",
-    options: ["20%", "15%", "10%", "25%"],
-    correct: 0,
-    explanation: "Total CP = 500 x 3 = 1500. SP = 450 x 4 = 1800. Profit = 300. P% = (300/1500) x 100 = 20%."
-  },
-  {
-    id: 52,
-    difficulty: "Hard",
-    question: "A sold a car to B at 10% profit. B sold to C at 15% profit. C paid Rs. 2650 more than A's cost price. What was A's cost price?",
-    options: ["Rs. 8000", "Rs. 10000", "Rs. 12000", "Rs. 9000"],
-    correct: 1,
-    explanation: "C's price = CP x 1.1 x 1.15 = 1.265 x CP. Difference = 0.265 x CP = 2650. CP = 2650/0.265 = Rs. 10000."
-  },
-  {
-    id: 53,
-    difficulty: "Very Hard",
-    question: "A dealer sold 3/4 of his goods at 20% profit and the remaining at 10% loss. His overall gain percentage is:",
-    options: ["12.5%", "10%", "15%", "11.25%"],
-    correct: 0,
-    explanation: "Let total CP = 100. Profit on 75% = 75 x 0.2 = 15. Loss on 25% = 25 x 0.1 = 2.5. Net = 15 - 2.5 = 12.5. Gain% = 12.5%."
-  },
-  {
-    id: 54,
-    difficulty: "Hard",
-    question: "A dealer marks goods at Rs. 1200 and offers a 10% discount. He bought at 20% discount on a listed price of Rs. 1000. His profit percentage is:",
-    options: ["30%", "32%", "35%", "40%"],
-    correct: 2,
-    explanation: "CP = 1000 x 0.8 = 800. SP = 1200 x 0.9 = 1080. Profit = 280. P% = (280/800) x 100 = 35%."
-  },
-  {
-    id: 55,
-    difficulty: "Very Hard",
-    question: "An article was sold at 30% profit. If cost was 20% less and selling price 10% more, the profit percentage would have been:",
-    options: ["78.75%", "75%", "82.5%", "80%"],
-    correct: 0,
-    explanation: "Let CP = 100, SP = 130. New CP = 80, New SP = 130 x 1.1 = 143. Profit = 63. P% = (63/80) x 100 = 78.75%."
-  },
-  {
-    id: 56,
-    difficulty: "Hard",
-    question: "A buys an article for Rs. 800. At what price should he mark it so that after 20% discount, he earns 25% profit?",
-    options: ["Rs. 1250", "Rs. 1200", "Rs. 1150", "Rs. 1300"],
-    correct: 0,
-    explanation: "SP = 800 x 1.25 = 1000. MP x 0.8 = 1000. MP = 1000/0.8 = Rs. 1250."
-  },
-  {
-    id: 57,
-    difficulty: "Very Hard",
-    question: "A trader mixes rice at Rs. 20/kg with rice at Rs. 12/kg in ratio 3:2. He sells the mixture at Rs. 21/kg. His profit percentage is:",
-    options: ["18%", "12%", "15%", "25%"],
-    correct: 3,
-    explanation: "Cost per kg = (3x20 + 2x12)/5 = (60+24)/5 = 84/5 = Rs. 16.80. SP = 21. Profit = 4.20. P% = (4.2/16.8) x 100 = 25%."
-  },
-  {
-    id: 58,
-    difficulty: "Hard",
-    question: "By selling 33 meters of cloth, a shopkeeper gains the cost price of 11 meters. Find the gain percentage.",
-    options: ["30%", "25%", "33.33%", "50%"],
-    correct: 2,
-    explanation: "Profit on 33m = CP of 11m. SP of 33m = CP of 33m + CP of 11m = CP of 44m. SP per m = CP x 44/33 = 4/3 x CP. P% = 1/3 x 100 = 33.33%."
-  },
-  {
-    id: 59,
-    difficulty: "Very Hard",
-    question: "A dishonest trader marks up by 40%, uses false weight of 800g for 1 kg, and gives 5% discount. His actual profit percentage is:",
-    options: ["60%", "66.25%", "62.5%", "56%"],
-    correct: 1,
-    explanation: "Gain = (1000/800) x 1.4 x 0.95 - 1 = 1.25 x 1.33 - 1 = 1.6625 - 1 = 0.6625. Gain% = 66.25%."
-  },
-  {
-    id: 60,
-    difficulty: "Hard",
-    question: "The selling price of 18 articles equals the cost price of 15 articles. What is the loss percentage?",
-    options: ["16.67%", "15%", "20%", "12%"],
-    correct: 0,
-    explanation: "SP of 18 = CP of 15. Let CP = 1. SP per article = 15/18 = 5/6. Loss = 1/6. Loss% = (1/6) x 100 = 16.67%."
-  },
-  {
-    id: 61,
-    difficulty: "Very Hard",
-    question: "A man buys an item for Rs. 5000. He marks it at 30% above cost and gives a 10% discount. What is his profit?",
-    options: ["Rs. 750", "Rs. 850", "Rs. 650", "Rs. 550"],
-    correct: 1,
-    explanation: "MP = 5000 x 1.3 = 6500. SP = 6500 x 0.9 = 5850. Profit = 5850 - 5000 = Rs. 850."
-  },
-  {
-    id: 62,
-    difficulty: "Hard",
-    question: "A shopkeeper purchased goods at 30% discount on the listed price of Rs. 10000. He sold at 10% discount on the same listed price. His profit percentage is:",
-    options: ["25.57%", "22.5%", "28.57%", "30%"],
-    correct: 2,
-    explanation: "CP = 10000 x 0.7 = 7000. SP = 10000 x 0.9 = 9000. Profit = 2000. P% = (2000/7000) x 100 = 28.57%."
-  },
-  {
-    id: 63,
-    difficulty: "Very Hard",
-    question: "A trader sold an article at a certain price. Had he sold it at 2/3 of that price, he would have lost 20%. What is his actual profit percentage?",
-    options: ["15%", "25%", "20%", "30%"],
-    correct: 2,
-    explanation: "Let actual SP = S. At 2S/3: 2S/3 = 0.8 x CP. CP = 2S/2.4 = 5S/6. P% = (S - 5S/6)/(5S/6) x 100 = (1/5) x 100 = 20%."
-  },
-  {
-    id: 64,
-    difficulty: "Hard",
-    question: "An item sold at 20% profit fetches Rs. 2400. What would be the selling price at 5% profit?",
-    options: ["Rs. 2000", "Rs. 2200", "Rs. 2100", "Rs. 1950"],
-    correct: 2,
-    explanation: "CP = 2400/1.2 = 2000. At 5% profit: SP = 2000 x 1.05 = Rs. 2100."
-  },
-  {
-    id: 65,
-    difficulty: "Very Hard",
-    question: "A man sold an article for Rs. 4050 at 10% loss. What selling price would give him 20% profit?",
-    options: ["Rs. 5000", "Rs. 5200", "Rs. 5400", "Rs. 4800"],
-    correct: 2,
-    explanation: "CP = 4050/0.9 = Rs. 4500. For 20% profit: SP = 4500 x 1.2 = Rs. 5400."
-  },
-  {
-    id: 66,
-    difficulty: "Hard",
-    question: "In a 'Buy 6 Get 3 Free' offer, the shopkeeper marks prices at 50% above cost. What is his profit percentage?",
-    options: ["5%", "0%", "8%", "10%"],
-    correct: 1,
-    explanation: "Customer pays for 6 at 1.5CP = 9CP revenue. Cost of 9 items = 9CP. Profit = 0. No profit."
-  },
-  {
-    id: 67,
-    difficulty: "Very Hard",
-    question: "A person invests Rs. 15000 at 10% profit in business A and Rs. 25000 at 8% loss in business B. What is his net result on total investment?",
-    options: ["1.25% loss", "2% loss", "1.5% loss", "0.75% loss"],
-    correct: 0,
-    explanation: "Profit from A = 15000 x 0.1 = 1500. Loss from B = 25000 x 0.08 = 2000. Net loss = 500. L% = (500/40000) x 100 = 1.25%."
-  },
-  {
-    id: 68,
-    difficulty: "Hard",
-    question: "A trader marks up by 60% and offers 25% discount. Customer bargains and gets extra 10% off. What is the final profit?",
-    options: ["6% profit", "8% profit", "10% loss", "8% loss"],
-    correct: 1,
-    explanation: "Factor = 1.6 x 0.75 x 0.9 = 1.08. Profit = 8%."
-  },
-  {
-    id: 69,
-    difficulty: "Very Hard",
-    question: "Cost price of an article is Rs. 5000. After 12% GST, a retailer sells at 10% profit. What is the amount (inclusive of GST) the customer pays?",
-    options: ["Rs. 6160", "Rs. 5600", "Rs. 6500", "Rs. 5900"],
-    correct: 0,
-    explanation: "SP before GST = 5000 x 1.1 = 5500. SP with 12% GST = 5500 x 1.12 = Rs. 6160."
-  },
-  {
-    id: 70,
-    difficulty: "Hard",
-    question: "A sells goods worth Rs. 60 to B at 20% profit. B sells to C at 25% profit. C sells to customer at Rs. 135. What is C's profit percentage?",
-    options: ["50%", "25%", "40%", "35%"],
-    correct: 0,
-    explanation: "B's CP = 60 x 1.2 = 72. C's CP = 72 x 1.25 = 90. C sells at 135. Profit = 45. P% = (45/90) x 100 = 50%."
-  },
-  {
-    id: 71,
-    difficulty: "Very Hard",
-    question: "A trader uses a scale that weighs 1050g while buying (for price of 1000g) and 950g while selling (for price of 1000g). Selling at cost price, his gain% is approximately:",
-    options: ["8.5%", "10.53%", "5%", "12%"],
-    correct: 1,
-    explanation: "He gets 1050g for the price of 1000g and sells 950g for the price of 1000g. Gain% = (1050/950 - 1) x 100 = (100/950) x 100 = 10.53%."
-  },
-  {
-    id: 72,
-    difficulty: "Hard",
-    question: "The successive discounts of 20% and 10% on a marked price of Rs. 600 give a selling price of Rs. 432. What is the effective discount?",
-    options: ["28%", "30%", "27%", "32%"],
-    correct: 0,
-    explanation: "SP = 600 x 0.8 x 0.9 = 432. Effective discount = (600-432)/600 x 100 = 168/600 x 100 = 28%."
-  },
-  {
-    id: 73,
-    difficulty: "Very Hard",
-    question: "A trader gives 10% discount on the marked price. To get 17% profit, by how much percent above cost should he mark?",
-    options: ["27%", "25%", "30%", "35%"],
-    correct: 2,
-    explanation: "1.17 = (1 + M/100) x 0.9. (1+M/100) = 1.17/0.9 = 1.3. M = 30%."
-  },
-  {
-    id: 74,
-    difficulty: "Hard",
-    question: "A shopkeeper sells goods at 5% loss on cost but uses 900 grams for a kg. His actual profit or loss is approximately:",
-    options: ["5.56% profit", "5% loss", "4% profit", "No profit no loss"],
-    correct: 0,
-    explanation: "Total effect = (1000/900) x 0.95 - 1 = (10/9) x 0.95 - 1 = 9.5/9 - 1 = 0.5/9 = 0.0556 = 5.56% profit."
-  },
-  {
-    id: 75,
-    difficulty: "Very Hard",
-    question: "A bought an article for Rs. 4000. He sold it at 5% loss to B. B sold it to C at 10% profit. C sold it to D at 20% profit. How much did D pay?",
-    options: ["Rs. 4950", "Rs. 4800", "Rs. 5016", "Rs. 5200"],
-    correct: 2,
-    explanation: "B's CP = 4000 x 0.95 = 3800. C's CP = 3800 x 1.1 = 4180. D's price = 4180 x 1.2 = Rs. 5016."
-  },
-  {
-    id: 76,
-    difficulty: "Hard",
-    question: "A shopkeeper claims to sell at cost price but makes 25% profit by using false weights. What weight does he use for 1 kg?",
-    options: ["850g", "900g", "750g", "800g"],
-    correct: 3,
-    explanation: "Gain% = (1000-w)/w x 100 = 25. (1000-w)/w = 0.25. 1000 = 1.25w. w = 800g."
-  },
-  {
-    id: 77,
-    difficulty: "Very Hard",
-    question: "A store buys items at Rs. 240 each. Fixed monthly cost is Rs. 18000. Each item is sold at Rs. 360. How many must be sold per month to earn Rs. 12000 profit?",
-    options: ["200", "250", "300", "150"],
-    correct: 1,
-    explanation: "Contribution per item = 360 - 240 = 120. Required = (18000 + 12000)/120 = 30000/120 = 250."
-  },
-  {
-    id: 78,
-    difficulty: "Hard",
-    question: "A man sells 2 horses. On first he gains 15% (CP Rs. 4000) and on second he loses 15% (CP Rs. 6000). Net result is:",
-    options: ["Rs. 300 loss", "Rs. 200 loss", "Rs. 300 profit", "No profit no loss"],
-    correct: 0,
-    explanation: "SP1 = 4000 x 1.15 = 4600. SP2 = 6000 x 0.85 = 5100. Total CP = 10000, Total SP = 9700. Loss = Rs. 300."
-  },
-  {
-    id: 79,
-    difficulty: "Very Hard",
-    question: "A dealer sells goods marked at Rs. 2400 for Rs. 2040 after discount. His cost price is Rs. 1700. What is his profit percentage?",
-    options: ["18%", "22%", "15%", "20%"],
-    correct: 3,
-    explanation: "SP = 2040. CP = 1700. Profit = 340. P% = (340/1700) x 100 = 20%."
-  },
-  {
-    id: 80,
-    difficulty: "Hard",
-    question: "A person buys 100 items at Rs. 50 each. He wants 30% profit on total. If 20 are unsellable, at what price per item must he sell the rest?",
-    options: ["Rs. 75", "Rs. 78.50", "Rs. 81.25", "Rs. 80"],
-    correct: 2,
-    explanation: "Total CP = 5000. Required SP = 5000 x 1.3 = 6500. Items to sell = 80. SP per item = 6500/80 = Rs. 81.25."
-  },
-  {
-    id: 81,
-    difficulty: "Very Hard",
-    question: "A sold 2/5 of stock at 25% profit, 1/4 at 15% loss, rest at 10% profit. Overall profit percentage is:",
-    options: ["8.25%", "9.75%", "7.5%", "10%"],
-    correct: 1,
-    explanation: "Let total CP = 100. 2/5 at 25%: 40 x 0.25 = 10. 1/4 at 15% loss: 25 x 0.15 = -3.75. Rest = 35/100 at 10%: 35 x 0.1 = 3.5. Net = 10 - 3.75 + 3.5 = 9.75%."
-  },
-  {
-    id: 82,
-    difficulty: "Hard",
-    question: "A profit of 35% is made when an article is sold at Rs. 810. What is the profit if sold at Rs. 720?",
-    options: ["Rs. 120", "Rs. 100", "Rs. 150", "Rs. 130"],
-    correct: 0,
-    explanation: "CP = 810/1.35 = Rs. 600. At SP = 720: Profit = 720 - 600 = Rs. 120."
-  },
-  {
-    id: 83,
-    difficulty: "Very Hard",
-    question: "A invests Rs. 10000 in two schemes. Scheme A gives 15% and B gives 8%. If overall return is 10%, how much was in A?",
-    options: ["Rs. 2857", "Rs. 3000", "Rs. 4000", "Rs. 5000"],
-    correct: 0,
-    explanation: "Let A = x. 0.15x + 0.08(10000-x) = 1000. 0.15x + 800 - 0.08x = 1000. 0.07x = 200. x = Rs. 2857 (approximately)."
-  },
-  {
-    id: 84,
-    difficulty: "Hard",
-    question: "A buys 200 kg of rice at Rs. 40/kg. He sells 100 kg at 20% profit, 50 kg at 10% loss, and 50 kg remaining. At what price/kg must he sell the last 50 kg for 10% overall profit?",
-    options: ["Rs. 48", "Rs. 52", "Rs. 56", "Rs. 44"],
-    correct: 3,
-    explanation: "Total CP = 8000. Required = 8800. SP of 100kg at 20% = 100x48 = 4800. SP of 50kg at 10% loss = 50x36 = 1800. Remaining need = 8800 - 4800 - 1800 = 2200. Price = 2200/50 = Rs. 44."
-  },
-  {
-    id: 85,
-    difficulty: "Very Hard",
-    question: "An article was sold at 25% profit. If the cost price and selling price were both Rs. 100 less, the profit percentage would have been 30%. Find the original cost price.",
-    options: ["Rs. 400", "Rs. 500", "Rs. 600", "Rs. 700"],
-    correct: 2,
-    explanation: "SP = 1.25CP. New CP = CP-100, New SP = 1.25CP-100. For 30% profit: (1.25CP-100)/(CP-100) = 1.3. So 1.25CP-100 = 1.3CP-130. 30 = 0.05CP. CP = Rs. 600. Verify: CP=600, SP=750. New CP=500, New SP=650. P%=(150/500)x100=30%. Correct."
-  },
-  {
-    id: 86,
-    difficulty: "Hard",
-    question: "A book costs Rs. 200. The seller marks it at Rs. 300 and sells after two successive discounts of 10% and d% to earn exactly 8% profit. Find d.",
-    options: ["15%", "12%", "20%", "18%"],
-    correct: 2,
-    explanation: "Required SP = 200 x 1.08 = 216. After 10% on MP: 300 x 0.9 = 270. After d%: 270 x (1-d/100) = 216. (1-d/100) = 0.8. d = 20%."
-  },
-  {
-    id: 87,
-    difficulty: "Very Hard",
-    question: "A sold an article to B at 10% loss. B sold to C at 20% profit. If C pays Rs. 5400, what is A's cost price?",
-    options: ["Rs. 5000", "Rs. 4800", "Rs. 5500", "Rs. 4500"],
-    correct: 0,
-    explanation: "B's CP = 5400/1.2 = 4500. A's CP = 4500/0.9 = Rs. 5000."
-  },
-  {
-    id: 88,
-    difficulty: "Hard",
-    question: "A shopkeeper sold an article for Rs. 2575 inclusive of 3% GST. What is the base selling price (without GST)?",
-    options: ["Rs. 2400", "Rs. 2450", "Rs. 2525", "Rs. 2500"],
-    correct: 3,
-    explanation: "Base SP = 2575/1.03 = Rs. 2500."
-  },
-  {
-    id: 89,
-    difficulty: "Very Hard",
-    question: "A buys at Rs. 1200 and sells at 15% profit. B buys at Rs. 1800 and sells at 10% loss. Overall result of both transactions is:",
-    options: ["2% loss", "No profit no loss", "3% loss", "1% profit"],
-    correct: 1,
-    explanation: "SP1 = 1200 x 1.15 = 1380. SP2 = 1800 x 0.9 = 1620. Total CP = 3000. Total SP = 3000. No profit, no loss."
-  },
-  {
-    id: 90,
-    difficulty: "Hard",
-    question: "A merchant marks goods 45% above cost and gives 30% discount. His profit or loss percentage is:",
-    options: ["1% profit", "2% profit", "1% loss", "1.5% profit"],
-    correct: 3,
-    explanation: "SP factor = 1.45 x 0.70 = 1.015. Profit% = 1.5%."
-  },
-  {
-    id: 91,
-    difficulty: "Very Hard",
-    question: "A laptop marked at Rs. 50000: Dealer A gives 20% single discount. Dealer B gives successive discounts of 10% and 10%. Which is cheaper and by how much?",
-    options: ["A cheaper by Rs. 500", "B cheaper by Rs. 500", "Both same", "A cheaper by Rs. 1000"],
-    correct: 0,
-    explanation: "A's price = 50000 x 0.8 = 40000. B's price = 50000 x 0.9 x 0.9 = 40500. A is cheaper by Rs. 500."
-  },
-  {
-    id: 92,
-    difficulty: "Hard",
-    question: "12 notebooks at Rs. 30 each are bartered for pens at Rs. 15 each. How many pens are received?",
-    options: ["20", "22", "24", "18"],
-    correct: 2,
-    explanation: "Value of notebooks = 12 x 30 = Rs. 360. Pens = 360/15 = 24."
-  },
-  {
-    id: 93,
-    difficulty: "Very Hard",
-    question: "A buys an article for Rs. 4000. He sells it at 5% profit to B. B sells at 10% loss. At what price does B sell?",
-    options: ["Rs. 3600", "Rs. 3780", "Rs. 3800", "Rs. 3420"],
-    correct: 1,
-    explanation: "B's CP = 4000 x 1.05 = 4200. B's SP = 4200 x 0.9 = Rs. 3780."
-  },
-  {
-    id: 94,
-    difficulty: "Hard",
-    question: "An article costs Rs. 2000. It is marked at Rs. 2800. After giving discount d%, the profit is 12%. Find d.",
-    options: ["18%", "15%", "20%", "22%"],
-    correct: 2,
-    explanation: "SP = 2000 x 1.12 = 2240. 2800 x (1-d/100) = 2240. (1-d/100) = 0.8. d = 20%."
-  },
-  {
-    id: 95,
-    difficulty: "Very Hard",
-    question: "A man invests in two schemes: Rs. 10000 at 15% profit and Rs. 20000 at X% loss. If net result is 0%, find X.",
-    options: ["5%", "7.5%", "10%", "12.5%"],
-    correct: 1,
-    explanation: "0.15 x 10000 = X/100 x 20000. 1500 = 200X. X = 7.5%."
-  },
-  {
-    id: 96,
-    difficulty: "Hard",
-    question: "A article sold at Rs. 4800 gives 20% profit. What is the selling price for 30% profit?",
-    options: ["Rs. 5000", "Rs. 5400", "Rs. 5200", "Rs. 4600"],
-    correct: 2,
-    explanation: "CP = 4800/1.2 = 4000. For 30%: SP = 4000 x 1.3 = Rs. 5200."
-  },
-  {
-    id: 97,
-    difficulty: "Very Hard",
-    question: "A man sold an article at 20% profit. If he had bought it for 10% less and sold for Rs. 96 less, he would have still made 20% profit. What is the original cost price?",
-    options: ["Rs. 900", "Rs. 600", "Rs. 1000", "Rs. 800"],
-    correct: 3,
-    explanation: "Let CP = x. SP = 1.2x. New CP = 0.9x. New SP = 1.2x - 96. For 20% profit on new CP: 1.2x - 96 = 0.9x x 1.2 = 1.08x. 0.12x = 96. x = Rs. 800. Verify: CP=800, SP=960. New CP=720, New SP=864. P%=(144/720)x100=20%. Correct."
-  },
-  {
-    id: 98,
-    difficulty: "Hard",
-    question: "Two items at Rs. 1500 each. First at 20% profit, second at 10% loss. Net result is:",
-    options: ["Rs. 150 profit", "5% profit", "Rs. 300 profit", "Rs. 100 profit"],
-    correct: 1,
-    explanation: "SP1 = 1500 x 1.2 = 1800. SP2 = 1500 x 0.9 = 1350. Total CP = 3000. Total SP = 3150. Profit = 150. P% = 5%."
-  },
-  {
-    id: 99,
-    difficulty: "Very Hard",
-    question: "A shopkeeper mixes 30 kg of tea at Rs. 100/kg with 20 kg at Rs. 80/kg. He sells the mixture at Rs. 106/kg. What is his profit percentage (approximately)?",
-    options: ["15.22%", "18.75%", "17.39%", "20%"],
-    correct: 0,
-    explanation: "Total CP = 30x100 + 20x80 = 3000 + 1600 = 4600. Total SP = 50 x 106 = 5300. Profit = 700. P% = (700/4600) x 100 = 15.22%."
-  },
-  {
-    id: 100,
-    difficulty: "Very Hard",
-    question: "A man buys an article for Rs. 3600. He marks it 25% above cost and gives 10% discount. What is his profit percentage?",
-    options: ["15%", "10%", "12.5%", "11%"],
-    correct: 2,
-    explanation: "MP = 3600 x 1.25 = 4500. SP = 4500 x 0.9 = 4050. Profit = 450. P% = (450/3600) x 100 = 12.5%."
-  }
-];
+export const easyMcqQuestions = [];
+
+export const mcqQuestions = [];

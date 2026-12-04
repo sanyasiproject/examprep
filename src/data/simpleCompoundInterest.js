@@ -577,1608 +577,1409 @@ export const sampleQuestions = [
   }
 ];
 
-export const easyMcqQuestions = [
-  {
-    id: 1,
-    difficulty: "Easy",
-    question: "Find the simple interest on Rs. 5000 at 8% per annum for 3 years.",
-    options: ["Rs. 1000", "Rs. 1200", "Rs. 1500", "Rs. 800"],
-    correct: 1,
-    explanation: "SI = PRT/100 = 5000 × 8 × 3 / 100 = 1200. Answer: Rs. 1200."
-  },
-  {
-    id: 2,
-    difficulty: "Easy",
-    question: "What principal will yield Rs. 450 as simple interest at 5% per annum in 3 years?",
-    options: ["Rs. 2500", "Rs. 2700", "Rs. 3000", "Rs. 4500"],
-    correct: 2,
-    explanation: "P = SI × 100 / (R × T) = 450 × 100 / (5 × 3) = 45000/15 = Rs. 3000."
-  },
-  {
-    id: 3,
-    difficulty: "Medium",
-    question: "At what rate of interest will Rs. 2000 become Rs. 2600 in 4 years at simple interest?",
-    options: ["6%", "8%", "7%", "7.5%"],
-    correct: 3,
-    explanation: "SI = 2600 − 2000 = 600. R = SI × 100/(P × T) = 600 × 100/(2000 × 4) = 60000/8000 = 7.5%."
-  },
-  {
-    id: 4,
-    difficulty: "Easy",
-    question: "In what time will Rs. 1600 amount to Rs. 2000 at 5% SI per annum?",
-    options: ["4 years", "6 years", "3 years", "5 years"],
-    correct: 3,
-    explanation: "SI = 2000 − 1600 = 400. T = SI × 100/(P × R) = 400 × 100/(1600 × 5) = 40000/8000 = 5 years."
-  },
-  {
-    id: 5,
-    difficulty: "Easy",
-    question: "Find the amount when Rs. 7000 is invested at 6% SI for 2 years.",
-    options: ["Rs. 7840", "Rs. 7420", "Rs. 7600", "Rs. 7700"],
-    correct: 0,
-    explanation: "SI = 7000 × 6 × 2/100 = 840. Amount = 7000 + 840 = Rs. 7840."
-  },
-  {
-    id: 6,
-    difficulty: "Medium",
-    question: "Find the compound interest on Rs. 8000 at 10% per annum for 2 years compounded annually.",
-    options: ["Rs. 1600", "Rs. 1500", "Rs. 1700", "Rs. 1680"],
-    correct: 3,
-    explanation: "A = 8000 × (1.1)^2 = 8000 × 1.21 = 9680. CI = 9680 − 8000 = Rs. 1680."
-  },
-  {
-    id: 7,
-    difficulty: "Medium",
-    question: "Find the compound interest on Rs. 12000 at 5% per annum for 3 years compounded annually.",
-    options: ["Rs. 1800", "Rs. 1950", "Rs. 1900", "Rs. 1891.50"],
-    correct: 3,
-    explanation: "A = 12000 × (1.05)^3 = 12000 × 1.157625 = 13891.50. CI = 13891.50 − 12000 = Rs. 1891.50."
-  },
-  {
-    id: 8,
-    difficulty: "Medium",
-    question: "Find the CI on Rs. 10000 at 8% p.a. for 1 year compounded half-yearly.",
-    options: ["Rs. 800", "Rs. 816", "Rs. 824", "Rs. 810"],
-    correct: 1,
-    explanation: "Rate per half-year = 4%, periods = 2. A = 10000 × (1.04)^2 = 10000 × 1.0816 = 10816. CI = Rs. 816."
-  },
-  {
-    id: 9,
-    difficulty: "Medium",
-    question: "Find the CI on Rs. 16000 at 12% p.a. for 1 year compounded quarterly.",
-    options: ["Rs. 1920", "Rs. 2008.14", "Rs. 2000", "Rs. 1950"],
-    correct: 1,
-    explanation: "Rate per quarter = 3%, periods = 4. A = 16000 × (1.03)^4 = 16000 × 1.12550881 = 18008.14. CI = 18008.14 − 16000 = Rs. 2008.14."
-  },
-  {
-    id: 10,
-    difficulty: "Medium",
-    question: "What principal will amount to Rs. 6050 at 10% CI compounded annually in 2 years?",
-    options: ["Rs. 5200", "Rs. 5500", "Rs. 4800", "Rs. 5000"],
-    correct: 3,
-    explanation: "P = A/(1+R/100)^n = 6050/(1.1)^2 = 6050/1.21 = Rs. 5000."
-  },
-  {
-    id: 11,
-    difficulty: "Medium",
-    question: "At what rate percent CI will Rs. 4000 amount to Rs. 4410 in 2 years?",
-    options: ["6%", "4%", "5%", "7%"],
-    correct: 2,
-    explanation: "4410/4000 = (1+R/100)^2 → 1.1025 = (1+R/100)^2 → 1+R/100 = 1.05 → R = 5%."
-  },
-  {
-    id: 12,
-    difficulty: "Medium",
-    question: "The difference between CI and SI on Rs. 8000 for 2 years at 5% per annum is:",
-    options: ["Rs. 20", "Rs. 25", "Rs. 15", "Rs. 30"],
-    correct: 0,
-    explanation: "Diff = P(R/100)^2 = 8000 × (5/100)^2 = 8000 × 0.0025 = Rs. 20."
-  },
-  {
-    id: 13,
-    difficulty: "Medium",
-    question: "The difference between CI and SI on a sum for 3 years at 10% is Rs. 620. Find the sum.",
-    options: ["Rs. 15000", "Rs. 25000", "Rs. 18000", "Rs. 20000"],
-    correct: 3,
-    explanation: "Diff = P(R/100)^2(3 + R/100) = P × 0.01 × 3.1 = 0.031P. So 0.031P = 620 → P = 620/0.031 = Rs. 20000."
-  },
-  {
-    id: 14,
-    difficulty: "Medium",
-    question: "Find the effective annual rate when nominal rate is 10% compounded half-yearly.",
-    options: ["10%", "10.25%", "10.5%", "11%"],
-    correct: 1,
-    explanation: "Effective rate = (1 + 10/200)^2 − 1 = (1.05)^2 − 1 = 1.1025 − 1 = 0.1025 = 10.25%."
-  },
-  {
-    id: 15,
-    difficulty: "Medium",
-    question: "The present worth of Rs. 1323 due 2 years hence at 15% CI per annum is:",
-    options: ["Rs. 1100", "Rs. 1050", "Rs. 1000", "Rs. 950"],
-    correct: 2,
-    explanation: "PW = 1323/(1.15)^2 = 1323/1.3225 = Rs. 1000."
-  },
-  {
-    id: 16,
-    difficulty: "Easy",
-    question: "A sum of money doubles itself in 8 years at simple interest. The rate of interest per annum is:",
-    options: ["10%", "12%", "15%", "12.5%"],
-    correct: 3,
-    explanation: "For doubling under SI: T = 100/R → 8 = 100/R → R = 100/8 = 12.5%."
-  },
-  {
-    id: 17,
-    difficulty: "Easy",
-    question: "A sum triples in 10 years at simple interest. The rate percent is:",
-    options: ["30%", "15%", "20%", "25%"],
-    correct: 2,
-    explanation: "For tripling: T = 200/R → 10 = 200/R → R = 200/10 = 20%."
-  },
-  {
-    id: 18,
-    difficulty: "Medium",
-    question: "Using Rule of 72, approximately how many years will it take for money to double at 9% CI?",
-    options: ["7 years", "10 years", "9 years", "8 years"],
-    correct: 3,
-    explanation: "Rule of 72: T ≈ 72/R = 72/9 = 8 years."
-  },
-  {
-    id: 19,
-    difficulty: "Medium",
-    question: "The population of a town is 50000. It grows at 10% per annum. Population after 2 years is:",
-    options: ["55000", "61000", "60000", "60500"],
-    correct: 3,
-    explanation: "P = 50000 × (1.1)^2 = 50000 × 1.21 = 60500."
-  },
-  {
-    id: 20,
-    difficulty: "Easy",
-    question: "A machine worth Rs. 40000 depreciates at 5% p.a. Its value after 1 year is:",
-    options: ["Rs. 38500", "Rs. 39000", "Rs. 38000", "Rs. 37500"],
-    correct: 2,
-    explanation: "V = 40000 × (1 − 5/100) = 40000 × 0.95 = Rs. 38000."
-  },
-  {
-    id: 21,
-    difficulty: "Medium",
-    question: "Rs. 2000 is invested at 10% SI for 5 years. What is the total amount received?",
-    options: ["Rs. 2500", "Rs. 2800", "Rs. 3000", "Rs. 3200"],
-    correct: 2,
-    explanation: "SI = 2000 × 10 × 5/100 = 1000. Amount = 2000 + 1000 = Rs. 3000."
-  },
-  {
-    id: 22,
-    difficulty: "Medium",
-    question: "The SI on a certain sum for 4 years at 6% p.a. is Rs. 1200. Find the sum.",
-    options: ["Rs. 4000", "Rs. 4500", "Rs. 6000", "Rs. 5000"],
-    correct: 3,
-    explanation: "P = SI × 100/(R × T) = 1200 × 100/(6 × 4) = 120000/24 = Rs. 5000."
-  },
-  {
-    id: 23,
-    difficulty: "Medium",
-    question: "A sum of Rs. 15000 is invested at 10% CI for 2 years. Find the compound interest.",
-    options: ["Rs. 3000", "Rs. 3150", "Rs. 3200", "Rs. 3300"],
-    correct: 1,
-    explanation: "A = 15000 × (1.1)^2 = 15000 × 1.21 = 18150. CI = 18150 − 15000 = Rs. 3150."
-  },
-  {
-    id: 24,
-    difficulty: "Medium",
-    question: "The CI on Rs. 6000 at 10% for 1.5 years compounded half-yearly is:",
-    options: ["Rs. 900", "Rs. 927.27", "Rs. 945.75", "Rs. 915.15"],
-    correct: 2,
-    explanation: "Rate per half-year = 5%, periods = 3. A = 6000 × (1.05)^3 = 6000 × 1.157625 = 6945.75. CI = Rs. 945.75."
-  },
-  {
-    id: 25,
-    difficulty: "Medium",
-    question: "A sum becomes Rs. 7200 in 2 years and Rs. 8640 in 3 years at CI. Find the rate.",
-    options: ["15%", "18%", "20%", "25%"],
-    correct: 2,
-    explanation: "Rate = (8640 − 7200)/7200 × 100 = 1440/7200 × 100 = 20%."
-  },
-  {
-    id: 26,
-    difficulty: "Medium",
-    question: "The SI on Rs. 3600 at a certain rate for 3 years is Rs. 972. Find the rate.",
-    options: ["8%", "7%", "10%", "9%"],
-    correct: 3,
-    explanation: "R = SI × 100/(P × T) = 972 × 100/(3600 × 3) = 97200/10800 = 9%."
-  },
-  {
-    id: 27,
-    difficulty: "Medium",
-    question: "Rs. 5000 amounts to Rs. 5832 at 8% CI. Find the time period.",
-    options: ["3 years", "4 years", "2 years", "5 years"],
-    correct: 2,
-    explanation: "5832/5000 = 1.1664 = (1.08)^n. (1.08)^2 = 1.1664. So n = 2 years."
-  },
-  {
-    id: 28,
-    difficulty: "Medium",
-    question: "A machine costing Rs. 100000 depreciates at 10% per annum. Its value after 2 years is:",
-    options: ["Rs. 80000", "Rs. 81000", "Rs. 82000", "Rs. 79000"],
-    correct: 1,
-    explanation: "V = 100000 × (0.9)^2 = 100000 × 0.81 = Rs. 81000."
-  },
-  {
-    id: 29,
-    difficulty: "Medium",
-    question: "The present population of a city is 72000. If it was growing at 20% per annum, what was it 2 years ago?",
-    options: ["Rs. 48000", "50000", "54000", "45000"],
-    correct: 1,
-    explanation: "Past population = 72000/(1.2)^2 = 72000/1.44 = 50000."
-  },
-  {
-    id: 30,
-    difficulty: "Medium",
-    question: "If SI on a sum for 2 years at 10% is Rs. 1000, find the CI for the same period at same rate.",
-    options: ["Rs. 1050", "Rs. 1100", "Rs. 1025", "Rs. 1075"],
-    correct: 0,
-    explanation: "P = 1000 × 100/(10 × 2) = 5000. CI = 5000[(1.1)^2 − 1] = 5000 × 0.21 = 1050. Or shortcut: CI = SI + SI×R/(2×100) = 1000 + 1000×10/200 = 1000 + 50 = Rs. 1050."
-  },
-  {
-    id: 31,
-    difficulty: "Medium",
-    question: "At what rate of SI will a sum become 5/4 of itself in 5 years?",
-    options: ["4%", "5%", "6%", "8%"],
-    correct: 1,
-    explanation: "Amount/Principal = 5/4 → SI/P = 1/4. R = (1/4) × 100/T = 25/5 = 5%."
-  },
-  {
-    id: 32,
-    difficulty: "Medium",
-    question: "The difference between CI and SI on Rs. 12500 for 2 years at 8% p.a. is:",
-    options: ["Rs. 80", "Rs. 100", "Rs. 64", "Rs. 96"],
-    correct: 0,
-    explanation: "Diff = P(R/100)^2 = 12500 × (8/100)^2 = 12500 × 0.0064 = Rs. 80."
-  },
-  {
-    id: 33,
-    difficulty: "Easy",
-    question: "Find the simple interest on Rs. 9000 at 10% per annum for 1 year.",
-    options: ["Rs. 800", "Rs. 900", "Rs. 1000", "Rs. 950"],
-    correct: 1,
-    explanation: "SI = 9000 × 10 × 1/100 = Rs. 900."
-  },
-  {
-    id: 34,
-    difficulty: "Medium",
-    question: "A sum invested at CI amounts to Rs. 4840 in 2 years at 10% p.a. Find the principal.",
-    options: ["Rs. 4200", "Rs. 3600", "Rs. 3800", "Rs. 4000"],
-    correct: 3,
-    explanation: "P = 4840/(1.1)^2 = 4840/1.21 = Rs. 4000."
-  },
-  {
-    id: 35,
-    difficulty: "Medium",
-    question: "A sum of Rs. 20000 is lent in two parts. One at 6% and the other at 10% SI. If total interest in 1 year is Rs. 1400, find the amount lent at 6%.",
-    options: ["Rs. 15000", "Rs. 12000", "Rs. 8000", "Rs. 10000"],
-    correct: 0,
-    explanation: "Let part at 6% = x. Then x×6/100 + (20000−x)×10/100 = 1400. 6x/100 + 200000/100 − 10x/100 = 1400. −4x/100 = 1400 − 2000 = −600. x = 60000/4 = Rs. 15000."
-  },
-  {
-    id: 36,
-    difficulty: "Medium",
-    question: "Find the CI on Rs. 20000 at 10% p.a. for 3 years compounded annually.",
-    options: ["Rs. 6000", "Rs. 6200", "Rs. 6620", "Rs. 6820"],
-    correct: 2,
-    explanation: "A = 20000 × (1.1)^3 = 20000 × 1.331 = 26620. CI = 26620 − 20000 = Rs. 6620."
-  },
-  {
-    id: 37,
-    difficulty: "Medium",
-    question: "The SI on a sum is 1/4 of the principal. If rate and time (in years) are numerically equal, find the rate.",
-    options: ["4%", "5%", "6%", "3%"],
-    correct: 1,
-    explanation: "SI = P/4. PRT/100 = P/4. Since R = T: R^2/100 = 1/4 → R^2 = 25 → R = 5%."
-  },
-  {
-    id: 38,
-    difficulty: "Medium",
-    question: "A computer worth Rs. 50000 depreciates at 20% per annum. Its value after 2 years is:",
-    options: ["Rs. 30000", "Rs. 32000", "Rs. 34000", "Rs. 36000"],
-    correct: 1,
-    explanation: "V = 50000 × (0.8)^2 = 50000 × 0.64 = Rs. 32000."
-  },
-  {
-    id: 39,
-    difficulty: "Easy",
-    question: "Find the simple interest on Rs. 12000 for 9 months at 8% per annum.",
-    options: ["Rs. 720", "Rs. 640", "Rs. 800", "Rs. 960"],
-    correct: 0,
-    explanation: "T = 9/12 = 3/4 years. SI = 12000 × 8 × (3/4)/100 = 12000 × 6/100 = Rs. 720."
-  },
-  {
-    id: 40,
-    difficulty: "Medium",
-    question: "What is the CI on Rs. 5000 at 10% for 2 years 4 months, compounded annually (SI for fractional part)?",
-    options: ["Rs. 1210", "Rs. 1251.67", "Rs. 1250", "Rs. 1270"],
-    correct: 1,
-    explanation: "For 2 full years: A = 5000 × (1.1)^2 = 6050. For remaining 4 months (1/3 year), SI on 6050: 6050 × 10 × (1/3)/100 = 201.67. Total amount = 6050 + 201.67 = 6251.67. CI = 6251.67 − 5000 = Rs. 1251.67."
-  },
-  {
-    id: 41,
-    difficulty: "Medium",
-    question: "If a sum amounts to Rs. 3720 in 2 years at 12% SI, find the principal.",
-    options: ["Rs. 3100", "Rs. 2800", "Rs. 3000", "Rs. 3200"],
-    correct: 2,
-    explanation: "A = P(1 + RT/100) → 3720 = P(1 + 12×2/100) = P × 1.24. P = 3720/1.24 = Rs. 3000."
-  },
-  {
-    id: 42,
-    difficulty: "Easy",
-    question: "Find the SI on Rs. 6500 at 12% per annum for 2 years.",
-    options: ["Rs. 1300", "Rs. 1680", "Rs. 1440", "Rs. 1560"],
-    correct: 3,
-    explanation: "SI = 6500 × 12 × 2/100 = 156000/100 = Rs. 1560."
-  },
-  {
-    id: 43,
-    difficulty: "Medium",
-    question: "Rs. 10000 at 5% CI compounded half-yearly for 1 year gives CI of:",
-    options: ["Rs. 500", "Rs. 506.25", "Rs. 510", "Rs. 512.50"],
-    correct: 1,
-    explanation: "Rate per half-year = 2.5%, periods = 2. A = 10000 × (1.025)^2 = 10000 × 1.050625 = 10506.25. CI = Rs. 506.25."
-  },
-  {
-    id: 44,
-    difficulty: "Medium",
-    question: "A town's population increases from 40000 to 48400 in 2 years at a constant annual growth rate. The rate is:",
-    options: ["8%", "9%", "12%", "10%"],
-    correct: 3,
-    explanation: "48400/40000 = 1.21 = (1+R/100)^2. 1+R/100 = √1.21 = 1.1. R = 10%."
-  },
-  {
-    id: 45,
-    difficulty: "Medium",
-    question: "The difference between CI and SI on Rs. 5000 for 2 years is Rs. 32. Find the rate.",
-    options: ["6%", "7%", "8%", "9%"],
-    correct: 2,
-    explanation: "Diff = P(R/100)^2 → 32 = 5000 × R^2/10000 → R^2 = 32 × 10000/5000 = 64 → R = 8%."
-  },
-  {
-    id: 46,
-    difficulty: "Easy",
-    question: "If Rs. 800 amounts to Rs. 920 in 3 years at SI, the rate is:",
-    options: ["4%", "5%", "6%", "3%"],
-    correct: 1,
-    explanation: "SI = 920 − 800 = 120. R = 120 × 100/(800 × 3) = 12000/2400 = 5%."
-  },
-  {
-    id: 47,
-    difficulty: "Medium",
-    question: "A sum doubles in 5 years at SI. In how many years will it triple?",
-    options: ["8 years", "12 years", "15 years", "10 years"],
-    correct: 3,
-    explanation: "Doubles in 5 years → R = 100/5 = 20%. Triples when T = 200/R = 200/20 = 10 years."
-  },
-  {
-    id: 48,
-    difficulty: "Medium",
-    question: "Using Rule of 72, approximately how long to double money at 6% CI?",
-    options: ["10 years", "11 years", "12 years", "13 years"],
-    correct: 2,
-    explanation: "T ≈ 72/6 = 12 years."
-  },
-  {
-    id: 49,
-    difficulty: "Medium",
-    question: "A sum becomes 4 times itself in 16 years at SI. The rate of interest is:",
-    options: ["12.5%", "15%", "18.75%", "25%"],
-    correct: 2,
-    explanation: "Amount = 4P → SI = 3P. R = 3P × 100/(P × 16) = 300/16 = 18.75%."
-  },
-  {
-    id: 50,
-    difficulty: "Medium",
-    question: "A loan of Rs. 2310 is to be repaid in 2 equal annual installments at 10% CI. Each installment is:",
-    options: ["Rs. 1210", "Rs. 1200", "Rs. 1250", "Rs. 1331"],
-    correct: 3,
-    explanation: "2310 = x/1.1 + x/1.21 = x(1.21+1.1)/1.331 = 2.31x/1.331. x = 2310 × 1.331/2.31 = 3074.61/2.31 = Rs. 1331. Verify: 1331/1.1 + 1331/1.21 = 1210 + 1100 = 2310. Correct."
-  },
-  {
-    id: 51,
-    difficulty: "Medium",
-    question: "Find CI on Rs. 25000 for 3 years at rates 4%, 5%, and 6% for successive years.",
-    options: ["Rs. 3938", "Rs. 3886", "Rs. 4000", "Rs. 3812"],
-    correct: 0,
-    explanation: "A = 25000 × 1.04 × 1.05 × 1.06 = 25000 × 1.04 = 26000. 26000 × 1.05 = 27300. 27300 × 1.06 = 28938. CI = 28938 − 25000 = Rs. 3938."
-  },
-  {
-    id: 52,
-    difficulty: "Medium",
-    question: "The present worth of Rs. 8820 due 2 years hence at 5% p.a. CI is:",
-    options: ["Rs. 7500", "Rs. 7800", "Rs. 8000", "Rs. 8200"],
-    correct: 2,
-    explanation: "PW = 8820/(1.05)^2 = 8820/1.1025 = Rs. 8000."
-  },
-  {
-    id: 53,
-    difficulty: "Medium",
-    question: "A vehicle worth Rs. 200000 depreciates at 10% for the first year and 20% for the second year. Its value after 2 years is:",
-    options: ["Rs. 140000", "Rs. 144000", "Rs. 150000", "Rs. 136000"],
-    correct: 1,
-    explanation: "After 1st year: 200000 × 0.9 = 180000. After 2nd year: 180000 × 0.8 = 144000."
-  },
-  {
-    id: 54,
-    difficulty: "Easy",
-    question: "Find the amount if Rs. 3000 is invested at 7% SI for 4 years.",
-    options: ["Rs. 3840", "Rs. 3780", "Rs. 3900", "Rs. 3960"],
-    correct: 0,
-    explanation: "SI = 3000 × 7 × 4/100 = 840. Amount = 3000 + 840 = Rs. 3840."
-  },
-  {
-    id: 55,
-    difficulty: "Medium",
-    question: "The CI on Rs. 4000 at 15% for 2 years compounded annually is:",
-    options: ["Rs. 1200", "Rs. 1150", "Rs. 1350", "Rs. 1290"],
-    correct: 3,
-    explanation: "A = 4000 × (1.15)^2 = 4000 × 1.3225 = 5290. CI = 5290 − 4000 = Rs. 1290."
-  },
-  {
-    id: 56,
-    difficulty: "Medium",
-    question: "A sum of Rs. 10000 is split into two parts. One part at 8% SI and the other at 12% SI. If total interest in 2 years is Rs. 2160, find the part at 8%.",
-    options: ["Rs. 3500", "Rs. 4000", "Rs. 6000", "Rs. 3000"],
-    correct: 3,
-    explanation: "Let x at 8%. 16x/100 + 24(10000−x)/100 = 2160. 16x + 240000 − 24x = 216000. −8x = −24000. x = Rs. 3000. Verify: 3000×8×2/100 + 7000×12×2/100 = 480 + 1680 = 2160."
-  },
-  {
-    id: 57,
-    difficulty: "Medium",
-    question: "If the SI on a certain sum at 15% for 3 years is Rs. 5400, find the CI on the same sum at 10% for 2 years.",
-    options: ["Rs. 2520", "Rs. 2100", "Rs. 2400", "Rs. 2310"],
-    correct: 0,
-    explanation: "P = 5400 × 100/(15 × 3) = 540000/45 = 12000. CI = 12000[(1.1)^2 − 1] = 12000 × 0.21 = Rs. 2520."
-  },
-  {
-    id: 58,
-    difficulty: "Easy",
-    question: "The SI on Rs. 4500 for 2 years is Rs. 630. The rate of interest per annum is:",
-    options: ["6%", "7%", "8%", "9%"],
-    correct: 1,
-    explanation: "R = 630 × 100/(4500 × 2) = 63000/9000 = 7%."
-  },
-  {
-    id: 59,
-    difficulty: "Medium",
-    question: "A sum at 10% CI amounts to Rs. 13310 in 3 years. Find the principal.",
-    options: ["Rs. 9000", "Rs. 9500", "Rs. 10000", "Rs. 11000"],
-    correct: 2,
-    explanation: "P = 13310/(1.1)^3 = 13310/1.331 = Rs. 10000."
-  },
-  {
-    id: 60,
-    difficulty: "Medium",
-    question: "If a sum becomes 8 times in 3 years at CI, in how many years will it become 16 times?",
-    options: ["4 years", "5 years", "6 years", "8 years"],
-    correct: 0,
-    explanation: "8 = 2^3, so sum doubles each year (rate is 100%). 16 = 2^4, so 4 years. Alternatively: 8^(1/3) per year = 2. 16 = 2^4 → 4 years."
-  },
-  {
-    id: 61,
-    difficulty: "Medium",
-    question: "The interest on Rs. 3000 at 8% SI for 146 days is (take 1 year = 365 days):",
-    options: ["Rs. 96", "Rs. 84", "Rs. 108", "Rs. 72"],
-    correct: 0,
-    explanation: "T = 146/365 = 2/5 years. SI = 3000 × 8 × (2/5)/100 = 3000 × 16/500 = 48000/500 = Rs. 96."
-  },
-  {
-    id: 62,
-    difficulty: "Medium",
-    question: "A debt of Rs. 5460 is to be repaid in 3 equal annual installments at 10% SI. The total amount owed equals the sum of installments plus their saved interest. Each installment is:",
-    options: ["Rs. 1200", "Rs. 1400", "Rs. 1800", "Rs. 1655"],
-    correct: 3,
-    explanation: "Total debt with SI for 3 years = 5460. Using the standard method: installment paid end yr 1 gets credited with 2 years interest saving (1.2x), yr 2 gets 1 year (1.1x), yr 3 gets none (x). So 1.2x + 1.1x + x = 3.3x = 5460. x = 5460/3.3 = Rs. 1654.55 ≈ Rs. 1655."
-  },
-  {
-    id: 63,
-    difficulty: "Medium",
-    question: "A bank offers 8% CI compounded quarterly. The effective annual rate is approximately:",
-    options: ["8%", "8.16%", "8.24%", "8.40%"],
-    correct: 2,
-    explanation: "Effective rate = (1 + 8/400)^4 − 1 = (1.02)^4 − 1 = 1.08243216 − 1 = 0.08243 ≈ 8.24%."
-  },
-  {
-    id: 64,
-    difficulty: "Medium",
-    question: "The CI on a certain sum for 2 years at 5% is Rs. 512.50. Find the sum.",
-    options: ["Rs. 4000", "Rs. 4500", "Rs. 5500", "Rs. 5000"],
-    correct: 3,
-    explanation: "CI = P[(1.05)^2 − 1] = P × 0.1025. 512.50 = P × 0.1025. P = 512.50/0.1025 = Rs. 5000."
-  },
-  {
-    id: 65,
-    difficulty: "Easy",
-    question: "In how many years will Rs. 4000 yield Rs. 1200 as SI at 10% p.a.?",
-    options: ["2 years", "3 years", "4 years", "5 years"],
-    correct: 1,
-    explanation: "T = SI × 100/(P × R) = 1200 × 100/(4000 × 10) = 120000/40000 = 3 years."
-  },
-  {
-    id: 66,
-    difficulty: "Medium",
-    question: "The CI on Rs. 6400 for 2 years at 7.5% p.a. compounded annually is approximately:",
-    options: ["Rs. 960", "Rs. 900", "Rs. 1036", "Rs. 996"],
-    correct: 3,
-    explanation: "A = 6400 × (1.075)^2 = 6400 × 1.155625 = 7396. CI = 7396 − 6400 = Rs. 996."
-  },
-  {
-    id: 67,
-    difficulty: "Medium",
-    question: "Rs. 16000 invested at 10% CI compounded half-yearly for 1.5 years becomes:",
-    options: ["Rs. 18522", "Rs. 18000", "Rs. 18400", "Rs. 18522.50"],
-    correct: 0,
-    explanation: "Rate per half-year = 5%, periods = 3. A = 16000 × (1.05)^3 = 16000 × 1.157625 = 18522. CI = Rs. 2522."
-  },
-  {
-    id: 68,
-    difficulty: "Medium",
-    question: "The population of a village decreases by 5% per annum. If present population is 18050, what was it 2 years ago?",
-    options: ["Rs. 20000", "18000", "19000", "22000"],
-    correct: 0,
-    explanation: "Past = 18050/(1 − 5/100)^2 = 18050/(0.95)^2 = 18050/0.9025 = 20000."
-  },
-  {
-    id: 69,
-    difficulty: "Easy",
-    question: "A sum doubles in 12 years at SI. The rate of interest is:",
-    options: ["10%", "12%", "8.33%", "6%"],
-    correct: 2,
-    explanation: "R = 100/T = 100/12 = 8.33%."
-  },
-  {
-    id: 70,
-    difficulty: "Medium",
-    question: "The SI on a sum for 3 years is Rs. 2400 and CI on the same sum for 2 years at the same rate is Rs. 1700. Find the rate.",
-    options: ["12%", "10%", "12.5%", "15%"],
-    correct: 2,
-    explanation: "SI per year = 2400/3 = 800. SI for 2 years = 1600. Diff = CI − SI = 1700 − 1600 = 100. Rate = 2 × (CI−SI)/SI × 100 for 2 years. But Diff = P(R/100)^2 and SI for 1 year = PR/100 = 800. So Diff = 800 × R/100 = 100 → R = 12.5%."
-  },
-  {
-    id: 71,
-    difficulty: "Medium",
-    question: "Rs. 8000 becomes Rs. 9261 at CI in 3 years. The rate is:",
-    options: ["4%", "6%", "5%", "8%"],
-    correct: 2,
-    explanation: "9261/8000 = 1.157625. (1 + R/100)^3 = 1.157625. Taking cube root: 1 + R/100 = 1.05 → R = 5%. Verify: (1.05)^3 = 1.157625. Correct."
-  },
-  {
-    id: 72,
-    difficulty: "Easy",
-    question: "What is the SI on Rs. 15000 at 6% p.a. for 8 months?",
-    options: ["Rs. 600", "Rs. 720", "Rs. 500", "Rs. 540"],
-    correct: 0,
-    explanation: "T = 8/12 = 2/3 years. SI = 15000 × 6 × (2/3)/100 = 15000 × 4/100 = Rs. 600."
-  },
-  {
-    id: 73,
-    difficulty: "Medium",
-    question: "If the difference between CI and SI on a sum at 10% for 3 years is Rs. 155, find the sum.",
-    options: ["Rs. 4000", "Rs. 5000", "Rs. 6000", "Rs. 7500"],
-    correct: 1,
-    explanation: "Diff = P(R/100)^2(3 + R/100) = P × 0.01 × 3.1 = 0.031P. 0.031P = 155. P = 155/0.031 = Rs. 5000."
-  },
-  {
-    id: 74,
-    difficulty: "Medium",
-    question: "A sum of Rs. 2000 is invested at 20% CI. The interest for the 3rd year is:",
-    options: ["Rs. 480", "Rs. 528", "Rs. 400", "Rs. 576"],
-    correct: 3,
-    explanation: "Interest for 3rd year = P × (R/100) × (1+R/100)^2 = 2000 × 0.2 × (1.2)^2 = 400 × 1.44 = Rs. 576. Alternatively: Amount after 2 years = 2000 × 1.44 = 2880. Interest in 3rd year = 2880 × 20/100 = Rs. 576."
-  },
-  {
-    id: 75,
-    difficulty: "Easy",
-    question: "The amount received when Rs. 10000 is invested at 9% SI for 5 years is:",
-    options: ["Rs. 14500", "Rs. 13000", "Rs. 15000", "Rs. 14000"],
-    correct: 0,
-    explanation: "SI = 10000 × 9 × 5/100 = 4500. Amount = 10000 + 4500 = Rs. 14500."
-  },
-  {
-    id: 76,
-    difficulty: "Medium",
-    question: "A sum of Rs. 1000 is invested at 10% CI. What will be the amount after 4 years?",
-    options: ["Rs. 1464.10", "Rs. 1400", "Rs. 1500", "Rs. 1331"],
-    correct: 0,
-    explanation: "A = 1000 × (1.1)^4 = 1000 × 1.4641 = Rs. 1464.10."
-  },
-  {
-    id: 77,
-    difficulty: "Medium",
-    question: "The CI on a sum of Rs. 10000 for 2 years at 8% p.a. compounded annually is:",
-    options: ["Rs. 1600", "Rs. 1728", "Rs. 1700", "Rs. 1664"],
-    correct: 3,
-    explanation: "A = 10000 × (1.08)^2 = 10000 × 1.1664 = 11664. CI = 11664 − 10000 = Rs. 1664."
-  },
-  {
-    id: 78,
-    difficulty: "Medium",
-    question: "If the CI on a sum for 2 years at 20% p.a. is Rs. 8800, the principal is:",
-    options: ["Rs. 18000", "Rs. 22000", "Rs. 20000", "Rs. 25000"],
-    correct: 2,
-    explanation: "CI = P[(1.2)^2 − 1] = P × 0.44. 8800 = 0.44P. P = 8800/0.44 = Rs. 20000."
-  },
-  {
-    id: 79,
-    difficulty: "Easy",
-    question: "A sum of Rs. 2400 at SI amounts to Rs. 3360 in 5 years. The rate is:",
-    options: ["6%", "7%", "8%", "9%"],
-    correct: 2,
-    explanation: "SI = 3360 − 2400 = 960. R = 960 × 100/(2400 × 5) = 96000/12000 = 8%."
-  },
-  {
-    id: 80,
-    difficulty: "Medium",
-    question: "The compound interest on Rs. 30000 at 12% for 2 years compounded annually is:",
-    options: ["Rs. 7200", "Rs. 7632", "Rs. 7000", "Rs. 7800"],
-    correct: 1,
-    explanation: "A = 30000 × (1.12)^2 = 30000 × 1.2544 = 37632. CI = 37632 − 30000 = Rs. 7632."
-  },
-  {
-    id: 81,
-    difficulty: "Medium",
-    question: "The present worth of Rs. 17640 due 2 years hence at 20% CI is:",
-    options: ["Rs. 12000", "Rs. 12250", "Rs. 11500", "Rs. 13000"],
-    correct: 1,
-    explanation: "PW = 17640/(1.2)^2 = 17640/1.44 = Rs. 12250."
-  },
-  {
-    id: 82,
-    difficulty: "Medium",
-    question: "A car worth Rs. 500000 depreciates at 15% per annum. Its value after 2 years is:",
-    options: ["Rs. 361250", "Rs. 375000", "Rs. 350000", "Rs. 380000"],
-    correct: 0,
-    explanation: "V = 500000 × (0.85)^2 = 500000 × 0.7225 = Rs. 361250."
-  },
-  {
-    id: 83,
-    difficulty: "Medium",
-    question: "Rs. 8000 at 5% CI compounded quarterly for 1 year yields CI of approximately:",
-    options: ["Rs. 400", "Rs. 406.04", "Rs. 410", "Rs. 412.08"],
-    correct: 1,
-    explanation: "Rate per quarter = 1.25%, periods = 4. A = 8000 × (1.0125)^4. (1.0125)^4 = 1.05075..., approximately 1.050756. A ≈ 8406.05. CI ≈ Rs. 406.05 ≈ Rs. 406.04."
-  },
-  {
-    id: 84,
-    difficulty: "Medium",
-    question: "A sum at SI becomes 7/5 of itself in 8 years. The rate of interest is:",
-    options: ["6%", "4%", "5%", "8%"],
-    correct: 2,
-    explanation: "A/P = 7/5, so SI/P = 2/5. R = (2/5) × 100/8 = 40/8 = 5%."
-  },
-  {
-    id: 85,
-    difficulty: "Medium",
-    question: "The CI-SI difference on Rs. 4000 for 2 years at 10% is:",
-    options: ["Rs. 40", "Rs. 80", "Rs. 60", "Rs. 50"],
-    correct: 0,
-    explanation: "Diff = P(R/100)^2 = 4000 × (0.1)^2 = 4000 × 0.01 = Rs. 40."
-  },
-  {
-    id: 86,
-    difficulty: "Medium",
-    question: "The SI on Rs. 8000 at 5% for 2.5 years is:",
-    options: ["Rs. 800", "Rs. 1000", "Rs. 900", "Rs. 1100"],
-    correct: 1,
-    explanation: "SI = 8000 × 5 × 2.5/100 = 100000/100 = Rs. 1000."
-  },
-  {
-    id: 87,
-    difficulty: "Medium",
-    question: "Using Rule of 72, approximately how many years for money to double at 4% CI?",
-    options: ["16 years", "18 years", "20 years", "15 years"],
-    correct: 1,
-    explanation: "T ≈ 72/4 = 18 years."
-  },
-  {
-    id: 88,
-    difficulty: "Medium",
-    question: "A town has a population of 125000 increasing at 4% per year. Population after 2 years is:",
-    options: ["Rs. 135000", "132000", "130000", "135200"],
-    correct: 3,
-    explanation: "P = 125000 × (1.04)^2 = 125000 × 1.0816 = 135200."
-  },
-  {
-    id: 89,
-    difficulty: "Medium",
-    question: "Rs. 6000 is invested at 10% SI. Rs. 4000 is invested at 12% SI. The total interest after 3 years is:",
-    options: ["Rs. 3240", "Rs. 2400", "Rs. 3000", "Rs. 3600"],
-    correct: 0,
-    explanation: "SI1 = 6000 × 10 × 3/100 = 1800. SI2 = 4000 × 12 × 3/100 = 1440. Total = 1800 + 1440 = Rs. 3240."
-  },
-  {
-    id: 90,
-    difficulty: "Medium",
-    question: "A sum amounts to Rs. 5832 in 2 years at 8% CI p.a. The sum is:",
-    options: ["Rs. 4500", "Rs. 4800", "Rs. 5000", "Rs. 5200"],
-    correct: 2,
-    explanation: "P = 5832/(1.08)^2 = 5832/1.1664 = Rs. 5000. Verify: 5000 × 1.1664 = 5832."
-  },
-  {
-    id: 91,
-    difficulty: "Medium",
-    question: "If the amount after 2 years at 10% CI is Rs. 14520 and after 3 years is Rs. 15972, find the principal.",
-    options: ["Rs. 12000", "Rs. 10000", "Rs. 11000", "Rs. 13000"],
-    correct: 0,
-    explanation: "Rate = (15972 − 14520)/14520 × 100 = 1452/14520 × 100 = 10%. P = 14520/(1.1)^2 = 14520/1.21 = Rs. 12000."
-  },
-  {
-    id: 92,
-    difficulty: "Medium",
-    question: "The CI on Rs. 15000 at 8% for 2 years compounded annually is:",
-    options: ["Rs. 2496", "Rs. 2400", "Rs. 2300", "Rs. 2550"],
-    correct: 0,
-    explanation: "A = 15000 × (1.08)^2 = 15000 × 1.1664 = 17496. CI = 17496 − 15000 = Rs. 2496."
-  },
-  {
-    id: 93,
-    difficulty: "Medium",
-    question: "The effective rate for 20% nominal rate compounded half-yearly is:",
-    options: ["20%", "21%", "22%", "20.5%"],
-    correct: 1,
-    explanation: "Effective rate = (1 + 20/200)^2 − 1 = (1.1)^2 − 1 = 1.21 − 1 = 0.21 = 21%."
-  },
-  {
-    id: 94,
-    difficulty: "Medium",
-    question: "Find the difference between CI and SI on Rs. 20000 for 3 years at 5%.",
-    options: ["Rs. 152.50", "Rs. 125", "Rs. 175", "Rs. 200"],
-    correct: 0,
-    explanation: "Diff = P(R/100)^2(3 + R/100) = 20000 × (0.05)^2 × 3.05 = 20000 × 0.0025 × 3.05 = 50 × 3.05 = Rs. 152.50."
-  },
-  {
-    id: 95,
-    difficulty: "Easy",
-    question: "A sum of money amounts to Rs. 5600 at 12% SI in 5 years. The principal is:",
-    options: ["Rs. 3500", "Rs. 4000", "Rs. 3800", "Rs. 4200"],
-    correct: 0,
-    explanation: "A = P(1 + RT/100) → 5600 = P(1 + 60/100) = 1.6P. P = 5600/1.6 = Rs. 3500."
-  },
-  {
-    id: 96,
-    difficulty: "Medium",
-    question: "A sum at CI becomes Rs. 4410 in 2 years and Rs. 4630.50 in 3 years. The rate of interest is:",
-    options: ["4%", "6%", "5%", "8%"],
-    correct: 2,
-    explanation: "Rate = (4630.50 − 4410)/4410 × 100 = 220.50/4410 × 100 = 5%."
-  },
-  {
-    id: 97,
-    difficulty: "Medium",
-    question: "A debt of Rs. 3630 is to be repaid in 2 equal annual CI installments at 10% p.a. Each installment is approximately:",
-    options: ["Rs. 2000", "Rs. 1815", "Rs. 1900", "Rs. 2090"],
-    correct: 3,
-    explanation: "3630 = x/1.1 + x/1.21 = x(1.21 + 1.1)/1.331 = 2.31x/1.331. x = 3630 × 1.331/2.31 = 4831.53/2.31 ≈ Rs. 2091.6 ≈ Rs. 2090."
-  },
-  {
-    id: 98,
-    difficulty: "Medium",
-    question: "If Rs. 24000 is lent at 5% SI for 2 years and Rs. 26000 at 6% SI for 3 years, the total interest is:",
-    options: ["Rs. 7080", "Rs. 6600", "Rs. 7200", "Rs. 6480"],
-    correct: 0,
-    explanation: "SI1 = 24000 × 5 × 2/100 = 2400. SI2 = 26000 × 6 × 3/100 = 4680. Total = 2400 + 4680 = Rs. 7080."
-  },
-  {
-    id: 99,
-    difficulty: "Medium",
-    question: "A laptop depreciates at 20% for the 1st year and 10% for the 2nd year. If its current value is Rs. 36000, the original price was:",
-    options: ["Rs. 48000", "Rs. 50000", "Rs. 45000", "Rs. 52000"],
-    correct: 1,
-    explanation: "Let original price = P. After 1st year: P × 0.8. After 2nd year: P × 0.8 × 0.9 = 0.72P = 36000. P = 36000/0.72 = Rs. 50000."
-  },
-  {
-    id: 100,
-    difficulty: "Easy",
-    question: "Find the SI on Rs. 20000 at 10% p.a. for 6 months.",
-    options: ["Rs. 1000", "Rs. 2000", "Rs. 1200", "Rs. 800"],
-    correct: 0,
-    explanation: "T = 6/12 = 0.5 years. SI = 20000 × 10 × 0.5/100 = Rs. 1000."
+export const practiceQuestions = [
+  {
+    "id": 1,
+    "question": "A sum becomes ₹6,600 in 4 years at simple interest at a yearly interest rate of 5% per annum. What is the sum?",
+    "options": [
+      "₹3,300",
+      "₹4,400",
+      "₹5,500",
+      "₹6,000"
+    ],
+    "correct": 2,
+    "answer": "₹5,500",
+    "solution": "Let the sum be P; rate 5% p.a., time 4 years.\nSI = P × 5 × 4/100 = P/5.\nAmount = P + P/5 = 6P/5 = 6600.\nP = 6600 × 5/6 = 5500.",
+    "exam": "CHSL - 2 July 2024 - Shift 4"
+  },
+  {
+    "id": 2,
+    "question": "Reshma took a loan of ₹12,00,000 with simple interest for as many years as the rate of interest. If she paid ₹9,72,000 as interest at the end of the loan period, what was the rate of interest per annum?",
+    "options": [
+      "7.5%",
+      "8%",
+      "8.7%",
+      "9%"
+    ],
+    "correct": 3,
+    "answer": "9%",
+    "solution": "Principal = 12,00,000, interest paid = 9,72,000; time (years) equals the rate R.\nSI = P × R × R/100 ⇒ 972000 = 1200000 × R²/100.\nR² = 972000 × 100/1200000 = 81.\nR = 9%.",
+    "exam": "CHSL - 1 July 2024 - Shift 2"
+  },
+  {
+    "id": 3,
+    "question": "An amount becomes double in 7 years on simple interest. The amount would be four times in ______ years on the same rate of simple interest.",
+    "options": [
+      "14",
+      "28",
+      "21",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "21",
+    "solution": "The sum doubles in 7 years, so SI for 7 years = P.\nTo become 4 times, SI needed = 3P.\nAt a fixed rate, SI is proportional to time.\nTime = 7 × 3 = 21 years.",
+    "exam": "CHSL - 1 July 2024 - Shift 3"
+  },
+  {
+    "id": 4,
+    "question": "A certain amount of money becomes thrice in 5 years at compound interest. How many years it will take to become 9 times?",
+    "options": [
+      "15 years",
+      "10 years",
+      "8 years",
+      "25 years"
+    ],
+    "correct": 1,
+    "answer": "10 years",
+    "solution": "Under compound interest the sum becomes 3 times in 5 years: (1 + r/100)^5 = 3.\nFor 9 times we need (1 + r/100)^x = 9 = 3².\nSo (1 + r/100)^x = ((1 + r/100)^5)² = (1 + r/100)^10.\nx = 10 years.",
+    "exam": "CPO - 28 Jun 2024 - Shift 1"
+  },
+  {
+    "id": 5,
+    "question": "A person deposited some amount of money in the bank at simple interest. After 20 years, the amount became nine times the amount deposited. In how many years will the amount become 13 times the amount if the interest rate remains the same?",
+    "options": [
+      "28",
+      "30",
+      "25",
+      "23"
+    ],
+    "correct": 1,
+    "answer": "30",
+    "solution": "Amount becomes 9P in 20 years, so SI = 8P.\n8P = P × R × 20/100 ⇒ R = 40%.\nFor amount 13P, SI = 12P.\n12P = P × 40 × T/100 ⇒ T = 30 years.",
+    "exam": "CPO - 27 Jun 2024 - Shift 3"
+  },
+  {
+    "id": 6,
+    "question": "A person borrowed ₹1760 at 6% per annum and ₹2240 at 9% per annum at simple interest for the same period. He had to pay ₹1536 in all as interest. Find the time (in years)",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 3,
+    "answer": "5",
+    "solution": "Interest per year on ₹1760 at 6% = 1760 × 6/100 = 105.6.\nInterest per year on ₹2240 at 9% = 2240 × 9/100 = 201.6.\nTotal interest per year = 307.2.\nTime = 1536 ÷ 307.2 = 5 years.",
+    "exam": "CPO - 27 Jun 2024 - Shift 1"
+  },
+  {
+    "id": 7,
+    "question": "For how many years will ₹2,500 be invested at the rate of 12% per annum simple interest, which amounts to ₹4,900?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "8",
+    "solution": "SI = Amount − Principal = 4900 − 2500 = 2400.\n2400 = 2500 × 12 × T/100 = 300T.\nT = 2400 ÷ 300 = 8 years.",
+    "exam": "CPO - 28 Jun 2024 - Shift 1"
+  },
+  {
+    "id": 8,
+    "question": "A sum of money at compound interest doubles itself in 4 years. In how many years does the sum become 8 times of itself at the same rate of interest?",
+    "options": [
+      "10",
+      "15",
+      "12",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "12",
+    "solution": "Under CI the sum doubles in 4 years: (1 + r/100)^4 = 2.\nFor 8 times: (1 + r/100)^T = 8 = 2³.\n2³ = ((1 + r/100)^4)³ = (1 + r/100)^12.\nT = 12 years.",
+    "exam": "CPO - 27 Jun 2024 - Shift 1"
+  },
+  {
+    "id": 9,
+    "question": "A certain sum of money is given at a certain rate of simple interest for 4 years. Had it been given at 11% higher rate for the same time, it would have fetched ₹1320 more. Find the sum (in ₹).",
+    "options": [
+      "4580",
+      "3000",
+      "2500",
+      "3240"
+    ],
+    "correct": 1,
+    "answer": "3000",
+    "solution": "Time is 4 years; a rate higher by 11% gives ₹1320 more interest.\nExtra interest = P × 11 × 4/100 = 44P/100.\n44P/100 = 1320 ⇒ 44P = 132000.\nP = 3000.",
+    "exam": "CPO - 28 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 10,
+    "question": "The difference between the compound interest (compounding half yearly) for 1 year and the simple interest for 1 year on a certain sum lent out at the annual rate of 10 percent is Rs. 305. What is the sum?",
+    "options": [
+      "Rs. 122000",
+      "Rs. 12000",
+      "Rs. 12500",
+      "Rs. 14700"
+    ],
+    "correct": 0,
+    "answer": "Rs. 122000",
+    "solution": "CI at 5% for 2 years = P(1.05² − 1) = 0.1025P.\nSI at 10% for 1 year = 0.1P.\nDifference: 0.1025P − 0.1P = 0.0025P = 305.\nP = 305 ÷ 0.0025 = 122000.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 11,
+    "question": "The difference between the compound interest (compounding half yearly) for 1 year and the simple interest for 1 year on a certain sum lent out at the annual rate of 40 percent is Rs. 360. What is the sum?",
+    "options": [
+      "Rs. 10000",
+      "Rs. 9500",
+      "Rs. 9000",
+      "Rs. 12200"
+    ],
+    "correct": 2,
+    "answer": "Rs. 9000",
+    "solution": "Half-yearly compounding at 40% p.a.: rate = 20% per half-year, 2 periods in 1 year.\nCI = P(1.2² − 1) = 0.44P.\nSI for 1 year at 40% = 0.4P.\nDifference = 0.44P − 0.4P = 0.04P = 360.\nP = 360 ÷ 0.04 = Rs. 9000.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 12,
+    "question": "A principal of Rs. 50000 is invested at simple interest for 8 years. If the per annum rate of interest is 12 percent, then what will be the amount after 8 years?",
+    "options": [
+      "Rs. 95000",
+      "Rs. 85000",
+      "Rs. 90000",
+      "Rs. 98000"
+    ],
+    "correct": 3,
+    "answer": "Rs. 98000",
+    "solution": "SI = 50000 × 12 × 8/100 = 500 × 96 = 48000.\nAmount = 50000 + 48000 = 98000.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 13,
+    "question": "A sum of ₹600 was lent to two people, one at the rate of 5% per annum and the other at the rate of 13% per annum. If the simple interest after one year is ₹62, find the sum lent at each rate.",
+    "options": [
+      "₹250 and ₹350",
+      "₹100 and ₹500",
+      "₹150 and ₹450",
+      "₹200 and ₹400"
+    ],
+    "correct": 3,
+    "answer": "₹200 and ₹400",
+    "solution": "Let ₹x be lent at 5% and ₹(600 − x) at 13% for 1 year.\nTotal interest: 5x/100 + 13(600 − x)/100 = 62.\n5x + 7800 − 13x = 6200 ⇒ 8x = 1600.\nx = 200, so the other part = 600 − 200 = 400.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 14,
+    "question": "A principal of Rs. 20000 is borrowed at compound interest (compounding annually) at the rate of 9 percent per annum. What will be the amount after 2 years?",
+    "options": [
+      "Rs. 23789",
+      "Rs. 23762",
+      "Rs. 24840",
+      "Rs. 25500"
+    ],
+    "correct": 1,
+    "answer": "Rs. 23762",
+    "solution": "A = P(1 + R/100)^T = 20000 × (1.09)².\n1.09² = 1.1881.\nA = 20000 × 1.1881 = 23762.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 15,
+    "question": "Simple interest on a sum for 5 years is equal to 25 percent of the principal. In how many years interest will be equal to the principal?",
+    "options": [
+      "16 years",
+      "18 years",
+      "20 years",
+      "25 years"
+    ],
+    "correct": 2,
+    "answer": "20 years",
+    "solution": "SI for 5 years = 25% of P.\n0.25P = P × R × 5/100 ⇒ R = 5%.\nFor SI = P: P = P × 5 × n/100 ⇒ 5n = 100.\nn = 20 years.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 16,
+    "question": "The difference between the compound interest (compounding annually) and simple interest on a sum at the rate of 50 percent per annum for 2 years is Rs. 7200. What is the sum?",
+    "options": [
+      "Rs. 28800",
+      "Rs. 28500",
+      "Rs. 25700",
+      "Rs. 24900"
+    ],
+    "correct": 0,
+    "answer": "Rs. 28800",
+    "solution": "For 2 years, CI − SI = P × (R/100)².\nWith R = 50%: 7200 = P × (50/100)² = P/4.\nP = 7200 × 4 = 28800.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 17,
+    "question": "A person lent certain sum of money at the annual rate of 15 percent on simple interest and the interest received in 6 years is Rs. 800 less than the sum lent. What is the sum lent?",
+    "options": [
+      "Rs. 7200",
+      "Rs. 4800",
+      "Rs. 6000",
+      "Rs. 8000"
+    ],
+    "correct": 3,
+    "answer": "Rs. 8000",
+    "solution": "Let the sum lent be x at 15% for 6 years; the interest equals x − 800.\nSI = x × 15 × 6/100 = 0.9x.\n0.9x = x − 800 ⇒ 0.1x = 800.\nx = 8000.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 18,
+    "question": "The simple interest received on a sum for 20 years is 2/5 of the sum. What is the rate of interest?",
+    "options": [
+      "2.5 percent",
+      "4 percent",
+      "3 percent",
+      "2 percent"
+    ],
+    "correct": 3,
+    "answer": "2 percent",
+    "solution": "SI = 2/5 of P in 20 years.\n2P/5 = P × R × 20/100 = PR/5.\n2 = R, so R = 2% per annum.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 19,
+    "question": "The simple interest earned on ₹2,800 at a rate of 10% per annum for 3 years is ₹x and ₹1,736 is the simple interest earned on ₹6,200 at a rate of 14% for y years, then the value of x/y is:",
+    "options": [
+      "140",
+      "380",
+      "550",
+      "420"
+    ],
+    "correct": 3,
+    "answer": "420",
+    "solution": "x = SI on 2800 at 10% for 3 years = 2800 × 10 × 3/100 = 840.\n1736 = 6200 × 14 × y/100 = 868y ⇒ y = 2.\nx/y = 840/2 = 420.",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 20,
+    "question": "The compound interest on ₹10,000 at 20% per annum is ₹4,641. If the compounding is done half-yearly, then for how many years was the sum invested?",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "2"
+    ],
+    "correct": 3,
+    "answer": "2",
+    "solution": "CI = 4641 on 10000, so amount = 14641.\nHalf-yearly: rate per half-year = 10%, periods = 2n.\n14641 = 10000 × (1.1)^(2n) ⇒ (1.1)^(2n) = 1.4641 = (1.1)^4.\n2n = 4 ⇒ n = 2 years.",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 21,
+    "question": "A person invests ₹9,840 at 5% per annum simple interest to obtain a total amount of ₹12,300. For how many years did he invest the sum?",
+    "options": [
+      "5 years",
+      "4.5 years",
+      "3.5 years",
+      "3 years"
+    ],
+    "correct": 0,
+    "answer": "5 years",
+    "solution": "SI = 12300 − 9840 = 2460.\nSI per year = 9840 × 5/100 = 492.\nTime = 2460 ÷ 492 = 5 years.",
+    "exam": "CGL - 20 July 2023 - Shift 3"
+  },
+  {
+    "id": 22,
+    "question": "How much simple interest will ₹6,000 earn in 21 months at 8% per annum?",
+    "options": [
+      "₹750",
+      "₹880",
+      "₹620",
+      "₹840"
+    ],
+    "correct": 3,
+    "answer": "₹840",
+    "solution": "P = 6000, R = 8%, T = 21 months = 21/12 years.\nSI = 6000 × 8 × (21/12)/100.\nSI = 480 × 1.75 = 840.",
+    "exam": "CGL - 19 July 2023 - Shift 1"
+  },
+  {
+    "id": 23,
+    "question": "A sum of ₹30,000 becomes ₹38,400 after being invested at a simple interest of 8% per annum in how many years?",
+    "options": [
+      "3.5",
+      "4",
+      "2.5",
+      "3"
+    ],
+    "correct": 0,
+    "answer": "3.5",
+    "solution": "SI = 38400 − 30000 = 8400.\nSI per year = 30000 × 8/100 = 2400.\nT = 8400 ÷ 2400 = 3.5 years.",
+    "exam": "CGL - 20 July 2023 - Shift 4"
+  },
+  {
+    "id": 24,
+    "question": "Archana took a loan of ₹78,000 from a bank on 24th January 2012 at 8 3/4 % per annum simple interest and paid it back on 18th June 2012. Find the total amount paid by Archana. (Approximated to nearest integer)",
+    "options": [
+      "₹80,741",
+      "₹90,730",
+      "₹85,733",
+      "₹88,730"
+    ],
+    "correct": 0,
+    "answer": "₹80,741",
+    "solution": "P = 78000, R = 8 3/4% = 35/4% p.a.; 2012 is a leap year (366 days).\nDays from 24 Jan to 18 June = 7 + 29 + 31 + 30 + 31 + 18 = 146, giving SI = 78000 × (35/4) × (146/366)/100 ≈ 2723 and amount ≈ ₹80,723 (no exact option).\nThe keyed answer counts both 24 Jan and 18 June, i.e. 147 days.\nSI = 78000 × (35/4) × (147/366)/100 ≈ 2741.\nAmount = 78000 + 2741 = ₹80,741, the only option near the true value.",
+    "exam": "CGL - 19 July 2023 - Shift 3"
+  },
+  {
+    "id": 25,
+    "question": "R lends some money to S on which S pays ₹17,000 more to R. S lends the same money to T, on which T pays 8.5% more to S. What should be the minimum amount (in ₹) that S must borrow so that he does not incur any loss in the process?",
+    "options": [
+      "2,00,000",
+      "2,25,000",
+      "1,80,000",
+      "1,70,000"
+    ],
+    "correct": 0,
+    "answer": "2,00,000",
+    "solution": "S must earn at least ₹17,000 from T to cover what S owes R.\nT pays 8.5% interest to S.\nMinimum sum = 17000 ÷ 0.085 = 2,00,000.",
+    "exam": "CGL - 19 July 2023 - Shift 3"
+  },
+  {
+    "id": 26,
+    "question": "A person borrowed some money on simple interest. After 4 years, he returned (9/5) of the money to the lender. What was the rate of interest?",
+    "options": [
+      "25% p.a.",
+      "10% p.a.",
+      "15% p.a.",
+      "20% p.a."
+    ],
+    "correct": 3,
+    "answer": "20% p.a.",
+    "solution": "Let the sum be 100; in 4 years it becomes 9/5 of itself = 180.\nSI = 180 − 100 = 80.\n80 = 100 × R × 4/100 = 4R.\nR = 20% p.a.",
+    "exam": "CGL - 21 July 2023 - Shift 2"
+  },
+  {
+    "id": 27,
+    "question": "At simple interest a sum of ₹6,400 becomes ₹8,320 in 3 years. What will ₹7,200 become in 5 years at the same rate?",
+    "options": [
+      "₹10,200",
+      "₹10,600",
+      "₹10,800",
+      "₹10,400"
+    ],
+    "correct": 2,
+    "answer": "₹10,800",
+    "solution": "SI = 8320 − 6400 = 1920 for 3 years.\nR = 1920 × 100/(6400 × 3) = 10%.\nNew SI = 7200 × 10 × 5/100 = 3600.\nAmount = 7200 + 3600 = 10800.",
+    "exam": "CGL - 21 July 2023 - Shift 1"
+  },
+  {
+    "id": 28,
+    "question": "A computer is available for Rs 39,000 on cash payment or Rs 19,000 as cash payment followed by five monthly instalments of Rs 4200 each. What is the rate of interest per annum under the instalment plan?",
+    "options": [
+      "20 19/29 %",
+      "20 17/29 %",
+      "20 20/29 %",
+      "20 18/29 %"
+    ],
+    "correct": 2,
+    "answer": "20 20/29 %",
+    "solution": "Balance after down payment = 39000 - 19000 = Rs 20000.\nValue of this balance after 5 months = 20000 + 20000 × (5/12) × R/100 = 20000 + 250R/3.\nInstalments of Rs 4200 earn SI for 4, 3, 2, 1 and 0 months, i.e. 10 months in all.\nValue of instalments = 5 × 4200 + 4200 × (10/12) × R/100 = 21000 + 35R.\nEquate: 20000 + 250R/3 = 21000 + 35R ⇒ 145R/3 = 1000.\nR = 3000/145 = 20 20/29%.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 29,
+    "question": "Find the compound interest on Rs 50,000 for one year at 8% per annum when compounded half yearly.",
+    "options": [
+      "Rs 3900",
+      "Rs 3880",
+      "Rs 4080",
+      "Rs 3950"
+    ],
+    "correct": 2,
+    "answer": "Rs 4080",
+    "solution": "Half-yearly compounding: rate = 8/2 = 4% per period, periods = 2 × 1 = 2.\nAmount = 50000 × (1.04)² = 50000 × 1.0816 = 54080.\nCI = 54080 - 50000 = Rs 4080.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 2"
+  },
+  {
+    "id": 30,
+    "question": "How long (in years) will a sum of money invested at 6% per annum simple interest to increase its value by 40%?",
+    "options": [
+      "6 2/3",
+      "5 2/3",
+      "6 1/2",
+      "4 1/3"
+    ],
+    "correct": 0,
+    "answer": "6 2/3",
+    "solution": "A 40% increase means SI = 40% of the principal.\nSI per year = 6% of the principal.\nTime = 40/6 = 6 2/3 years.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 31,
+    "question": "A certain amount of money was lent for a period of 1 year 9 months at a rate of 10% per annum compounded annually. If the compound interest is 1,460, find the amount of money lent.",
+    "options": [
+      "₹8,200",
+      "₹7,500",
+      "₹6,000",
+      "₹8,000"
+    ],
+    "correct": 3,
+    "answer": "₹8,000",
+    "solution": "Take the sum as 1000 units.\nFirst year at 10%: interest = 100 units, amount = 1100 units.\nNext 9 months: rate = 10 × 9/12 = 7.5%, interest = 1100 × 7.5/100 = 82.5 units.\nTotal CI = 100 + 82.5 = 182.5 units = ₹1460.\n1 unit = 1460/182.5 = 8, so the sum = 1000 × 8 = ₹8000.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 1"
+  },
+  {
+    "id": 32,
+    "question": "Ashima borrowed ₹75,000 from a nationalised bank on 26th March 2022 at the rate of 9% per annum in simple interest. If she cleared the account on 7th June of the same year then what amount did she pay?",
+    "options": [
+      "₹75,000",
+      "₹76,350",
+      "₹1,350",
+      "₹75,350"
+    ],
+    "correct": 1,
+    "answer": "₹76,350",
+    "solution": "Days from 26 March to 7 June 2022 = 5 + 30 + 31 + 7 = 73 days = 73/365 year = 1/5 year.\nSI = 75000 × 9 × (1/5)/100 = ₹1350.\nAmount = 75000 + 1350 = ₹76350.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 33,
+    "question": "In how many years will ₹40000 amounts to ₹46656 at the rate of 8% compound interest per annum?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct": 1,
+    "answer": "2",
+    "solution": "Amount/Principal = 46656/40000 = 1.1664.\n(1.08)^T = 1.1664 = (1.08)².\nT = 2 years.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 34,
+    "question": "Aman deposited ₹10,000 at simple interest in a fund. The interest rate on the fund increases by 4% every year. If the interest rate at the time of the amount deposit was 8%. What is the interest eared (in ₹) by him after 5 years?",
+    "options": [
+      "6,000",
+      "8,400",
+      "5,800",
+      "8,000"
+    ],
+    "correct": 3,
+    "answer": "8,000",
+    "solution": "Yearly rates over 5 years: 8%, 12%, 16%, 20%, 24%.\nTotal rate = 8 + 12 + 16 + 20 + 24 = 80%.\nTotal SI = 80% of 10000 = ₹8000.",
+    "exam": "CHSL - 02 Aug 2023 - Shift 4"
+  },
+  {
+    "id": 35,
+    "question": "What is the compound interest on Rs. 62,500 for 2 years at 8% per annum compounded yearly?",
+    "options": [
+      "Rs. 10,500",
+      "Rs. 10,300",
+      "Rs. 10,400",
+      "Rs. 10,600"
+    ],
+    "correct": 2,
+    "answer": "Rs. 10,400",
+    "solution": "Amount = 62500 × (1.08)² = 62500 × 729/625 = 72900.\nCI = 72900 - 62500 = Rs 10400.",
+    "exam": "CHSL - 03 Aug 2023 - Shift 3"
+  },
+  {
+    "id": 36,
+    "question": "A sum of ₹1,00,000 was taken from a bank at the rate of 7% p.a to be compounded annually for 5 years. Calculate the compound interest. (Closest to a ₹)",
+    "options": [
+      "₹40,000",
+      "₹20,963",
+      "₹40,567",
+      "₹40,255"
+    ],
+    "correct": 3,
+    "answer": "₹40,255",
+    "solution": "Amount = 100000 × (1.07)^5 = 100000 × 1.4025517 ≈ 140255.17.\nCI = 140255.17 - 100000 = 40255.17 ≈ ₹40255.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 37,
+    "question": "Rajesh invested ₹10,000 by dividing it into two different investment schemes, A and B, at simple interest rates of 8% and 10%, respectively. If the total interest earned in 2 years is ₹1,680, the amount invested in scheme A is:",
+    "options": [
+      "₹8,000",
+      "₹2,000",
+      "₹6,000",
+      "₹4,000"
+    ],
+    "correct": 0,
+    "answer": "₹8,000",
+    "solution": "Let x go to Scheme A (8%) and 10000 - x to Scheme B (10%), each for 2 years.\nTotal SI: 16x/100 + 20(10000 - x)/100 = 1680.\n16x + 200000 - 20x = 168000 ⇒ 4x = 32000.\nx = ₹8000 in Scheme A.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 38,
+    "question": "Jonathan had borrowed a sum of money 3 years ago at 10% interest per annum compounded annually for a 5-year period, with the amount to be paid at the end of the period being ₹1,61,051. However, there is no pre-payment penalty and Jonathan has received some bonus payment now, with which he has decided to clear his debt. How much does Jonathan have to pay now to clear his debt?",
+    "options": [
+      "₹1,33,000",
+      "₹1,32,900",
+      "₹1,21,000",
+      "₹1,33,200"
+    ],
+    "correct": 2,
+    "answer": "₹1,21,000",
+    "solution": "Maturity amount after 5 years at 10% CI = ₹1,61,051.\nP × (1.1)^5 = 161051 ⇒ P × 1.61051 = 161051 ⇒ P = ₹1,00,000.\nDebt owed now (after 3 years) = 100000 × (1.1)³ = ₹1,33,100, which equals 161051 ÷ (1.1)²; no option matches this exactly.\nThe keyed option takes the principal grown for the remaining 2 years: 100000 × (1.1)² = 100000 × 1.21.\nKeyed value = ₹1,21,000.",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 39,
+    "question": "If an amount of ₹80 becomes ₹96 in 2 years in a bank account which gives simple annual interest, then an amount of ₹62,000 will become ______ in the same account after 5 years.",
+    "options": [
+      "₹88,200",
+      "₹84,600",
+      "₹82,400",
+      "₹93,000"
+    ],
+    "correct": 3,
+    "answer": "₹93,000",
+    "solution": "SI on Rs 80 in 2 years = 96 - 80 = 16.\nR = 16 × 100/(80 × 2) = 10%.\nSI on 62000 for 5 years at 10% = 62000 × 5 × 10/100 = 31000.\nAmount = 62000 + 31000 = Rs 93000.",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 40,
+    "question": "A sum of money was invested at 10% interest per year, compounded half-yearly, for 18 months. If the amount payable on maturity was ₹64,827, what was the sum invested?",
+    "options": [
+      "Rs. 55,600",
+      "Rs. 56,000",
+      "Rs. 56,800",
+      "Rs. 56,500"
+    ],
+    "correct": 1,
+    "answer": "Rs. 56,000",
+    "solution": "Half-yearly: rate = 10/2 = 5%, periods = 1.5 × 2 = 3.\n64827 = P × (21/20)³ = P × 9261/8000.\nP = 64827 × 8000/9261 = 7 × 8000 = ₹56000.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 41,
+    "question": "Anandi bought a smart watch from an electronic store for Rs. 4,400. Since she had less money, she paid Rs. 2,000 for down payment, and the shopkeeper offered her an alternative to paying Rs. 2,440 after 1 month. Find the rate of interest being charged at simple interest by the shopkeeper in this installment option?",
+    "options": [
+      "20%",
+      "10%",
+      "22%",
+      "15%"
+    ],
+    "correct": 0,
+    "answer": "20%",
+    "solution": "Balance after down payment = 4400 - 2000 = Rs 2400.\nInterest for 1 month = 2440 - 2400 = Rs 40.\n40 = 2400 × R × (1/12)/100 ⇒ 40 = 2R.\nR = 20% p.a.",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 42,
+    "question": "A sum of money amounts to ₹1,200 in 2 years and becomes ₹1,260 in 3 years at compound interest, when interest is compounded annually. What is the rate of compound interest per annum?",
+    "options": [
+      "5%",
+      "3%",
+      "4%",
+      "6%"
+    ],
+    "correct": 0,
+    "answer": "5%",
+    "solution": "Amount after 2 years = 1200, after 3 years = 1260.\nThe 3rd year's interest = 1260 - 1200 = 60, earned on 1200 for one year.\nR = 60 × 100/1200 = 5%.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 43,
+    "question": "Kanchan lent ₹10,000 for 2 years and ₹5,000 for 4 years at the same rate of simple interest. If the total interest received by Kanchan is ₹2,000, then what was the rate of interest?",
+    "options": [
+      "5%",
+      "2%",
+      "3%",
+      "4%"
+    ],
+    "correct": 0,
+    "answer": "5%",
+    "solution": "SI on 10000 for 2 years + SI on 5000 for 4 years = 2000.\n10000 × 2 × R/100 + 5000 × 4 × R/100 = 2000.\n200R + 200R = 2000 ⇒ 400R = 2000.\nR = 5%.",
+    "exam": "CPO - 04 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 44,
+    "question": "Peter invested a certain sum of money in a scheme paying 10% simple interest per annum, while Rachel invested half of the sum that Peter invested in a scheme paying 10% interest per annum compounded annually. Also, while Peter invested for 2 years, Rachel invested for 3 years. If the difference in the interest earned by Peter and Rachel was ₹897, what was the sum that Rachel had invested?",
+    "options": [
+      "₹13,000",
+      "₹12,900",
+      "₹13,100",
+      "₹12,960"
+    ],
+    "correct": 0,
+    "answer": "₹13,000",
+    "solution": "Let Peter invest 2x (SI, 10%, 2 years) and Rachel invest x (CI, 10%, 3 years).\nPeter's SI = 2x × 10 × 2/100 = 4x/10.\nRachel's CI = x × (1.1)³ - x = 331x/1000.\n4x/10 - 331x/1000 = 897 ⇒ 69x/1000 = 897.\nx = 13000, so Rachel invested ₹13000.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 45,
+    "question": "Ramesh borrowed ₹15,000 at a certain rate of simple interest from a bank. He repaid (the principal but not interest) ₹6,000 after 5 years, and after 5 more years, he paid ₹18,600 and settled his account. Find the rate of simple interest per annum.",
+    "options": [
+      "12%",
+      "10%",
+      "8%",
+      "6%"
+    ],
+    "correct": 2,
+    "answer": "8%",
+    "solution": "Total paid = 6000 + 18600 = 24600, so total SI = 24600 - 15000 = ₹9600.\nFirst 5 years on 15000: SI = 15000 × R × 5/100 = 750R.\nNext 5 years on 15000 - 6000 = 9000: SI = 9000 × R × 5/100 = 450R.\n1200R = 9600 ⇒ R = 8% p.a.",
+    "exam": "CPO - 04 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 46,
+    "question": "What annual installment (in ₹) will discharge a debt of ₹9,429 due in three years at 12.25% simple interest per annum? [Note: Instalments will be paid at the end of Year 1, Year 2 and Year 3.]",
+    "options": [
+      "2,840",
+      "2800",
+      "2700",
+      "2760"
+    ],
+    "correct": 1,
+    "answer": "2800",
+    "solution": "Let each annual instalment be 100 units.\nThe 1st instalment earns SI for 2 years, the 2nd for 1 year, the 3rd for none.\nValues: 100 + 24.5 = 124.5, 100 + 12.25 = 112.25, and 100.\nTotal = 336.75 units = ₹9429 ⇒ 1 unit = 9429/336.75 = 28.\nInstalment = 100 × 28 = ₹2800.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 47,
+    "question": "A sum amounts to ₹7,656 in 4 years and to ₹8,120 in 5 years at a certain simple interest rate per cent per annum. The rate of interest is:",
+    "options": [
+      "4%",
+      "3%",
+      "7%",
+      "8%"
+    ],
+    "correct": 3,
+    "answer": "8%",
+    "solution": "SI for 1 year = 8120 - 7656 = ₹464.\nSI for 4 years = 4 × 464 = ₹1856.\nPrincipal = 7656 - 1856 = ₹5800.\nR = 464 × 100/5800 = 8% p.a.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 48,
+    "question": "Find the amount (integral value only) if a sum of ₹6,500 is being borrowed at 10% interest per annum for 2 years if interest is compounded half-yearly.",
+    "options": [
+      "₹8,250",
+      "₹7,650",
+      "₹8,150",
+      "₹7,900"
+    ],
+    "correct": 3,
+    "answer": "₹7,900",
+    "solution": "Half-yearly: rate = 10/2 = 5%, periods = 2 × 2 = 4.\nAmount = 6500 × (1.05)^4 = 6500 × 1.21550625.\nAmount ≈ 7900.79 ≈ ₹7900.",
+    "exam": "CPO - 05 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 49,
+    "question": "If interest is compounded half-yearly, then find the compound interest on ₹8,000 at 20% p.a. for 1 year.",
+    "options": [
+      "₹1,675",
+      "₹1,690",
+      "₹1,685",
+      "₹1,680"
+    ],
+    "correct": 3,
+    "answer": "₹1,680",
+    "solution": "Half-yearly: rate = 20/2 = 10%, periods = 2.\nAmount = 8000 × (1.1)² = 8000 × 1.21 = 9680.\nCI = 9680 - 8000 = ₹1680.",
+    "exam": "CPO - 05 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 50,
+    "question": "What is the compound interest on a sum of ₹25,000 after three years at a rate of 12 percent per annum interest compounded yearly?",
+    "options": [
+      "₹9,824.00",
+      "₹10,520.00",
+      "₹9,956.86",
+      "₹10,123.20"
+    ],
+    "correct": 3,
+    "answer": "₹10,123.20",
+    "solution": "Amount = 25000 × (1.12)³ = 25000 × (28/25)³ = 25000 × 21952/15625 = 35123.2.\nCI = 35123.2 - 25000 = ₹10123.20.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 51,
+    "question": "Ramesh borrowed some money at rate of 5% per annum for the first four years, 8% per annum for the next six years, and 12% per annum for the period beyond ten years. If the total interest paid by him at the end of twelve years is ₹9,016, then find the money borrowed by Ramesh.",
+    "options": [
+      "₹9,816",
+      "₹9,800",
+      "₹9,016",
+      "₹9,616"
+    ],
+    "correct": 1,
+    "answer": "₹9,800",
+    "solution": "Total rate over 12 years = 5 × 4 + 8 × 6 + 12 × 2 = 20 + 48 + 24 = 92%.\nTotal SI: 92P/100 = 9016.\nP = 901600/92 = ₹9800.",
+    "exam": "CPO - 03 Oct 2023 - Shift 3"
+  },
+  {
+    "id": 52,
+    "question": "A sum of Rs. 11500 amounts to Rs.12880 in 2 years at the rate of simple interest. What is the rate of interest?",
+    "options": [
+      "6% per annum",
+      "4% per annum",
+      "8% per annum",
+      "10% per annum"
+    ],
+    "correct": 0,
+    "answer": "6% per annum",
+    "solution": "SI = 12880 - 11500 = 1380.\n1380 = 11500 × 2 × R/100 = 230R.\nR = 6% per annum.",
+    "exam": "MTS - 03 May 2023 - Shift 1"
+  },
+  {
+    "id": 53,
+    "question": "₹12,000 becomes ₹15,972 in a certain period at 10% per annum on compound interest, compounding annually. Find the period.",
+    "options": [
+      "1 year",
+      "4 years",
+      "2 years",
+      "3 years"
+    ],
+    "correct": 3,
+    "answer": "3 years",
+    "solution": "15972 = 12000 × (11/10)^T.\n(11/10)^T = 15972/12000 = 1331/1000 = (11/10)³.\nT = 3 years.",
+    "exam": "GD Con - 16 Jan 2023 - Shift 3"
+  },
+  {
+    "id": 54,
+    "question": "On a certain principal, the compound interest, compounded annually, for the second year at 20% per annum is Rs.1,300. The principal is (consider the nearest integral value):",
+    "options": [
+      "Rs.5,600",
+      "Rs.5,400",
+      "Rs.5,416",
+      "Rs.4,416"
+    ],
+    "correct": 2,
+    "answer": "Rs.5,416",
+    "solution": "CI for the 2nd year = 20% of the amount at the end of year 1.\nAmount after 1 year = 1300 × 100/20 = Rs 6500.\n6500 = P × 1.2 = 6P/5.\nP = 32500/6 ≈ Rs 5416.67, i.e. about Rs 5416.",
+    "exam": "GD Con - 16 Jan 2023 - Shift 4"
+  },
+  {
+    "id": 55,
+    "question": "A sum on compound interest, compounding annually amounts to Rs.30,250 in 2 years and to Rs.33,275 in 3 years. Find the sum.",
+    "options": [
+      "Rs.23,000",
+      "Rs.26,000",
+      "Rs. 24,000",
+      "Rs.25,000"
+    ],
+    "correct": 3,
+    "answer": "Rs.25,000",
+    "solution": "Interest in the 3rd year = 33275 - 30250 = 3025.\nR = 3025 × 100/30250 = 10%.\n30250 = P × (1.1)² = 1.21P.\nP = 30250/1.21 = Rs 25000.",
+    "exam": "GD Con - 13 Jan 2023 - Shift 3"
+  },
+  {
+    "id": 56,
+    "question": "A sum of money amounts to ₹14,112 at the rate of 20% per annum compounded annually for 3 years. Find the sum of money.",
+    "options": [
+      "₹8,099.60",
+      "₹7,167.70",
+      "₹9,166.87",
+      "₹8,166.67"
+    ],
+    "correct": 3,
+    "answer": "₹8,166.67",
+    "solution": "14112 = P × (1.2)³ = P × 216/125.\nP = 14112 × 125/216 = 49000/6.\nP ≈ ₹8166.67.",
+    "exam": "GD Con - 1 Feb 2023 - Shift 1"
+  },
+  {
+    "id": 57,
+    "question": "At a certain rate of interest per annum, the difference between the compound interest, compounding annually, and the simple interest on ₹5,000 for 2 years is ₹72. The rate of interest per year is:",
+    "options": [
+      "12%",
+      "10%",
+      "11%",
+      "14%"
+    ],
+    "correct": 0,
+    "answer": "12%",
+    "solution": "For 2 years, CI - SI = P × (R/100)².\n72 = 5000 × R²/10000 = R²/2.\nR² = 144 ⇒ R = 12%.",
+    "exam": "GD Con - 25 Jan 2023 - Shift 1"
+  },
+  {
+    "id": 58,
+    "question": "A sum of Rs. 2,100 is invested for 1 year at 20% per annum, interest compounded half-yearly. Find the compound interest.",
+    "options": [
+      "Rs. 451",
+      "Rs. 441",
+      "Rs. 431",
+      "Rs. 421"
+    ],
+    "correct": 1,
+    "answer": "Rs. 441",
+    "solution": "Half-yearly: rate = 20/2 = 10%, periods = 2.\nCI = 2100 × [(1.1)² - 1] = 2100 × 21/100.\nCI = Rs 441.",
+    "exam": "GD Con - 30 Jan 2023 - Shift 1"
+  },
+  {
+    "id": 59,
+    "question": "The difference between the compound interest and the simple interest on a certain sum of money at 10% per annum for 2 years is ₹200. What is the sum of money, if in the case of compound interest, interest is compounded annually?",
+    "options": [
+      "₹25,000",
+      "₹15,000",
+      "₹12,000",
+      "₹20,000"
+    ],
+    "correct": 3,
+    "answer": "₹20,000",
+    "solution": "For 2 years, CI - SI = P × R²/100².\nWith R = 10%: 200 = P × 100/10000 = P/100.\nP = ₹20000.",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 60,
+    "question": "If on a certain sum, the simple interest for 4 years is Rs.2,000, then what is the simple interest for 6 years on the same sum?",
+    "options": [
+      "Rs.3,500",
+      "Rs.3,000",
+      "Rs.4,000",
+      "Rs.2,800"
+    ],
+    "correct": 1,
+    "answer": "Rs.3,000",
+    "solution": "SI for 4 years: 2000 = P × R × 4/100 ⇒ PR = 50000.\nSI for 6 years = PR × 6/100 = 50000 × 6/100.\nSI = Rs 3000.",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 61,
+    "question": "What is the simple interest on Rs.4,840 at 6% per annum for 10 years?",
+    "options": [
+      "Rs.6,840",
+      "Rs.8,462",
+      "Rs.2,904",
+      "Rs.3,540"
+    ],
+    "correct": 2,
+    "answer": "Rs.2,904",
+    "solution": "P = 4840, R = 6%, T = 10 years.\nSI = P × R × T / 100.\nSI = 4840 × 6 × 10 / 100 = 484 × 6.\nSI = Rs.2,904.",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 62,
+    "question": "What sum of money should be invested to earn a simple interest of Rs.5,040 in 3 years and 6 months at a 12% rate of interest per annum?",
+    "options": [
+      "Rs.9,000",
+      "Rs.11,000",
+      "Rs.15,000",
+      "Rs.12,000"
+    ],
+    "correct": 3,
+    "answer": "Rs.12,000",
+    "solution": "SI = 5040, R = 12%, T = 3 years 6 months = 3.5 years.\nP = SI × 100 / (R × T).\nP = 5040 × 100 / (12 × 3.5) = 504000 / 42.\nP = Rs.12,000.",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 63,
+    "question": "A invested an amount of ₹12,000 in a fixed deposit scheme for 2 years at an interest rate of 5% per annum, compounded annually. How much amount will A get on maturity of the fixed deposit?",
+    "options": [
+      "₹13,230",
+      "₹11,280",
+      "₹12,450",
+      "₹14,560"
+    ],
+    "correct": 0,
+    "answer": "₹13,230",
+    "solution": "P = 12000, R = 5%, T = 2 years (compound).\nA = 12000 × (1 + 5/100)² = 12000 × (21/20)².\nA = 12000 × 441/400 = 30 × 441.\nA = ₹13,230.",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 64,
+    "question": "What is the simple interest on a principal of Rs.24,000 for 4 years at the rate of 5% per annum?",
+    "options": [
+      "Rs.4,800",
+      "Rs.3,600",
+      "Rs.5,600",
+      "Rs.5,000"
+    ],
+    "correct": 0,
+    "answer": "Rs.4,800",
+    "solution": "P = 24000, R = 5%, T = 4 years.\nSI = 24000 × 5 × 4 / 100.\nSI = Rs.4,800.",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 65,
+    "question": "The difference between the compound interest, when compounded annually, and the simple interest on a certain sum of money for 2 years at 4.2% is ₹8.82. What is the sum?",
+    "options": [
+      "₹4,500",
+      "₹2,100",
+      "₹5,000",
+      "₹3,000"
+    ],
+    "correct": 2,
+    "answer": "₹5,000",
+    "solution": "For 2 years, CI − SI = P × R² / 100².\n8.82 = P × 4.2 × 4.2 / 10000.\nP = 88200 / 17.64.\nP = ₹5,000.",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 66,
+    "question": "In how many years, The simple interest earned on Rs. 6000 at an interest rate of 5% per annum will be equal to the simple interest earned on Rs. 2000 at the rate of 4% per annum for 30 years?",
+    "options": [
+      "6 years",
+      "12 years",
+      "20 years",
+      "8 years"
+    ],
+    "correct": 3,
+    "answer": "8 years",
+    "solution": "Interest on Rs 2000 at 4% for 30 years = 2000 × 4 × 30 / 100 = 2400.\nNeed the same interest 2400 on Rs 6000 at 5%.\n6000 × 5 × T / 100 = 2400, so 300T = 2400.\nT = 8 years.",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 67,
+    "question": "What will be the amount payable on maturity on a principal of ₹12,000, invested for 3 years, at the rate of 10% per annum, compounded annually?",
+    "options": [
+      "₹15,972",
+      "₹16,826",
+      "₹18,922",
+      "₹14,928"
+    ],
+    "correct": 0,
+    "answer": "₹15,972",
+    "solution": "P = 12000, R = 10%, T = 3 years (compound annually).\nA = 12000 × (11/10)³.\nA = 12000 × 1331/1000 = 12 × 1331.\nA = ₹15,972.",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 68,
+    "question": "The simple interest on a sum deposited at 10% p.a. for 4 years is ₹20,000. What will be the compound interest on the same sum at half of the above rate of interest for 2 years, interest compounded yearly?",
+    "options": [
+      "₹5,125",
+      "₹5,010",
+      "₹5,015",
+      "₹5,020"
+    ],
+    "correct": 0,
+    "answer": "₹5,125",
+    "solution": "SI = 20000 at 10% for 4 years, so P = 20000 × 100 / (10 × 4) = 50,000.\nCI on 50,000 at 5% for 2 years: A = 50000 × (21/20)².\nA = 50000 × 441/400 = 55,125.\nCI = 55125 − 50000 = ₹5,125.",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 69,
+    "question": "If the total simple interest received on a sum for 25 years is equal of the principal, what is the rate of simple interest paid per annum?",
+    "options": [
+      "4%",
+      "2%",
+      "3.5%",
+      "3%"
+    ],
+    "correct": 0,
+    "answer": "4%",
+    "solution": "SI equals the principal after 25 years, so SI = P.\nP = P × R × 25 / 100.\n1 = 25R / 100, so R = 100/25.\nR = 4%.",
+    "exam": "MTS - 19 July 2022 - Shift 1"
+  },
+  {
+    "id": 70,
+    "question": "₹15,000 is lent for one year at the rate of 20% per annum, the interest being compounded annually. If the compounding of the interest is done half - yearly, then how much more interest will be obtained at the end of the one-year period on the same initial sum?",
+    "options": [
+      "₹250",
+      "₹200",
+      "₹150",
+      "₹180"
+    ],
+    "correct": 2,
+    "answer": "₹150",
+    "solution": "P = 15000, R = 20%, T = 1 year.\nCompounded yearly: A = 15000 × 1.2 = 18,000.\nCompounded half-yearly: rate 10% per half, 2 periods: A = 15000 × (1.1)² = 18,150.\nDifference = 18150 − 18000 = ₹150.",
+    "exam": "MTS - 19 July 2022 - Shift 1"
+  },
+  {
+    "id": 71,
+    "question": "The difference between the compound interest and simple interest on a sum of ₹2,500 for 2 years is ₹100. Find the rate of interest per annum, if the nominal rate of interest per annum is the same for both simple and compound interest, and in the case of compound interest, the interest is compounded annually.",
+    "options": [
+      "40%",
+      "25%",
+      "20%",
+      "12%"
+    ],
+    "correct": 2,
+    "answer": "20%",
+    "solution": "For 2 years, CI − SI = P × (R/100)².\n100 = 2500 × R² / 10000.\nR² = 100 × 10000 / 2500 = 400.\nR = 20%.",
+    "exam": "MTS - 19 July 2022 - Shift 2"
+  },
+  {
+    "id": 72,
+    "question": "At what time will ₹13,000 be lent at 4 percent per annum on simple interest amounting to ₹3,770?",
+    "options": [
+      "7.25 years",
+      "8.5 years",
+      "9 years",
+      "6.75 years"
+    ],
+    "correct": 0,
+    "answer": "7.25 years",
+    "solution": "SI = 3770, P = 13000, R = 4%.\nT = SI × 100 / (P × R).\nT = 377000 / (13000 × 4) = 377000 / 52000.\nT = 7.25 years.",
+    "exam": "MTS - 19 July 2022 - Shift 2"
+  },
+  {
+    "id": 73,
+    "question": "Ramya lent a certain sum of money at 4% simple interest to Seema and in 8 years the interest amounted to ₹3,400 less than the sum lent. Find the sum lent by Ramya to Seema.",
+    "options": [
+      "3050",
+      "6100",
+      "8200",
+      "5000"
+    ],
+    "correct": 3,
+    "answer": "5000",
+    "solution": "Let the sum be P; R = 4%, T = 8 years, interest = P − 3400.\nInterest = P × 4 × 8 / 100 = 8P/25.\nP − 3400 = 8P/25, so 25P − 85000 = 8P.\n17P = 85000.\nP = ₹5,000.",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 74,
+    "question": "A sum of ₹2,400 is invested for 4 years at R% p.a. simple interest and the simple interest received is ₹1,152. Find the amount received after 3 years when the same sum is invested at (R + 8) % p.a. simple interest.",
+    "options": [
+      "₹3,260",
+      "₹3,180",
+      "₹2,880",
+      "₹3,840"
+    ],
+    "correct": 3,
+    "answer": "₹3,840",
+    "solution": "P = 2400, T = 4 years, SI = 1152.\nR = 1152 × 100 / (2400 × 4) = 1152/96 = 12%.\nNew rate = 12 + 8 = 20%, new time = 3 years.\nSI = 2400 × 20 × 3 / 100 = 1,440.\nAmount = 2400 + 1440 = ₹3,840.",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 75,
+    "question": "A sum of ₹2,400 gives a simple interest of ₹504 in 3 years. Find the rate of interest per annum.",
+    "options": [
+      "6%",
+      "10%",
+      "5%",
+      "7%"
+    ],
+    "correct": 3,
+    "answer": "7%",
+    "solution": "SI = 504, P = 2400, T = 3 years.\nR = SI × 100 / (P × T).\nR = 50400 / 7200.\nR = 7% per annum.",
+    "exam": "MTS - 20 July 2022 - Shift 1"
+  },
+  {
+    "id": 76,
+    "question": "The compound interest earned by Sunil on a certain sum at the end of two years at the rate of 16% p.a., when interest is compounded annually, was ₹864. What was the sum invested by Sunil?",
+    "options": [
+      "₹2,500",
+      "₹2,750",
+      "₹1,500",
+      "₹2,000"
+    ],
+    "correct": 0,
+    "answer": "₹2,500",
+    "solution": "CI = P × [(1 + R/100)^T − 1], R = 16%, T = 2, CI = 864.\n(1.16)² = 1.3456, so CI = P × 0.3456.\n864 = 0.3456P.\nP = 864 × 10000 / 3456 = ₹2,500.",
+    "exam": "MTS - 20 July 2022 - Shift 1"
+  },
+  {
+    "id": 77,
+    "question": "A certain sum of money amounts to Rs. 1008 in 2 years and to Rs.1164 in 3 1/2 years. Find the sum and rate of interest.",
+    "options": [
+      "800, 13%",
+      "200, 15%",
+      "608, 13%",
+      "108, 15%"
+    ],
+    "correct": 0,
+    "answer": "800, 13%",
+    "solution": "SI for 1.5 years = 1164 − 1008 = 156.\nSI for 1 year = 156 ÷ 1.5 = 104, so SI for 2 years = 208.\nPrincipal = 1008 − 208 = Rs. 800.\nR = 208 × 100 / (800 × 2) = 13%.",
+    "exam": "MTS - 20 July 2022 - Shift 2"
+  },
+  {
+    "id": 78,
+    "question": "A sum, when invested for 2 years at the rate of 10% per annum at simple interest, amounts to ₹4,800 on maturity. What is the sum invested?",
+    "options": [
+      "₹3,600",
+      "₹4,000",
+      "₹3,500",
+      "₹4,200"
+    ],
+    "correct": 1,
+    "answer": "₹4,000",
+    "solution": "Maturity amount = 4800, R = 10%, T = 2 years (simple interest).\nAmount = P + P × 10 × 2 / 100 = P + 0.2P = 1.2P.\n1.2P = 4800.\nP = ₹4,000.",
+    "exam": "MTS - 20 July 2022 - Shift 2"
+  },
+  {
+    "id": 79,
+    "question": "A sum invested at a certain rate of interest per annum, compounded annually, amounts to ₹14,400 in 2 years and to ₹25,920 in 4 years. What is the sum invested?",
+    "options": [
+      "₹8,200",
+      "₹7,500",
+      "₹8,500",
+      "₹8,000"
+    ],
+    "correct": 3,
+    "answer": "₹8,000",
+    "solution": "P(1 + R/100)² = 14400 and P(1 + R/100)⁴ = 25920.\nDivide the second by the first: (1 + R/100)² = 25920/14400 = 9/5.\nSubstitute in the first: P × 9/5 = 14400.\nP = 14400 × 5/9 = ₹8,000.",
+    "exam": "MTS - 21 July 2022 - Shift 1"
+  },
+  {
+    "id": 80,
+    "question": "What is the rate of compound interest, if the interest on ₹10,000 for 2 years is ₹609, when interest is compounded annually?",
+    "options": [
+      "3% per annum",
+      "4% per annum",
+      "2% per annum",
+      "5% per annum"
+    ],
+    "correct": 0,
+    "answer": "3% per annum",
+    "solution": "P = 10000, T = 2 years, CI = 609.\nAmount = 10000 + 609 = 10609.\n(1 + R/100)² = 10609/10000, so 1 + R/100 = 103/100.\nR = 3% per annum.",
+    "exam": "MTS - 21 July 2022 - Shift 2"
+  },
+  {
+    "id": 81,
+    "question": "The sum of the simple interest and the compound interest on ₹5,600 at the same rate of interest per annum for two years is ₹2,061.36, when in the case of compound interest, it is compounded annually. What is the rate of interest per annum?",
+    "options": [
+      "9%",
+      "6%",
+      "15%",
+      "12%"
+    ],
+    "correct": 0,
+    "answer": "9%",
+    "solution": "P = 5600, T = 2 years, SI + CI = 2061.36.\nSI = 5600 × 2R/100; CI = 5600[(1 + R/100)² − 1].\nDivide by 5600: 2061.36/5600 = 4R/100 + R²/10000, i.e. R² + 400R − 3681 = 0.\n(R − 9)(R + 409) = 0, so R = 9%.\nCheck: SI = 1008, CI = 1053.36, total 2061.36.",
+    "exam": "MTS - 21 July 2022 - Shift 2"
+  },
+  {
+    "id": 82,
+    "question": "A sum of ₹7,000 deposited at compound interest becomes triple of itself after 4 years. How much will the amount be after 12 years?",
+    "options": [
+      "₹49,000",
+      "₹63,000",
+      "₹1,89,000",
+      "₹84,000"
+    ],
+    "correct": 2,
+    "answer": "₹1,89,000",
+    "solution": "Principal = 7000; it triples to 21000 in 4 years.\nSo (1 + R/100)⁴ = 3.\nCube both sides: (1 + R/100)¹² = 3³ = 27, so in 12 years the sum becomes 27 times.\nAmount after 12 years = 27 × 7000 = ₹1,89,000.",
+    "exam": "MTS - 21 July 2022 - Shift 3"
+  },
+  {
+    "id": 83,
+    "question": "A sum of money amounts to 5 times of itself in 20 years, when invested at a certain rate of simple interest per annum. What is the rate of simple interest per annum that is on offer?",
+    "options": [
+      "25%",
+      "12.5%",
+      "20%",
+      "15%"
+    ],
+    "correct": 2,
+    "answer": "20%",
+    "solution": "Let the sum be P; amount after 20 years = 5P.\nSI = 5P − P = 4P.\n4P = P × R × 20 / 100.\nR = 400/20 = 20%.",
+    "exam": "MTS - 21 July 2022 - Shift 3"
+  },
+  {
+    "id": 84,
+    "question": "A sum of money, when invested at the rate of 15% per annum at simple interest, amounts to ₹26,000 in 2 years. What is the simple interest that accrued during these 2 years?",
+    "options": [
+      "₹7,500",
+      "₹6,000",
+      "₹6,500",
+      "₹8,800"
+    ],
+    "correct": 1,
+    "answer": "₹6,000",
+    "solution": "Amount = 26000, R = 15%, T = 2 years (simple interest).\n26000 = P + P × 15 × 2 / 100 = P + 3P/10 = 13P/10.\nP = 20000.\nSI = 26000 − 20000 = ₹6,000.",
+    "exam": "MTS - 20 July 2022 - Shift 3"
+  },
+  {
+    "id": 85,
+    "question": "A person invests ₹55,000 for two years on compound interest such that the rate of interest for the first year is 8% per annum and that for the second year is 12% per annum, and the interest is compounded annually. What is the total interest earned by the person?",
+    "options": [
+      "₹11,645",
+      "₹11,528",
+      "₹12,386",
+      "₹10,847"
+    ],
+    "correct": 1,
+    "answer": "₹11,528",
+    "solution": "P = 55000; rate 8% in year 1 and 12% in year 2 (compound).\nAmount = 55000 × 108/100 × 112/100.\nAmount = 59400 × 1.12 = 66,528.\nCI = 66528 − 55000 = ₹11,528.",
+    "exam": "MTS - 20 July 2022 - Shift 3"
+  },
+  {
+    "id": 86,
+    "question": "Ridhaan took a loan of ₹12,000 at the rate of 8% simple interest per annum. What amount will he have to pay after 6 months, if he decides to repay the entire loan amount with interest at that time?",
+    "options": [
+      "12,580",
+      "12,480",
+      "14,690",
+      "13,720"
+    ],
+    "correct": 1,
+    "answer": "12,480",
+    "solution": "P = 12000, R = 8%, T = 6 months = 1/2 year.\nSI = 12000 × 8 × 1/2 / 100 = 480.\nAmount to be repaid = 12000 + 480 = 12,480.",
+    "exam": "MTS - 25 July 2022 - Shift 1"
+  },
+  {
+    "id": 87,
+    "question": "What is the difference between the maturity values, if Rs. 12,500 is invested for 2 years at 20% per annum simple interest and compound interest?",
+    "options": [
+      "Rs. 750",
+      "Rs. 650",
+      "Rs. 550",
+      "Rs. 500"
+    ],
+    "correct": 3,
+    "answer": "Rs. 500",
+    "solution": "P = 12500, R = 20%, T = 2 years.\nFor 2 years, CI − SI = P × R² / 100².\nDifference = 12500 × 20 × 20 / 10000.\nDifference = Rs. 500.",
+    "exam": "NTPC - 31 March 2021 - Shift 2"
+  },
+  {
+    "id": 88,
+    "question": "A certain sum when invested at 5% interest compounded annully for 3 years yields an interest of Rs. 2,522. Find the Principal?",
+    "options": [
+      "Rs. 12,522",
+      "Rs. 15,200",
+      "Rs. 16,000",
+      "Rs. 17,200"
+    ],
+    "correct": 2,
+    "answer": "Rs. 16,000",
+    "solution": "CI = 2522, r = 5%, t = 3 years.\nCI = P[(1 + 5/100)³ − 1] = P[9261/8000 − 1] = 1261P/8000.\n2522 = 1261P/8000.\nP = 2 × 8000 = Rs. 16,000.",
+    "exam": "NTPC - 29 March 2021 - Shift 1"
+  },
+  {
+    "id": 89,
+    "question": "A sum borrowed at 6% p.a. earns an interest which is 1/3rd of its principal in x years. Find x.",
+    "options": [
+      "50/9",
+      "38/9",
+      "45/7",
+      "23/4"
+    ],
+    "correct": 0,
+    "answer": "50/9",
+    "solution": "R = 6%, SI = P/3, time = x years.\nP/3 = P × 6 × x / 100.\n1/3 = 6x/100, so x = 100/18.\nx = 50/9 years.",
+    "exam": "NTPC - 3 April 2021 - Shift 2"
+  },
+  {
+    "id": 90,
+    "question": "R borrowed Rs 1,200 at 13% per annum simple interest. What amount will R pay to clear the debt after 5 years?",
+    "options": [
+      "Rs. 1,860",
+      "Rs. 1,880",
+      "Rs. 1,980",
+      "Rs. 2,000"
+    ],
+    "correct": 2,
+    "answer": "Rs. 1,980",
+    "solution": "P = 1200, R = 13%, T = 5 years.\nSI = 1200 × 13 × 5 / 100 = 12 × 65 = 780.\nAmount = 1200 + 780 = Rs. 1,980.",
+    "exam": "NTPC - 30 March 2021 - Shift 2"
+  },
+  {
+    "id": 91,
+    "question": "What is the ratio of simple interest earned on certain amount at the rate of 12% for 6 years and that for 12 years?",
+    "options": [
+      "1 : 2",
+      "2 : 3",
+      "3 : 4",
+      "4 : 5"
+    ],
+    "correct": 0,
+    "answer": "1 : 2",
+    "solution": "For the same principal and rate, SI is proportional to time.\nTime goes from 6 years to 12 years, i.e. it doubles.\nSo SI doubles.\nRatio of SI for 6 years to 12 years = 1 : 2.",
+    "exam": "NTPC - 30 March 2021 - Shift 2"
+  },
+  {
+    "id": 92,
+    "question": "What will be the maturity value, if Rs. 13,500 is deposited at a simple interest of 12.5% for two years?",
+    "options": [
+      "Rs. 15,187.50",
+      "Rs. 16,875.00",
+      "Rs. 16,875.50",
+      "Rs. 16,785.00"
+    ],
+    "correct": 1,
+    "answer": "Rs. 16,875.00",
+    "solution": "P = 13500, R = 12.5%, T = 2 years.\nSI = 13500 × 12.5 × 2 / 100 = 3375.\nMaturity value = 13500 + 3375 = Rs. 16,875.00.",
+    "exam": "NTPC - 31 March 2021 - Shift 2"
+  },
+  {
+    "id": 93,
+    "question": "Find the interest on Rs.25000 at 12% p.a. compounded anually for 3 years.",
+    "options": [
+      "9,000",
+      "9,833.40",
+      "10,123.20",
+      "10,678.90"
+    ],
+    "correct": 2,
+    "answer": "10,123.20",
+    "solution": "P = 25000, R = 12% compounded annually, T = 3 years.\nEffective rate for 2 years = 12 + 12 + (12 × 12)/100 = 25.44%.\nEffective rate for 3 years = 25.44 + 12 + (25.44 × 12)/100 = 40.4928%.\nCI = 25000 × 40.4928/100 = 10,123.20.",
+    "exam": "NTPC - 3 April 2021 - Shift 2"
+  },
+  {
+    "id": 94,
+    "question": "Find the simple interest on Rs. 50 for 6 months at the rate of 10 paise per rupee per month.",
+    "options": [
+      "Rs. 35",
+      "Rs. 40",
+      "Rs. 25",
+      "Rs. 30"
+    ],
+    "correct": 3,
+    "answer": "Rs. 30",
+    "solution": "Interest on Re 1 is 10 paise per month.\nRs 50 is 50 times Re 1, so monthly interest = 50 × 10 paise = 500 paise = Rs 5.\nFor 6 months: 6 × 5 = Rs 30.",
+    "exam": "NTPC - 18 April 2021 - Shift 1"
+  },
+  {
+    "id": 95,
+    "question": "Rs. 10,000 is being compounded at 20% per annum. Calculate the amount after 2 years if the rate of interest is charged half-yearly.",
+    "options": [
+      "14600",
+      "12500",
+      "14642",
+      "14641"
+    ],
+    "correct": 3,
+    "answer": "14641",
+    "solution": "P = 10000, r = 20% per annum compounded half-yearly, t = 2 years.\nRate per half-year = 10%, number of periods = 4.\nA = 10000 × (11/10)⁴ = 10000 × 14641/10000.\nA = 14641.",
+    "exam": "NTPC - 16 April 2021 - Shift 1"
+  },
+  {
+    "id": 96,
+    "question": "The simple interest at y% for 'y' years will be Rs. y on a sum. Find the principal amount.",
+    "options": [
+      "100 ÷ y",
+      "100 × y",
+      "100y²",
+      "100 ÷ y²"
+    ],
+    "correct": 0,
+    "answer": "100 ÷ y",
+    "solution": "Rate = y% and time = y years, SI = y.\nSI = P × y × y / 100 = y.\nPy = 100.\nP = 100 ÷ y.",
+    "exam": "NTPC - 16 April 2021 - Shift 1"
+  },
+  {
+    "id": 97,
+    "question": "Find the approximate simple interest on Rs.2000 from March 9, 2010 to May 21, 2010 at 8.25% per annum.",
+    "options": [
+      "Rs. 43",
+      "Rs. 37",
+      "Rs. 33",
+      "Rs. 40"
+    ],
+    "correct": 2,
+    "answer": "Rs. 33",
+    "solution": "P = 2000, R = 8.25% p.a.\nDays from 9 March to 21 May = 22 + 30 + 21 = 73 days = 73/365 = 1/5 year.\nInterest = 2000 × 8.25 × (1/5) / 100 = 4 × 8.25.\nInterest = Rs 33.",
+    "exam": "NTPC - 12 April 2021 - Shift 1"
+  },
+  {
+    "id": 98,
+    "question": "Find the total Simple Interest on Rs.500 at 7% per annum on Rs.700 at 10% per annum and on Rs.1000 at 4% per annum for 3 years.",
+    "options": [
+      "435",
+      "500",
+      "700",
+      "1000"
+    ],
+    "correct": 0,
+    "answer": "435",
+    "solution": "Time = 3 years for each sum.\nSI on 500 at 7% = 5 × 7 × 3 = 105.\nSI on 700 at 10% = 7 × 10 × 3 = 210.\nSI on 1000 at 4% = 10 × 4 × 3 = 120.\nTotal SI = 105 + 210 + 120 = Rs 435.",
+    "exam": "NTPC - 12 April 2021 - Shift 1"
+  },
+  {
+    "id": 99,
+    "question": "Ms. Kavitha borrowed Rs.950 at 6% per annum simple interest. What amount will she pay to clear her debt after 4 years?",
+    "options": [
+      "282",
+      "1187",
+      "1178",
+      "228"
+    ],
+    "correct": 2,
+    "answer": "1178",
+    "solution": "P = 950, R = 6%, T = 4 years.\nSI = 950 × 6 × 4 / 100 = 9.5 × 24 = 228.\nAmount = 950 + 228 = Rs 1178.",
+    "exam": "NTPC - 11 April 2021 - Shift 1"
+  },
+  {
+    "id": 100,
+    "question": "A man purchased a cycle for Rs. 3,000/- and agreed to pay 12% on the amount as instead. He repaid principal and interest in 12 equal monthly installments. Find the amount of each installment.",
+    "options": [
+      "Rs. 260",
+      "Rs. 240",
+      "Rs. 280",
+      "Rs. 300"
+    ],
+    "correct": 2,
+    "answer": "Rs. 280",
+    "solution": "Price of cycle P = 3000, interest 12%, 12 installments.\nInterest = 3000 × 12/100 = 360.\nTotal amount = 3000 + 360 = 3360.\nEach installment = 3360 ÷ 12 = Rs 280.",
+    "exam": "NTPC - 9 April 2021 - Shift 1"
   }
 ];
 
-export const mcqQuestions = [
-  {
-    id: 1,
-    difficulty: "Hard",
-    question: "The difference between CI and SI on a certain sum at 15% p.a. for 3 years is Rs. 1134. Find the sum.",
-    options: ["Rs. 14000", "Rs. 16000", "Rs. 15000", "Rs. 18000"],
-    correct: 1,
-    explanation: "Diff = P(R/100)^2(3+R/100) = P×(0.15)^2×3.15 = P×0.0225×3.15 = 0.070875P. 0.070875P = 1134. P = 1134/0.070875 = Rs. 16000."
-  },
-  {
-    id: 2,
-    difficulty: "Hard",
-    question: "A sum of money at CI amounts to Rs. 10816 in 2 years and Rs. 11248.64 in 3 years. The rate of interest is:",
-    options: ["2%", "3%", "4%", "5%"],
-    correct: 2,
-    explanation: "Rate = (11248.64 − 10816)/10816 × 100 = 432.64/10816 × 100 = 4%."
-  },
-  {
-    id: 3,
-    difficulty: "Very Hard",
-    question: "Rs. 12000 is invested at 10% p.a. compounded half-yearly. The CI after 1.5 years is:",
-    options: ["Rs. 1800", "Rs. 1920", "Rs. 1910.16", "Rs. 1891.50"],
-    correct: 3,
-    explanation: "Rate per half-year = 5%, periods = 3. A = 12000 × (1.05)^3 = 12000 × 1.157625 = 13891.50. CI = 13891.50 − 12000 = Rs. 1891.50."
-  },
-  {
-    id: 4,
-    difficulty: "Hard",
-    question: "The CI on a sum for the 2nd year is Rs. 1200 and for the 3rd year is Rs. 1272. Find the rate of interest.",
-    options: ["5%", "8%", "6%", "10%"],
-    correct: 2,
-    explanation: "Interest in (n+1)th year = Interest in nth year × (1+R/100). 1272 = 1200 × (1+R/100). 1+R/100 = 1272/1200 = 1.06. R = 6%."
-  },
-  {
-    id: 5,
-    difficulty: "Very Hard",
-    question: "The CI-SI difference for 2 years on a sum is Rs. 160 and for 3 years is Rs. 492.80. Find the rate.",
-    options: ["6%", "4%", "10%", "8%"],
-    correct: 3,
-    explanation: "D3/D2 = 492.80/160 = 3.08. R/100 = 3.08 − 3 = 0.08. R = 8%."
-  },
-  {
-    id: 6,
-    difficulty: "Hard",
-    question: "A sum of Rs. 50000 is invested for 3 years. Rate is 10% for 1st year, 12% for 2nd year, 15% for 3rd year (CI). The total CI is:",
-    options: ["Rs. 22000", "Rs. 20460", "Rs. 19800", "Rs. 20840"],
-    correct: 3,
-    explanation: "A = 50000 × 1.10 × 1.12 × 1.15 = 50000 × 1.10 = 55000. 55000 × 1.12 = 61600. 61600 × 1.15 = 70840. CI = 70840 − 50000 = Rs. 20840."
-  },
-  {
-    id: 7,
-    difficulty: "Very Hard",
-    question: "The present worth of Rs. 15116.544 due 3 years hence at 8% CI is:",
-    options: ["Rs. 11000", "Rs. 11500", "Rs. 12000", "Rs. 12500"],
-    correct: 2,
-    explanation: "PW = 15116.544/(1.08)^3 = 15116.544/1.259712 = Rs. 12000. Verify: 12000 × (1.08)^3 = 12000 × 1.259712 = 15116.544."
-  },
-  {
-    id: 8,
-    difficulty: "Very Hard",
-    question: "A sum at 20% CI compounded half-yearly for 1 year yields Rs. 100 more than SI at 20% for 1 year on the same sum. Find the sum.",
-    options: ["Rs. 8000", "Rs. 10000", "Rs. 12000", "Rs. 15000"],
-    correct: 1,
-    explanation: "SI = P × 20/100 = 0.2P. CI (half-yearly at 10% per half) = P[(1.1)^2 − 1] = P × 0.21. Diff = 0.21P − 0.2P = 0.01P = 100. P = Rs. 10000."
-  },
-  {
-    id: 9,
-    difficulty: "Hard",
-    question: "The population of a city was 200000 two years ago. It increased by 10% in the first year and decreased by 5% in the second year. The present population is:",
-    options: ["Rs. 209000", "210000", "209000", "207900"],
-    correct: 2,
-    explanation: "P = 200000 × 1.10 × 0.95 = 200000 × 1.045 = 209000."
-  },
-  {
-    id: 10,
-    difficulty: "Very Hard",
-    question: "A man borrows Rs. 20000 at 10% CI and pays back Rs. 10000 at the end of the first year. The amount he should pay at the end of the second year to clear the debt is:",
-    options: ["Rs. 13000", "Rs. 12100", "Rs. 13200", "Rs. 14300"],
-    correct: 2,
-    explanation: "After 1 year: 20000 × 1.1 = 22000. After repaying 10000: 22000 − 10000 = 12000. After 2nd year: 12000 × 1.1 = Rs. 13200."
-  },
-  {
-    id: 11,
-    difficulty: "Hard",
-    question: "A machine depreciates at 20% per annum on reducing balance. After 3 years its value is Rs. 51200. The original cost was:",
-    options: ["Rs. 120000", "Rs. 90000", "Rs. 80000", "Rs. 100000"],
-    correct: 3,
-    explanation: "P × (0.8)^3 = 51200. P × 0.512 = 51200. P = 51200/0.512 = Rs. 100000."
-  },
-  {
-    id: 12,
-    difficulty: "Hard",
-    question: "The SI on a certain sum for 3 years at 8% is Rs. 4800. If the rate were 10%, the CI on the same sum for 2 years would be:",
-    options: ["Rs. 3200", "Rs. 4200", "Rs. 4000", "Rs. 4310"],
-    correct: 1,
-    explanation: "P = 4800 × 100/(8 × 3) = 480000/24 = Rs. 20000. CI at 10% for 2 years = 20000 × [(1.1)^2 − 1] = 20000 × 0.21 = Rs. 4200."
-  },
-  {
-    id: 13,
-    difficulty: "Very Hard",
-    question: "The difference between CI compounded half-yearly and SI on Rs. 10000 at 10% p.a. for 1 year is:",
-    options: ["Rs. 25", "Rs. 30", "Rs. 50", "Rs. 15"],
-    correct: 0,
-    explanation: "SI = 10000 × 10 × 1/100 = 1000. CI (half-yearly) = 10000 × [(1.05)^2 − 1] = 10000 × 0.1025 = 1025. Diff = 1025 − 1000 = Rs. 25."
-  },
-  {
-    id: 14,
-    difficulty: "Hard",
-    question: "If a sum of Rs. 25000 amounts to Rs. 36000 at CI in 2 years, the rate is:",
-    options: ["18%", "20%", "16%", "15%"],
-    correct: 1,
-    explanation: "36000/25000 = 1.44. (1+R/100)^2 = 1.44. 1+R/100 = √1.44 = 1.2. R = 20%."
-  },
-  {
-    id: 15,
-    difficulty: "Very Hard",
-    question: "A sum doubles in 5 years at CI. In approximately how many years will it become 8 times?",
-    options: ["10 years", "12 years", "15 years", "20 years"],
-    correct: 2,
-    explanation: "Doubles in 5 years. 8 = 2^3. So it takes 3 × 5 = 15 years to become 8 times."
-  },
-  {
-    id: 16,
-    difficulty: "Hard",
-    question: "The CI on a sum at 6% for 2 years is Rs. 2472. The SI on the same sum at 9% for 3 years is:",
-    options: ["Rs. 5400", "Rs. 4860", "Rs. 5000", "Rs. 5832"],
-    correct: 0,
-    explanation: "CI = P[(1.06)^2 − 1] = P × 0.1236. 2472 = 0.1236P. P = 2472/0.1236 = Rs. 20000. SI = 20000 × 9 × 3/100 = Rs. 5400."
-  },
-  {
-    id: 17,
-    difficulty: "Very Hard",
-    question: "A loan of Rs. 36400 is to be repaid in 3 equal annual installments at 10% CI. Each installment is approximately:",
-    options: ["Rs. 14000", "Rs. 13500", "Rs. 15000", "Rs. 14634"],
-    correct: 3,
-    explanation: "36400 = x/1.1 + x/1.21 + x/1.331 = x(1/1.1 + 1/1.21 + 1/1.331). 1/1.1 = 0.90909, 1/1.21 = 0.82645, 1/1.331 = 0.75131. Sum = 2.48685. x = 36400/2.48685 ≈ Rs. 14634."
-  },
-  {
-    id: 18,
-    difficulty: "Very Hard",
-    question: "Rs. 40000 is invested: Rs. 25000 at 10% SI and Rs. 15000 at 8% SI. The difference in interests after 4 years is:",
-    options: ["Rs. 5200", "Rs. 4800", "Rs. 5000", "Rs. 5400"],
-    correct: 0,
-    explanation: "SI1 = 25000 × 10 × 4/100 = 10000. SI2 = 15000 × 8 × 4/100 = 4800. Diff = 10000 − 4800 = Rs. 5200."
-  },
-  {
-    id: 19,
-    difficulty: "Hard",
-    question: "A principal P is invested at 10% CI. The interest earned in the 3rd year is Rs. 2420. Find P.",
-    options: ["Rs. 15000", "Rs. 18000", "Rs. 20000", "Rs. 25000"],
-    correct: 2,
-    explanation: "Interest in 3rd year = P × (R/100) × (1+R/100)^2 = P × 0.1 × (1.1)^2 = P × 0.1 × 1.21 = 0.121P. 0.121P = 2420. P = 2420/0.121 = Rs. 20000."
-  },
-  {
-    id: 20,
-    difficulty: "Very Hard",
-    question: "The effective rate of interest corresponding to a nominal rate of 6% compounded monthly is approximately:",
-    options: ["6%", "6.09%", "6.17%", "6.25%"],
-    correct: 2,
-    explanation: "Effective rate = (1 + 6/1200)^12 − 1 = (1.005)^12 − 1. (1.005)^12 ≈ 1.06168. Effective rate ≈ 6.17%."
-  },
-  {
-    id: 21,
-    difficulty: "Hard",
-    question: "The amount when Rs. 40000 is invested at 8% for 2 years compounded half-yearly is:",
-    options: ["Rs. 46794.34", "Rs. 46400", "Rs. 46600", "Rs. 46200"],
-    correct: 0,
-    explanation: "Half-yearly: rate = 4%, periods = 4. A = 40000 × (1.04)^4 = 40000 × 1.16985856 = Rs. 46794.34."
-  },
-  {
-    id: 22,
-    difficulty: "Hard",
-    question: "The simple interest on a sum for 5 years is 2/5 of the sum. The rate of interest per annum is:",
-    options: ["8%", "10%", "6%", "12%"],
-    correct: 0,
-    explanation: "SI = 2P/5. PRT/100 = 2P/5. R × 5/100 = 2/5. R = 2/5 × 100/5 = 200/25 = 8%."
-  },
-  {
-    id: 23,
-    difficulty: "Very Hard",
-    question: "A sum invested at CI compounded annually amounts to Rs. 4840 in 2 years and Rs. 5324 in 3 years. The rate of interest is:",
-    options: ["8%", "10%", "12%", "6%"],
-    correct: 1,
-    explanation: "Rate = (5324 − 4840)/4840 × 100 = 484/4840 × 100 = 10%. The amount grows by 10% from year 2 to year 3."
-  },
-  {
-    id: 24,
-    difficulty: "Hard",
-    question: "A factory's production increases by 5% every year. If current production is 80000 units, the production 3 years ago was approximately:",
-    options: ["72000", "68000", "70000", "69100"],
-    correct: 3,
-    explanation: "Past production = 80000/(1.05)^3 = 80000/1.157625 ≈ 69100."
-  },
-  {
-    id: 25,
-    difficulty: "Very Hard",
-    question: "Rs. 7500 is borrowed at 4% CI and repaid in 2 equal annual installments. Each installment is approximately:",
-    options: ["Rs. 3977", "Rs. 3900", "Rs. 3800", "Rs. 4000"],
-    correct: 0,
-    explanation: "7500 = x/1.04 + x/(1.04)^2 = x(1/1.04 + 1/1.0816) = x(0.96154 + 0.92456) = 1.88610x. x = 7500/1.88610 ≈ Rs. 3977."
-  },
-  {
-    id: 26,
-    difficulty: "Very Hard",
-    question: "The CI-SI difference on a certain sum for 2 years at 12% is Rs. 90. The sum is:",
-    options: ["Rs. 6000", "Rs. 5250", "Rs. 6250", "Rs. 5000"],
-    correct: 2,
-    explanation: "Diff = P(R/100)^2 = P × (0.12)^2 = 0.0144P. 0.0144P = 90. P = 90/0.0144 = Rs. 6250."
-  },
-  {
-    id: 27,
-    difficulty: "Very Hard",
-    question: "A sum of Rs. 100000 is invested at 10% CI for 2.5 years compounded annually. The amount is (use SI for the fractional year):",
-    options: ["Rs. 126500", "Rs. 127050", "Rs. 125000", "Rs. 128000"],
-    correct: 1,
-    explanation: "For 2 full years: A = 100000 × (1.1)^2 = 121000. For remaining 0.5 years SI on 121000: 121000 × 10 × 0.5/100 = 6050. Total = 121000 + 6050 = Rs. 127050."
-  },
-  {
-    id: 28,
-    difficulty: "Hard",
-    question: "A sum of money placed at SI triples in 20 years. In how many years will it become 5 times?",
-    options: ["30 years", "40 years", "50 years", "60 years"],
-    correct: 1,
-    explanation: "Triples in 20 years → SI = 2P in 20 years → R = 2P×100/(P×20) = 10%. For 5 times: SI = 4P. T = 4P×100/(P×10) = 40 years."
-  },
-  {
-    id: 29,
-    difficulty: "Hard",
-    question: "What is the present worth of Rs. 15000 due 3 years hence at 10% p.a. CI?",
-    options: ["Rs. 11269.72", "Rs. 12000", "Rs. 11000", "Rs. 10500"],
-    correct: 0,
-    explanation: "PW = 15000/(1.1)^3 = 15000/1.331 = Rs. 11269.72."
-  },
-  {
-    id: 30,
-    difficulty: "Very Hard",
-    question: "The CI on a sum of money for 2 years is Rs. 2257.58 and the SI for the same period at the same rate is Rs. 2100. Find the rate and the principal.",
-    options: ["R=15%, P=7000", "R=8%, P=13125", "R=10%, P=10500", "R=12%, P=8750"],
-    correct: 0,
-    explanation: "Rate = 2 × (CI−SI)/SI × 100 = 2 × (2257.58−2100)/2100 × 100 = 2 × 157.58/2100 × 100 = 2 × 7.504 = 15.008 ≈ 15%. SI per year = 1050. P = 1050 × 100/15 = Rs. 7000. Verify CI: 7000 × [(1.15)^2 − 1] = 7000 × 0.3225 = 2257.50 ≈ 2257.58. Correct."
-  },
-  {
-    id: 31,
-    difficulty: "Hard",
-    question: "A scooter bought for Rs. 48000 depreciates at 10% in the 1st year, 12% in the 2nd year, and 15% in the 3rd year. Value after 3 years is:",
-    options: ["Rs. 35000", "Rs. 34000", "Rs. 30000", "Rs. 32313.60"],
-    correct: 3,
-    explanation: "V = 48000 × 0.90 × 0.88 × 0.85 = 48000 × 0.90 = 43200. 43200 × 0.88 = 38016. 38016 × 0.85 = 32313.60."
-  },
-  {
-    id: 32,
-    difficulty: "Very Hard",
-    question: "A sum of Rs. 10000 is lent in two parts. One part at 10% CI for 2 years and the other at 7% SI for 3 years yield equal interest. Find the sum at 10% CI.",
-    options: ["Rs. 5400", "Rs. 4600", "Rs. 5000", "Rs. 4000"],
-    correct: 2,
-    explanation: "Let part at CI = x. CI = x[(1.1)^2 − 1] = 0.21x. SI = (10000−x) × 7 × 3/100 = 0.21(10000−x). Setting equal: 0.21x = 0.21(10000−x). x = 10000 − x. 2x = 10000. x = Rs. 5000."
-  },
-  {
-    id: 33,
-    difficulty: "Hard",
-    question: "If A = Rs. 1000 and the true discount is Rs. 100 at a certain rate for 1 year at SI, the rate is:",
-    options: ["10%", "12.5%", "11.11%", "9%"],
-    correct: 2,
-    explanation: "PW = A − TD = 1000 − 100 = 900. TD = PW × R × T/100 → 100 = 900 × R × 1/100 → R = 10000/900 = 11.11%."
-  },
-  {
-    id: 34,
-    difficulty: "Very Hard",
-    question: "The CI on a sum at 10% for the first year is Rs. 1000 and for the second year is Rs. 1100. The sum is:",
-    options: ["Rs. 10000", "Rs. 8000", "Rs. 12000", "Rs. 15000"],
-    correct: 0,
-    explanation: "CI for first year = P × R/100 = P × 0.1 = 1000 → P = Rs. 10000. Verify: CI for 2nd year = 1000 × 1.1 = 1100. Correct."
-  },
-  {
-    id: 35,
-    difficulty: "Hard",
-    question: "Rs. 5000 at R% SI doubles in 10 years. At the same rate, Rs. 8000 at CI will become how much in 3 years?",
-    options: ["Rs. 9800", "Rs. 10000", "Rs. 11200", "Rs. 10648"],
-    correct: 3,
-    explanation: "Doubles in 10 years at SI → R = 100/10 = 10%. A = 8000 × (1.1)^3 = 8000 × 1.331 = Rs. 10648."
-  },
-  {
-    id: 36,
-    difficulty: "Hard",
-    question: "A sum of Rs. 3000 at 10% CI. The interest of the 3rd year exceeds the interest of the 2nd year by:",
-    options: ["Rs. 30", "Rs. 33", "Rs. 36", "Rs. 31"],
-    correct: 1,
-    explanation: "I1 = 3000 × 0.1 = 300. I2 = 300 × 1.1 = 330. I3 = 330 × 1.1 = 363. Difference = 363 − 330 = Rs. 33."
-  },
-  {
-    id: 37,
-    difficulty: "Very Hard",
-    question: "A sum lent at 8% p.a. compounded annually becomes Rs. 73483.20 in 3 years. The sum is:",
-    options: ["Rs. 55000", "Rs. 60000", "Rs. 58320", "Rs. 62000"],
-    correct: 2,
-    explanation: "P = 73483.20/(1.08)^3 = 73483.20/1.259712 = Rs. 58320."
-  },
-  {
-    id: 38,
-    difficulty: "Hard",
-    question: "At 5% per annum SI, a sum becomes Rs. 14400 in 4 years. What will it amount to at 8% CI in 2 years?",
-    options: ["Rs. 14400", "Rs. 13996.80", "Rs. 12000", "Rs. 12500"],
-    correct: 1,
-    explanation: "Under SI: 14400 = P(1 + 5×4/100) = 1.2P → P = 12000. CI amount: 12000 × (1.08)^2 = 12000 × 1.1664 = Rs. 13996.80."
-  },
-  {
-    id: 39,
-    difficulty: "Very Hard",
-    question: "The CI-SI difference for 2 years on a sum at 5% is Rs. 25 and the CI-SI difference for 3 years at the same rate is Rs. 76.25. Verify the rate and find the sum.",
-    options: ["R=5%, P=10000", "R=4%, P=15625", "R=5%, P=8000", "R=6%, P=6944"],
-    correct: 0,
-    explanation: "D3/D2 = 76.25/25 = 3.05. R/100 = 3.05 − 3 = 0.05. R = 5%. P = D2/(R/100)^2 = 25/(0.05)^2 = 25/0.0025 = Rs. 10000."
-  },
-  {
-    id: 40,
-    difficulty: "Very Hard",
-    question: "A bank charges 12% CI compounded quarterly on a loan. The effective annual rate is:",
-    options: ["12%", "12.36%", "12.55%", "12.68%"],
-    correct: 2,
-    explanation: "Effective rate = (1 + 12/400)^4 − 1 = (1.03)^4 − 1 = 1.12550881 − 1 = 0.1255 ≈ 12.55%."
-  },
-  {
-    id: 41,
-    difficulty: "Hard",
-    question: "A sum of money becomes 27/8 of itself in 3 years at CI. The rate is:",
-    options: ["25%", "33.33%", "50%", "37.5%"],
-    correct: 2,
-    explanation: "(1+R/100)^3 = 27/8 = (3/2)^3. So 1+R/100 = 3/2. R = 50%."
-  },
-  {
-    id: 42,
-    difficulty: "Very Hard",
-    question: "A sum of Rs. 20000 is deposited at 10% per annum. The difference between the CI of the 3rd year and the 2nd year is:",
-    options: ["Rs. 200", "Rs. 210", "Rs. 240", "Rs. 220"],
-    correct: 3,
-    explanation: "I1 = 2000. I2 = 2000 × 1.1 = 2200. I3 = 2200 × 1.1 = 2420. Diff = 2420 − 2200 = Rs. 220."
-  },
-  {
-    id: 43,
-    difficulty: "Hard",
-    question: "Rs. 15000 is invested partly at 10% and partly at 15% SI. If the total interest after 2 years is Rs. 4000, find the amount at 10%.",
-    options: ["Rs. 7000", "Rs. 8000", "Rs. 10000", "Rs. 5000"],
-    correct: 3,
-    explanation: "Let x at 10%. 20x/100 + 30(15000−x)/100 = 4000. 20x + 450000 − 30x = 400000. −10x = −50000. x = Rs. 5000. Verify: 5000×20/100 + 10000×30/100 = 1000 + 3000 = 4000."
-  },
-  {
-    id: 44,
-    difficulty: "Very Hard",
-    question: "A man invests Rs. 50000 at 8% SI and Rs. 30000 at CI at 10% for 3 years. His total interest earned is:",
-    options: ["Rs. 21930", "Rs. 22000", "Rs. 20000", "Rs. 21000"],
-    correct: 0,
-    explanation: "SI = 50000 × 8 × 3/100 = Rs. 12000. CI = 30000 × [(1.1)^3 − 1] = 30000 × 0.331 = Rs. 9930. Total = 12000 + 9930 = Rs. 21930."
-  },
-  {
-    id: 45,
-    difficulty: "Hard",
-    question: "The population of a city is 500000. It increases by 10% in the 1st year, 20% in the 2nd year, and then decreases by 10% in the 3rd year. The population after 3 years is:",
-    options: ["Rs. 594000", "594000", "600000", "580000"],
-    correct: 1,
-    explanation: "P = 500000 × 1.1 × 1.2 × 0.9 = 500000 × 1.1 = 550000. × 1.2 = 660000. × 0.9 = 594000."
-  },
-  {
-    id: 46,
-    difficulty: "Hard",
-    question: "A certain sum amounts to Rs. 1587.60 in 2 years and Rs. 1714.608 in 3 years at CI. Find the rate.",
-    options: ["6%", "12%", "10%", "8%"],
-    correct: 3,
-    explanation: "Rate = (1714.608 − 1587.60)/1587.60 × 100 = 127.008/1587.60 × 100 = 8%."
-  },
-  {
-    id: 47,
-    difficulty: "Very Hard",
-    question: "At what rate of CI does a sum of Rs. 1200 become Rs. 1348.32 in 2 years?",
-    options: ["4%", "5%", "6%", "8%"],
-    correct: 2,
-    explanation: "1348.32/1200 = 1.1236. (1+R/100)^2 = 1.1236. 1+R/100 = √1.1236 = 1.06. R = 6%."
-  },
-  {
-    id: 48,
-    difficulty: "Hard",
-    question: "A sum of Rs. 8000 is invested at 10% SI. Another sum of Rs. 6000 is invested at 12% SI. After how many years will the total interest from both be Rs. 10640?",
-    options: ["5 years", "6 years", "7 years", "8 years"],
-    correct: 2,
-    explanation: "Total SI per year = 8000×10/100 + 6000×12/100 = 800 + 720 = 1520. Years = 10640/1520 = 7 years."
-  },
-  {
-    id: 49,
-    difficulty: "Very Hard",
-    question: "The bankers discount on a bill due 2 years hence at 5% per annum SI is Rs. 500. Find the true discount.",
-    options: ["Rs. 454.55", "Rs. 450", "Rs. 475", "Rs. 480"],
-    correct: 0,
-    explanation: "BD = A × R × T/100 = 500. A = 500 × 100/(5×2) = 5000. PW = 5000/(1+5×2/100) = 5000/1.1 = 4545.45. TD = A − PW = 5000 − 4545.45 = Rs. 454.55. Or: TD = BD/(1+RT/100) = 500/1.1 = Rs. 454.55."
-  },
-  {
-    id: 50,
-    difficulty: "Hard",
-    question: "A machine is bought for Rs. 250000 and depreciates at 8% p.a. What is the depreciation amount after 2 years?",
-    options: ["Rs. 38160", "Rs. 40000", "Rs. 36000", "Rs. 38400"],
-    correct: 3,
-    explanation: "Value after 2 years = 250000 × (0.92)^2 = 250000 × 0.8464 = 211600. Depreciation = 250000 − 211600 = Rs. 38400."
-  },
-  {
-    id: 51,
-    difficulty: "Very Hard",
-    question: "A sum at CI doubles in 3 years. In how many years will it become 16 times?",
-    options: ["9 years", "12 years", "15 years", "18 years"],
-    correct: 1,
-    explanation: "16 = 2^4. Doubles in 3 years, so 2^4 takes 4 × 3 = 12 years."
-  },
-  {
-    id: 52,
-    difficulty: "Hard",
-    question: "Rs. 5000 at 10% SI for 2 years gives SI = Rs. 1000. The CI at 10% for 2 years gives CI = Rs. 1050. Find the amount that should be added to SI to equal CI.",
-    options: ["Rs. 50", "Rs. 75", "Rs. 100", "Rs. 25"],
-    correct: 0,
-    explanation: "CI − SI = 1050 − 1000 = Rs. 50. This is P(R/100)^2 = 5000 × 0.01 = 50. Verified."
-  },
-  {
-    id: 53,
-    difficulty: "Very Hard",
-    question: "A person deposits Rs. 1000 at the end of each year for 3 years at 10% CI. The total amount after 3 years is:",
-    options: ["Rs. 3000", "Rs. 3100", "Rs. 3641", "Rs. 3310"],
-    correct: 3,
-    explanation: "1st deposit of 1000 earns CI for 2 years: 1000 × (1.1)^2 = 1210. 2nd deposit earns CI for 1 year: 1000 × 1.1 = 1100. 3rd deposit (no interest): 1000. Total = 1210 + 1100 + 1000 = Rs. 3310."
-  },
-  {
-    id: 54,
-    difficulty: "Hard",
-    question: "The SI on a sum at 8% for 2 years is Rs. 2400 and CI at 10% for 2 years is Rs. 3150. Find the respective principals.",
-    options: ["P(SI)=15000, P(CI)=15000", "P(SI)=12000, P(CI)=15000", "P(SI)=15000, P(CI)=12000", "P(SI)=10000, P(CI)=15000"],
-    correct: 0,
-    explanation: "P1 = 2400 × 100/(8×2) = 240000/16 = Rs. 15000. CI = P2[(1.1)^2 − 1] = 0.21 × P2 = 3150. P2 = 3150/0.21 = Rs. 15000."
-  },
-  {
-    id: 55,
-    difficulty: "Very Hard",
-    question: "Rs. 25000 is invested at 6% CI compounded half-yearly for 1.5 years. The amount is:",
-    options: ["Rs. 27000", "Rs. 27318.41", "Rs. 27500", "Rs. 27125"],
-    correct: 1,
-    explanation: "Rate = 3% per half-year, periods = 3. A = 25000 × (1.03)^3 = 25000 × 1.092727 = Rs. 27318.18 ≈ Rs. 27318.41."
-  },
-  {
-    id: 56,
-    difficulty: "Hard",
-    question: "A sum of money at SI amounts to Rs. 9800 in 5 years and Rs. 12005 in 8 years. The rate of interest is:",
-    options: ["10%", "15%", "11%", "12%"],
-    correct: 3,
-    explanation: "SI for 3 years = 12005 − 9800 = 2205. SI per year = 735. SI for 5 years = 3675. P = 9800 − 3675 = 6125. R = 735 × 100/6125 = 12%."
-  },
-  {
-    id: 57,
-    difficulty: "Hard",
-    question: "The CI on Rs. 18000 for 2 years at 15% p.a. compounded annually is:",
-    options: ["Rs. 5805", "Rs. 5400", "Rs. 5000", "Rs. 5600"],
-    correct: 0,
-    explanation: "A = 18000 × (1.15)^2 = 18000 × 1.3225 = 23805. CI = 23805 − 18000 = Rs. 5805."
-  },
-  {
-    id: 58,
-    difficulty: "Very Hard",
-    question: "A sum is invested at CI. It amounts to Rs. 6000 in 3 years and Rs. 7260 in 5 years. Find the rate.",
-    options: ["8%", "9%", "10%", "12%"],
-    correct: 2,
-    explanation: "A5/A3 = (1+R/100)^2 = 7260/6000 = 1.21. 1+R/100 = √1.21 = 1.1. R = 10%."
-  },
-  {
-    id: 59,
-    difficulty: "Hard",
-    question: "Rs. 20000 is invested at 10% CI. What is the difference between CI for the 4th year and CI for the 3rd year?",
-    options: ["Rs. 200", "Rs. 220", "Rs. 242", "Rs. 260"],
-    correct: 2,
-    explanation: "I3 = 20000 × 0.1 × (1.1)^2 = 2000 × 1.21 = 2420. I4 = 20000 × 0.1 × (1.1)^3 = 2000 × 1.331 = 2662. Diff = 2662 − 2420 = Rs. 242."
-  },
-  {
-    id: 60,
-    difficulty: "Very Hard",
-    question: "A man takes a loan of Rs. 50000 at 12% CI. He repays Rs. 20000 at the end of the 1st year. How much does he owe at the end of the 2nd year?",
-    options: ["Rs. 39200", "Rs. 41000", "Rs. 38400", "Rs. 40320"],
-    correct: 3,
-    explanation: "After 1 year: 50000 × 1.12 = 56000. After repayment: 56000 − 20000 = 36000. After 2nd year: 36000 × 1.12 = Rs. 40320."
-  },
-  {
-    id: 61,
-    difficulty: "Hard",
-    question: "The CI on a sum for 2 years is Rs. 4040 and SI is Rs. 4000. The rate of interest per annum is:",
-    options: ["1%", "2%", "3%", "4%"],
-    correct: 1,
-    explanation: "Rate = 2 × (CI−SI)/SI × 100 = 2 × 40/4000 × 100 = 2 × 1 = 2%."
-  },
-  {
-    id: 62,
-    difficulty: "Very Hard",
-    question: "A heritage building depreciates at 5% for 1st year, 8% for 2nd year, and 10% for 3rd year. If current value is Rs. 629280, the original value was:",
-    options: ["Rs. 750000", "Rs. 800000", "Rs. 700000", "Rs. 850000"],
-    correct: 1,
-    explanation: "Let P be original. P × 0.95 × 0.92 × 0.90 = 629280. P × 0.7866 = 629280. P = 629280/0.7866 = Rs. 800000."
-  },
-  {
-    id: 63,
-    difficulty: "Hard",
-    question: "The effective rate for a nominal rate of 16% compounded quarterly is:",
-    options: ["16%", "16.99%", "17.00%", "16.64%"],
-    correct: 1,
-    explanation: "Effective = (1 + 16/400)^4 − 1 = (1.04)^4 − 1 = 1.16985856 − 1 = 0.16986 ≈ 16.99%."
-  },
-  {
-    id: 64,
-    difficulty: "Very Hard",
-    question: "The CI on Rs. 2000 at 10% for 1 year compounded quarterly is approximately:",
-    options: ["Rs. 200", "Rs. 206.14", "Rs. 210", "Rs. 207.63"],
-    correct: 3,
-    explanation: "Rate per quarter = 2.5%, periods = 4. A = 2000 × (1.025)^4 = 2000 × 1.10381289 = 2207.63. CI = 2207.63 − 2000 = Rs. 207.63."
-  },
-  {
-    id: 65,
-    difficulty: "Hard",
-    question: "A sum of money becomes Rs. 2916 in 2 years at a certain rate of CI. If the rate is 8% per annum, find the principal.",
-    options: ["Rs. 2500", "Rs. 2400", "Rs. 2600", "Rs. 2200"],
-    correct: 0,
-    explanation: "P = 2916/(1.08)^2 = 2916/1.1664 = Rs. 2500."
-  },
-  {
-    id: 66,
-    difficulty: "Very Hard",
-    question: "A city's population grows at 5% per year. How many years will it take for the population to double (use Rule of 72)?",
-    options: ["12 years", "14 years", "14.4 years", "15 years"],
-    correct: 2,
-    explanation: "T ≈ 72/5 = 14.4 years."
-  },
-  {
-    id: 67,
-    difficulty: "Hard",
-    question: "Rs. 6000 invested at 8% SI for a certain period yields the same interest as Rs. 4500 at 10% SI for 4 years. Find the period for the first investment.",
-    options: ["3 years", "5 years", "4 years", "3.75 years"],
-    correct: 3,
-    explanation: "SI2 = 4500 × 10 × 4/100 = Rs. 1800. For SI1 = 1800: T = 1800 × 100/(6000 × 8) = 180000/48000 = 3.75 years."
-  },
-  {
-    id: 68,
-    difficulty: "Very Hard",
-    question: "The difference between CI (compounded half-yearly) and SI on Rs. 20000 at 12% for 1 year is:",
-    options: ["Rs. 18", "Rs. 36", "Rs. 72", "Rs. 180"],
-    correct: 2,
-    explanation: "SI = 20000 × 12/100 = 2400. CI (half-yearly) = 20000 × [(1.06)^2 − 1] = 20000 × 0.1236 = 2472. Diff = 2472 − 2400 = Rs. 72."
-  },
-  {
-    id: 69,
-    difficulty: "Hard",
-    question: "A sum at SI becomes 5/3 times itself in 10 years. The rate is:",
-    options: ["5%", "6%", "6.67%", "8%"],
-    correct: 2,
-    explanation: "A/P = 5/3, SI/P = 2/3. R = (2/3) × 100/10 = 200/30 = 6.67%."
-  },
-  {
-    id: 70,
-    difficulty: "Very Hard",
-    question: "Rs. 30000 is divided into two parts such that the SI on the first part at 8% for 3 years equals the SI on the second part at 6% for 4 years. The first part is:",
-    options: ["Rs. 15000", "Rs. 12500", "Rs. 18750", "Rs. 16000"],
-    correct: 0,
-    explanation: "Let first part = x. x × 8 × 3/100 = (30000−x) × 6 × 4/100. 24x/100 = 24(30000−x)/100. 24x = 720000 − 24x. 48x = 720000. x = Rs. 15000."
-  },
-  {
-    id: 71,
-    difficulty: "Hard",
-    question: "The amount due at the end of 3 years at 10% CI for a principal of Rs. 6000 is:",
-    options: ["Rs. 7500", "Rs. 7800", "Rs. 8200", "Rs. 7986"],
-    correct: 3,
-    explanation: "A = 6000 × (1.1)^3 = 6000 × 1.331 = Rs. 7986."
-  },
-  {
-    id: 72,
-    difficulty: "Very Hard",
-    question: "A debt of Rs. 10000 at 8% CI compounded annually is repaid by 3 equal annual installments. Each installment is approximately:",
-    options: ["Rs. 3880.34", "Rs. 3700", "Rs. 4000", "Rs. 3500"],
-    correct: 0,
-    explanation: "10000 = x/1.08 + x/1.1664 + x/1.259712 = x(0.92593 + 0.85734 + 0.79383) = 2.5771x. x = 10000/2.5771 ≈ Rs. 3880.34."
-  },
-  {
-    id: 73,
-    difficulty: "Hard",
-    question: "The SI on a sum for 2.5 years at 10% is Rs. 1500. The sum is:",
-    options: ["Rs. 5000", "Rs. 6000", "Rs. 7000", "Rs. 8000"],
-    correct: 1,
-    explanation: "P = 1500 × 100/(10 × 2.5) = 150000/25 = Rs. 6000."
-  },
-  {
-    id: 74,
-    difficulty: "Very Hard",
-    question: "Rs. 8000 at 5% CI compounded annually. What is the amount at the end of the 3rd year and the interest earned specifically in the 3rd year?",
-    options: ["A=9261, I3=441", "A=9200, I3=400", "A=9000, I3=300", "A=9261, I3=420"],
-    correct: 0,
-    explanation: "A = 8000 × (1.05)^3 = 8000 × 1.157625 = 9261. A after 2 years = 8000 × 1.1025 = 8820. I3 = 9261 − 8820 = 441."
-  },
-  {
-    id: 75,
-    difficulty: "Hard",
-    question: "A sum of Rs. 4000 is invested at 10% CI. After 1 year, Rs. 1000 is added. Find the total amount at the end of 2 years.",
-    options: ["Rs. 5400", "Rs. 5500", "Rs. 5800", "Rs. 5940"],
-    correct: 3,
-    explanation: "After 1 year: 4000 × 1.10 = 4400. Add 1000: total = 5400. After 2nd year: 5400 × 1.10 = Rs. 5940."
-  },
-  {
-    id: 76,
-    difficulty: "Very Hard",
-    question: "Rs. 1000 is deposited in a bank at 8% CI. After 2 years, the bank changes the rate to 10%. The amount after 4 years from the start is approximately:",
-    options: ["Rs. 1425.10", "Rs. 1400", "Rs. 1450", "Rs. 1411.34"],
-    correct: 3,
-    explanation: "After 2 years at 8%: 1000 × (1.08)^2 = 1000 × 1.1664 = 1166.40. Next 2 years at 10%: 1166.40 × (1.10)^2 = 1166.40 × 1.21 = Rs. 1411.34."
-  },
-  {
-    id: 77,
-    difficulty: "Very Hard",
-    question: "The banker's discount on a certain sum due 3 years hence at 10% SI is Rs. 600. The true discount is:",
-    options: ["Rs. 461.54", "Rs. 500", "Rs. 450", "Rs. 480"],
-    correct: 0,
-    explanation: "BD = A × R × T/100 = 600. So A × 10 × 3/100 = 600. A = 2000. PW = 2000/(1 + 30/100) = 2000/1.3 = 1538.46. TD = 2000 − 1538.46 = Rs. 461.54."
-  },
-  {
-    id: 78,
-    difficulty: "Hard",
-    question: "CI on Rs. 50000 for 2 years at 4% p.a. compounded annually is:",
-    options: ["Rs. 4000", "Rs. 4080", "Rs. 4100", "Rs. 4200"],
-    correct: 1,
-    explanation: "A = 50000 × (1.04)^2 = 50000 × 1.0816 = 54080. CI = 54080 − 50000 = Rs. 4080."
-  },
-  {
-    id: 79,
-    difficulty: "Very Hard",
-    question: "A person borrows Rs. 15000 at 10% CI. He repays Rs. 5000 at the end of each of the first 2 years. The amount outstanding after the 3rd year (no payment in 3rd year) is:",
-    options: ["Rs. 8415", "Rs. 8500", "Rs. 9000", "Rs. 7650"],
-    correct: 0,
-    explanation: "Year 1: 15000 × 1.1 = 16500. Pay 5000 → 11500. Year 2: 11500 × 1.1 = 12650. Pay 5000 → 7650. Year 3: 7650 × 1.1 = Rs. 8415."
-  },
-  {
-    id: 80,
-    difficulty: "Hard",
-    question: "A sum quadruples in 15 years at SI. The rate of interest is:",
-    options: ["15%", "20%", "25%", "30%"],
-    correct: 1,
-    explanation: "Quadruples means A = 4P, SI = 3P. R = 3P × 100/(P × 15) = 300/15 = 20%."
-  },
-  {
-    id: 81,
-    difficulty: "Very Hard",
-    question: "If SI on a sum is Rs. 2000 for 2 years at 10%, and CI is computed at 10% compounded half-yearly for the same period, the CI is:",
-    options: ["Rs. 2000", "Rs. 2050", "Rs. 2100", "Rs. 2155.06"],
-    correct: 3,
-    explanation: "P = 2000 × 100/(10 × 2) = 10000. CI (half-yearly) = 10000 × [(1.05)^4 − 1] = 10000 × (1.21550625 − 1) = 10000 × 0.21550625 = Rs. 2155.06."
-  },
-  {
-    id: 82,
-    difficulty: "Hard",
-    question: "The present value of Rs. 33275 due 3 years hence at 5% CI compounded annually is:",
-    options: ["Rs. 28000", "Rs. 27500", "Rs. 29000", "Rs. 28750.68"],
-    correct: 3,
-    explanation: "PW = 33275/(1.05)^3 = 33275/1.157625 = Rs. 28750. Verify: 28750 × 1.157625 = 33281.7 ≈ 33275. Close (rounding). Answer: Rs. 28750.68."
-  },
-  {
-    id: 83,
-    difficulty: "Very Hard",
-    question: "A sum is invested at 12% CI for 3 years. The interest earned in the 2nd year is Rs. 1344. What is the sum?",
-    options: ["Rs. 8000", "Rs. 9000", "Rs. 12000", "Rs. 10000"],
-    correct: 3,
-    explanation: "I2 = P × R/100 × (1+R/100) = P × 0.12 × 1.12 = 0.1344P. 0.1344P = 1344. P = Rs. 10000."
-  },
-  {
-    id: 84,
-    difficulty: "Hard",
-    question: "Rs. 5600 at 10% CI compounded annually for 2 years will yield an amount of:",
-    options: ["Rs. 6776", "Rs. 6900", "Rs. 6720", "Rs. 6800"],
-    correct: 0,
-    explanation: "A = 5600 × (1.1)^2 = 5600 × 1.21 = Rs. 6776."
-  },
-  {
-    id: 85,
-    difficulty: "Very Hard",
-    question: "A man borrowed Rs. 80000 at 10% CI. At the end of each year he repays Rs. 20000. What amount does he still owe after the 3rd repayment?",
-    options: ["Rs. 38500", "Rs. 40000", "Rs. 42000", "Rs. 40280"],
-    correct: 3,
-    explanation: "Year 1: 80000 × 1.1 = 88000 − 20000 = 68000. Year 2: 68000 × 1.1 = 74800 − 20000 = 54800. Year 3: 54800 × 1.1 = 60280 − 20000 = Rs. 40280."
-  },
-  {
-    id: 86,
-    difficulty: "Hard",
-    question: "The SI and CI on a certain sum for 2 years at 6% are Rs. 1200 and Rs. 1236 respectively. The sum is:",
-    options: ["Rs. 8000", "Rs. 10000", "Rs. 12000", "Rs. 9000"],
-    correct: 1,
-    explanation: "Rate = 2 × (1236 − 1200)/1200 × 100 = 2 × 36/1200 × 100 = 6%. P = SI × 100/(R × T) = 1200 × 100/(6 × 2) = Rs. 10000."
-  },
-  {
-    id: 87,
-    difficulty: "Very Hard",
-    question: "A principal of Rs. 40000 is invested at 10% CI for 2 years and 6 months. Using SI for the fractional part, the amount is:",
-    options: ["Rs. 50000", "Rs. 51000", "Rs. 50820", "Rs. 52800"],
-    correct: 2,
-    explanation: "After 2 years: 40000 × (1.1)^2 = 48400. For 6 months SI: 48400 × 10 × 0.5/100 = 2420. Total = 48400 + 2420 = Rs. 50820."
-  },
-  {
-    id: 88,
-    difficulty: "Hard",
-    question: "A town's population is 80000. It increases by 5% in the first year and decreases by 4% in the second year. The population after 2 years is:",
-    options: ["Rs. 80640", "80640", "81000", "80000"],
-    correct: 1,
-    explanation: "P = 80000 × 1.05 × 0.96 = 80000 × 1.008 = 80640."
-  },
-  {
-    id: 89,
-    difficulty: "Very Hard",
-    question: "The difference between CI compounded annually and CI compounded half-yearly on Rs. 50000 at 8% for 1 year is:",
-    options: ["Rs. 40", "Rs. 80", "Rs. 100", "Rs. 120"],
-    correct: 1,
-    explanation: "CI annual = 50000 × 0.08 = 4000. CI half-yearly = 50000 × [(1.04)^2 − 1] = 50000 × 0.0816 = 4080. Diff = 4080 − 4000 = Rs. 80."
-  },
-  {
-    id: 90,
-    difficulty: "Hard",
-    question: "A sum of money at CI becomes Rs. 2304 in 2 years. If the rate is 20% per annum, the sum is:",
-    options: ["Rs. 1600", "Rs. 1800", "Rs. 1500", "Rs. 2000"],
-    correct: 0,
-    explanation: "P = 2304/(1.2)^2 = 2304/1.44 = Rs. 1600."
-  },
-  {
-    id: 91,
-    difficulty: "Very Hard",
-    question: "The CI on a sum for 3 years at 10% exceeds the SI by Rs. 620. Find the sum.",
-    options: ["Rs. 15000", "Rs. 20000", "Rs. 18000", "Rs. 25000"],
-    correct: 1,
-    explanation: "Diff = P(R/100)^2(3+R/100) = P × 0.01 × 3.1 = 0.031P = 620. P = 620/0.031 = Rs. 20000."
-  },
-  {
-    id: 92,
-    difficulty: "Hard",
-    question: "If the CI on Rs. 3000 for 2 years at 4% compounded annually is x, then x equals:",
-    options: ["Rs. 240", "Rs. 244.80", "Rs. 250", "Rs. 260"],
-    correct: 1,
-    explanation: "A = 3000 × (1.04)^2 = 3000 × 1.0816 = 3244.80. CI = 3244.80 − 3000 = Rs. 244.80."
-  },
-  {
-    id: 93,
-    difficulty: "Very Hard",
-    question: "An investment earns CI at 10% compounded half-yearly. How many half-year periods for the investment to at least double?",
-    options: ["12", "14", "15", "16"],
-    correct: 2,
-    explanation: "Need (1.05)^n >= 2. log(2)/log(1.05) = 0.3010/0.02119 = 14.21. So n = 15 half-year periods (must be integer, round up). This is 7.5 years."
-  },
-  {
-    id: 94,
-    difficulty: "Hard",
-    question: "Find the CI on Rs. 7500 at 8% for 2 years compounded annually.",
-    options: ["Rs. 1200", "Rs. 1248", "Rs. 1300", "Rs. 1150"],
-    correct: 1,
-    explanation: "A = 7500 × (1.08)^2 = 7500 × 1.1664 = 8748. CI = 8748 − 7500 = Rs. 1248."
-  },
-  {
-    id: 95,
-    difficulty: "Very Hard",
-    question: "A plant's value depreciates by 10% per year on reducing balance. After how many years will its value become less than half of the original?",
-    options: ["5 years", "6 years", "7 years", "8 years"],
-    correct: 2,
-    explanation: "Need (0.9)^n < 0.5. (0.9)^6 = 0.531441 > 0.5. (0.9)^7 = 0.4782969 < 0.5. So 7 years."
-  },
-  {
-    id: 96,
-    difficulty: "Very Hard",
-    question: "The SI on Rs. 25000 for 219 days at 10% p.a. is (year = 365 days):",
-    options: ["Rs. 1200", "Rs. 1600", "Rs. 1500", "Rs. 1800"],
-    correct: 2,
-    explanation: "T = 219/365 = 3/5 years. SI = 25000 × 10 × (3/5)/100 = 25000 × 6/100 = Rs. 1500."
-  },
-  {
-    id: 97,
-    difficulty: "Very Hard",
-    question: "The sum that will amount to Rs. 27783 in 3 years at 5% CI compounded annually is:",
-    options: ["Rs. 23000", "Rs. 22000", "Rs. 25000", "Rs. 24000"],
-    correct: 3,
-    explanation: "P = 27783/(1.05)^3 = 27783/1.157625 = 24002.6 ≈ Rs. 24000. Verify: 24000 × 1.157625 = 27783. Correct."
-  },
-  {
-    id: 98,
-    difficulty: "Hard",
-    question: "Rs. 12000 is divided into two sums. If the SI on the first at 10% for 4 years equals the SI on the second at 8% for 5 years, the first sum is:",
-    options: ["Rs. 5000", "Rs. 6000", "Rs. 7000", "Rs. 4000"],
-    correct: 1,
-    explanation: "Let first = x. x × 10 × 4/100 = (12000 − x) × 8 × 5/100. 40x = 40(12000 − x). 40x = 480000 − 40x. 80x = 480000. x = Rs. 6000."
-  },
-  {
-    id: 99,
-    difficulty: "Very Hard",
-    question: "A sum at 20% CI amounts to Rs. 34560 in 3 years. Find the sum and the CI.",
-    options: ["P=20000, CI=14560", "P=18000, CI=16560", "P=22000, CI=12560", "P=25000, CI=9560"],
-    correct: 0,
-    explanation: "P = 34560/(1.2)^3 = 34560/1.728 = Rs. 20000. CI = 34560 − 20000 = Rs. 14560."
-  },
-  {
-    id: 100,
-    difficulty: "Hard",
-    question: "A sum at CI amounts to Rs. 6655 in 3 years at 10%. The CI for the first 2 years is:",
-    options: ["Rs. 1050", "Rs. 1000", "Rs. 1100", "Rs. 1155"],
-    correct: 0,
-    explanation: "P = 6655/(1.1)^3 = 6655/1.331 = Rs. 5000. CI for 2 years = 5000[(1.1)^2 − 1] = 5000 × 0.21 = Rs. 1050."
-  }
-];
+export const easyMcqQuestions = [];
+
+export const mcqQuestions = [];

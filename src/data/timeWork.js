@@ -169,1608 +169,1689 @@ export const sampleQuestions = [
   }
 ];
 
-export const easyMcqQuestions = [
-  {
-    id: 1,
-    question: "A can do a piece of work in 20 days and B can do it in 30 days. In how many days can they complete it working together?",
-    options: ["10 days","12 days","15 days","25 days"],
-    correct: 1,
-    explanation: "Combined rate = 1/20 + 1/30 = (3+2)/60 = 1/12. Together they finish in 12 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 2,
-    question: "If 5 men can do a work in 12 days, how many days will 10 men take to do the same work?",
-    options: ["24 days","6 days","8 days","10 days"],
-    correct: 1,
-    explanation: "Men and days are inversely proportional. 5 x 12 = 10 x D. D = 60/10 = 6 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 3,
-    question: "A can do a work in 15 days. He works for 5 days and then leaves. What fraction of the work is left?",
-    options: ["1/3","1/2","2/3","3/4"],
-    correct: 2,
-    explanation: "Work done in 5 days = 5/15 = 1/3. Remaining = 1 - 1/3 = 2/3.",
-    difficulty: "Easy"
-  },
-  {
-    id: 4,
-    question: "A is twice as efficient as B. If B alone can do a work in 24 days, in how many days can A alone do it?",
-    options: ["48 days","24 days","12 days","6 days"],
-    correct: 2,
-    explanation: "A is twice as efficient, so A takes half the time. A's time = 24/2 = 12 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 5,
-    question: "A and B together can complete a work in 8 days. If A alone can do it in 12 days, how many days will B alone take?",
-    options: ["20 days","28 days","16 days","24 days"],
-    correct: 3,
-    explanation: "1/B = 1/8 - 1/12 = (3-2)/24 = 1/24. B alone takes 24 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 6,
-    question: "6 men can complete a piece of work in 10 days. How many men are needed to complete the same work in 15 days?",
-    options: ["9","3","5","4"],
-    correct: 3,
-    explanation: "Men x Days = constant. 6 x 10 = M x 15. M = 60/15 = 4 men.",
-    difficulty: "Easy"
-  },
-  {
-    id: 7,
-    question: "A pipe can fill a tank in 12 hours. What part of the tank will be filled in 4 hours?",
-    options: ["1/4","1/2","1/3","2/3"],
-    correct: 2,
-    explanation: "Rate = 1/12 per hour. In 4 hours, part filled = 4/12 = 1/3.",
-    difficulty: "Easy"
-  },
-  {
-    id: 8,
-    question: "A can do a work in 10 days and B in 20 days. They work together for 4 days. How much work is left?",
-    options: ["3/10","1/5","3/5","2/5"],
-    correct: 3,
-    explanation: "Combined rate = 1/10 + 1/20 = 3/20. Work done in 4 days = 12/20 = 3/5. Remaining = 1 - 3/5 = 2/5.",
-    difficulty: "Medium"
-  },
-  {
-    id: 9,
-    question: "If A can do 1/3 of a work in 5 days, how many days will A take to complete the full work?",
-    options: ["10 days","12 days","15 days","18 days"],
-    correct: 2,
-    explanation: "1/3 work in 5 days means full work = 5 x 3 = 15 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 10,
-    question: "A does a work in 16 days. B does the same work in 12 days. Together, how many days will they take?",
-    options: ["28/5 days","6 days","7 days","48/7 days"],
-    correct: 3,
-    explanation: "Combined rate = 1/16 + 1/12 = (3+4)/48 = 7/48. Time = 48/7 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 11,
-    question: "A man can complete a work in 24 days. After working for 8 days, he is joined by another man equally skilled. In how many more days will they finish?",
-    options: ["6 days","12 days","10 days","8 days"],
-    correct: 3,
-    explanation: "Work done in 8 days = 8/24 = 1/3. Remaining = 2/3. Together rate = 1/24 + 1/24 = 1/12. Time = (2/3)/(1/12) = 8 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 12,
-    question: "10 women can complete a work in 8 days. How many women are needed to complete it in 5 days?",
-    options: ["12","16","14","20"],
-    correct: 1,
-    explanation: "Women x Days = constant. 10 x 8 = W x 5. W = 80/5 = 16 women.",
-    difficulty: "Easy"
-  },
-  {
-    id: 13,
-    question: "A tap can fill a tank in 10 hours and another tap can empty it in 15 hours. If both taps are opened together, in how many hours will the tank be filled?",
-    options: ["25 hours","35 hours","20 hours","30 hours"],
-    correct: 3,
-    explanation: "Net rate = 1/10 - 1/15 = (3-2)/30 = 1/30. Tank fills in 30 hours.",
-    difficulty: "Medium"
-  },
-  {
-    id: 14,
-    question: "A can do a piece of work in 40 days. He works for 8 days and then B finishes the remaining work in 16 days. How many days can B alone do the whole work?",
-    options: ["25 days","30 days","20 days","24 days"],
-    correct: 2,
-    explanation: "A's work in 8 days = 8/40 = 1/5. Remaining = 4/5. B does 4/5 in 16 days. B does full work in 16 x 5/4 = 20 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 15,
-    question: "3 men or 5 women can complete a work in 12 days. How many days will 6 men and 5 women take?",
-    options: ["6 days","3 days","5 days","4 days"],
-    correct: 3,
-    explanation: "3 men = 5 women. 1 man = 5/3 women. 6 men = 10 women. Total = 15 women. 5 women do it in 12 days, so 15 women take (5 x 12)/15 = 4 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 16,
-    question: "A and B can do a work in 12 days, B and C in 15 days, and C and A in 20 days. Together, how many days?",
-    options: ["8 days","15 days","5 days","10 days"],
-    correct: 3,
-    explanation: "2(A+B+C) = 1/12 + 1/15 + 1/20 = (5+4+3)/60 = 1/5. A+B+C = 1/10. Together = 10 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 17,
-    question: "If 8 men can build a wall in 6 days, how long will 12 men take?",
-    options: ["9 days","3 days","4 days","5 days"],
-    correct: 2,
-    explanation: "8 x 6 = 12 x D. D = 48/12 = 4 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 18,
-    question: "A does 40% of a work in 8 days. He then calls B and they finish the remaining 60% in 6 days. How many days can B alone do the work?",
-    options: ["30 days","40 days","25 days","20 days"],
-    correct: 3,
-    explanation: "A does 40% in 8 days, so A rate = 5% per day (A alone = 20 days). A+B do 60% in 6 days = 10% per day combined. B rate = 5% per day. B alone = 100/5 = 20 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 19,
-    question: "A group of men decided to do a job in 10 days, but 5 of them became absent. The rest did it in 12 days. How many men were originally there?",
-    options: ["25","30","20","35"],
-    correct: 1,
-    explanation: "n x 10 = (n-5) x 12. 10n = 12n - 60. 2n = 60. n = 30.",
-    difficulty: "Easy"
-  },
-  {
-    id: 20,
-    question: "A can do a piece of work in 6 days. B takes 12 days. A, B, and C together can do it in 3 days. C alone takes how many days?",
-    options: ["10 days","8 days","12 days","14 days"],
-    correct: 2,
-    explanation: "1/C = 1/3 - 1/6 - 1/12 = (4-2-1)/12 = 1/12. C alone takes 12 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 21,
-    question: "A can complete 2/5 of a work in 12 days. In how many days can he complete the whole work?",
-    options: ["24 days","30 days","20 days","36 days"],
-    correct: 1,
-    explanation: "2/5 work in 12 days. Full work = 12 x 5/2 = 30 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 22,
-    question: "Two taps A and B fill a tank in 20 and 30 minutes. Both opened together, how long to fill?",
-    options: ["10 min","15 min","12 min","25 min"],
-    correct: 2,
-    explanation: "Combined = 1/20 + 1/30 = (3+2)/60 = 1/12. Time = 12 minutes.",
-    difficulty: "Easy"
-  },
-  {
-    id: 23,
-    question: "A takes 5 days more than B to do a work. Together they do it in 6 days. B alone takes how many days?",
-    options: ["9 days","12 days","15 days","10 days"],
-    correct: 3,
-    explanation: "B = x, A = x+5. 1/x + 1/(x+5) = 1/6. (2x+5)/(x^2+5x) = 1/6. x^2 - 7x - 30 = 0. (x-10)(x+3) = 0. x = 10.",
-    difficulty: "Medium"
-  },
-  {
-    id: 24,
-    question: "15 men working 8 hours a day do a work in 20 days. How many days for 20 men working 6 hours a day?",
-    options: ["15 days","25 days","18 days","20 days"],
-    correct: 3,
-    explanation: "M1 x D1 x H1 = M2 x D2 x H2. 15 x 20 x 8 = 20 x D x 6. D = 2400/120 = 20 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 25,
-    question: "A is thrice as good a workman as B. If A finishes a job in 12 days, how many days together?",
-    options: ["6 days","8 days","10 days","9 days"],
-    correct: 3,
-    explanation: "B takes 36 days (3 times A). Together = (12 x 36)/(12+36) = 432/48 = 9 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 26,
-    question: "A does a job in 18 days and B in 36 days. They start together but after 4 days A leaves. How many more days for B?",
-    options: ["28 days","20 days","16 days","24 days"],
-    correct: 3,
-    explanation: "Together rate = 1/18 + 1/36 = 1/12. Work in 4 days = 1/3. Remaining = 2/3. B rate = 1/36. Time = (2/3) x 36 = 24 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 27,
-    question: "N men do a work in 40 days. With 8 more men, it takes 30 days. Find N.",
-    options: ["20","32","28","24"],
-    correct: 3,
-    explanation: "N x 40 = (N+8) x 30. 40N = 30N + 240. 10N = 240. N = 24.",
-    difficulty: "Medium"
-  },
-  {
-    id: 28,
-    question: "A paints a house in 4 days, B in 6 days. What fraction do they paint together in 1 day?",
-    options: ["1/3","5/12","1/2","7/12"],
-    correct: 1,
-    explanation: "Combined = 1/4 + 1/6 = (3+2)/12 = 5/12.",
-    difficulty: "Easy"
-  },
-  {
-    id: 29,
-    question: "A and B working together finish a work in 6 days. A alone takes 10 days. B alone takes?",
-    options: ["12 days","16 days","20 days","15 days"],
-    correct: 3,
-    explanation: "1/B = 1/6 - 1/10 = (5-3)/30 = 1/15. B = 15 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 30,
-    question: "4 men or 6 women can do work in 12 days. How long will 2 men and 3 women take?",
-    options: ["10 days","14 days","12 days","8 days"],
-    correct: 2,
-    explanation: "4 men = 6 women. 2 men = 3 women. 2 men + 3 women = 6 women. 6 women take 12 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 31,
-    question: "Working 8 hours/day, A finishes work in 5 days. Working 6 hours/day, B finishes in 10 days. Together at 8 hours/day?",
-    options: ["2.5 days","4 days","5 days","3 days"],
-    correct: 3,
-    explanation: "A total = 40 hrs. B total = 60 hrs. Combined per hr = 1/40 + 1/60 = 1/24. At 8 hrs/day = 1/3 per day. Time = 3 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 32,
-    question: "A alone does work in 10 days, B in 15 days. Total wages Rs. 5000. A's share?",
-    options: ["Rs. 2000","Rs. 2500","Rs. 3000","Rs. 3500"],
-    correct: 2,
-    explanation: "Efficiency ratio A:B = (1/10):(1/15) = 3:2. A's share = (3/5) x 5000 = Rs. 3000.",
-    difficulty: "Medium"
-  },
-  {
-    id: 33,
-    question: "A pipe fills a tank in 8 hours. A leak makes it fill in 10 hours. How long does the leak take to empty a full tank?",
-    options: ["50 hours","30 hours","20 hours","40 hours"],
-    correct: 3,
-    explanation: "Leak rate = 1/8 - 1/10 = (5-4)/40 = 1/40. Leak empties in 40 hours.",
-    difficulty: "Easy"
-  },
-  {
-    id: 34,
-    question: "A, B, C can do work in 10, 12, 15 days. They start together. After 2 days A leaves. How many more days for B and C?",
-    options: ["5 days","3 days","4 days","10/3 days"],
-    correct: 3,
-    explanation: "LCM = 60. A = 6, B = 5, C = 4. Together 2 days = 30. Remaining = 30. B+C = 9/day. Time = 30/9 = 10/3 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 35,
-    question: "A does work in 4 days, B in 12 days. They finish together and earn Rs. 2400. B's share?",
-    options: ["Rs. 1800","Rs. 800","Rs. 600","Rs. 1200"],
-    correct: 2,
-    explanation: "Efficiency A:B = 3:1. B's share = (1/4) x 2400 = Rs. 600.",
-    difficulty: "Easy"
-  },
-  {
-    id: 36,
-    question: "Two pipes fill a tank in 36 and 45 hours. A third empties it in 30 hours. All open, time to fill?",
-    options: ["120 hours","45 hours","90 hours","60 hours"],
-    correct: 3,
-    explanation: "LCM(36,45,30) = 180. Rates: 5 + 4 - 6 = 3 units/hr. Time = 180/3 = 60 hours.",
-    difficulty: "Medium"
-  },
-  {
-    id: 37,
-    question: "40 men finish work in 60 days. How many more men needed to finish in 40 days?",
-    options: ["20","30","40","10"],
-    correct: 0,
-    explanation: "40 x 60 = M x 40. M = 60. Extra = 60 - 40 = 20.",
-    difficulty: "Easy"
-  },
-  {
-    id: 38,
-    question: "A+B do work in 8 days. B+C in 12 days. A+B+C in 6 days. A+C together?",
-    options: ["8 days","12 days","24 days","10 days"],
-    correct: 0,
-    explanation: "B = (A+B) + (B+C) - (A+B+C) = 1/8 + 1/12 - 1/6 = (3+2-4)/24 = 1/24. A+C = 1/6 - 1/24 = 3/24 = 1/8. Time = 8 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 39,
-    question: "12 men do work in 36 days. How many days for 18 men?",
-    options: ["18 days","22 days","30 days","24 days"],
-    correct: 3,
-    explanation: "12 x 36 = 18 x D. D = 432/18 = 24 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 40,
-    question: "Pipe A fills tank in 4 hours. B fills in 6 hours. C empties in 12 hours. All open, time to fill?",
-    options: ["2 hours","4 hours","3 hours","5 hours"],
-    correct: 2,
-    explanation: "LCM = 12. A = 3, B = 2, C = -1. Net = 4 units/hr. Time = 12/4 = 3 hours.",
-    difficulty: "Easy"
-  },
-  {
-    id: 41,
-    question: "A does half as much work as B in 3/4 of the time. Together they take 18 days. B alone takes?",
-    options: ["30 days","35 days","40 days","45 days"],
-    correct: 0,
-    explanation: "A's rate = 2/(3b) where b is B's time. Combined: 2/(3b) + 1/b = 5/(3b) = 1/18. 3b = 90. b = 30 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 42,
-    question: "A and B together finish work in 30 days. After 20 days together, B left. A finished the rest in 20 more days. A alone takes?",
-    options: ["40 days","50 days","60 days","54 days"],
-    correct: 2,
-    explanation: "In 20 days together: 20/30 = 2/3 done. Remaining = 1/3 done by A in 20 days. A alone = 60 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 43,
-    question: "A does work in 10 days. B is 60% more efficient. B takes how many days?",
-    options: ["4 days","5 days","6 days","6.25 days"],
-    correct: 3,
-    explanation: "B time = 10/1.6 = 6.25 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 44,
-    question: "A works twice as fast as B. B completes work in 30 days. A and B together?",
-    options: ["15 days","12 days","10 days","20 days"],
-    correct: 2,
-    explanation: "A = 15 days. Together = (15 x 30)/(15+30) = 450/45 = 10 days.",
-    difficulty: "Easy"
-  },
-  {
-    id: 45,
-    question: "A job was assigned to a group. 12 men did not turn up and the remaining did it in 32 days instead of the planned 20 days. Original group size?",
-    options: ["28","32","36","40"],
-    correct: 1,
-    explanation: "n x 20 = (n-12) x 32. 20n = 32n - 384. 12n = 384. n = 32.",
-    difficulty: "Medium"
-  },
-  {
-    id: 46,
-    question: "A is twice as good as B. Together they finish in 14 days. A alone?",
-    options: ["18 days","20 days","21 days","24 days"],
-    correct: 2,
-    explanation: "B rate = r, A rate = 2r. 3r = 1/14. r = 1/42. A = 1/21. A alone = 21 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 47,
-    question: "A does work in 30 days. B is 25% more efficient. B takes?",
-    options: ["20 days","22 days","24 days","25 days"],
-    correct: 2,
-    explanation: "B time = 30/1.25 = 24 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 48,
-    question: "A tyre has two punctures. Gets flat in 9 minutes. First puncture alone: 12 minutes. Second puncture alone?",
-    options: ["48 min","36 min","72 min","60 min"],
-    correct: 1,
-    explanation: "1/12 + 1/x = 1/9. 1/x = 1/9 - 1/12 = (4-3)/36 = 1/36. x = 36 minutes.",
-    difficulty: "Medium"
-  },
-  {
-    id: 49,
-    question: "A builder builds a wall in 40 days. A destroyer demolishes it in 60 days. Both working simultaneously?",
-    options: ["120 days","100 days","80 days","150 days"],
-    correct: 0,
-    explanation: "Net rate = 1/40 - 1/60 = (3-2)/120 = 1/120. Time = 120 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 50,
-    question: "A completes 60% of a work in 15 days. How many more days for the remaining?",
-    options: ["10 days","8 days","12 days","6 days"],
-    correct: 0,
-    explanation: "Rate = 4% per day. Remaining 40% takes 40/4 = 10 more days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 51,
-    question: "A cistern fills in 4 hours and empties through a leak in 6 hours. Both simultaneously, time to fill?",
-    options: ["8 hours","10 hours","12 hours","14 hours"],
-    correct: 2,
-    explanation: "Net rate = 1/4 - 1/6 = (3-2)/12 = 1/12. Time = 12 hours.",
-    difficulty: "Medium"
-  },
-  {
-    id: 52,
-    question: "7 men can complete a work in 52 days. How many days for 13 men?",
-    options: ["26 days","36 days","32 days","28 days"],
-    correct: 3,
-    explanation: "7 x 52 = 13 x D. D = 364/13 = 28 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 53,
-    question: "A, B, C together finish work in 4 days. A alone: 12 days. B alone: 18 days. C alone?",
-    options: ["7 days","8 days","9 days","10 days"],
-    correct: 2,
-    explanation: "1/C = 1/4 - 1/12 - 1/18 = (9-3-2)/36 = 4/36 = 1/9. C = 9 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 54,
-    question: "Worker paid Rs. 150/day worked and forfeits Rs. 50/day absent. In 30 days gets Rs. 2700. Days absent?",
-    options: ["6 days","9 days","12 days","7 days"],
-    correct: 1,
-    explanation: "Let absent = a. (30-a) x 150 - 50a = 2700. 4500 - 200a = 2700. a = 9.",
-    difficulty: "Medium"
-  },
-  {
-    id: 55,
-    question: "30 men finish job in 12 days. After 4 days, 6 more join. How many more days to finish?",
-    options: ["6 days","20/3 days","7 days","8 days"],
-    correct: 1,
-    explanation: "Total = 360 man-days. Done = 120. Remaining = 240. With 36 men: 240/36 = 20/3 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 56,
-    question: "A finishes work in 12 days, B in 18 days. A works 3 days and leaves. B takes how many more days?",
-    options: ["13.5 days","12 days","10 days","15 days"],
-    correct: 0,
-    explanation: "A does 3/12 = 1/4. Remaining = 3/4. B: (3/4) x 18 = 13.5 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 57,
-    question: "A works day 1, B day 2, alternating. A does work in 20 days, B in 30 days. Total days?",
-    options: ["24 days","22 days","18 days","20 days"],
-    correct: 0,
-    explanation: "LCM = 60. A = 3/day, B = 2/day. 2-day cycle: 5 units. 12 cycles = 60 units = 24 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 58,
-    question: "10 men do work in 10 days. 10 women do it in 15 days. 5 men and 5 women take?",
-    options: ["10 days","12 days","15 days","8 days"],
-    correct: 1,
-    explanation: "1 man = 1/100/day. 1 woman = 1/150/day. 5M + 5W = 5/100 + 5/150 = 1/20 + 1/30 = 1/12. Time = 12 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 59,
-    question: "2 men or 3 women or 4 boys can do work in 52 days. 1 man, 1 woman, and 1 boy together?",
-    options: ["48 days","42 days","36 days","28 days"],
-    correct: 0,
-    explanation: "1m = 1/104, 1w = 1/156, 1b = 1/208 per day. Sum = (6+4+3)/624 = 13/624 = 1/48. Time = 48 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 60,
-    question: "A does work in 9 days. After 3 days, B joins. Together they finish in 3 more days. B alone?",
-    options: ["6 days","9 days","12 days","18 days"],
-    correct: 1,
-    explanation: "A works 6 days total: 6/9 = 2/3. B works 3 days: 1/3. B rate = 1/9. B alone = 9 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 61,
-    question: "A takes 6 days less than B. Together they finish in 4 days. B alone?",
-    options: ["8 days","10 days","6 days","12 days"],
-    correct: 3,
-    explanation: "B = x, A = x-6. 1/(x-6) + 1/x = 1/4. x^2 - 14x + 24 = 0. (x-12)(x-2) = 0. x = 12.",
-    difficulty: "Medium"
-  },
-  {
-    id: 62,
-    question: "A does work in 14 days, B in 21 days. They begin together. After 7 days A leaves. How many more days for B?",
-    options: ["3.5 days","5 days","7 days","10.5 days"],
-    correct: 0,
-    explanation: "Together rate = 1/14 + 1/21 = 5/42. In 7 days = 5/6. Remaining = 1/6. B rate = 1/21. Time = 21/6 = 3.5 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 63,
-    question: "A man employs 200 men to finish work in 150 days. After 50 days only 1/4 is done. How many more men needed to finish on time?",
-    options: ["100","50","75","200"],
-    correct: 0,
-    explanation: "1/4 work in 50 days by 200 men = 10000 man-days. Total = 40000. Remaining 3/4 = 30000 man-days in 100 days. Need 300 men. Extra = 100.",
-    difficulty: "Medium"
-  },
-  {
-    id: 64,
-    question: "A and B do work in 45 and 40 days. They begin together but A leaves after some days. B finishes remaining in 23 days. When did A leave?",
-    options: ["9 days","11 days","12 days","7 days"],
-    correct: 0,
-    explanation: "A+B work d days, B works 23 more. d(1/45+1/40) + 23/40 = 1. 17d/360 = 17/40. d = 9.",
-    difficulty: "Medium"
-  },
-  {
-    id: 65,
-    question: "Garrison of 500 men has provisions for 24 days. After 4 days, 300 men arrive. Provisions last how many more days?",
-    options: ["12.5 days","15 days","10 days","18 days"],
-    correct: 0,
-    explanation: "Total = 12000 man-days. Used = 2000. Remaining = 10000. Now 800 men: 10000/800 = 12.5 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 66,
-    question: "20 workers finish in 30 days. After how many days should 5 leave so total takes 35 days?",
-    options: ["15 days","20 days","10 days","25 days"],
-    correct: 0,
-    explanation: "Total = 600 man-days. 20x + 15(35-x) = 600. 5x = 75. x = 15 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 67,
-    question: "A does 4/5 of work in 20 days. Calls B. They finish rest in 3 days. B alone for full work?",
-    options: ["37.5 days","40 days","25 days","30 days"],
-    correct: 0,
-    explanation: "A full = 25 days. (1/25 + 1/B) x 3 = 1/5. 1/B = 1/15 - 1/25 = 2/75. B = 37.5 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 68,
-    question: "24 men do work in 16 days. After 12 days, 8 leave. How many more days?",
-    options: ["6 days","8 days","3 days","4 days"],
-    correct: 0,
-    explanation: "Total = 384. Done in 12 = 288. Remaining = 96. 16 men: 96/16 = 6 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 69,
-    question: "A does work in 10, B in 12, C in 15 days. A starts alone 2 days, A+B work 3 days, then all three. Total days?",
-    options: ["5 days","7 days","6 days","8 days"],
-    correct: 2,
-    explanation: "LCM = 60. A = 6, B = 5, C = 4. Phase 1: 12. Phase 2: 33. Sum = 45. Remaining = 15. All = 15/day: 1 day. Total = 6.",
-    difficulty: "Medium"
-  },
-  {
-    id: 70,
-    question: "A does work in 6 days, B in 8 days. With C they finish in 3 days for Rs. 3200. C's share?",
-    options: ["Rs. 200","Rs. 400","Rs. 300","Rs. 500"],
-    correct: 1,
-    explanation: "A: 3/6 = 1/2. B: 3/8. C: 1 - 1/2 - 3/8 = 1/8. Share = 3200/8 = Rs. 400.",
-    difficulty: "Medium"
-  },
-  {
-    id: 71,
-    question: "A and B do work in 10 and 15 days. Start together. After 2 days C joins and rest done in 2 more days. C alone?",
-    options: ["6 days","12 days","15 days","24 days"],
-    correct: 0,
-    explanation: "A+B = 1/6. In 2 days: 1/3. Remaining = 2/3 done by A+B+C in 2 days: rate = 1/3. C = 1/3 - 1/6 = 1/6. C = 6 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 72,
-    question: "Pipes fill tank in 12 and 16 hours. Pipe C empties in 24 hours. All open 4 hours: fraction filled?",
-    options: ["5/12","1/3","1/4","1/2"],
-    correct: 0,
-    explanation: "LCM = 48. A = 4, B = 3, C = -2. Net = 5/hr. In 4 hrs = 20. Fraction = 20/48 = 5/12.",
-    difficulty: "Medium"
-  },
-  {
-    id: 73,
-    question: "2 men and 3 boys do work in 10 days. 3 men and 2 boys in 8 days. 2 men and 1 boy?",
-    options: ["12.5 days","14 days","10 days","16 days"],
-    correct: 0,
-    explanation: "2m+3b = 1/10, 3m+2b = 1/8. Solving: b = 1/100, m = 7/200. 2m+1b = 7/100+1/100 = 2/25. Time = 12.5 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 74,
-    question: "Tank inlet A fills in 10 hrs, B in 15 hrs, outlet C empties in 30 hrs. All open, time to fill?",
-    options: ["6 hours","7.5 hours","8 hours","10 hours"],
-    correct: 1,
-    explanation: "Net = 1/10 + 1/15 - 1/30 = (3+2-1)/30 = 4/30 = 2/15. Time = 7.5 hours.",
-    difficulty: "Medium"
-  },
-  {
-    id: 75,
-    question: "A does work in 10 days, B in 15 days. Alternating starting with A, total days?",
-    options: ["12 days","11 days","13 days","10 days"],
-    correct: 0,
-    explanation: "LCM = 30. A = 3, B = 2. 2-day cycle: 5 units. 6 cycles = 30 units = 12 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 76,
-    question: "A does work in 16 days, B in 12 days. Alternating starting with A, when done?",
-    options: ["13 days","13 and 3/4 days","14 days","55/4 days"],
-    correct: 1,
-    explanation: "LCM = 48. A = 3, B = 4. 2-day cycle: 7. 6 cycles (12 days): 42. Day 13 (A): +3 = 45. Need 3 more, B does 4/day: 3/4 day. Total = 13 and 3/4.",
-    difficulty: "Medium"
-  },
-  {
-    id: 77,
-    question: "A can do 1/4 of work in 3 days. B can do 1/6 in 4 days. A is how much % more efficient than B?",
-    options: ["100%","50%","75%","200%"],
-    correct: 0,
-    explanation: "A full = 12 days. B full = 24 days. A rate/B rate = 2. A is 100% more efficient.",
-    difficulty: "Medium"
-  },
-  {
-    id: 78,
-    question: "A does work in 10, B in 20. They work together 5 days. Fraction completed?",
-    options: ["1/2","3/4","2/3","5/6"],
-    correct: 1,
-    explanation: "Combined = 1/10 + 1/20 = 3/20. In 5 days = 15/20 = 3/4.",
-    difficulty: "Medium"
-  },
-  {
-    id: 79,
-    question: "4 men do work in 6 days. 6 women do it in 8 days. 3 men and 4 women?",
-    options: ["24/5 days","4 days","5 days","6 days"],
-    correct: 0,
-    explanation: "1 man = 1/24/day. 1 woman = 1/48/day. 3M+4W = 3/24+4/48 = 1/8+1/12 = 5/24. Time = 24/5 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 80,
-    question: "A+B can do work in 72 days. B+C in 120 days. A+C in 90 days. A alone?",
-    options: ["80 days","100 days","120 days","150 days"],
-    correct: 2,
-    explanation: "2(A+B+C) = 1/72+1/120+1/90 = (5+3+4)/360 = 1/30. A+B+C = 1/60. A = 1/60-1/120 = 1/120. A = 120 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 81,
-    question: "A machine does work in 40 hours at 75% efficiency. How long does it actually take?",
-    options: ["50 hours","160/3 hours","55 hours","45 hours"],
-    correct: 1,
-    explanation: "At 75% efficiency: 40/0.75 = 160/3 hours.",
-    difficulty: "Medium"
-  },
-  {
-    id: 82,
-    question: "4 men and 6 women complete work in 8 days. 3 men and 7 women in 10 days. 10 women take?",
-    options: ["35 days","40 days","45 days","50 days"],
-    correct: 1,
-    explanation: "4m+6w = 1/8, 3m+7w = 1/10. Subtract 3(eq1) from 4(eq2): 10w = 2/5-3/8 = 1/40. w = 1/400. 10w = 1/40. Time = 40 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 83,
-    question: "A is 30% more efficient than B. A finishes work in 23 days. B takes?",
-    options: ["26 days","29.9 days","33 days","46 days"],
-    correct: 1,
-    explanation: "B time = 23 x 1.3 = 29.9 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 84,
-    question: "A+B together in 20 days. B+C in 30 days. A+C in 40 days. A alone?",
-    options: ["40 days","240/11 days","120/7 days","48 days"],
-    correct: 3,
-    explanation: "2(A+B+C) = 1/20+1/30+1/40 = (6+4+3)/120 = 13/120. A+B+C = 13/240. A = 13/240-1/30 = 5/240 = 1/48. A = 48 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 85,
-    question: "A+B+C earn Rs. 1800 in 9 days. A+C earn Rs. 600 in 5 days. B+C earn Rs. 910 in 7 days. C's daily earning?",
-    options: ["Rs. 60","Rs. 70","Rs. 50","Rs. 80"],
-    correct: 2,
-    explanation: "A+B+C = 200/day. A+C = 120/day. B+C = 130/day. B = 80. A = 70. C = 50.",
-    difficulty: "Medium"
-  },
-  {
-    id: 86,
-    question: "A does 3/5 of work in 9 days. Calls B. They finish rest in 4 days. B alone?",
-    options: ["20 days","24 days","30 days","36 days"],
-    correct: 2,
-    explanation: "A full = 15 days. Remaining 2/5 by A+B in 4 days: 1/B = 1/10 - 1/15 = 1/30. B = 30 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 87,
-    question: "15 men complete work in 16 days. 24 women do it in 15 days. 36 children in 20 days. Ratio of 1 man : 1 woman : 1 child efficiency?",
-    options: ["3:2:1","4:3:2","6:5:2","2:1:1"],
-    correct: 0,
-    explanation: "1M = 1/240, 1W = 1/360, 1C = 1/720. Multiply by 720: 3:2:1.",
-    difficulty: "Medium"
-  },
-  {
-    id: 88,
-    question: "Two pipes fill tank in 10 and 12 hours. Third empties in 20 hours. All open, time to fill?",
-    options: ["60/8 hours","15/2 hours","60/7 hours","10 hours"],
-    correct: 1,
-    explanation: "Net = 1/10+1/12-1/20. LCM = 60. = 6+5-3 = 8/60 = 2/15. Time = 15/2 = 7.5 hours.",
-    difficulty: "Medium"
-  },
-  {
-    id: 89,
-    question: "A alone in 15 days. B alone in 20 days. They work together 4 days, then A leaves. B finishes rest in how many days?",
-    options: ["10 days","32/3 days","8 days","12 days"],
-    correct: 1,
-    explanation: "Together rate = 7/60. In 4 days = 28/60 = 7/15. Remaining = 8/15. B = 1/20. Time = (8/15)x20 = 32/3 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 90,
-    question: "45 men complete work in 16 days. After 6 days, 30 more join. How many more days?",
-    options: ["4 days","5 days","6 days","8 days"],
-    correct: 2,
-    explanation: "Total = 720. Done = 270. Remaining = 450. 75 men: 450/75 = 6 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 91,
-    question: "A finishes work in 18 days, B in half that time. What part do they finish in a day together?",
-    options: ["1/4","1/6","1/9","2/9"],
-    correct: 1,
-    explanation: "A = 18 days. B = 9 days. Together = 1/18 + 1/9 = 3/18 = 1/6.",
-    difficulty: "Medium"
-  },
-  {
-    id: 92,
-    question: "X does work in 40 days. Works 8 days, then Y finishes in 16 days. Together from start?",
-    options: ["40/3 days","12 days","15 days","10 days"],
-    correct: 0,
-    explanation: "X: 8/40 = 1/5. Y does 4/5 in 16 days. Y full = 20 days. Together = 800/60 = 40/3 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 93,
-    question: "Contractor employs 150 men for a job. After 12 days 1/3 done. Total planned days = 24. Extra men needed to finish on time?",
-    options: ["75","50","100","150"],
-    correct: 3,
-    explanation: "1/3 done in 12 days by 150: total work = 5400 man-days. Remaining 2/3 = 3600 in 12 days. Need 300 men. Extra = 150.",
-    difficulty: "Medium"
-  },
-  {
-    id: 94,
-    question: "A works at rate 40% of job in 10 days then B helps and 60% is done in 10 more days. B alone?",
-    options: ["50 days","100/3 days","40 days","100 days"],
-    correct: 0,
-    explanation: "A rate = 4%/day (full in 25 days). A+B do 60% in 10 days = 6%/day. B = 2%/day. B alone = 50 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 95,
-    question: "Ravi does work in 15 days, Ajay in 10 days. Together 2 days, Ravi leaves. Ajay finishes rest in?",
-    options: ["6 days","20/3 days","7 days","5 days"],
-    correct: 1,
-    explanation: "Together rate = 1/6. 2 days = 1/3. Remaining = 2/3. Ajay = 1/10. Time = (2/3)x10 = 20/3 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 96,
-    question: "A contractor employed 30 workers for a job in 38 days. After 10 days he employed 5 more. The work was completed 1 day early. Total days?",
-    options: ["35 days","36 days","37 days","38 days"],
-    correct: 2,
-    explanation: "30 men for 10 days + 35 men for 27 days = 300 + 945 = 1245 man-days. Completed on day 37 (1 day early).",
-    difficulty: "Medium"
-  },
-  {
-    id: 97,
-    question: "A alone in 10 days, B alone in 15 days. They work together for 3 days then both leave. What fraction remains?",
-    options: ["1/2","3/10","7/10","2/5"],
-    correct: 0,
-    explanation: "Together rate = 1/10+1/15 = 1/6. In 3 days = 3/6 = 1/2. Remaining = 1/2.",
-    difficulty: "Medium"
-  },
-  {
-    id: 98,
-    question: "If 5 women or 8 children can do work in 84 days, how many days for 10 women and 5 children?",
-    options: ["28 days","32 days","24 days","36 days"],
-    correct: 1,
-    explanation: "1w = 1/420, 1c = 1/672. 10w+5c = 10/420+5/672 = 16/672+5/672 = 21/672 = 1/32. Time = 32 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 99,
-    question: "A garrison of 500 men has provisions for 27 days. After 3 days, 300 more men arrive. How many more days will provisions last?",
-    options: ["12 days","15 days","16 days","18 days"],
-    correct: 1,
-    explanation: "Total = 13500. Used = 1500. Remaining = 12000. Now 800 men: 12000/800 = 15 days.",
-    difficulty: "Medium"
-  },
-  {
-    id: 100,
-    question: "A alone finishes in 35 days. B is 40% more efficient. B alone?",
-    options: ["20 days","22 days","25 days","28 days"],
-    correct: 2,
-    explanation: "B time = 35/1.4 = 25 days.",
-    difficulty: "Medium"
+export const practiceQuestions = [
+  {
+    "id": 1,
+    "question": "A and B can do a work in 10 days and 40 days, respectively. How long will it take together to complete the work?",
+    "options": [
+      "12 days",
+      "8 days",
+      "15 days",
+      "20 days"
+    ],
+    "correct": 1,
+    "answer": "8 days",
+    "solution": "A does 1/10 of the work per day and B does 1/40 per day.\nTogether per day: 1/10 + 1/40 = 4/40 + 1/40 = 5/40 = 1/8.\nSo together they need 8 days.",
+    "exam": "CHSL - 1 July 2024 - Shift 1"
+  },
+  {
+    "id": 2,
+    "question": "A and B can do a piece of work in 8 days and B alone can do the same work in 16 days. In how many days can A alone do the same work?",
+    "options": [
+      "24 days",
+      "10 days",
+      "18 days",
+      "16 days"
+    ],
+    "correct": 3,
+    "answer": "16 days",
+    "solution": "Take total work = LCM(8, 16) = 16 units.\nA + B do 16/8 = 2 units per day.\nB alone does 16/16 = 1 unit per day.\nSo A does 2 - 1 = 1 unit per day.\nA alone needs 16/1 = 16 days.",
+    "exam": "CHSL - 1 July 2024 - Shift 2"
+  },
+  {
+    "id": 3,
+    "question": "A and B can do a piece of work in 9 days and 15 days, respectively. If they work together, then the work will be completed in:",
+    "options": [
+      "3 3/8 days",
+      "2 1/8 days",
+      "5 5/8 days",
+      "4 5/8 days"
+    ],
+    "correct": 2,
+    "answer": "5 5/8 days",
+    "solution": "A's rate = 1/9 per day, B's rate = 1/15 per day.\nCombined rate = 1/9 + 1/15 = (5 + 3)/45 = 8/45.\nTime together = 45/8 = 5 5/8 days.",
+    "exam": "CHSL - 1 July 2024 - Shift 3"
+  },
+  {
+    "id": 4,
+    "question": "Arvind works 4 times as fast as Suresh. If Suresh can complete a work in 20 days alone, then find the number of days in which Arvind and Suresh can together finish the work.",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "answer": "4",
+    "solution": "Let Suresh do 1 unit/day; Arvind is 4 times as fast, so 4 units/day.\nSuresh takes 20 days, so total work = 20 units.\nTogether they do 4 + 1 = 5 units/day.\nTime = 20/5 = 4 days.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 5,
+    "question": "A and B can do a work in 13 days and 26 days, respectively. If they work for a day alternately, starting with A, then in how many days will the work be completed?",
+    "options": [
+      "16",
+      "17",
+      "14",
+      "13"
+    ],
+    "correct": 1,
+    "answer": "17",
+    "solution": "Total work = LCM(13, 26) = 26 units.\nA does 26/13 = 2 units/day, B does 1 unit/day.\nWorking on alternate days, each 2-day pair gives 3 units.\nIn 16 days (8 pairs): 24 units done, 2 units left.\nOn day 17 A does exactly 2 units, so the work takes 17 days.",
+    "exam": "CPO - 27 Jun 2024 - Shift 2"
+  },
+  {
+    "id": 6,
+    "question": "A can complete 4/5 part of a work in 10 days. B is 5 times as efficient as A. In how many days will B alone complete the same work?",
+    "options": [
+      "2.5 days",
+      "2 days",
+      "1.5 days",
+      "3 days"
+    ],
+    "correct": 0,
+    "answer": "2.5 days",
+    "solution": "A does 4/5 of the work in 10 days, so A's rate = (4/5)/10 = 2/25 per day.\nB works 5 times as fast: 5 × 2/25 = 2/5 per day.\nB alone needs 1 ÷ 2/5 = 5/2 = 2.5 days.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 7,
+    "question": "B alone can complete half of a work in 150 days. In 30 days what percentage of the work will be completed by B?",
+    "options": [
+      "11 percent",
+      "15 percent",
+      "10 percent",
+      "12.5 percent"
+    ],
+    "correct": 2,
+    "answer": "10 percent",
+    "solution": "B does half the work in 150 days, so B alone needs 300 days for the whole work.\nB's rate = 1/300 per day.\nIn 30 days B does 30/300 = 1/10 of the work.\nThat is 10% of the work.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 8,
+    "question": "If D can do 10 percent of a work in 3 days, then D can complete the entire work in how many days?",
+    "options": [
+      "42 days",
+      "31 days",
+      "30 days",
+      "36 days"
+    ],
+    "correct": 2,
+    "answer": "30 days",
+    "solution": "D finishes 10% of the work in 3 days.\nThe full work is 10 times that much.\nTime = 3 × 10 = 30 days.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 9,
+    "question": "Three friends can complete a puzzle in 4 hours. If they invite two more friends to help, how long will it take to complete the same puzzle?",
+    "options": [
+      "132 minutes",
+      "120 minutes",
+      "130 minutes",
+      "144 minutes"
+    ],
+    "correct": 3,
+    "answer": "144 minutes",
+    "solution": "Three friends finish the puzzle in 4 hours, so 3R = 1/4 where R is one person's hourly rate.\nR = 1/12 puzzle per hour.\nFive people work at 5/12 puzzle per hour.\nTime = 12/5 = 2.4 hours = 2.4 × 60 = 144 minutes.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 2"
+  },
+  {
+    "id": 10,
+    "question": "C and D together can complete work in 40 days. C is 40 percent more efficient than D. C alone can complete the same work in how many days?",
+    "options": [
+      "470/7",
+      "480/11",
+      "480/7",
+      "460/9"
+    ],
+    "correct": 2,
+    "answer": "480/7",
+    "solution": "Let D's rate be x per day; C is 40% more efficient, so C's rate = 1.4x.\nTogether they finish in 40 days: x + 1.4x = 2.4x = 1/40.\nx = 1/96, so C's rate = 1.4/96 = 7/480.\nC alone needs 480/7 days.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 11,
+    "question": "Raj is 20 percent less efficient than Rahul. If Rahul can make a computer in 20 days, then Raj can make the same computer in how many days?",
+    "options": [
+      "27 days",
+      "35 days",
+      "30 days",
+      "25 days"
+    ],
+    "correct": 3,
+    "answer": "25 days",
+    "solution": "Rahul makes a computer in 20 days, so his rate = 1/20 per day.\nRaj is 20% less efficient: 0.8 × 1/20 = 1/25 per day.\nRaj needs 25 days.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 4"
+  },
+  {
+    "id": 12,
+    "question": "A alone can complete a work in 20/3 days. A and B together can complete it in 5 days. How long will B alone take to complete the work?",
+    "options": [
+      "15 days",
+      "18 days",
+      "22 days",
+      "20 days"
+    ],
+    "correct": 3,
+    "answer": "20 days",
+    "solution": "A alone needs 20/3 days, so A's rate = 3/20 per day.\nA + B finish in 5 days, so combined rate = 1/5 = 4/20.\nB's rate = 4/20 - 3/20 = 1/20.\nB alone needs 20 days.",
+    "exam": "GD Con - 29 Feb 2024 - Shift 3"
+  },
+  {
+    "id": 13,
+    "question": "Arvind can do a work in 20 days and Bakshi in 22 days. If they work on it together for 5 days, then the fraction of the work that is left is:",
+    "options": [
+      "28/15",
+      "17/7",
+      "23/44",
+      "63/20"
+    ],
+    "correct": 2,
+    "answer": "23/44",
+    "solution": "Total work = LCM(20, 22) = 220 units.\nArvind does 220/20 = 11 units/day, Bakshi does 220/22 = 10 units/day.\nIn 5 days together: 5 × 21 = 105 units.\nWork left = 220 - 105 = 115 units.\nFraction left = 115/220 = 23/44.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 14,
+    "question": "P and Q together can complete a work in 30 days. Q and R together can complete the same work in 37.5 days. R and P together can complete the same work in 150 days. In how many days can all three complete the same work while working together?",
+    "options": [
+      "20 days",
+      "25 days",
+      "35 days",
+      "30 days"
+    ],
+    "correct": 3,
+    "answer": "30 days",
+    "solution": "Total work = LCM(30, 37.5, 150) = 150 units.\nP + Q = 150/30 = 5, Q + R = 150/37.5 = 4, R + P = 150/150 = 1 unit/day.\nAdding: 2(P + Q + R) = 10, so P + Q + R = 5 units/day.\nTime together = 150/5 = 30 days.",
+    "exam": "GD Con - 21 Feb 2024 - Shift 1"
+  },
+  {
+    "id": 15,
+    "question": "A and B can complete a job together in 12.5 days; B and C can complete the same job together in 18.75 days, while C and A can complete the same job together in 15 days. In how many days will A, B, and C together be able to complete the same job alongside D, who is only 40% as efficient as C?",
+    "options": [
+      "9 1/3",
+      "9 2/3",
+      "9 7/27",
+      "9 17/27"
+    ],
+    "correct": 2,
+    "answer": "9 7/27",
+    "solution": "Total work = LCM(12.5, 18.75, 15) = 75 units.\nA + B = 75/12.5 = 6, B + C = 75/18.75 = 4, A + C = 75/15 = 5 units/day.\nA + B + C = (6 + 4 + 5)/2 = 7.5 units/day, so C = 7.5 - 6 = 1.5.\nD = 0.4 × C = 0.6 units/day.\nAll four: 7.5 + 0.6 = 8.1 units/day.\nTime = 75/8.1 = 250/27 = 9 7/27 days.",
+    "exam": "CGL Tier II - 26 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 16,
+    "question": "A and B can individually complete a piece of work in 18 days and 30 days, respectively. A and B started working together, but A left 16 2/3 days before the work is completed and B alone completed the rest of the work. For how many days did A work?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "correct": 1,
+    "answer": "5",
+    "solution": "Total work = LCM(18, 30) = 90 units.\nA does 90/18 = 5 units/day, B does 90/30 = 3 units/day.\nB works alone for 50/3 days: 50/3 × 3 = 50 units.\nRemaining = 90 - 50 = 40 units.\nA and B together: 40/(5 + 3) = 5 days.",
+    "exam": "CGL - 20 July 2023 - Shift 1"
+  },
+  {
+    "id": 17,
+    "question": "(N + 18) persons, each working for 7.5 hours a day, can complete 48% of a work in 20 days. (N + 12) persons can complete the remaining work in 30 days if each of them works for 6.5 hours per day. Determine the value of N.",
+    "options": [
+      "18",
+      "16",
+      "20",
+      "22"
+    ],
+    "correct": 0,
+    "answer": "18",
+    "solution": "Use (men × days × hours)/work = constant.\nFirst part: (N + 18) men, 20 days, 7.5 h/day, 48% of work.\nSecond part: (N + 12) men, 30 days, 6.5 h/day, remaining 52%.\n(N + 18) × 7.5 × 20/48 = (N + 12) × 30 × 6.5/52.\n3.125(N + 18) = 3.75(N + 12), so 0.625N = 56.25 - 45 = 11.25.\nN = 18.",
+    "exam": "CGL - 19 July 2023 - Shift 1"
+  },
+  {
+    "id": 18,
+    "question": "Sarthak and Mohan have been assigned a work to design a room for a ceremony. Sarthak can design the entire room in 12 days, while Mohan can design the room in 15 days. In how many days will the work be completed if they work together? (Rounded off to 2 decimal places).",
+    "options": [
+      "5.67",
+      "6.67",
+      "7.33",
+      "6.00"
+    ],
+    "correct": 1,
+    "answer": "6.67",
+    "solution": "Total work = LCM(12, 15) = 60 units.\nSarthak does 60/12 = 5 units/day, Mohan does 60/15 = 4 units/day.\nTogether: 60/(5 + 4) = 60/9 = 6.67 days.",
+    "exam": "CGL - 17 July 2023 - Shift 3"
+  },
+  {
+    "id": 19,
+    "question": "A alone can finish a work in 15 days. A works only for the first two days and the last two days. The rest work is done by B and the work is completed in 20 days. In how many days A and B together can finish the work?",
+    "options": [
+      "90/8",
+      "80/7",
+      "80/9",
+      "70/8"
+    ],
+    "correct": 2,
+    "answer": "80/9",
+    "solution": "Let A's and B's daily rates be x and y; A alone needs 15 days, so total = 15x.\nA worked the first and last 2 days (4 days) and B worked 16 days: 4x + 16y = 15x.\nSo 16y = 11x, giving x : y = 16 : 11.\nTotal work = 15 × 16 = 240 units.\nTogether they do 16 + 11 = 27 units/day, so time = 240/27 = 80/9 days.",
+    "exam": "CGL - 18 July 2023 - Shift 3"
+  },
+  {
+    "id": 20,
+    "question": "Amar can complete a work in 15 days, and Prem, in 12 days. Starting with Amar, they work on alternate days. In how many days will the work be completed?",
+    "options": [
+      "13 2/5",
+      "12 1/6",
+      "13 1/2",
+      "13"
+    ],
+    "correct": 0,
+    "answer": "13 2/5",
+    "solution": "Total work = LCM(15, 12) = 60 units.\nAmar does 4 units/day, Prem does 5 units/day.\nOn alternate days starting with Amar, each 2-day pair gives 9 units.\nIn 13 days (6 pairs + Amar's day): 54 + 4 = 58 units.\nRemaining 2 units are done by Prem in 2/5 day.\nTotal = 13 2/5 days.",
+    "exam": "CGL - 18 July 2023 - Shift 2"
+  },
+  {
+    "id": 21,
+    "question": "A and B alone can do a piece of work in 4 and 9 days, respectively. In how many days will the work be completed, if they both work on alternate days, starting with B?",
+    "options": [
+      "5 1/3",
+      "5 2/3",
+      "5",
+      "5 1/4"
+    ],
+    "correct": 1,
+    "answer": "5 2/3",
+    "solution": "Total work = LCM(4, 9) = 36 units.\nA does 9 units/day, B does 4 units/day.\nOn alternate days starting with B, each 2-day pair gives 13 units.\nIn 5 days (2 pairs + B's day): 26 + 4 = 30 units.\nRemaining 6 units are done by A in 6/9 = 2/3 day.\nTotal = 5 2/3 days.",
+    "exam": "CGL - 18 July 2023 - Shift 2"
+  },
+  {
+    "id": 22,
+    "question": "Raja and Rocky together can complete painting work in 5 days. Together, they both start painting, but after 2 days, Rocky falls sick and leaves the work. If Raja completes the remaining painting in 4 days, find the number of days in which Rocky alone can do the work.",
+    "options": [
+      "12 days",
+      "15 days",
+      "20 days",
+      "10 days"
+    ],
+    "correct": 2,
+    "answer": "20 days",
+    "solution": "Let Raja's and Rocky's daily rates be X and Y; together they finish in 5 days.\nFrom the question: 2(X + Y) + 4X = 5(X + Y).\nThis gives 6X + 2Y = 5X + 5Y, so X = 3Y.\nTotal work = 5 × (3 + 1) = 20 units with Y = 1.\nRocky alone needs 20/1 = 20 days.",
+    "exam": "CGL - 18 July 2023 - Shift 2"
+  },
+  {
+    "id": 23,
+    "question": "A and B can do a piece of work in 5 days and 10 days, respectively. They began the work together, but A left after some days and B finished the remaining work in 8 days. After how many days did A leave?",
+    "options": [
+      "3 1/8",
+      "5 1/8",
+      "6 1/8",
+      "2/3"
+    ],
+    "correct": 3,
+    "answer": "2/3",
+    "solution": "Total work = LCM(5, 10) = 10 units.\nA does 2 units/day, B does 1 unit/day.\nLet A leave after D days; B works 8 days in all.\n(A + B) × D + B × 8 = 10, so 3D + 8 = 10.\nD = 2/3.",
+    "exam": "CGL - 18 July 2023 - Shift 2"
+  },
+  {
+    "id": 24,
+    "question": "A and B can finish a work in 10 days, B and C can finish it in 12 days and C and A can finish it in 6 days. In how many days A alone can finish the work?",
+    "options": [
+      "120/9",
+      "12",
+      "120/11",
+      "121/12"
+    ],
+    "correct": 2,
+    "answer": "120/11",
+    "solution": "Total work = LCM(10, 12, 6) = 60 units.\nA + B = 6, B + C = 5, C + A = 10 units/day.\n2(A + B + C) = 21, so A + B + C = 21/2.\nA = 21/2 - 5 = 11/2 units/day (subtracting B + C).\nA alone needs 60 ÷ 11/2 = 120/11 days.",
+    "exam": "CGL - 18 July 2023 - Shift 3"
+  },
+  {
+    "id": 25,
+    "question": "Pratima and Diksha can complete typing work separately in 10 hours and 15 hours, respectively. After typing for 4 hours alone, Pratima leaves the work. In how many hours will Diksha complete the remaining typing work?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "correct": 2,
+    "answer": "9",
+    "solution": "Total work = LCM(10, 15) = 30 units.\nPratima does 3 units/hour, Diksha does 2 units/hour.\nPratima works 4 hours: 4 × 3 = 12 units.\nRemaining 18 units are done by Diksha in 18/2 = 9 hours.",
+    "exam": "CGL - 17 July 2023 - Shift 3"
+  },
+  {
+    "id": 26,
+    "question": "12 men and 16 boys can do a piece of work in 5 days, while 13 men and 24 boys can do it in 4 days. In how many days can 29 men and 22 boys complete the work?",
+    "options": [
+      "2.5",
+      "2.45",
+      "2.6",
+      "2.4"
+    ],
+    "correct": 0,
+    "answer": "2.5",
+    "solution": "Let a man's and a boy's daily rates be M and B.\n(12M + 16B) × 5 = (13M + 24B) × 4, so 60M + 80B = 52M + 96B.\n8M = 16B, so M = 2B (take B = 1, M = 2).\nTotal work = (24 + 16) × 5 = 200 units.\n29 men and 22 boys do 58 + 22 = 80 units/day.\nTime = 200/80 = 2.5 days.",
+    "exam": "CGL - 17 July 2023 - Shift 3"
+  },
+  {
+    "id": 27,
+    "question": "15 men and 21 women, working together, can do a job in 56 days, while 12 men and 24 women, working together, can do the same job in 64 days. In how many days can the same job be done by 18 men and 24 women, working together?",
+    "options": [
+      "47 6/19",
+      "47 5/19",
+      "47 9/19",
+      "47 3/19"
+    ],
+    "correct": 3,
+    "answer": "47 3/19",
+    "solution": "Let a man's and a woman's daily rates be M and W.\n(15M + 21W) × 56 = (12M + 24W) × 64, so 840M + 1176W = 768M + 1536W.\n72M = 360W, so M = 5W (take W = 1, M = 5).\nTotal work = (75 + 21) × 56 = 5376 units.\n18 men and 24 women do 90 + 24 = 114 units/day.\nTime = 5376/114 = 896/19 = 47 3/19 days.",
+    "exam": "CGL - 17 July 2023 - Shift 4"
+  },
+  {
+    "id": 28,
+    "question": "A can do 20% of a job in 7 days and B can do 25% of the job in 7 days if they worked alone. How much of the job (in percentage) can they complete in 7 days if they worked together?",
+    "options": [
+      "38%",
+      "52%",
+      "56%",
+      "45%"
+    ],
+    "correct": 3,
+    "answer": "45%",
+    "solution": "A does 20% in 7 days, so A alone needs 35 days.\nB does 25% in 7 days, so B alone needs 28 days.\nTotal work = LCM(35, 28) = 140 units; A does 4, B does 5 units/day.\nIn 7 days together: 7 × 9 = 63 units.\nPercentage = 63/140 × 100 = 45%.",
+    "exam": "CGL - 17 July 2023 - Shift 4"
+  },
+  {
+    "id": 29,
+    "question": "A can complete a work in 18 days, while B can complete it in 12 days. B worked on it for 4 days. How long will A take to finish the remaining work?",
+    "options": [
+      "16 days",
+      "12 days",
+      "14 days",
+      "10 days"
+    ],
+    "correct": 1,
+    "answer": "12 days",
+    "solution": "Total work = LCM(18, 12) = 36 units.\nA does 2 units/day, B does 3 units/day.\nB works 4 days: 12 units.\nRemaining 24 units are done by A in 24/2 = 12 days.",
+    "exam": "CGL - 17 July 2023 - Shift 4"
+  },
+  {
+    "id": 30,
+    "question": "A and B can finish a piece of work in 12 days and 18 days respectively. A starts the work and they work alternately, then in how many days will the work be completed?",
+    "options": [
+      "14 2/3",
+      "14 1/3",
+      "15 1/3",
+      "15 2/3"
+    ],
+    "correct": 1,
+    "answer": "14 1/3",
+    "solution": "Total work = LCM(12, 18) = 36 units.\nA does 3 units/day, B does 2 units/day.\nOn alternate days (A first), each 2-day pair gives 5 units.\nIn 14 days (7 pairs): 35 units, leaving 1 unit.\nOn day 15 A does 1 unit in 1/3 day.\nTotal = 14 1/3 days.",
+    "exam": "CGL - 20 July 2023 - Shift 2"
+  },
+  {
+    "id": 31,
+    "question": "In a factory, a piece of work is completed by Raima in 15 days while Joe can finish it in 10 days. The factory manager has to complete the work as soon as possible and so he orders Joe and Raima to work together. How many days will they take to complete the work?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct": 3,
+    "answer": "6",
+    "solution": "Raima's 1 day work = 1/15, Joe's 1 day work = 1/10\nTogether per day = 1/15 + 1/10 = (2 + 3)/30 = 5/30 = 1/6\nTime taken together = 6 days",
+    "exam": "CGL - 20 July 2023 - Shift 2"
+  },
+  {
+    "id": 32,
+    "question": "A, B and C can do a work in 10 days, 15 days, and 20 days, respectively. They finished that work together and got Rs. 2,600 as wages. Find C's wage.",
+    "options": [
+      "Rs 550",
+      "Rs 600",
+      "Rs 575",
+      "Rs 625"
+    ],
+    "correct": 1,
+    "answer": "Rs 600",
+    "solution": "1 day work: A = 1/10, B = 1/15, C = 1/20\nWages are shared in the ratio of work done = 1/10 : 1/15 : 1/20\nMultiply by 60: ratio = 6 : 4 : 3 (total 13 parts)\nC's wage = 3/13 × 2600 = Rs 600",
+    "exam": "CGL - 20 July 2023 - Shift 2"
+  },
+  {
+    "id": 33,
+    "question": "A man can finish a work in 10 days and a woman can finish it in 12 days. In how many days will the work be finished by a man and a woman, working together every day?",
+    "options": [
+      "60/11",
+      "61/10",
+      "31/10",
+      "30/11"
+    ],
+    "correct": 0,
+    "answer": "60/11",
+    "solution": "Man's 1 day work = 1/10, woman's 1 day work = 1/12\nTogether per day = 1/10 + 1/12 = (6 + 5)/60 = 11/60\nTime taken = 60/11 days",
+    "exam": "CGL - 20 July 2023 - Shift 2"
+  },
+  {
+    "id": 34,
+    "question": "If one man or two women or three boys can finish a work in 121 days, then how many days will one man, one woman and one boy together take to finish the same work?",
+    "options": [
+      "66",
+      "44",
+      "88",
+      "55"
+    ],
+    "correct": 0,
+    "answer": "66",
+    "solution": "1 man = 2 women = 3 boys, so 1 woman = M/2 and 1 boy = M/3 (in man-units)\nOne man + one woman + one boy = M + M/2 + M/3 = 11M/6\nWork = 1 man × 121 days\nDays needed = 121 ÷ (11/6) = 121 × 6/11 = 66 days",
+    "exam": "CGL - 20 July 2023 - Shift 1"
+  },
+  {
+    "id": 35,
+    "question": "14 Persons can build a house in 60 days. How long will it take 30 persons to build the same house, provided that they all work at the same rate?",
+    "options": [
+      "28 days",
+      "30 days",
+      "32 days",
+      "56 days"
+    ],
+    "correct": 0,
+    "answer": "28 days",
+    "solution": "Work = persons × days = 14 × 60 = 840 person-days\nWith 30 persons: D = 840/30\nD = 28 days",
+    "exam": "CGL - 19 July 2023 - Shift 4"
+  },
+  {
+    "id": 36,
+    "question": "(N + 15) persons, each working for 9 hours a day, can complete 36% of a work in 8 days. (N + 9) persons can complete the remaining work in 20 days, if each of them works for 7 hours per day. Determine the value of N.",
+    "options": [
+      "55",
+      "52",
+      "64",
+      "50"
+    ],
+    "correct": 0,
+    "answer": "55",
+    "solution": "Use (men × days × hours)/work = constant\nFirst part: (N + 15) × 8 × 9 done 36% = 0.36 of work\nSecond part: (N + 9) × 20 × 7 did the remaining 64% = 0.64\n(N + 15) × 72/0.36 = (N + 9) × 140/0.64, i.e. (N + 15) × 200 = (N + 9) × 218.75\nDivide by 6.25: 32(N + 15) = 35(N + 9) ⇒ 32N + 480 = 35N + 315\n3N = 165 ⇒ N = 55",
+    "exam": "CGL - 19 July 2023 - Shift 4"
+  },
+  {
+    "id": 37,
+    "question": "12 men can complete a work in 10 days. How many more men are required to complete the work in 6 days?",
+    "options": [
+      "24",
+      "10",
+      "8",
+      "20"
+    ],
+    "correct": 2,
+    "answer": "8",
+    "solution": "Work = 12 men × 10 days = 120 man-days\nMen needed for 6 days = 120/6 = 20\nExtra men required = 20 - 12 = 8",
+    "exam": "CGL - 19 July 2023 - Shift 4"
+  },
+  {
+    "id": 38,
+    "question": "A can do a work in 4 days and B in 12 days. If they work on it together for 2 days, then the fraction of the work that will be left is:",
+    "options": [
+      "2/3",
+      "2/5",
+      "1/3",
+      "1/5"
+    ],
+    "correct": 2,
+    "answer": "1/3",
+    "solution": "Take total work = LCM(4, 12) = 12 units\nA's rate = 12/4 = 3 units/day, B's rate = 12/12 = 1 unit/day\nTogether = 4 units/day; in 2 days they do 8 units\nWork left = 12 - 8 = 4 units\nFraction left = 4/12 = 1/3",
+    "exam": "CGL - 19 July 2023 - Shift 2"
+  },
+  {
+    "id": 39,
+    "question": "Anil and Bipin together can complete a work in 15 days, while Bipin alone can finish it 20 days. In how many days can Anil alone finish the work?",
+    "options": [
+      "40",
+      "60",
+      "65",
+      "30"
+    ],
+    "correct": 1,
+    "answer": "60",
+    "solution": "Take total work = LCM(15, 20) = 60 units\nAnil + Bipin rate = 60/15 = 4 units/day\nBipin's rate = 60/20 = 3 units/day\nAnil's rate = 4 - 3 = 1 unit/day\nAnil alone takes 60/1 = 60 days",
+    "exam": "CGL - 19 July 2023 - Shift 2"
+  },
+  {
+    "id": 40,
+    "question": "In a company, a piece of work can be completed in 4, 6, and 18 days alone by R, S, and T, respectively. In how many days will the work be completed if they work together? (Rounded off to 2 decimal places)",
+    "options": [
+      "3.32",
+      "2.12",
+      "42",
+      "3.21"
+    ],
+    "correct": 1,
+    "answer": "2.12",
+    "solution": "Take total work = LCM(4, 6, 18) = 36 units\nRates: R = 36/4 = 9, S = 36/6 = 6, T = 36/18 = 2 units/day\nCombined rate = 9 + 6 + 2 = 17 units/day\nTime = 36/17 ≈ 2.12 days",
+    "exam": "CGL - 18 July 2023 - Shift 4"
+  },
+  {
+    "id": 41,
+    "question": "Supraja and Kausalya can complete a work in 30 days and 20 days, respectively. If Supraja starts the work and they work on alternate days, in how many days will 75% of the work be completed?",
+    "options": [
+      "28",
+      "24",
+      "20",
+      "18"
+    ],
+    "correct": 3,
+    "answer": "18",
+    "solution": "Take total work = LCM(30, 20) = 60 units\nSupraja's rate = 2 units/day, Kausalya's rate = 3 units/day\nWorking alternately, each 2-day cycle completes 2 + 3 = 5 units\n75% of the work = 3/4 × 60 = 45 units\nCycles needed = 45/5 = 9, so days = 9 × 2 = 18 days",
+    "exam": "CGL - 20 July 2023 - Shift 3"
+  },
+  {
+    "id": 42,
+    "question": "A and B working together can finish a piece of work in 8 days while B alone can do it in 24 days. In how many days can A alone finish the work?",
+    "options": [
+      "10",
+      "16",
+      "12",
+      "14"
+    ],
+    "correct": 2,
+    "answer": "12",
+    "solution": "Take total work = LCM(8, 24) = 24 units\nA + B rate = 24/8 = 3 units/day\nB's rate = 24/24 = 1 unit/day\nA's rate = 3 - 1 = 2 units/day\nA alone takes 24/2 = 12 days",
+    "exam": "CGL - 20 July 2023 - Shift 3"
+  },
+  {
+    "id": 43,
+    "question": "P and Q can do a job in 24 days, Q and R can do it in 30 days, while P and R can do it in 40 days. X is four times as efficient as P, Y is half as efficient as Q, and Z is 2.5 times as efficient as R. Determine the number of days required to complete the same job if X, Y and Z work together.",
+    "options": [
+      "9",
+      "12",
+      "8",
+      "10"
+    ],
+    "correct": 3,
+    "answer": "10",
+    "solution": "Take total work = LCM(24, 30, 40) = 120 units\nP + Q = 5, Q + R = 4, P + R = 3 units/day\nP + Q + R = (5 + 4 + 3)/2 = 6 ⇒ P = 6 - 4 = 2, Q = 6 - 3 = 3, R = 6 - 5 = 1\nX = 4 × 2 = 8, Y = 3/2 = 1.5, Z = 2.5 × 1 = 2.5 units/day\nX + Y + Z = 12 units/day ⇒ time = 120/12 = 10 days",
+    "exam": "CGL - 20 July 2023 - Shift 3"
+  },
+  {
+    "id": 44,
+    "question": "Suresh and Anil are working on a special project. Suresh takes 5 hours to type 40 pages and Anil needs 6 hours to type 32 pages on a computer. How much time will it take them to type a 110-page assignment if they work on two different computers?",
+    "options": [
+      "8 hours 15 minutes",
+      "8 hours",
+      "7 hours 35 minutes",
+      "8 hours 40 minutes"
+    ],
+    "correct": 0,
+    "answer": "8 hours 15 minutes",
+    "solution": "Suresh types 40 pages in 5 hours ⇒ 8 pages/hour\nAnil types 32 pages in 6 hours ⇒ 16/3 pages/hour\nCombined rate = 8 + 16/3 = 40/3 pages/hour\nTime for 110 pages = 110 ÷ (40/3) = 330/40 = 8.25 hours\n8.25 hours = 8 hours 15 minutes",
+    "exam": "CGL - 18 July 2023 - Shift 4"
+  },
+  {
+    "id": 45,
+    "question": "A man and a woman can finish a work together in half the time taken by a woman and a boy together. A boy can finish the work alone in 20 days and 2 women together can finish it in 30 days. In how many days will the work be finished by 4 men?",
+    "options": [
+      "2",
+      "2.14",
+      "2.5",
+      "3"
+    ],
+    "correct": 1,
+    "answer": "2.14",
+    "solution": "Take total work = LCM(20, 60) = 60 units (2 women take 30 days, so 1 woman takes 60 days)\nBoy's rate = 60/20 = 3, woman's rate = 60/60 = 1 unit/day\nWoman + boy = 4 units/day\nMan + woman takes half the time, so has double the rate = 8 units/day\nMan's rate = 8 - 1 = 7 units/day\n4 men take 60/(4 × 7) = 60/28 ≈ 2.14 days",
+    "exam": "CGL - 18 July 2023 - Shift 4"
+  },
+  {
+    "id": 46,
+    "question": "If Mohit can complete 2/3th of the work in 24 days, then in how many days can 1/9th of the work be complete by him?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "5"
+    ],
+    "correct": 1,
+    "answer": "4",
+    "solution": "2/3 of the work takes 24 days\nWhole work takes 24 × 3/2 = 36 days\n1/9 of the work takes 36 × 1/9 = 4 days",
+    "exam": "CGL - 19 July 2023 - Shift 1"
+  },
+  {
+    "id": 47,
+    "question": "It takes A and B, 3 and 6 hours, respectively, to complete a certain work. If they work on the alternate hour. How long will it take them to accomplish the task?",
+    "options": [
+      "3 hours",
+      "4 hours",
+      "2 hours",
+      "4.5 hours"
+    ],
+    "correct": 1,
+    "answer": "4 hours",
+    "solution": "Take total work = LCM(3, 6) = 6 units\nA's rate = 2 units/hour, B's rate = 1 unit/hour\nWorking on alternate hours, every 2 hours = 2 + 1 = 3 units\n6 units need 2 such cycles = 4 hours",
+    "exam": "CGL - 19 July 2023 - Shift 1"
+  },
+  {
+    "id": 48,
+    "question": "X, Y, and Z completed a work costing Rs. 3,400. X worked for 5 days, Y for 7 days, and Z for 10 days. If their daily wages are in the ratio of 4 : 5 : 3, how much amount will be received by X?",
+    "options": [
+      "Rs. 700",
+      "Rs. 900",
+      "Rs. 800",
+      "Rs. 600"
+    ],
+    "correct": 2,
+    "answer": "Rs. 800",
+    "solution": "Share of total wages = days worked × daily wage ratio\nX : Y : Z = 5 × 4 : 7 × 5 : 10 × 3 = 20 : 35 : 30 = 4 : 7 : 6\nTotal parts = 17 ⇒ 17k = 3400 ⇒ k = 200\nX's share = 4 × 200 = Rs 800",
+    "exam": "CGL - 20 July 2023 - Shift 4"
+  },
+  {
+    "id": 49,
+    "question": "Susan can type 12 pages in 6 minutes. Mary can type 6 pages in 12 minutes. Working together, how many pages can they type in 32 minutes?",
+    "options": [
+      "80",
+      "65",
+      "70",
+      "75"
+    ],
+    "correct": 0,
+    "answer": "80",
+    "solution": "Susan's rate = 12/6 = 2 pages/min\nMary's rate = 6/12 = 0.5 pages/min\nTogether = 2.5 pages/min\nIn 32 minutes: 2.5 × 32 = 80 pages",
+    "exam": "CGL - 19 July 2023 - Shift 3"
+  },
+  {
+    "id": 50,
+    "question": "Work done by 8 men is completed in 10 days. The same work can be completed in 12 days when done by 10 women. How many days will it take to complete when 4 men and 4 women are employed to perform the same job?",
+    "options": [
+      "12",
+      "6",
+      "10",
+      "8"
+    ],
+    "correct": 0,
+    "answer": "12",
+    "solution": "Let rates be M (man) and W (woman)\n8M × 10 = 10W × 12 ⇒ 80M = 120W ⇒ M/W = 3/2\nTake M = 3, W = 2 ⇒ total work = 8 × 3 × 10 = 240 units\n4 men + 4 women = 4 × 3 + 4 × 2 = 20 units/day\nTime = 240/20 = 12 days",
+    "exam": "CGL - 19 July 2023 - Shift 3"
+  },
+  {
+    "id": 51,
+    "question": "10 women can do a work in 6 days and 6 men can do the same work in 5 days. If all these men and women work together, then how many days will they take to finish this work?",
+    "options": [
+      "2 8/11",
+      "4 6/11",
+      "1 2/11",
+      "3 4/11"
+    ],
+    "correct": 0,
+    "answer": "2 8/11",
+    "solution": "Let rates be M (man) and W (woman)\n10W × 6 = 6M × 5 ⇒ 60W = 30M ⇒ M/W = 2/1\nTake W = 1, M = 2 ⇒ total work = 10 × 1 × 6 = 60 units\n10 women + 6 men = 10 + 12 = 22 units/day\nTime = 60/22 = 30/11 = 2 8/11 days",
+    "exam": "CGL - 19 July 2023 - Shift 3"
+  },
+  {
+    "id": 52,
+    "question": "While baking a cake for 15 people, Jaya used 2.4 kg of flour. How much flour will she need to bake a similar cake for 36 people?",
+    "options": [
+      "5.60 kg",
+      "6.00 kg",
+      "5.88 kg",
+      "5.76 kg"
+    ],
+    "correct": 3,
+    "answer": "5.76 kg",
+    "solution": "Flour per person = 2.4/15 = 0.16 kg\nFor 36 people = 0.16 × 36 = 5.76 kg",
+    "exam": "CGL - 21 July 2023 - Shift 2"
+  },
+  {
+    "id": 53,
+    "question": "A works 5.4 times as fast as B, and A takes 22 days less than B to complete the job when each works alone. Calculate the number of days taken to complete the same job if A and B work together.",
+    "options": [
+      "4 1/4",
+      "4 3/16",
+      "4 7/32",
+      "4 5/32"
+    ],
+    "correct": 2,
+    "answer": "4 7/32",
+    "solution": "Efficiency A : B = 5.4 : 1 = 27 : 5, so time A : B = 5 : 27\nLet A take 5x days and B take 27x days\n27x - 5x = 22 ⇒ 22x = 22 ⇒ x = 1\nA takes 5 days, B takes 27 days\nTake total work = LCM(5, 27) = 135 units; rates A = 27, B = 5\nTogether: 135/(27 + 5) = 135/32 = 4 7/32 days",
+    "exam": "CGL - 21 July 2023 - Shift 2"
+  },
+  {
+    "id": 54,
+    "question": "Amit can complete a piece of work in 5 hours; Jeevan and Paul together can complete it in 4 hours, while Amit and Paul together can complete it in 3 hours. Approximately, how many hours will Jeevan alone take to complete the work (rounded off to the nearest integer)?",
+    "options": [
+      "5",
+      "6",
+      "9",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "9",
+    "solution": "Take total work = LCM(5, 4, 3) = 60 units\nAmit's rate = 60/5 = 12, Jeevan + Paul = 60/4 = 15, Amit + Paul = 60/3 = 20\nPaul's rate = 20 - 12 = 8\nJeevan's rate = 15 - 8 = 7\nJeevan alone = 60/7 ≈ 8.57 ≈ 9 hours",
+    "exam": "CGL - 21 July 2023 - Shift 2"
+  },
+  {
+    "id": 55,
+    "question": "If A and B together can do a piece of work in 20 days, and A alone can do the same work in 30 days, then in how many days can B alone complete the same work?",
+    "options": [
+      "45",
+      "40",
+      "60",
+      "50"
+    ],
+    "correct": 2,
+    "answer": "60",
+    "solution": "Take total work = LCM(20, 30) = 60 units\nA's rate = 60/30 = 2, A + B rate = 60/20 = 3\nB's rate = 3 - 2 = 1 unit/day\nB alone takes 60/1 = 60 days",
+    "exam": "CGL - 21 July 2023 - Shift 1"
+  },
+  {
+    "id": 56,
+    "question": "A worker completes 3/5 of a work in 12 days. In how many days will the complete 3/4 of the work?",
+    "options": [
+      "18",
+      "20",
+      "16",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "3/5 of the work takes 12 days\nWhole work takes 12 ÷ (3/5) = 20 days\n3/4 of the work takes 20 × 3/4 = 15 days",
+    "exam": "CGL - 21 July 2023 - Shift 1"
+  },
+  {
+    "id": 57,
+    "question": "If 3 goats or 5 sheep can graze a field in 54 days, then in how many days can 6 goats and 8 sheep graze the same field?",
+    "options": [
+      "15",
+      "12",
+      "10",
+      "8"
+    ],
+    "correct": 0,
+    "answer": "15",
+    "solution": "3 goats graze as much as 5 sheep ⇒ 3G = 5S ⇒ G : S = 5 : 3\nTake goat rate = 5, sheep rate = 3\nTotal work = 3 goats × 5 × 54 = 810 units\n6 goats + 8 sheep = 6 × 5 + 8 × 3 = 54 units/day\nDays = 810/54 = 15",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 58,
+    "question": "A, B, and C can do a piece of work in 20 days, 30 days, and 60 days respectively. If A works daily and on every third day B and C also work with A, then in how many days, will the work be completed?",
+    "options": [
+      "21",
+      "18",
+      "12",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "Take total work = LCM(20, 30, 60) = 60 units\nRates: A = 3, B = 2, C = 1 unit/day\nIn each 3-day cycle: A, A, then A + B + C = 3 + 3 + 6 = 12 units\n60 units need 60/12 = 5 cycles\nDays = 5 × 3 = 15",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 59,
+    "question": "P, Q, and R, when working individually, can complete a job in, respectively, 36 days, 48 days, and 144 days. P, Q, and R start working together. P leaves the job 12 days before completion and Q leaves the job 8 days before completion. R works from the beginning till the end of the job. Determine the total number of days taken to complete the job.",
+    "options": [
+      "24",
+      "27",
+      "30",
+      "25"
+    ],
+    "correct": 1,
+    "answer": "27",
+    "solution": "Take total work = LCM(36, 48, 144) = 144 units\nRates: P = 4, Q = 3, R = 1 unit/day\nLet the job take n days: P works n - 12 days, Q works n - 8 days, R works n days\n4(n - 12) + 3(n - 8) + n = 144\n8n - 72 = 144 ⇒ 8n = 216 ⇒ n = 27 days",
+    "exam": "CPO - 3 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 60,
+    "question": "P and Q can do a work together in 30 days. Q and R can do the same work together in 24 days and R and P can do it together in 20 days. They started the work together, but Q and R left after 10 days. How many more days will P take to finish the remaining work?",
+    "options": [
+      "23",
+      "21",
+      "18",
+      "19"
+    ],
+    "correct": 2,
+    "answer": "18",
+    "solution": "Take total work = LCM(30, 24, 20) = 120 units\nP + Q = 4, Q + R = 5, R + P = 6 units/day\nP + Q + R = (4 + 5 + 6)/2 = 7.5 ⇒ P = 7.5 - 5 = 2.5\nIn 10 days together: 7.5 × 10 = 75 units\nRemaining = 120 - 75 = 45 units\nP alone takes 45/2.5 = 18 days",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 61,
+    "question": "A can do a piece of work in 8 days, while B can do it in 7 days. If they work at it alternately beginning with A, then in how many days will the work be completed?",
+    "options": [
+      "8",
+      "8 1/2",
+      "7 1/2",
+      "7"
+    ],
+    "correct": 2,
+    "answer": "7 1/2",
+    "solution": "Take total work = LCM(8, 7) = 56 units\nA's rate = 7, B's rate = 8 units/day\nEvery 2 days (A then B) = 15 units; after 6 days = 45 units\nDay 7 (A): 45 + 7 = 52 units; 4 units left\nDay 8 (B) needs 4/8 = 1/2 day\nTotal = 7 1/2 days",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 62,
+    "question": "John can do a piece of work alone in 20 days, while Ravi can do the same piece of work alone in 28 days. In how many days can the duo complete the same work if they work together?",
+    "options": [
+      "11 1/3",
+      "12 2/3",
+      "11 2/3",
+      "12 1/3"
+    ],
+    "correct": 2,
+    "answer": "11 2/3",
+    "solution": "Take total work = LCM(20, 28) = 140 units\nJohn's rate = 140/20 = 7, Ravi's rate = 140/28 = 5 units/day\nTogether = 12 units/day\nTime = 140/12 = 35/3 = 11 2/3 days",
+    "exam": "CPO - 03 Oct 2023 - Shift 2"
+  },
+  {
+    "id": 63,
+    "question": "When A alone does a piece of work, he takes 25 days more than the time taken by A and B to do the work together. On the other hand, B alone takes 16 days more than the time taken by A and B to do the work together. How many days will A and B, working together, take to do the work?",
+    "options": [
+      "24",
+      "20",
+      "23",
+      "22"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "If A alone takes D + a days and B alone takes D + b days, where D is the time together, then D = √(a × b)\nHere a = 25, b = 16\nD = √(25 × 16) = 5 × 4 = 20 days",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 64,
+    "question": "A1 alone can do a work in 12 days and A2 alone can do the same work in 15 days. With the help of A3, they finish the same work in 5 days. In how many days A3 alone can do the same work?",
+    "options": [
+      "16 days",
+      "20 days",
+      "24 days",
+      "27 days"
+    ],
+    "correct": 1,
+    "answer": "20 days",
+    "solution": "Take total work = LCM(12, 15, 5) = 60 units\nA1's rate = 60/12 = 5, A2's rate = 60/15 = 4\nA1 + A2 + A3 = 60/5 = 12 units/day\nA3's rate = 12 - (5 + 4) = 3\nA3 alone takes 60/3 = 20 days",
+    "exam": "MTS - 2 May 2023 - Shift 3"
+  },
+  {
+    "id": 65,
+    "question": "Mahesh, Suresh, and Raju together can complete a work in 18 days. Mahesh and Suresh together can complete the same work in 72 days. Raju alone can finish the same work in how many days?",
+    "options": [
+      "21 days",
+      "24 days",
+      "34 days",
+      "18 days"
+    ],
+    "correct": 1,
+    "answer": "24 days",
+    "solution": "Take total work = LCM(18, 72) = 72 units\nMahesh + Suresh + Raju = 72/18 = 4 units/day\nMahesh + Suresh = 72/72 = 1 unit/day\nRaju's rate = 4 - 1 = 3 units/day\nRaju alone takes 72/3 = 24 days",
+    "exam": "MTS - 2 May 2023 - Shift 3"
+  },
+  {
+    "id": 66,
+    "question": "Working 12 hours per day, Raj can complete a work in 12 days. How many hours per day he should work so as to finish the same work in 9 days?",
+    "options": [
+      "20 hours",
+      "24 hours",
+      "12 hours",
+      "16 hours"
+    ],
+    "correct": 3,
+    "answer": "16 hours",
+    "solution": "Total work = 12 days × 12 hours = 144 hours.\nLet the required hours per day be H for 9 days.\n9 × H = 144\nH = 16 hours per day.",
+    "exam": "MTS - 2 May 2023 - Shift 3"
+  },
+  {
+    "id": 67,
+    "question": "X and Y together can do a piece of work in 30 days. Z alone can do it in 60 days. If they worked together, then in how many days they can finish the work?",
+    "options": [
+      "50 days",
+      "25 days",
+      "45 days",
+      "20 days"
+    ],
+    "correct": 3,
+    "answer": "20 days",
+    "solution": "Take total work = LCM(30, 60) = 60 units.\nX + Y efficiency = 60/30 = 2 units/day.\nZ efficiency = 60/60 = 1 unit/day.\nX + Y + Z = 3 units/day.\nTime = 60/3 = 20 days.",
+    "exam": "MTS - 03 May 2023 - Shift 1"
+  },
+  {
+    "id": 68,
+    "question": "P alone can complete a work in 15 days and Q alone can complete the same work in 12 days. They start the work together but after 3 days P leaves the work. How much time will Q take to finish the remaining work?",
+    "options": [
+      "7.2 days",
+      "7.8 days",
+      "8.5 days",
+      "6.6 days"
+    ],
+    "correct": 3,
+    "answer": "6.6 days",
+    "solution": "Take total work = LCM(15, 12) = 60 units.\nP = 60/15 = 4 units/day, Q = 60/12 = 5 units/day.\nIn 3 days together they do (4 + 5) × 3 = 27 units.\nRemaining = 60 - 27 = 33 units.\nQ alone needs 33/5 = 6.6 days.",
+    "exam": "MTS - 03 May 2023 - Shift 1"
+  },
+  {
+    "id": 69,
+    "question": "A, B, and C together can do a piece of work in 6 days. A and B together can do the same work in 12 days. B alone can do the same work in 18 days. In how many days can A and C together do the same work?",
+    "options": [
+      "9 days",
+      "10.5 days",
+      "8 days",
+      "7.5 days"
+    ],
+    "correct": 0,
+    "answer": "9 days",
+    "solution": "Take total work = LCM(6, 12, 18) = 36 units.\nA + B + C = 36/6 = 6, A + B = 36/12 = 3, B = 36/18 = 2 units/day.\nA = 3 - 2 = 1 unit/day; C = 6 - 3 = 3 units/day.\nA + C = 1 + 3 = 4 units/day.\nTime = 36/4 = 9 days.",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 70,
+    "question": "A can do a piece of work alone in 40 days. A and B together can do the same work in 10 days. C is 50% less efficient than B. In how many days can A and C together complete the same work?",
+    "options": [
+      "20 days",
+      "24 days",
+      "16 days",
+      "12 days"
+    ],
+    "correct": 2,
+    "answer": "16 days",
+    "solution": "Take total work = LCM(40, 10) = 40 units.\nA = 40/40 = 1, A + B = 40/10 = 4, so B = 3 units/day.\nC is 50% less efficient than B: C = 3 × 0.5 = 1.5 units/day.\nA + C = 1 + 1.5 = 2.5 units/day.\nTime = 40/2.5 = 16 days.",
+    "exam": "MTS - 15 July 2022 - Shift 1"
+  },
+  {
+    "id": 71,
+    "question": "P1 and P2 can do a piece of work together in 14 days, P2 and P3 can do the same work together in 21 days, while P3 and P1 can do it together in 42 days. How much work can all the 3 together do in 12 days?",
+    "options": [
+      "5/6",
+      "5/7",
+      "6/7",
+      "3/7"
+    ],
+    "correct": 2,
+    "answer": "6/7",
+    "solution": "Take total work = LCM(14, 21, 42) = 42 units.\nP1 + P2 = 3, P2 + P3 = 2, P3 + P1 = 1 unit/day.\nAdding: 2(P1 + P2 + P3) = 6, so P1 + P2 + P3 = 3 units/day.\nIn 12 days they do 12 × 3 = 36 units.\nFraction = 36/42 = 6/7.",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 72,
+    "question": "N1 alone can do 20% of a piece of work in 6 days, N2 alone can do 20% of the same work in 4 days, and N3 alone can do 50% of the same work in 12 days. In how many days can they complete the work, if all of them work together?",
+    "options": [
+      "10 days",
+      "120/13 days",
+      "8 days",
+      "120/17 days"
+    ],
+    "correct": 2,
+    "answer": "8 days",
+    "solution": "N1 does 20% in 6 days, so full work in 6 × 5 = 30 days.\nN2 does 20% in 4 days, so full work in 20 days.\nN3 does 50% in 12 days, so full work in 24 days.\nTotal work = LCM(30, 20, 24) = 120 units; efficiencies 4, 6, 5.\nTogether = 15 units/day, time = 120/15 = 8 days.",
+    "exam": "MTS - 15 July 2022 - Shift 2"
+  },
+  {
+    "id": 73,
+    "question": "Aadish can complete a work in 14 days. If he worked for 8 days, then what fraction of the work would be left?",
+    "options": [
+      "2/7",
+      "3/7",
+      "4/7",
+      "1/7"
+    ],
+    "correct": 1,
+    "answer": "3/7",
+    "solution": "Take total work = 14 units, so Aadish does 1 unit per day.\nIn 8 days he completes 8 units.\nWork left = 14 - 8 = 6 units.\nFraction left = 6/14 = 3/7.",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 74,
+    "question": "A and B together can do a piece of work in 24 days. A alone can do this work in 40 days. In how many days can B alone do this work?",
+    "options": [
+      "40 days",
+      "56 days",
+      "60 days",
+      "16 days"
+    ],
+    "correct": 2,
+    "answer": "60 days",
+    "solution": "Take total work = LCM(24, 40) = 120 units.\nA + B = 120/24 = 5 units/day.\nA = 120/40 = 3 units/day.\nB = 5 - 3 = 2 units/day.\nB alone takes 120/2 = 60 days.",
+    "exam": "MTS - 18 July 2022 - Shift 1"
+  },
+  {
+    "id": 75,
+    "question": "At a refugee camp, the food supplies were enough to feed 300 refugees for 45 days. But 60 more refugees joined after 15 days. For how many days would the rest of the food supplies last?",
+    "options": [
+      "23 days",
+      "24 days",
+      "22 days",
+      "25 days"
+    ],
+    "correct": 3,
+    "answer": "25 days",
+    "solution": "Total work in man-days = 300 × 45 = 13500.\nWork done by 300 men in 15 days = 4500.\nRemaining = 13500 - 4500 = 9000 man-days.\nWith 360 men: 9000/360 = 25 days.",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 76,
+    "question": "Samira can do a piece of work in 9 days. Sujata can do 1/3 of the same work in 3 days. If Samira worked alone for 2 days and left, then in how many days can Sujata alone complete the remaining work?",
+    "options": [
+      "12 days",
+      "9 days",
+      "8 days",
+      "7 days"
+    ],
+    "correct": 3,
+    "answer": "7 days",
+    "solution": "Samira finishes in 9 days; Sujata does 1/3 in 3 days, so 9 days for all.\nTake total work = 9 units; each does 1 unit/day.\nSamira works 2 days: 2 units done.\nRemaining = 7 units.\nSujata needs 7/1 = 7 days.",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 77,
+    "question": "A work that could be completed in 10 days was completed in 8 days as 5 more men joined at the start of work. What was the total number of men before the 5 men joined?",
+    "options": [
+      "18",
+      "10",
+      "20",
+      "12"
+    ],
+    "correct": 2,
+    "answer": "20",
+    "solution": "Let the initial number of men be x.\nWork is equal: x × 10 = (x + 5) × 8.\n10x = 8x + 40\n2x = 40, so x = 20.",
+    "exam": "MTS - 19 July 2022 - Shift 1"
+  },
+  {
+    "id": 78,
+    "question": "35 girls can complete a piece of work in 12 days. If 5 fewer girls are put on the work, in how many days can they complete the work?",
+    "options": [
+      "12",
+      "15",
+      "13",
+      "14"
+    ],
+    "correct": 3,
+    "answer": "14",
+    "solution": "Total work = 35 girls × 12 days = 420 girl-days.\n30 girls need 420/30 = 14 days.",
+    "exam": "MTS - 19 July 2022 - Shift 1"
+  },
+  {
+    "id": 79,
+    "question": "B1 and B2 can do a piece of work together in 8 days, B2 and B3 can do the same work together in 16 days, while B1 and B3 can do it together in 32 days. What percentage of the total work can all the 3 people, working together, do in 4 days?",
+    "options": [
+      "43.75%",
+      "40.75%",
+      "38.5%",
+      "41.25%"
+    ],
+    "correct": 0,
+    "answer": "43.75%",
+    "solution": "Take total work = LCM(8, 16, 32) = 32 units.\nB1 + B2 = 4, B2 + B3 = 2, B1 + B3 = 1 unit/day.\nAdding: 2(B1 + B2 + B3) = 7, so all three = 3.5 units/day.\nIn 4 days they do 3.5 × 4 = 14 units.\nPercentage = 14/32 × 100 = 43.75%.",
+    "exam": "MTS - 19 July 2022 - Shift 2"
+  },
+  {
+    "id": 80,
+    "question": "X and Y, working together, can complete a work in 30 days, Y and Z, working together, can complete the same work in 40 days. and Z and X, working together, can complete the same work in 24 days. In how many days can X, Y and Z, working together, complete the work?",
+    "options": [
+      "10 days",
+      "5 days",
+      "15 days",
+      "20 days"
+    ],
+    "correct": 3,
+    "answer": "20 days",
+    "solution": "Take total work = LCM(30, 40, 24) = 120 units.\nX + Y = 4, Y + Z = 3, Z + X = 5 units/day.\nAdding: 2(X + Y + Z) = 12, so X + Y + Z = 6 units/day.\nTime = 120/6 = 20 days.",
+    "exam": "MTS - 19 July 2022 - Shift 2"
+  },
+  {
+    "id": 81,
+    "question": "A and B can do a piece of work together in 10 days, B and C can do the same work together in 15 days, while C and A can do the same work together in 20 days. In how many days can A, B, and C do the same work, working together?",
+    "options": [
+      "60/11",
+      "60/13",
+      "120/11",
+      "120/13"
+    ],
+    "correct": 3,
+    "answer": "120/13",
+    "solution": "Take total work = LCM(10, 15, 20) = 60 units.\nA + B = 6, B + C = 4, C + A = 3 units/day.\nAdding: 2(A + B + C) = 13, so A + B + C = 13/2 units/day.\nTime = 60 ÷ (13/2) = 120/13 days.",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 82,
+    "question": "A work can be completed by X men in 15 days. 10 more men join them after 3 days. The remaining work is now completed in 8 days. What is the value of X?",
+    "options": [
+      "16",
+      "20",
+      "12",
+      "24"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "Total work = 15X man-days.\nX men in the first 3 days do 3X.\nRemaining = 12X, done by (X + 10) men in 8 days.\n8(X + 10) = 12X, so 8X + 80 = 12X.\n4X = 80, X = 20.",
+    "exam": "MTS - 19 July 2022 - Shift 3"
+  },
+  {
+    "id": 83,
+    "question": "8 girls and 12 boys can complete a piece of work in 4 days, while 10 girls and 6 boys can complete it in 6 days. How long will 5 girls and 3 boys take to complete this same piece of work?",
+    "options": [
+      "12 days",
+      "14 days",
+      "11 days",
+      "13 days"
+    ],
+    "correct": 0,
+    "answer": "12 days",
+    "solution": "Let a girl do G and a boy do B units per day.\n(8G + 12B) × 4 = (10G + 6B) × 6 gives 32G + 48B = 60G + 36B.\n12B = 28G, so G/B = 3/7; take G = 3, B = 7.\nTotal work = (24 + 84) × 4 = 432 units.\n5 girls + 3 boys = 15 + 21 = 36 units/day.\nTime = 432/36 = 12 days.",
+    "exam": "MTS - 20 July 2022 - Shift 1"
+  },
+  {
+    "id": 84,
+    "question": "An army camp of 250 men has provision for 350 days. After 25 days, 50 men died due to an epidemic. The food will last for ___ additional days.",
+    "options": [
+      "425 days",
+      "450 days",
+      "406 days",
+      "407 days"
+    ],
+    "correct": 2,
+    "answer": "406 days",
+    "solution": "After 25 days, food is left for 250 men for 350 - 25 = 325 days.\nThat food = 250 × 325 man-days.\nMen remaining = 250 - 50 = 200.\nDays = 250 × 325/200 = 406.25, about 406 days.",
+    "exam": "MTS - 20 July 2022 - Shift 1"
+  },
+  {
+    "id": 85,
+    "question": "Work can be completed by N men in 15 days. 5 men leave work after 3 days. The remaining work was completed in 18 days. What is the value of N?",
+    "options": [
+      "18",
+      "21",
+      "15",
+      "12"
+    ],
+    "correct": 2,
+    "answer": "15",
+    "solution": "Let the number of men be N.\nN × 15 = N × 3 + (N - 5) × 18\n15N = 3N + 18N - 90\n15N = 21N - 90\n6N = 90, N = 15.",
+    "exam": "MTS - 20 July 2022 - Shift 2"
+  },
+  {
+    "id": 86,
+    "question": "A work could be completed in 100 days by some workers. Due to the absence of 16 workers, the work was completed in 108 days. Find the original number of workers.",
+    "options": [
+      "204",
+      "254",
+      "226",
+      "216"
+    ],
+    "correct": 3,
+    "answer": "216",
+    "solution": "Let the original number of men be x.\nx × 100 = (x - 16) × 108\n100x = 108x - 1728\n8x = 1728\nx = 216.",
+    "exam": "MTS - 20 July 2022 - Shift 3"
+  },
+  {
+    "id": 87,
+    "question": "10 horses can graze a field in 14 days, and 10 sheep take 28 days to graze the same field. How many days will 5 horses and 10 sheep take to graze the same field?",
+    "options": [
+      "28",
+      "10",
+      "14",
+      "20"
+    ],
+    "correct": 2,
+    "answer": "14",
+    "solution": "10 horses × 14 days = 10 sheep × 28 days, so a horse eats twice a sheep.\nTake horse = 2 units/day, sheep = 1 unit/day.\nTotal = 10 × 2 × 14 = 280 units.\nGiven group: 5 horses + 10 sheep = 10 + 10 = 20 units/day.\nTime = 280/20 = 14 days.",
+    "exam": "MTS - 25 July 2022 - Shift 1"
+  },
+  {
+    "id": 88,
+    "question": "22 boys, working together, can complete a work in 10 days, whereas 25 boys and 12 girls take 8 days to complete the same work. In how many days can only 6 girls, working together, complete the same work?",
+    "options": [
+      "170",
+      "177",
+      "175",
+      "176"
+    ],
+    "correct": 3,
+    "answer": "176",
+    "solution": "22B × 10 = (25B + 12G) × 8\n220B = 200B + 96G, so 20B = 96G and B/G = 24/5.\nTake B = 24, G = 5.\nTotal work = 22 × 24 × 10 = 5280.\n6 girls do 6 × 5 = 30 per day.\nTime = 5280/30 = 176 days.",
+    "exam": "MTS - 25 July 2022 - Shift 1"
+  },
+  {
+    "id": 89,
+    "question": "Rakshanth is twice as good as a tradesman as Verma and together they finish a piece of work in 19 days. In how many days will Verma alone finish the work?",
+    "options": [
+      "38 days",
+      "57 days",
+      "76 days",
+      "50 days"
+    ],
+    "correct": 1,
+    "answer": "57 days",
+    "solution": "Rakshanth is twice as good, so if Verma does 1 unit/day, Rakshanth does 2.\nTogether 3 units/day for 19 days: total = 57 units.\nVerma alone needs 57/1 = 57 days.",
+    "exam": "NTPC - 11 April 2021 - Shift 1"
+  },
+  {
+    "id": 90,
+    "question": "S and T can finish a work in 50 days. They worked together for 20 days and then left. How much of the work is left?",
+    "options": [
+      "3/5",
+      "1/3",
+      "1/2",
+      "2/5"
+    ],
+    "correct": 0,
+    "answer": "3/5",
+    "solution": "S and T together do 1/50 of the work per day.\nIn 20 days they do 20/50 = 2/5.\nWork left = 1 - 2/5 = 3/5.",
+    "exam": "NTPC - 30 March 2021 - Shift 2"
+  },
+  {
+    "id": 91,
+    "question": "P can do a work in 10 days. Q can do the same work in 15 days. If they work together for 5 days, how much of the work will they complete?",
+    "options": [
+      "1/2",
+      "2/3",
+      "1/3",
+      "5/6"
+    ],
+    "correct": 3,
+    "answer": "5/6",
+    "solution": "P's rate = 1/10, Q's rate = 1/15 per day.\nTogether: 1/10 + 1/15 = 3/30 + 2/30 = 1/6 per day.\nIn 5 days: 5 × 1/6 = 5/6 of the work.",
+    "exam": "NTPC - 30 March 2021 - Shift 2"
+  },
+  {
+    "id": 92,
+    "question": "X can finish 25% of the work in a day. Y can do 12.5% of the same work in a day. In how many days, will both of them finish the work together?",
+    "options": [
+      "2.67 days",
+      "2.33 days",
+      "3.53 days",
+      "3.67 days"
+    ],
+    "correct": 0,
+    "answer": "2.67 days",
+    "solution": "X does 25% and Y does 12.5% per day.\nTogether: 37.5% = 3/8 of the work per day.\nTime = 8/3 = 2.67 days.",
+    "exam": "NTPC - 31 March 2021 - Shift 2"
+  },
+  {
+    "id": 93,
+    "question": "B is thrice as efficient as A and C is 0.75 times as efficient as A. What is the ratio of the number of days taken by A, B, and C when they work individually?",
+    "options": [
+      "4 : 1 : 3",
+      "3 : 1 : 4",
+      "2 : 3 : 1",
+      "5 : 1 : 2"
+    ],
+    "correct": 1,
+    "answer": "3 : 1 : 4",
+    "solution": "Let A's efficiency be 1; then B = 3 and C = 0.75.\nDays are inversely proportional to efficiency: 1 : 1/3 : 1/0.75 = 1 : 1/3 : 4/3.\nMultiply by 3: 3 : 1 : 4.",
+    "exam": "NTPC - 16 April 2021 - Shift 1"
+  },
+  {
+    "id": 94,
+    "question": "Atul can do a piece of work in 18 days, and Aaravya is 50% more efficient than Atul. How much more time does Atul take than Aaravya to do the same piece of work?",
+    "options": [
+      "12 days",
+      "6 days",
+      "18 days",
+      "10 days"
+    ],
+    "correct": 1,
+    "answer": "6 days",
+    "solution": "Aaravya is 1.5 times as efficient as Atul.\nAaravya's time = 18/1.5 = 12 days.\nAtul takes 18 - 12 = 6 days more.",
+    "exam": "NTPC - 16 April 2021 - Shift 1"
+  },
+  {
+    "id": 95,
+    "question": "Arun and Amit can do a piece of work in 9 days and 12 days respectively. If they work for alternate days and Amit starts the work first, then in how many days 35/36 parts of the whole work will be completed?",
+    "options": [
+      "10 days",
+      "12 days",
+      "5 days",
+      "8 days"
+    ],
+    "correct": 0,
+    "answer": "10 days",
+    "solution": "Total work = LCM(9, 12) = 36 units; Arun does 4, Amit does 3 units/day.\nEach 2-day pair (Amit then Arun) gives 7 units.\n35/36 of the work = 35 units.\n35/7 = 5 pairs, i.e. 10 days.",
+    "exam": "NTPC - 12 April 2021 - Shift 1"
+  },
+  {
+    "id": 96,
+    "question": "12 men and 16 women together can complete a work in 4 days. It takes 80 days for one man alone to complete the same work, then how many days would be required for one woman alone to complete the same work?",
+    "options": [
+      "160",
+      "150",
+      "130",
+      "175"
+    ],
+    "correct": 0,
+    "answer": "160",
+    "solution": "One man does 1/80 of the work per day, so 12 men do 12/80 = 3/20 per day.\nAll of them together do 1/4 per day.\n16 women do 1/4 - 3/20 = 2/20 = 1/10 per day.\nOne woman does 1/160 per day, so she needs 160 days.",
+    "exam": "NTPC - 12 April 2021 - Shift 1"
+  },
+  {
+    "id": 97,
+    "question": "A certain number of men agreed to do a work in 20 days. 5 men did not come to work. Others completed the work in 40 days. Find the number of men who had agreed to do the work originally.",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correct": 1,
+    "answer": "10",
+    "solution": "Let the original number of men be M; the work equals M × 20 man-days.\nWith M - 5 men it took 40 days: (M - 5) × 40 = 20M.\n40M - 200 = 20M, so 20M = 200.\nM = 10.",
+    "exam": "NTPC - 9 April 2021 - Shift 1"
+  },
+  {
+    "id": 98,
+    "question": "A works thrice as fast as B. If B can complete a work in 280 days independently, then find the number of days A and B can finish the work together.",
+    "options": [
+      "64",
+      "66",
+      "68",
+      "70"
+    ],
+    "correct": 3,
+    "answer": "70",
+    "solution": "B alone needs 280 days; A is three times as fast, so A needs 280/3 days.\nCombined rate = 1/280 + 3/280 = 4/280 = 1/70.\nTogether they need 70 days.",
+    "exam": "UP SI - 17 Nov 2021 - Shift 1"
+  },
+  {
+    "id": 99,
+    "question": "A can finish a work in 134 days and B can do the same work in 201 days. Working together, they will complete the same work in how many days?",
+    "options": [
+      "74.4",
+      "76.4",
+      "78.4",
+      "80.4"
+    ],
+    "correct": 3,
+    "answer": "80.4",
+    "solution": "Time together = (134 × 201)/(134 + 201).\n= 26934/335.\n= 80.4 days.",
+    "exam": "UP SI - 29 Nov 2021 - Shift 2"
+  },
+  {
+    "id": 100,
+    "question": "A can do a piece of work in 98 days, B can do it in 147 days, and C can do the same work alone in 196 days. On the first day, A worked alone, on the second day B and C worked together, on the third day A and C worked together. If they repeat this cycle, then in how many days can the total work be completed?",
+    "options": [
+      "80 1/3",
+      "84 1/3",
+      "82 1/3",
+      "86 1/3"
+    ],
+    "correct": 0,
+    "answer": "80 1/3",
+    "solution": "Total work = LCM(98, 147, 196) = 588 units; A = 6, B = 4, C = 3 units/day.\nDay 1: A = 6; day 2: B + C = 7; day 3: A + C = 9; one 3-day cycle = 22 units.\n26 cycles (78 days) give 572 units, leaving 16.\nDay 79: A does 6 (10 left); day 80: B + C do 7 (3 left).\nDay 81: A + C do 9 units/day, so 3 units take 1/3 day.\nTotal = 80 1/3 days.",
+    "exam": "UP SI - 25 Nov 2021 - Shift 3"
+  },
+  {
+    "id": 101,
+    "question": "Fifteen persons working 12 hours a day earn Rs. 18,000 per week. How many rupees will 18 persons working 9 hours a day earn per week?",
+    "options": [
+      "Rs.16,020",
+      "Rs.12,600",
+      "Rs.12,060",
+      "Rs.16,200"
+    ],
+    "correct": 3,
+    "answer": "Rs.16,200",
+    "solution": "Earnings are proportional to persons × hours per day (days per week are the same).\nW1/(M1×H1) = W2/(M2×H2)\n18000/(15×12) = W2/(18×9)\nW2 = 18000 × 162 / 180 = 100 × 162\nW2 = Rs. 16,200",
+    "exam": "CHSL - 1 July 2024 - Shift 4"
+  },
+  {
+    "id": 102,
+    "question": "A and B undertake a project worth ₹36,000. A alone can do the work in 25 days. They worked together for 5 days. For the next five days, B worked alone. After that, substituted B and completed the remaining work in 5 days. The share of A in the earnings is:",
+    "options": [
+      "Rs. 14,400",
+      "Rs. 21,400",
+      "Rs.14,600",
+      "Rs.21,600"
+    ],
+    "correct": 0,
+    "answer": "Rs. 14,400",
+    "solution": "A worked 5 days with B and 5 more days alone at the end: 10 days in total; B also worked 10 days.\nWork by A in 10 days = 10/25 = 2/5 of the job.\nWork by B = 1 - 2/5 = 3/5 of the job.\nEarnings are shared in the ratio of work done, 2 : 3.\nA's share = 2/5 × 36000 = Rs. 14,400",
+    "exam": "CPO - 04 Oct 2023 - Shift 1"
+  },
+  {
+    "id": 103,
+    "question": "Tripti can construct a divider alone in 4 days while Rajan can construct it alone in 3 days. If they construct it together and get a payment of Rs. 14000, then what is Tripti's share?",
+    "options": [
+      "Rs.8000",
+      "Rs.7000",
+      "Rs.5000",
+      "Rs.6000"
+    ],
+    "correct": 3,
+    "answer": "Rs.6000",
+    "solution": "Take total work = LCM(4, 3) = 12 units.\nTripti's efficiency = 12/4 = 3 units/day; Rajan's = 12/3 = 4 units/day.\nPayment is shared in the ratio of efficiencies, 3 : 4.\nTripti's share = 14000 × 3/7 = Rs. 6000",
+    "exam": "MTS - 03 May 2023 - Shift 2"
+  },
+  {
+    "id": 104,
+    "question": "A can complete 3/4th of the work in 9 days, and B can complete 2/5th of the work in 12 days. With the help of C, all three together complete the whole work in 60/11 days and earn Rs. 330. If money is shared in the ratio of work done, then find the difference in the share of C and the share of A.",
+    "options": [
+      "Rs.40",
+      "Rs.30",
+      "Rs.70",
+      "Rs.60"
+    ],
+    "correct": 1,
+    "answer": "Rs.30",
+    "solution": "A alone: 9 × 4/3 = 12 days; B alone: 12 × 5/2 = 30 days.\nTake total work = 60 units. A = 60/12 = 5 units/day, B = 60/30 = 2 units/day.\nA + B + C = 60 ÷ (60/11) = 11 units/day, so C = 11 - 7 = 4 units/day.\nRs. 330 is split 5 : 2 : 4, so 1 part = 330/11 = Rs. 30.\nC - A = (4 - 5) parts, a difference of 1 part = Rs. 30",
+    "exam": "GD Con - 31 Jan 2023 - Shift 3"
+  },
+  {
+    "id": 105,
+    "question": "P and Q completed a work together and were paid Rs 1080 and Rs 1440, respectively. If P can do the entire work in 20 days, how many days did they take to complete the work together?",
+    "options": [
+      "6 3/7",
+      "8 4/7",
+      "8 3/7",
+      "6 4/7"
+    ],
+    "correct": 1,
+    "answer": "8 4/7",
+    "solution": "Payment ratio P : Q = 1080 : 1440 = 3 : 4, which equals the ratio of their efficiencies.\nLet P = 3 units/day and Q = 4 units/day.\nTotal work = 20 × 3 = 60 units.\nTogether they do 7 units/day.\nTime = 60/7 = 8 4/7 days",
+    "exam": "CGL - 20 April 2022 - Shift 2"
+  },
+  {
+    "id": 106,
+    "question": "A, B and C can do work in 8, 10, and 12 days respectively. After completing the work together, they received Rs. 5,550. What is the share of B (in Rs) in the amount received?",
+    "options": [
+      "1,800",
+      "1,696",
+      "1,500",
+      "1,850"
+    ],
+    "correct": 0,
+    "answer": "1,800",
+    "solution": "Efficiency is the reciprocal of time: 1/8 : 1/10 : 1/12.\nMultiply by 120: 15 : 12 : 10 (sum 37).\nB's share = 5550 × 12/37 = 150 × 12\nB's share = Rs. 1,800",
+    "exam": "CGL - 12 April 2022 - Shift 1"
+  },
+  {
+    "id": 107,
+    "question": "A and B can complete a work in 10 days and 15 days, respectively. They got a total of Rs. 1,250 for that work. What will be B's share?",
+    "options": [
+      "Rs. 400",
+      "Rs. 500",
+      "Rs. 600",
+      "Rs. 200"
+    ],
+    "correct": 1,
+    "answer": "Rs. 500",
+    "solution": "Take total work = LCM(10, 15) = 30 units.\nA = 30/10 = 3 units/day, B = 30/15 = 2 units/day.\nMoney is shared 3 : 2.\nB's share = 1250 × 2/5 = Rs. 500",
+    "exam": "CPO - 9 Nov 2022 - Shift 3"
+  },
+  {
+    "id": 108,
+    "question": "K1 can do a piece of work alone in 4 days, K2 can do the same work alone in 8 days, while K3 can do it alone in 32 days. They work together and complete the work, and receive a total of ₹3900 as payment for doing the work. What is the share of the person who received the maximum amount?",
+    "options": [
+      "₹1,200",
+      "₹2,400",
+      "₹2,000",
+      "₹1600"
+    ],
+    "correct": 1,
+    "answer": "₹2,400",
+    "solution": "Take total work = 32 units.\nK1 = 32/4 = 8, K2 = 32/8 = 4, K3 = 32/32 = 1 unit/day (sum 13).\nThe largest share goes to K1, the most efficient.\nK1's share = 3900 × 8/13 = 300 × 8 = ₹2,400",
+    "exam": "MTS - 15 July 2022 - Shift 3"
+  },
+  {
+    "id": 109,
+    "question": "P can do a piece of work alone in 16 days, Q can do the same work alone in 24 days, while R can do it alone in 48 days. They work together and complete the work, and receive a total of ₹744 as payment for doing the work. What is the share of the person who received the smallest amount?",
+    "options": [
+      "₹132",
+      "₹112",
+      "₹118",
+      "₹124"
+    ],
+    "correct": 3,
+    "answer": "₹124",
+    "solution": "Take total work = LCM(16, 24, 48) = 48 units.\nP = 3, Q = 2, R = 1 unit/day; shares are 3x, 2x, x.\n3x + 2x + x = 744, so 6x = 744 and x = 124.\nThe smallest share (R) = ₹124",
+    "exam": "MTS - 18 July 2022 - Shift 2"
+  },
+  {
+    "id": 110,
+    "question": "A, B, and C together can complete a work in 10 days. A and B together can do the same work in 12 days. If A, B, and C received ₹9,000 for doing the work together, then what was the share of C from the above amount?",
+    "options": [
+      "₹3,000",
+      "₹3,750",
+      "₹1,500",
+      "₹2,250"
+    ],
+    "correct": 2,
+    "answer": "₹1,500",
+    "solution": "Take total work = 60 units.\nA + B + C = 60/10 = 6 units/day; A + B = 60/12 = 5 units/day.\nC = 6 - 5 = 1 unit/day.\nC's share = 9000 × 1/6 = ₹1,500",
+    "exam": "MTS - 21 July 2022 - Shift 3"
+  },
+  {
+    "id": 111,
+    "question": "A alone can complete a piece of work in 18 days and B alone can complete the same work in 24 days. A and B undertook the work for Rs. 22500. They took the help of C and completed the work in 8 days. How much is to be paid to A?",
+    "options": [
+      "Rs. 5192",
+      "Rs. 10000",
+      "Rs. 9000",
+      "Rs. 7500"
+    ],
+    "correct": 1,
+    "answer": "Rs. 10000",
+    "solution": "Take total work = LCM(18, 24, 8) = 72 units.\nA = 72/18 = 4 units/day, B = 72/24 = 3 units/day, A + B + C = 72/8 = 9 units/day.\nAll three work the same 8 days, so money is shared in the ratio of efficiency.\nA's share = 22500 × 4/9 = Rs. 10000",
+    "exam": "GD Con - 10 Dec 2021 - Shift 1"
+  },
+  {
+    "id": 112,
+    "question": "A, B and C completes a work in 5 days, 6 days and 8 days, respectively. If they work together and get ₹2,950 for the work, how much amount does B get?",
+    "options": [
+      "₹1200",
+      "₹1000",
+      "₹1150",
+      "₹1050"
+    ],
+    "correct": 1,
+    "answer": "₹1000",
+    "solution": "Take total work = LCM(5, 6, 8) = 120 units.\nA = 24, B = 20, C = 15 units/day (sum 59).\nB's share = 2950 × 20/59 = 50 × 20\nB's share = ₹1000",
+    "exam": "GD Con - 22 Nov 2021 - Shift 1"
+  },
+  {
+    "id": 113,
+    "question": "Mayank, Deepak and Pawan, each of them working alone can complete a work in 5, 10 and 15 days respectively. If all three of them work together to complete a work and earn Rs. 12,000, what will be Deepak's share of the earnings?",
+    "options": [
+      "Rs. 2000",
+      "Rs. 6000",
+      "Rs. 3272",
+      "Rs. 3000"
+    ],
+    "correct": 2,
+    "answer": "Rs. 3272",
+    "solution": "Take total work = LCM(5, 10, 15) = 30 units.\nMayank = 6, Deepak = 3, Pawan = 2 units/day (sum 11).\nDeepak's share = 12000 × 3/11 = 3272.7...\nNearest option: Rs. 3272",
+    "exam": "NTPC - 16 April 2021 - Shift 1"
+  },
+  {
+    "id": 114,
+    "question": "Rs.1092 is divided among 2 men, 6 women and 8 boys so that the shares of a man, a woman, and a boy are in the ratio 3: 2: 1. Then, how much does a man get? (In Rs.)",
+    "options": [
+      "126",
+      "120",
+      "122",
+      "124"
+    ],
+    "correct": 0,
+    "answer": "126",
+    "solution": "Let a man, a woman and a boy get 3x, 2x and x.\nTotal = 2 × 3x + 6 × 2x + 8 × x = 26x.\n26x = 1092, so x = 42.\nA man gets 3 × 42 = Rs. 126",
+    "exam": "UP SI - 22 Nov 2021 - Shift 2"
+  },
+  {
+    "id": 115,
+    "question": "Rs. 1144 is divided among 2 men, 6 women, and 8 boys so that the share of a man, a woman and a boy are in the ratio 3: 2: 1. Then, how much does a man get? (In Rs.)",
+    "options": [
+      "132",
+      "102",
+      "122",
+      "112"
+    ],
+    "correct": 0,
+    "answer": "132",
+    "solution": "Let a man, a woman and a boy get 3x, 2x and x.\nTotal = 2 × 3x + 6 × 2x + 8 × x = 26x.\n26x = 1144, so x = 44.\nA man gets 3 × 44 = Rs. 132",
+    "exam": "UP SI - 14 Nov 2021 - Shift 1"
+  },
+  {
+    "id": 116,
+    "question": "A and B can complete a piece of work in 15 days and 10 days respectively. They got a contract to complete the work for Rs. 35000. The share of A (in Rs.) in the contracted money will be:",
+    "options": [
+      "14000",
+      "15000",
+      "7000",
+      "21000"
+    ],
+    "correct": 0,
+    "answer": "14000",
+    "solution": "Take total work = LCM(15, 10) = 30 units.\nA = 30/15 = 2, B = 30/10 = 3 units/day.\nMoney is shared 2 : 3.\nA's share = 35000 × 2/5 = Rs. 14,000",
+    "exam": "CHSL - 8 July 2019 - Shift 1"
+  },
+  {
+    "id": 117,
+    "question": "A and B can complete a piece of work in 15 days and 10 days respectively. They got a contract to complete the work for Rs.75000. The share of A (in Rs.) in the contracted money will be:",
+    "options": [
+      "45,000",
+      "40,000",
+      "30,000",
+      "35,000"
+    ],
+    "correct": 2,
+    "answer": "30,000",
+    "solution": "Take total work = LCM(15, 10) = 30 units.\nA = 2, B = 3 units/day.\nMoney is shared 2 : 3.\nA's share = 75000 × 2/5 = Rs. 30,000",
+    "exam": "CHSL - 8 July 2019 - Shift 3"
+  },
+  {
+    "id": 118,
+    "question": "A, B and C working alone can do a piece of work in 15, 30, 75 days respectively. They work together and get Rs 1615 for completing the work. What is the difference in shares of A and C?",
+    "options": [
+      "Rs 760",
+      "Rs 620",
+      "Rs 680",
+      "Rs 540"
+    ],
+    "correct": 0,
+    "answer": "Rs 760",
+    "solution": "Take total work = LCM(15, 30, 75) = 150 units.\nA = 10, B = 5, C = 2 units/day (sum 17).\n1 part = 1615/17 = 95.\nA = 10 × 95 = 950; C = 2 × 95 = 190.\nDifference = 950 - 190 = Rs. 760",
+    "exam": "MTS - 5 Aug 2019 - Shift 1"
+  },
+  {
+    "id": 119,
+    "question": "Arjun and Anurag complete a job in 6 days and 7 days respectively. They worked together and earned a total of Rs. 780. Find Arjun's share in this amount. (in Rs.)",
+    "options": [
+      "560",
+      "490",
+      "350",
+      "420"
+    ],
+    "correct": 3,
+    "answer": "420",
+    "solution": "Time ratio Arjun : Anurag = 6 : 7, so efficiency ratio = 7 : 6.\nMoney is shared 7 : 6 (sum 13).\nArjun's share = 780 × 7/13 = 60 × 7 = Rs. 420",
+    "exam": "ALP - 14 Aug 2018 - Shift 2"
+  },
+  {
+    "id": 120,
+    "question": "A and B can complete a piece of work in 10 days and 15 days respectively. B starts the work and is joined by A after 5 days. If they earn a total of ₹ 60, what are their individual shares?",
+    "options": [
+      "₹24,₹36",
+      "₹30,₹30",
+      "₹20,₹40",
+      "₹25,₹35"
+    ],
+    "correct": 0,
+    "answer": "₹24,₹36",
+    "solution": "Take total work = LCM(10, 15) = 30 units; A = 3, B = 2 units/day.\nB alone for 5 days does 10 units; 20 units remain.\nTogether (5 units/day) they finish it in 20/5 = 4 days.\nWork by A = 4 × 3 = 12 units; by B = 10 + 4 × 2 = 18 units.\nA = 60 × 12/30 = ₹24; B = 60 × 18/30 = ₹36",
+    "exam": "ALP - 20 Aug 2018 - Shift 3"
   }
 ];
 
-export const mcqQuestions = [
-  {
-    id: 1,
-    question: "A and B do work in 12 days. B and C in 15 days. C and A in 20 days. A alone?",
-    options: ["24 days","20 days","40 days","30 days"],
-    correct: 3,
-    explanation: "2(A+B+C) = 1/12+1/15+1/20 = (5+4+3)/60 = 1/5. A+B+C = 1/10. A = 1/10-1/15 = 1/30. A = 30 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 2,
-    question: "A is 50% as efficient as B. C does half of A+B combined output. C alone does work in 40 days. A, B, C together?",
-    options: ["17 and 1/7 days","15 days","20 days","13 and 1/3 days"],
-    correct: 3,
-    explanation: "B rate = r. A = 0.5r. C = (A+B)/2 = 0.75r. C = 40 days: 0.75r = 1/40, r = 1/30. A = 1/60, B = 1/30, C = 1/40. Sum = (2+4+3)/120 = 3/40. Time = 40/3 = 13 and 1/3 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 3,
-    question: "12 men start a work taking 18 days. After 6 days, 4 men left. How many more days for the remaining men?",
-    options: ["15 days","12 days","20 days","18 days"],
-    correct: 3,
-    explanation: "Total = 216 man-days. Done = 72. Remaining = 144. 8 men: 144/8 = 18 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 4,
-    question: "A does work in 15 days, B in 20 days. After 4 days together, fraction left?",
-    options: ["1/4","1/10","7/15","8/15"],
-    correct: 3,
-    explanation: "Rate = 7/60. In 4 days = 7/15. Remaining = 8/15.",
-    difficulty: "Hard"
-  },
-  {
-    id: 5,
-    question: "P works 12 days at 8 hrs/day. Q works 8 days at 10 hrs/day. Together at 8 hrs/day?",
-    options: ["480/88 days","5 days","6 days","60/11 days"],
-    correct: 3,
-    explanation: "P = 96 hrs total. Q = 80 hrs. Combined/hr = 11/480. At 8 hrs/day = 11/60/day. Time = 60/11 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 6,
-    question: "A and B do work in 15 and 10 days. After 2 days together, B leaves. A finishes rest. Total days?",
-    options: ["8 days","10 days","15 days","12 days"],
-    correct: 3,
-    explanation: "2 days: (1/15+1/10)x2 = 1/3. Remaining = 2/3. A: (2/3)/(1/15) = 10 more. Total = 12.",
-    difficulty: "Hard"
-  },
-  {
-    id: 7,
-    question: "Tank fills in 8 hours normally, 10 hours with a leak. Leak alone empties in?",
-    options: ["20 hours","30 hours","50 hours","40 hours"],
-    correct: 3,
-    explanation: "Leak = 1/8 - 1/10 = 1/40. Leak empties in 40 hours.",
-    difficulty: "Hard"
-  },
-  {
-    id: 8,
-    question: "Two pipes fill tank in 24 and 32 min. Both opened; when should pipe B be closed to fill in 18 min total?",
-    options: ["6 min","12 min","10 min","8 min"],
-    correct: 3,
-    explanation: "A runs 18 min. B runs t min. 18/24 + t/32 = 1. 3/4 + t/32 = 1. t = 8 min.",
-    difficulty: "Hard"
-  },
-  {
-    id: 9,
-    question: "Contractor hired 100 men for 40-day job. 100 more joined after 35 days, finished on time. Without extras, delay?",
-    options: ["6 days","8 days","7 days","5 days"],
-    correct: 3,
-    explanation: "Work = 100x35 + 200x5 = 4500 man-days. Without extra: 4500/100 = 45 days. Delay = 5.",
-    difficulty: "Hard"
-  },
-  {
-    id: 10,
-    question: "10 men in 10 days, 12 women in 10 days. 15 men and 6 women together?",
-    options: ["4 days","8 days","6 days","5 days"],
-    correct: 3,
-    explanation: "1M = 1/100, 1W = 1/120. 15M+6W = 15/100+6/120 = 3/20+1/20 = 1/5. Time = 5 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 11,
-    question: "Two taps fill cistern in 12 and 15 min. Waste pipe empties it. All open: fills in 20 min. Waste pipe alone empties in?",
-    options: ["8 min","15 min","12 min","10 min"],
-    correct: 3,
-    explanation: "1/w = 1/12+1/15-1/20 = (5+4-3)/60 = 1/10. w = 10 min.",
-    difficulty: "Hard"
-  },
-  {
-    id: 12,
-    question: "A is thrice as good as B. A takes 60 days less than B. A does it in?",
-    options: ["20 days","40 days","15 days","30 days"],
-    correct: 3,
-    explanation: "A = x, B = 3x. 3x - x = 60. x = 30.",
-    difficulty: "Hard"
-  },
-  {
-    id: 13,
-    question: "Garrison of 500 men, provisions for 27 days. After 3 days, 300 join. Provisions last how many more days?",
-    options: ["18 days","12 days","16 days","15 days"],
-    correct: 3,
-    explanation: "Remaining provisions = 12000 man-days. 800 men: 12000/800 = 15 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 14,
-    question: "3 men or 4 women build a wall in 43 days. 7 men and 5 women?",
-    options: ["20 days","16 days","18 days","12 days"],
-    correct: 3,
-    explanation: "3m = 4w. 7m = 28w/3. 7m+5w = 43w/3. Rate of 4w = 1/43. Rate of 43w/3 = (43/3)/(4x43) = 1/12. Time = 12 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 15,
-    question: "A does 4/5 of work in 20 days, calls B. They finish rest in 3 days. B alone?",
-    options: ["35 days","42 days","40 days","37.5 days"],
-    correct: 3,
-    explanation: "A full = 25 days. (1/25+1/B)x3 = 1/5. 1/B = 2/75. B = 37.5 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 16,
-    question: "A and B work in 9 and 12 days. Alternating, A starting. When done?",
-    options: ["10 days","11 days","10 and 1/3 days","10 and 1/4 days"],
-    correct: 3,
-    explanation: "LCM = 36. A = 4, B = 3. 2-day cycle: 7. 5 cycles (10 days): 35. Day 11 (A): need 1 unit, A does 4/day: 1/4 day. Total = 10 and 1/4.",
-    difficulty: "Hard"
-  },
-  {
-    id: 17,
-    question: "A works 2x as fast as B. B alone in 12 days. Together?",
-    options: ["10 days","6 days","8 days","4 days"],
-    correct: 3,
-    explanation: "A = 6 days. Together = (6x12)/18 = 4 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 18,
-    question: "A alone: 4 hours. B+C: 3 hours. A+C: 2 hours. B alone?",
-    options: ["10 hours","8 hours","15 hours","12 hours"],
-    correct: 3,
-    explanation: "C = 1/2-1/4 = 1/4. B = 1/3-1/4 = 1/12. B = 12 hours.",
-    difficulty: "Hard"
-  },
-  {
-    id: 19,
-    question: "Man and boy together: 40 days. Efficiency ratio 3:1. Boy alone?",
-    options: ["80 days","100 days","120 days","160 days"],
-    correct: 3,
-    explanation: "3x + x = 1/40. x = 1/160. Boy = 160 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 20,
-    question: "20 men do work in 24 days. After 6 days, 4 more join. How many more days?",
-    options: ["15 days","18 days","12 days","14 days"],
-    correct: 0,
-    explanation: "Total = 480. Done = 120. Remaining = 360. 24 men: 360/24 = 15 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 21,
-    question: "A finishes in 18 days. B does it in half the time. Together per day?",
-    options: ["1/4","1/6","1/9","2/9"],
-    correct: 1,
-    explanation: "A = 18, B = 9. Together = 1/18+1/9 = 1/6.",
-    difficulty: "Hard"
-  },
-  {
-    id: 22,
-    question: "Machine A: 50 items in 5 hrs. Machine B: 80 in 4 hrs. Together in 10 hrs?",
-    options: ["200","300","250","100"],
-    correct: 1,
-    explanation: "A = 10/hr, B = 20/hr. Together = 30/hr. In 10 hrs = 300.",
-    difficulty: "Hard"
-  },
-  {
-    id: 23,
-    question: "A takes 10 days less than B. Together: 12 days. B alone?",
-    options: ["20 days","30 days","25 days","35 days"],
-    correct: 1,
-    explanation: "B = x, A = x-10. (2x-10)x12 = x(x-10). x^2-34x+120 = 0. x = 30.",
-    difficulty: "Hard"
-  },
-  {
-    id: 24,
-    question: "A in 6 days, B in 8 days. For Rs. 3200, with C's help done in 3 days. C's share?",
-    options: ["Rs. 200","Rs. 400","Rs. 300","Rs. 500"],
-    correct: 1,
-    explanation: "A: 1/2. B: 3/8. C: 1/8. Share = 3200/8 = Rs. 400.",
-    difficulty: "Hard"
-  },
-  {
-    id: 25,
-    question: "A does work in 25 days. After 5 days B joins. Finished in 10 more days. B alone?",
-    options: ["25 days","50 days","37.5 days","20 days"],
-    correct: 0,
-    explanation: "A works 15 days: 15/25 = 3/5. B works 10 days: 2/5. B full = 25 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 26,
-    question: "Pipe A fills in 20 hrs, B in 30 hrs, C empties in 36 hrs. All open, time to fill 2/3 of tank?",
-    options: ["12 hours","14 hours","15 hours","16 hours"],
-    correct: 0,
-    explanation: "LCM(20,30,36) = 180. Rates: 9+6-5 = 10/hr. 2/3 of 180 = 120. Time = 12 hrs.",
-    difficulty: "Hard"
-  },
-  {
-    id: 27,
-    question: "A, B, C do work in 10, 12, 15 days. A starts 2 days, then A+B 3 days, then all. Total days?",
-    options: ["5 days","7 days","6 days","8 days"],
-    correct: 2,
-    explanation: "LCM = 60. A=6, B=5, C=4. Phase 1: 12. Phase 2: 33. Sum=45. Remaining=15. All=15/day: 1 day. Total=6.",
-    difficulty: "Hard"
-  },
-  {
-    id: 28,
-    question: "Two men undertake task for Rs. 2400. First: 8 days. Second: 12 days. With third they finish in 4 days. Third's share?",
-    options: ["Rs. 200","Rs. 300","Rs. 400","Rs. 500"],
-    correct: 2,
-    explanation: "Man1: 1/2. Man2: 1/3. Man3: 1/6. Share = 2400/6 = Rs. 400.",
-    difficulty: "Hard"
-  },
-  {
-    id: 29,
-    question: "Two pipes fill tank in 100/9 min together. One takes 5 min more than the other. Slower pipe alone?",
-    options: ["20 min","25 min","30 min","15 min"],
-    correct: 1,
-    explanation: "Faster = x, slower = x+5. 1/x+1/(x+5) = 9/100. Solving: x = 20. Slower = 25 min.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 30,
-    question: "Two pipes fill tank together in 6 hours. Larger fills 5 hours faster than smaller alone. Smaller alone?",
-    options: ["10 hours","12 hours","15 hours","20 hours"],
-    correct: 2,
-    explanation: "Smaller = x, larger = x-5. 1/x+1/(x-5) = 1/6. x^2-17x+30 = 0. (x-15)(x-2) = 0. x = 15.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 31,
-    question: "Two pipes fill in 20 and 24 min. Waste pipe empties 3 gal/min. All three fill in 15 min. Tank capacity?",
-    options: ["60 gal","100 gal","120 gal","180 gal"],
-    correct: 2,
-    explanation: "C/20+C/24-3 = C/15. C(1/20+1/24-1/15) = 3. C(6+5-8)/120 = 3. C = 120 gallons.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 32,
-    question: "A, B, C earn Rs. 300/day. A+C = 2B. B+C = 3A. C's earning?",
-    options: ["Rs. 75","Rs. 100","Rs. 125","Rs. 150"],
-    correct: 2,
-    explanation: "A+C = 2B, so 3B = 300, B = 100. B+C = 3A. A+C = 200. A = (100+C)/3. Solving: C = 125.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 33,
-    question: "A does half as much as B in 3/4 of the time. Together: 18 days. B alone?",
-    options: ["30 days","35 days","40 days","45 days"],
-    correct: 0,
-    explanation: "A rate = 2B_rate/3. Combined: 5/(3b) = 1/18. b = 30.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 34,
-    question: "A and B together: 12 days. A at 2x speed, B at 1/2 speed: 9 days. B alone?",
-    options: ["36 days","24 days","18 days","27 days"],
-    correct: 3,
-    explanation: "a+b = 1/12. 2a+b/2 = 1/9. Solving: 3b/2 = 1/18. b = 1/27. B = 27 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 35,
-    question: "A and B alternate days, A starting. A: 6 days, B: 8 days. When done?",
-    options: ["6 and 3/4 days","7 days","6 and 3/8 days","7 and 1/4 days"],
-    correct: 0,
-    explanation: "LCM = 24. A = 4, B = 3. Cycle: 7. 3 cycles (6 days): 21. Day 7 (A): needs 3, does 4/day: 3/4 day. Total = 6 and 3/4.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 36,
-    question: "P and Q do work in 15 and 45 days. Start together, P leaves 5 days before completion. Total days?",
-    options: ["12 days","14 days","15 days","10 days"],
-    correct: 2,
-    explanation: "P works (d-5), Q works d days. (d-5)/15+d/45 = 1. 3(d-5)+d = 45. 4d = 60. d = 15.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 37,
-    question: "x men do work in x days. y men take?",
-    options: ["x^2/y days","y^2/x days","x/y^2 days","xy days"],
-    correct: 0,
-    explanation: "Total = x^2 man-days. y men: x^2/y days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 38,
-    question: "Taps A, B, C fill tank in 12, 15, 20 hours. A always on. B and C alternate hourly (B first). Time to fill?",
-    options: ["6 hours","7 hours","5 hours","8 hours"],
-    correct: 1,
-    explanation: "LCM = 60. A=5, B=4, C=3. Hr1: A+B=9. Hr2: A+C=8. 2-hr cycle: 17. 3 cycles (6 hrs): 51. Hr 7: A+B=9. Total=60. Done in 7 hrs.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 39,
-    question: "Father does job as fast as two sons together. Sons: 3 and 6 hours. Father?",
-    options: ["1 hour","2 hours","3 hours","4 hours"],
-    correct: 1,
-    explanation: "Sons together = 1/3+1/6 = 1/2. Father = same = 1/2. Father: 2 hours.",
-    difficulty: "Hard"
-  },
-  {
-    id: 40,
-    question: "16 men complete work in 12 days. 24 children in 18 days. 12 men and 8 children work 8 days, then 3 more children join. More days to finish?",
-    options: ["2 days","4 days","6 days","8 days"],
-    correct: 1,
-    explanation: "1M = 1/192, 1C = 1/432. 12M+8C rate = 35/432. In 8 days: 35/54. Remaining: 19/54. New rate (12M+11C) = 19/216. Time = (19/54)/(19/216) = 4.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 41,
-    question: "A and B together: 12 days. A alone: 20 days. If B works half day daily, how many days for A and B?",
-    options: ["12 days","15 days","18 days","20 days"],
-    correct: 1,
-    explanation: "B = 1/12-1/20 = 1/30. B half-day = 1/60. A+B(half) = 1/20+1/60 = 4/60 = 1/15. Time = 15 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 42,
-    question: "10 men at 8 hrs/day finish in 12 days. Men needed for 8 days at 10 hrs/day?",
-    options: ["8","12","15","9"],
-    correct: 1,
-    explanation: "10x12x8 = Mx8x10. M = 960/80 = 12.",
-    difficulty: "Hard"
-  },
-  {
-    id: 43,
-    question: "Pipe A fills in 5 hrs, B in 8 hrs, C drains in 20 hrs. All open 2 hrs, then C closed. More time to fill?",
-    options: ["50/13 hours","40/13 hours","18/13 hours","2 hours"],
-    correct: 2,
-    explanation: "LCM = 40. A=8, B=5, C=-2. Phase 1: 11x2=22. Remaining=18. A+B=13. Time=18/13 hrs.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 44,
-    question: "A working alone: 8 hrs more than together. B alone: 18 hrs more than together. Together?",
-    options: ["10 hours","12 hours","15 hours","8 hours"],
-    correct: 1,
-    explanation: "Together = t. A = t+8, B = t+18. 1/(t+8)+1/(t+18) = 1/t. Solving: t^2 = 144. t = 12.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 45,
-    question: "X, Y, Z do task in 8, 12, 16 days. Take turns (X, Y, Z, repeat). Work done on which day?",
-    options: ["Day 10","Day 11","Day 12","Day 13"],
-    correct: 1,
-    explanation: "LCM = 48. X=6, Y=4, Z=3. 3-day cycle: 13. 3 cycles (9 days): 39. Day 10 (X): 45. Day 11 (Y): needs 3, Y does 4. Done on day 11.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 46,
-    question: "A fills 1/5 of tank per hr. B fills 1/3 of remaining. C fills 2/7 of remaining. Fraction empty after 3 hours?",
-    options: ["4/21","8/21","8/35","17/35"],
-    correct: 1,
-    explanation: "After A: empty=4/5. B fills (1/3)(4/5)=4/15, empty=8/15. C fills (2/7)(8/15)=16/105, empty=8/15-16/105=40/105=8/21.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 47,
-    question: "45 men work 16 days total. After 6 days, 30 more join. More days needed?",
-    options: ["4 days","5 days","6 days","8 days"],
-    correct: 2,
-    explanation: "Total = 720. Done = 270. Remaining = 450. 75 men: 6 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 48,
-    question: "A, B, C together in 10 days. Rates 1:2:3. C alone?",
-    options: ["10 days","15 days","20 days","30 days"],
-    correct: 2,
-    explanation: "6x = 1/10. C = 3x = 3/60 = 1/20. C = 20 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 49,
-    question: "Pipe fills in 12 hrs. Leak makes it 16 hrs. Leak empties half tank in?",
-    options: ["12 hours","18 hours","24 hours","36 hours"],
-    correct: 2,
-    explanation: "Leak = 1/12-1/16 = 1/48. Full tank: 48 hrs. Half: 24 hrs.",
-    difficulty: "Hard"
-  },
-  {
-    id: 50,
-    question: "8 children + 12 men finish in 9 days. 1 child = 1/2 man. 12 men alone?",
-    options: ["8 days","12 days","15 days","9 days"],
-    correct: 1,
-    explanation: "8 children = 4 men. Total = 16 men in 9 days = 144 man-days. 12 men: 12 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 51,
-    question: "Builder builds wall in 30 days. Assistant destroys 1/3 of builder's daily output. Wall done in?",
-    options: ["35 days","40 days","45 days","50 days"],
-    correct: 2,
-    explanation: "Net = 1/30 - 1/90 = 2/90 = 1/45. Time = 45 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 52,
-    question: "Man, woman, boy together: 3 days. Man alone: 6 days. Boy alone: 18 days. Woman alone?",
-    options: ["9 days","12 days","15 days","8 days"],
-    correct: 0,
-    explanation: "1/w = 1/3-1/6-1/18 = (6-3-1)/18 = 2/18 = 1/9. Woman = 9 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 53,
-    question: "Cistern leaks empty in 8 hrs. Tap adds 6 litres/hr. Now empties in 12 hrs. Capacity?",
-    options: ["100 litres","120 litres","144 litres","150 litres"],
-    correct: 2,
-    explanation: "C/8-6 = C/12. C/8-C/12 = 6. C/24 = 6. C = 144.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 54,
-    question: "3 pipes fill cistern in 6 hrs. After 2 hrs C closed. A and B fill rest in 7 hrs. C alone?",
-    options: ["10 hours","12 hours","14 hours","16 hours"],
-    correct: 2,
-    explanation: "A+B+C = 1/6. In 2 hrs: 1/3. Remaining 2/3 by A+B in 7 hrs: A+B = 2/21. C = 1/6-2/21 = 3/42 = 1/14. C = 14 hrs.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 55,
-    question: "5 men do work in 6 days. 10 women in 5 days. 5 men + 10 women work 2 days, men leave. 10 women finish rest in?",
-    options: ["1 day","2 days","3 days","4 days"],
-    correct: 1,
-    explanation: "5M = 1/6/day (adjusted to 1/10). 10W = 1/5. Together = 3/10. 2 days = 3/5. Remaining = 2/5. 10W at 1/5: 2 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 56,
-    question: "5 women or 8 children do work in 84 days. 10 women and 5 children together?",
-    options: ["28 days","32 days","24 days","36 days"],
-    correct: 1,
-    explanation: "1w = 1/420, 1c = 1/672. 10w+5c = 16/672+5/672 = 21/672 = 1/32. Time = 32 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 57,
-    question: "A does work in 12 days, B in 15 days, C destroys it in 10 days. All three working, time to complete?",
-    options: ["60 days","30 days","20 days","Never"],
-    correct: 2,
-    explanation: "Net = 1/12+1/15-1/10 = (5+4-6)/60 = 3/60 = 1/20. Time = 20 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 58,
-    question: "Anil: 5 days. Sunil: 6 days. Sanjay: 10 days. Anil works 2 days, Sunil 3 days. Sanjay finishes rest in?",
-    options: ["2 days","1 day","3 days","1.5 days"],
-    correct: 1,
-    explanation: "Anil: 2/5. Sunil: 1/2. Total = 9/10. Remaining = 1/10. Sanjay = 1/10/day. Time = 1 day.",
-    difficulty: "Hard"
-  },
-  {
-    id: 59,
-    question: "A can complete task in 20 days. Every 5th day A rests. Total calendar days?",
-    options: ["24 days","25 days","23 days","22 days"],
-    correct: 0,
-    explanation: "4 working days per 5-day cycle: 1/5 work per cycle. 5 cycles (25 calendar days) but last rest day unneeded: work done on day 24. Total = 24.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 60,
-    question: "6 men do work in 12 days. 8 women in 18 days. 1 man : 1 woman efficiency ratio?",
-    options: ["2:1","3:2","4:3","3:1"],
-    correct: 0,
-    explanation: "1M = 1/72/day. 1W = 1/144/day. Ratio = 2:1.",
-    difficulty: "Hard"
-  },
-  {
-    id: 61,
-    question: "Workers planned to finish in 20 days. 10 absent, rest did it in 24 days. Original group size?",
-    options: ["40","50","60","30"],
-    correct: 2,
-    explanation: "n x 20 = (n-10) x 24. 4n = 240. n = 60.",
-    difficulty: "Hard"
-  },
-  {
-    id: 62,
-    question: "A and B work for Rs. 5700. A: 10 days, B: 15 days. With C they finish in 5 days. C's share?",
-    options: ["Rs. 700","Rs. 950","Rs. 1500","Rs. 500"],
-    correct: 1,
-    explanation: "A: 5/10 = 1/2. B: 5/15 = 1/3. C: 1-1/2-1/3 = 1/6. Share = 5700/6 = Rs. 950.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 63,
-    question: "A alone: 35 days. B is 40% more efficient. B alone?",
-    options: ["20 days","22 days","25 days","28 days"],
-    correct: 2,
-    explanation: "B time = 35/1.4 = 25 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 64,
-    question: "20 men do work in 15 days at 8 hrs/day. Days for 25 men at 10 hrs/day?",
-    options: ["8.4 days","9 days","9.6 days","10 days"],
-    correct: 2,
-    explanation: "20x15x8 = 25xDx10. D = 2400/250 = 9.6.",
-    difficulty: "Hard"
-  },
-  {
-    id: 65,
-    question: "Contractor: 25 labourers, 40-day plan. After 20 days, 25 more joined, finished 5 days early. Without extras, delay beyond 40?",
-    options: ["5 days","10 days","4 days","8 days"],
-    correct: 1,
-    explanation: "Work = 25x20 + 50x15 = 1250. Without extra: 1250/25 = 50 days. Delay = 10.",
-    difficulty: "Hard"
-  },
-  {
-    id: 66,
-    question: "A does 1/10 work/day, B does 1/15. Alternating (A first), total days?",
-    options: ["12 days","11 days","13 days","10 days"],
-    correct: 0,
-    explanation: "LCM = 30. A=3, B=2. 2-day cycle: 5. 6 cycles = 30 = 12 days.",
-    difficulty: "Hard"
-  },
-  {
-    id: 67,
-    question: "Pipe fills in 15 hrs. Another in 20 hrs. Third empties in 25 hrs. All open 5 hrs: fraction filled?",
-    options: ["23/60","11/30","7/20","1/3"],
-    correct: 0,
-    explanation: "Net = (20+15-12)/300 = 23/300 per hr. In 5 hrs = 23/60.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 68,
-    question: "Planned 60 days with 60 men. After 40 days only 2/5 done. Extra men needed to finish on time?",
-    options: ["60","80","90","120"],
-    correct: 3,
-    explanation: "60 men x 40 days = 2400 man-days for 2/5. Total = 6000. Remaining 3600 in 20 days = 180 men. Extra = 120.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 69,
-    question: "Two workers together: 24 days. A at 2x speed, B at 1/3 speed: 18 days. A alone (normal)?",
-    options: ["40 days","48 days","36 days","30 days"],
-    correct: 0,
-    explanation: "a+b = 1/24. 2a+b/3 = 1/18. Solving: 5a/3 = 1/24. a = 1/40. A = 40 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 70,
-    question: "3 inlets fill in 4, 8, 12 hrs. Outlet empties in 6 hrs. All open, time to fill?",
-    options: ["24/5 hours","3 hours","6 hours","24/7 hours"],
-    correct: 3,
-    explanation: "LCM = 24. Inlets: 6+3+2 = 11. Outlet: -4. Net = 7. Time = 24/7 hrs.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 71,
-    question: "Taps A (30 min), B (20 min) fill. C (40 min) empties. All open 10 min, C closed. More time to fill?",
-    options: ["3 min","4 min","5 min","6 min"],
-    correct: 2,
-    explanation: "LCM = 120. A=4, B=6, C=-3. All: 7/min. 10 min = 70. Remaining = 50. A+B = 10/min. Time = 5 min.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 72,
-    question: "A on day 1, B day 2, alternating. A: 36 days, B: 12 days. Total days?",
-    options: ["16 days","18 days","14 days","15 days"],
-    correct: 1,
-    explanation: "LCM = 36. A=1, B=3. 2-day cycle: 4. 8 cycles (16 days): 32. Day 17 (A): 33. Day 18 (B): 36. Done in 18.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 73,
-    question: "P, Q, R type 216 pages in 4 hrs. R-Q = Q-P. 5R = 7P. P's hourly rate?",
-    options: ["15","18","21","12"],
-    correct: 0,
-    explanation: "Total = 54/hr. 2Q = P+R, 3Q = 54, Q = 18. P+R = 36. 5R = 7P: R = 7P/5. 12P/5 = 36. P = 15.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 74,
-    question: "A: 6 days, B: 8 days. For Rs. 6400, with C done in 3 days. C's share?",
-    options: ["Rs. 600","Rs. 800","Rs. 1000","Rs. 1200"],
-    correct: 1,
-    explanation: "A: 1/2. B: 3/8. C: 1/8. Share = 6400/8 = Rs. 800.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 75,
-    question: "Garrison of 200 men, provisions 45 days. After 15 days, 60 leave. More days?",
-    options: ["30 days","40 days","300/7 days","50 days"],
-    correct: 2,
-    explanation: "Total = 9000. Used = 3000. Remaining = 6000. 140 men: 6000/140 = 300/7 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 76,
-    question: "A does work in 10, B in 20. Together 5 days. Fraction done?",
-    options: ["1/2","3/4","2/3","5/6"],
-    correct: 1,
-    explanation: "Rate = 3/20. 5 days = 3/4.",
-    difficulty: "Hard"
-  },
-  {
-    id: 77,
-    question: "Efficiency of A is 2x B. Together in 14 days. A starts alone 7 days, B takes over. B needs how many more days?",
-    options: ["21 days","28 days","14 days","35 days"],
-    correct: 1,
-    explanation: "3r = 1/14. A = 1/21, B = 1/42. A does 7/21 = 1/3. Remaining 2/3. B: (2/3)x42 = 28 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 78,
-    question: "A builds 1/12 per day. B destroys 1/8 per day. A worked 6 days alone. Both start. How many days to destroy the built wall?",
-    options: ["6 days","8 days","12 days","24 days"],
-    correct: 2,
-    explanation: "A built 6/12 = 1/2. Net destruction = 1/8-1/12 = 1/24 per day. Time = (1/2)/(1/24) = 12 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 79,
-    question: "A can do work in 36 days. B assists on every 3rd day only. Work finishes in 27 days. B alone?",
-    options: ["81 days","108 days","54 days","36 days"],
-    correct: 3,
-    explanation: "A works 27 days: 27/36 = 3/4. B works 9 days: 1/4. B rate = 1/36. B alone = 36 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 80,
-    question: "A at 80% of B's efficiency. B at 75% of C's. C does work in 12 days. A and B together?",
-    options: ["80/9 days","9 days","10 days","8 days"],
-    correct: 0,
-    explanation: "C = 1/12. B = 3/48 = 1/16. A = 4/80 = 1/20. A+B = 9/80. Time = 80/9 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 81,
-    question: "Two pipes fill cistern in 20 and 30 min. Both opened, first turned off after t min, fills 10 min later. Find t.",
-    options: ["8 min","10 min","12 min","15 min"],
-    correct: 0,
-    explanation: "t/20+(t+10)/30 = 1. 3t+2t+20 = 60. 5t = 40. t = 8.",
-    difficulty: "Hard"
-  },
-  {
-    id: 82,
-    question: "A: 20 days, B: 30 days. Together 5 days, A leaves. B+C (40 days alone) join after 3 more days of B alone. B+C finish rest in?",
-    options: ["58/7 days","10 days","8 days","12 days"],
-    correct: 0,
-    explanation: "LCM(20,30,40)=120. A=6,B=4,C=3. Phase 1(A+B,5d):50. Phase 2(B,3d):12. Done=62. Remaining=58. B+C=7/day. Time=58/7.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 83,
-    question: "A, B, C work at 4, 7, 5 pages/hr in shifts (A hr1, B hr2, C hr3, repeat). Hours to type 96 pages?",
-    options: ["15 hours","16 hours","17 hours","18 hours"],
-    correct: 3,
-    explanation: "3-hr cycle: 16 pages. 96/16 = 6 cycles = 18 hours.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 84,
-    question: "A and B work for Rs. 2400. A: 8 days, B: 12 days. With C finished in 4 days. C's share?",
-    options: ["Rs. 200","Rs. 300","Rs. 400","Rs. 500"],
-    correct: 2,
-    explanation: "A: 1/2. B: 1/3. C: 1/6. Share = 2400/6 = Rs. 400.",
-    difficulty: "Hard"
-  },
-  {
-    id: 85,
-    question: "12 men or 15 women do work in 14 days. 7 men and 5 women?",
-    options: ["12 days","14 days","16 days","168/11 days"],
-    correct: 3,
-    explanation: "A+B+C = 200/day. A+C = 120/day. B+C = 130/day. B = 200-120 = 80. A = 200-130 = 70. C = 200-80-70 = 50.",
-    difficulty: "Hard"
-  },
-  {
-    id: 86,
-    question: "A and B together: 12 days. A at double speed, B at half speed: 9 days. A alone (normal)?",
-    options: ["36 days","24 days","108/5 days","20 days"],
-    correct: 2,
-    explanation: "a+b = 1/12. 2a+b/2 = 1/9. Multiply eq2 by 2: 4a+b = 2/9. Subtract eq1: 3a = 2/9-1/12 = 5/36. a = 5/108. A = 108/5 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 87,
-    question: "A does work in 10 days, B in 20 days. They work 5 days together. Work left?",
-    options: ["1/2","1/4","2/5","3/10"],
-    correct: 1,
-    explanation: "Rate = 3/20. 5 days = 3/4. Remaining = 1/4.",
-    difficulty: "Hard"
-  },
-  {
-    id: 88,
-    question: "A pipe fills in x hrs, another empties in y hrs. Fill:empty rate ratio = 3:2. Together fill in 15 hrs. x = ?",
-    options: ["5 hours","10 hours","6 hours","9 hours"],
-    correct: 0,
-    explanation: "y/x = 3/2, y = 3x/2. Net = 1/x-2/(3x) = 1/(3x) = 1/15. x = 5.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 89,
-    question: "A and B do work in 45 and 40 days. Start together, A leaves after some days. B finishes rest in 23 days. A left after?",
-    options: ["9 days","11 days","7 days","12 days"],
-    correct: 0,
-    explanation: "d(17/360) + 23/40 = 1. 17d/360 = 17/40. d = 9.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 90,
-    question: "A fills 1/4 tank per hour. B fills 1/3 of remaining. After A then B each work 1 hour, fraction filled?",
-    options: ["1/2","7/12","1/4","5/12"],
-    correct: 0,
-    explanation: "After A: 1/4 filled. B fills 1/3 of 3/4 = 1/4. Total = 1/2.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 91,
-    question: "A works on project 10 days: 40% done. B joins, together they finish rest in 10 more days. Together from start?",
-    options: ["50/3 days","15 days","16 and 2/3 days","18 days"],
-    correct: 0,
-    explanation: "A = 4%/day. A+B do 60% in 10 days = 6%/day. B = 2%. Together from start: 6%/day. 100/6 = 50/3 days.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 92,
-    question: "Pipe can fill tank in 'x' hours and another empties in 'y' hours. x = 5, y = 15. Net time to fill?",
-    options: ["7.5 hours","10 hours","15/2 hours","6 hours"],
-    correct: 0,
-    explanation: "Net = 1/5-1/15 = 2/15. Time = 15/2 = 7.5 hours.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 93,
-    question: "20 men do work in 10 days. After 5 days, work is only 1/3 done (behind schedule). Extra men needed to finish on time?",
-    options: ["10","20","8","15"],
-    correct: 0,
-    explanation: "A rate = 1/3 per 5 days by 20 men = 100 effective man-days for 1/3. Total = 300 man-days. Remaining 2/3 = 200 man-days in 5 days needs 40 men. Extra = 40 - 20 = 20.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 94,
-    question: "A does work in 10 days. B does it in 15 days. They work together for 3 days then both leave. Fraction remaining?",
-    options: ["1/2","3/10","7/10","2/5"],
-    correct: 0,
-    explanation: "Rate = 1/10+1/15 = 1/6. 3 days = 1/2. Remaining = 1/2.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 95,
-    question: "X does work in 40 days. Works 8 days. Y finishes in 16 days. Together from start?",
-    options: ["40/3 days","12 days","15 days","10 days"],
-    correct: 0,
-    explanation: "X: 1/5 in 8 days. Y does 4/5 in 16 = Y full 20 days. Together = 800/60 = 40/3.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 96,
-    question: "A does 3/5 of work in 9 days, calls B. They finish rest in 4 days. B alone?",
-    options: ["20 days","24 days","30 days","36 days"],
-    correct: 2,
-    explanation: "A full = 15 days. (1/15+1/B)x4 = 2/5. 1/B = 1/10-1/15 = 1/30. B = 30.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 97,
-    question: "A alone: 6 days. B alone: 8 days. They work alternately, A starting. When complete?",
-    options: ["6 and 3/4 days","7 days","6 and 3/8 days","7 and 1/4 days"],
-    correct: 0,
-    explanation: "LCM = 24. A=4,B=3. 2-day cycle:7. 3 cycles (6d):21. Day 7 (A): need 3, does 4/day: 3/4 day. Total = 6 and 3/4.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 98,
-    question: "A, B, C earn Rs. 300/day total. A+C earn twice B. B+C earn thrice A. Find C.",
-    options: ["Rs. 75","Rs. 100","Rs. 125","Rs. 150"],
-    correct: 2,
-    explanation: "A+C = 2B: 3B = 300, B = 100. A+C = 200. B+C = 3A: (100+C)/3 = A. Solving: C = 125.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 99,
-    question: "P and Q do work in 15 and 45 days. Start together. P leaves 5 days early. Total days?",
-    options: ["12 days","14 days","15 days","10 days"],
-    correct: 2,
-    explanation: "(d-5)/15+d/45 = 1. 3(d-5)+d = 45. 4d = 60. d = 15.",
-    difficulty: "Very Hard"
-  },
-  {
-    id: 100,
-    question: "A works alone: 8 hrs more than together. B alone: 18 hrs more. Together?",
-    options: ["10 hours","12 hours","15 hours","8 hours"],
-    correct: 1,
-    explanation: "t^2 = (t+8-t)(t+18-t) = 8x18 = 144. t = 12 hours.",
-    difficulty: "Very Hard"
-  }
-];
+export const easyMcqQuestions = [];
+
+export const mcqQuestions = [];
