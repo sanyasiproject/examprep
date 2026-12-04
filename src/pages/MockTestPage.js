@@ -5,6 +5,10 @@ import { netScore, formatMarks, showScore, loadMarking, saveMarking } from '../u
 import { subjects } from '../data/subjects';
 import { ALL_TOPIC_IDS } from '../data/topicLoaders';
 import { useTopicData } from '../utils/useTopicData';
+import {
+  DIFFICULTIES, matchesFilters, filterOptions, slowestQuestions,
+  saveActiveQuestions, saveActiveState, loadActiveTest, clearActiveTest,
+} from '../utils/mockTest';
 import { renderQuestion } from '../components/PracticeQuestions';
 import '../components/PracticeQuestions.css';
 import './TopicPage.css';
@@ -62,13 +66,17 @@ function MockTestPage() {
   const [answers, setAnswers] = useState({});
   const [timeLeft, setTimeLeft] = useState(0);
   const [currentQ, setCurrentQ] = useState(0);
-  const [startTime, setStartTime] = useState(null);
   const [timeTaken, setTimeTaken] = useState(0);
   const [posMark, setPosMark] = useState(() => loadMarking().pos);
   const [negMark, setNegMark] = useState(() => loadMarking().neg);
   const [marked, setMarked] = useState(new Set());
   const [visited, setVisited] = useState(new Set([0]));
   const [paperTitle, setPaperTitle] = useState('');
+  const [filters, setFilters] = useState({ difficulty: 'all', exam: 'all', year: 'all' });
+  const [qTimes, setQTimes] = useState({});
+  const [activeTest, setActiveTest] = useState(loadActiveTest);
+  const timeLeftRef = useRef(0);
+  const currentQRef = useRef(0);
   const [searchParams] = useSearchParams();
   const paperParam = searchParams.get('paper');
   const negParam = Number(searchParams.get('neg'));
@@ -77,7 +85,9 @@ function MockTestPage() {
 
   const submitTest = useCallback(() => {
     clearInterval(timerRef.current);
-    const elapsed = Math.floor((Date.now() - startTime) / 1000);
+    const elapsed = Math.max(0, timerMinutes * 60 - timeLeftRef.current);
+    clearActiveTest();
+    setActiveTest(null);
     setTimeTaken(elapsed);
     setPhase('result');
 
@@ -120,12 +130,15 @@ function MockTestPage() {
         localStorage.setItem('examprep_wrong_answers', JSON.stringify(merged));
       } catch {}
     }
-  }, [startTime, questions, answers, posMark, negMark, paperTitle]);
+  }, [timerMinutes, questions, answers, posMark, negMark, paperTitle]);
 
   useEffect(() => {
     if (phase !== 'test') return;
     timerRef.current = setInterval(() => {
+      const q = currentQRef.current;
+      setQTimes(prev => ({ ...prev, [q]: (prev[q] || 0) + 1 }));
       setTimeLeft(prev => {
+        timeLeftRef.current = prev - 1;
         if (prev <= 1) {
           submitTest();
           return 0;
@@ -183,19 +196,17 @@ function MockTestPage() {
   const startTest = () => {
     if (selectedTopics.length === 0) return;
 
-    let pool = [];
-    selectedTopics.forEach(topicId => {
-      pool.push(...topicPool(topicDataMap[topicId], topicId));
-    });
-
-    const shuffled = shuffle(pool).slice(0, questionCount);
+    const shuffled = shuffle(filteredPool).slice(0, questionCount);
+    if (shuffled.length === 0) return;
+    saveActiveQuestions(shuffled);
+    setQTimes({});
+    timeLeftRef.current = timerMinutes * 60;
     setQuestions(shuffled);
     setAnswers({});
     setMarked(new Set());
     setVisited(new Set([0]));
     setCurrentQ(0);
     setTimeLeft(timerMinutes * 60);
-    setStartTime(Date.now());
     setPhase('test');
   };
 
@@ -210,16 +221,61 @@ function MockTestPage() {
     setPaperTitle(paperParam);
     setPosMark(POSITIVE_OPTIONS.includes(posParam) ? posParam : 1);
     setNegMark(NEGATIVE_OPTIONS.includes(negParam) ? negParam : 0);
-    setQuestions(shuffle(pool));
+    const paperQs = shuffle(pool);
+    saveActiveQuestions(paperQs);
+    setQTimes({});
+    timeLeftRef.current = minutes * 60;
+    setQuestions(paperQs);
     setAnswers({});
     setMarked(new Set());
     setVisited(new Set([0]));
     setCurrentQ(0);
     setTimerMinutes(minutes);
     setTimeLeft(minutes * 60);
-    setStartTime(Date.now());
     setPhase('test');
   }, [paperParam, posParam, negParam, loading, phase, paperTitle, topicDataMap]);
+
+  // Pool for the selected topics, and after the difficulty / exam / year filters
+  const topicPoolAll = useMemo(
+    () => selectedTopics.flatMap(id => topicPool(topicDataMap[id], id)),
+    [selectedTopics, topicDataMap]
+  );
+  const filteredPool = useMemo(() => topicPoolAll.filter(q => matchesFilters(q, filters)), [topicPoolAll, filters]);
+  const options = useMemo(() => filterOptions(topicPoolAll), [topicPoolAll]);
+
+  useEffect(() => { currentQRef.current = currentQ; }, [currentQ]);
+
+  // Autosave the running test so it can be resumed after a refresh or leaving the page
+  useEffect(() => {
+    if (phase !== 'test') return;
+    saveActiveState({
+      answers, marked: [...marked], visited: [...visited], qTimes, currentQ, timeLeft,
+      timerMinutes, posMark, negMark, paperTitle,
+    });
+  }, [phase, answers, marked, visited, qTimes, currentQ, timeLeft, timerMinutes, posMark, negMark, paperTitle]);
+
+  const resumeTest = () => {
+    const t = loadActiveTest();
+    if (!t) { setActiveTest(null); return; }
+    setQuestions(t.questions);
+    setAnswers(t.answers || {});
+    setMarked(new Set(t.marked || []));
+    setVisited(new Set(t.visited || [0]));
+    setQTimes(t.qTimes || {});
+    setCurrentQ(t.currentQ || 0);
+    setTimerMinutes(t.timerMinutes);
+    setPosMark(t.posMark);
+    setNegMark(t.negMark);
+    setPaperTitle(t.paperTitle || '');
+    timeLeftRef.current = t.timeLeft;
+    setTimeLeft(t.timeLeft);
+    setPhase('test');
+  };
+
+  const discardTest = () => {
+    clearActiveTest();
+    setActiveTest(null);
+  };
 
   // Every question shown at least once counts as visited
   useEffect(() => {
@@ -264,9 +320,9 @@ function MockTestPage() {
   };
 
   if (phase === 'setup') {
-    const maxQ = selectedTopics.reduce((sum, id) => {
-      return sum + topicCount(topicDataMap[id]);
-    }, 0);
+    const maxQ = filteredPool.length;
+    const startCount = Math.min(questionCount, maxQ || questionCount);
+    const setFilter = (key, value) => setFilters(prev => ({ ...prev, [key]: value }));
 
     return (
       <div className="mock-test-page">
@@ -275,6 +331,21 @@ function MockTestPage() {
           <h1>Mock Test</h1>
           <p className="tp-subtitle">{loading ? 'Loading topics…' : 'Configure your test and start practicing'}</p>
         </div>
+
+        {activeTest && (
+          <div className="mt-resume-banner">
+            <div>
+              <strong>{activeTest.paperTitle || 'Unfinished test'}</strong>
+              <span className="mt-resume-meta">
+                {Object.keys(activeTest.answers || {}).length}/{activeTest.questions.length} answered · {formatTime(activeTest.timeLeft)} left
+              </span>
+            </div>
+            <div className="mt-resume-actions">
+              <button className="mt-start-btn mt-resume-btn" onClick={resumeTest}>Resume</button>
+              <button className="mt-clear-btn" onClick={discardTest}>Discard</button>
+            </div>
+          </div>
+        )}
 
         <div className="mt-setup-section">
           <div className="mt-setup-label">
@@ -320,7 +391,37 @@ function MockTestPage() {
             ))}
           </div>
           {selectedTopics.length > 0 && (
-            <p className="mt-pool-info">{maxQ} questions available from selected topics</p>
+            <p className="mt-pool-info">{maxQ} questions available from selected topics{maxQ !== topicPoolAll.length ? ' and filters' : ''}</p>
+          )}
+        </div>
+
+        <div className="mt-setup-section">
+          <div className="mt-setup-label">Filters</div>
+          <div className="pq-fields">
+            <label className="pq-field">
+              <span className="pq-field-label">Difficulty</span>
+              <select className="pq-select" value={filters.difficulty} onChange={e => setFilter('difficulty', e.target.value)}>
+                <option value="all">All levels</option>
+                {DIFFICULTIES.map(d => <option key={d} value={d}>{d}</option>)}
+              </select>
+            </label>
+            <label className="pq-field">
+              <span className="pq-field-label">Exam</span>
+              <select className="pq-select" value={filters.exam} onChange={e => setFilter('exam', e.target.value)} disabled={!options.exams.length}>
+                <option value="all">All exams</option>
+                {options.exams.map(x => <option key={x} value={x}>{x}</option>)}
+              </select>
+            </label>
+            <label className="pq-field">
+              <span className="pq-field-label">Year</span>
+              <select className="pq-select" value={filters.year} onChange={e => setFilter('year', e.target.value)} disabled={!options.years.length}>
+                <option value="all">All years</option>
+                {options.years.map(y => <option key={y} value={y}>{y}</option>)}
+              </select>
+            </label>
+          </div>
+          {(filters.exam !== 'all' || filters.year !== 'all') && (
+            <p className="mt-pool-info">Exam and year filters use past-exam questions only.</p>
           )}
         </div>
 
@@ -417,7 +518,7 @@ function MockTestPage() {
           onClick={startTest}
           disabled={selectedTopics.length === 0}
         >
-          Start Test ({questionCount} questions, {timerMinutes} min, +{posMark}{negMark > 0 ? ` / −${negMark}` : ''})
+          Start Test ({startCount} questions, {timerMinutes} min, +{posMark}{negMark > 0 ? ` / −${negMark}` : ''})
         </button>
       </div>
     );
@@ -581,7 +682,7 @@ function MockTestPage() {
           </div>
           <div className="mt-result-card time">
             <div className="mt-result-value">{formatTime(timeTaken)}</div>
-            <div className="mt-result-label">Time Taken</div>
+            <div className="mt-result-label">Time Taken · {formatTime(Math.round(timeTaken / questions.length))}/Q</div>
           </div>
         </div>
 
@@ -590,6 +691,25 @@ function MockTestPage() {
           {negMark > 0 && <> &nbsp;·&nbsp; {wrong} wrong × {negMark} = <span className="incorrect-text">{formatMarks(-Math.round(wrong * negMark * 100) / 100)}</span></>}
           {' '}&nbsp;→&nbsp; <strong>{showScore(netScore(correct, wrong, posMark, negMark))} {netScore(correct, wrong, posMark, negMark) === 1 ? 'mark' : 'marks'}</strong>
         </p>
+
+        {slowestQuestions(qTimes).length > 0 && (
+          <div className="mt-slowest">
+            <h2>Slowest Questions</h2>
+            <div className="mt-slowest-list">
+              {slowestQuestions(qTimes).map(i => {
+                const st = answers[i] === undefined ? 'skipped' : answers[i] === questions[i].correct ? 'correct' : 'incorrect';
+                return (
+                  <a key={i} href={`#mt-q-${i}`} className={`mt-slowest-item ${st}`}
+                    onClick={e => { e.preventDefault(); document.getElementById(`mt-q-${i}`)?.scrollIntoView({ behavior: 'smooth' }); }}>
+                    <span className="mt-slowest-q">Q{i + 1}</span>
+                    <span className="mt-slowest-time">{formatTime(qTimes[i])}</span>
+                    <span className="mt-slowest-status">{st === 'skipped' ? 'Skipped' : st === 'correct' ? 'Correct' : 'Wrong'}</span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         <div className="mt-topic-breakdown">
           <h2>Topic Breakdown</h2>
@@ -630,7 +750,7 @@ function MockTestPage() {
             let status = isSkipped ? 'skipped' : isCorrect ? 'correct' : 'incorrect';
 
             return (
-              <div key={i} className={`mt-sheet-card ${status}`}>
+              <div key={i} id={`mt-q-${i}`} className={`mt-sheet-card ${status}`}>
                 <div className="mt-sheet-header">
                   <span className="mt-sheet-num">Q{i + 1}</span>
                   <span className="mt-sheet-topic">{getTopicName(q.topicId)}</span>
@@ -643,6 +763,7 @@ function MockTestPage() {
                   <span className={`mt-sheet-status ${status}`}>
                     {isSkipped ? 'Skipped' : isCorrect ? 'Correct' : 'Wrong'}
                   </span>
+                  <span className="mt-sheet-time" title="Time spent">⏱ {formatTime(qTimes[i] || 0)}</span>
                   <span className={`mt-sheet-marks ${status}`}>
                     {formatMarks(isSkipped ? 0 : isCorrect ? posMark : -negMark)}
                   </span>
