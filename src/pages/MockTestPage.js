@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { sittingKey } from '../utils/papers';
+import { netScore, formatMarks, loadMarking, saveMarking } from '../utils/scoring';
 import { subjects } from '../data/subjects';
 import { ALL_TOPIC_IDS } from '../data/topicLoaders';
 import { useTopicData } from '../utils/useTopicData';
@@ -40,10 +41,9 @@ function formatTime(seconds) {
 
 const QUESTION_COUNTS = [10, 20, 30, 50, 75, 100];
 const TIMER_OPTIONS = [5, 10, 15, 20, 30, 45, 60, 90, 120];
+const POSITIVE_OPTIONS = [1, 2, 3, 4];
 const NEGATIVE_OPTIONS = [0, 0.25, 0.5, 1];
 
-// Net marks: +1 per correct, minus the penalty per wrong answer
-const netScore = (correct, wrong, neg) => Math.round((correct - wrong * neg) * 100) / 100;
 
 function MockTestPage() {
   const { data: topicDataMap, loading } = useTopicData(ALL_TOPIC_IDS);
@@ -64,11 +64,15 @@ function MockTestPage() {
   const [currentQ, setCurrentQ] = useState(0);
   const [startTime, setStartTime] = useState(null);
   const [timeTaken, setTimeTaken] = useState(0);
-  const [negMark, setNegMark] = useState(0);
+  const [posMark, setPosMark] = useState(() => loadMarking().pos);
+  const [negMark, setNegMark] = useState(() => loadMarking().neg);
+  const [marked, setMarked] = useState(new Set());
+  const [visited, setVisited] = useState(new Set([0]));
   const [paperTitle, setPaperTitle] = useState('');
   const [searchParams] = useSearchParams();
   const paperParam = searchParams.get('paper');
   const negParam = Number(searchParams.get('neg'));
+  const posParam = Number(searchParams.get('pos'));
   const timerRef = useRef(null);
 
   const submitTest = useCallback(() => {
@@ -89,8 +93,10 @@ function MockTestPage() {
       wrong,
       skipped: questions.length - attempted,
       accuracy: attempted > 0 ? Math.round((correct / attempted) * 100) : 0,
+      posMark,
       negMark,
-      score: netScore(correct, wrong, negMark),
+      score: netScore(correct, wrong, posMark, negMark),
+      maxScore: questions.length * posMark,
       paper: paperTitle || undefined,
       timeTaken: elapsed,
       topics: [...new Set(questions.map(q => q.topicId))],
@@ -114,7 +120,7 @@ function MockTestPage() {
         localStorage.setItem('examprep_wrong_answers', JSON.stringify(merged));
       } catch {}
     }
-  }, [startTime, questions, answers, negMark, paperTitle]);
+  }, [startTime, questions, answers, posMark, negMark, paperTitle]);
 
   useEffect(() => {
     if (phase !== 'test') return;
@@ -130,6 +136,12 @@ function MockTestPage() {
     return () => clearInterval(timerRef.current);
   }, [phase, submitTest]);
 
+  const toggleMarked = useCallback((qIdx) => setMarked(prev => {
+    const next = new Set(prev);
+    if (next.has(qIdx)) next.delete(qIdx); else next.add(qIdx);
+    return next;
+  }), []);
+
   const questionsLen = questions.length;
   const handleKeyDown = useCallback((e) => {
     if (phase !== 'test') return;
@@ -137,6 +149,9 @@ function MockTestPage() {
     if (['a', 'b', 'c', 'd'].includes(key)) {
       e.preventDefault();
       selectAnswer(currentQ, key.charCodeAt(0) - 97);
+    } else if (key === 'm') {
+      e.preventDefault();
+      toggleMarked(currentQ);
     } else if (key === 'arrowleft' || key === 'arrowup') {
       e.preventDefault();
       setCurrentQ(prev => Math.max(0, prev - 1));
@@ -144,7 +159,7 @@ function MockTestPage() {
       e.preventDefault();
       setCurrentQ(prev => Math.min(questionsLen - 1, prev + 1));
     }
-  }, [phase, currentQ, questionsLen]);
+  }, [phase, currentQ, questionsLen, toggleMarked]);
 
   useEffect(() => {
     window.addEventListener('keydown', handleKeyDown);
@@ -176,6 +191,8 @@ function MockTestPage() {
     const shuffled = shuffle(pool).slice(0, questionCount);
     setQuestions(shuffled);
     setAnswers({});
+    setMarked(new Set());
+    setVisited(new Set([0]));
     setCurrentQ(0);
     setTimeLeft(timerMinutes * 60);
     setStartTime(Date.now());
@@ -191,15 +208,31 @@ function MockTestPage() {
     if (pool.length === 0) return;
     const minutes = Math.max(5, pool.length);
     setPaperTitle(paperParam);
+    setPosMark(POSITIVE_OPTIONS.includes(posParam) ? posParam : 1);
     setNegMark(NEGATIVE_OPTIONS.includes(negParam) ? negParam : 0);
     setQuestions(shuffle(pool));
     setAnswers({});
+    setMarked(new Set());
+    setVisited(new Set([0]));
     setCurrentQ(0);
     setTimerMinutes(minutes);
     setTimeLeft(minutes * 60);
     setStartTime(Date.now());
     setPhase('test');
-  }, [paperParam, negParam, loading, phase, paperTitle, topicDataMap]);
+  }, [paperParam, posParam, negParam, loading, phase, paperTitle, topicDataMap]);
+
+  // Every question shown at least once counts as visited
+  useEffect(() => {
+    if (phase === 'test') setVisited(prev => (prev.has(currentQ) ? prev : new Set(prev).add(currentQ)));
+  }, [phase, currentQ]);
+
+  // Palette state for one question, as on the SSC exam screen
+  const qStatus = (i) => {
+    const isAnswered = answers[i] !== undefined;
+    if (marked.has(i)) return isAnswered ? 'answered-marked' : 'marked';
+    if (isAnswered) return 'answered';
+    return visited.has(i) ? 'not-answered' : 'not-visited';
+  };
 
   const selectAnswer = (qIdx, optIdx) => {
     setAnswers(prev => ({ ...prev, [qIdx]: optIdx }));
@@ -350,13 +383,28 @@ function MockTestPage() {
         </div>
 
         <div className="mt-setup-section">
+          <div className="mt-setup-label">Marks per correct answer</div>
+          <div className="mt-option-row">
+            {POSITIVE_OPTIONS.map(p => (
+              <button
+                key={p}
+                className={`mt-option-btn ${posMark === p ? 'selected' : ''}`}
+                onClick={() => { setPosMark(p); saveMarking(p, negMark); }}
+              >
+                +{p}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-setup-section">
           <div className="mt-setup-label">Negative marking (per wrong answer)</div>
           <div className="mt-option-row">
             {NEGATIVE_OPTIONS.map(n => (
               <button
                 key={n}
                 className={`mt-option-btn ${negMark === n ? 'selected' : ''}`}
-                onClick={() => setNegMark(n)}
+                onClick={() => { setNegMark(n); saveMarking(posMark, n); }}
               >
                 {n === 0 ? 'None' : `−${n}`}
               </button>
@@ -369,7 +417,7 @@ function MockTestPage() {
           onClick={startTest}
           disabled={selectedTopics.length === 0}
         >
-          Start Test ({questionCount} questions, {timerMinutes} min)
+          Start Test ({questionCount} questions, {timerMinutes} min, +{posMark}{negMark > 0 ? ` / −${negMark}` : ''})
         </button>
       </div>
     );
@@ -397,16 +445,33 @@ function MockTestPage() {
           </div>
         </div>
 
-        <div className="mt-question-nav">
-          {questions.map((_, i) => (
-            <button
-              key={i}
-              className={`mt-qnav-btn ${i === currentQ ? 'current' : ''} ${answers[i] !== undefined ? 'answered' : ''}`}
-              onClick={() => setCurrentQ(i)}
-            >
-              {i + 1}
-            </button>
-          ))}
+        <div className="mt-palette">
+          <div className="mt-question-nav">
+            {questions.map((_, i) => (
+              <button
+                key={i}
+                className={`mt-qnav-btn ${qStatus(i)} ${i === currentQ ? 'current' : ''}`}
+                onClick={() => setCurrentQ(i)}
+                title={qStatus(i).replace('-', ' ')}
+              >
+                {i + 1}
+              </button>
+            ))}
+          </div>
+          <div className="mt-palette-legend">
+            {[
+              ['answered', 'Answered'],
+              ['not-answered', 'Not answered'],
+              ['not-visited', 'Not visited'],
+              ['marked', 'Marked for review'],
+              ['answered-marked', 'Answered & marked'],
+            ].map(([cls, label]) => (
+              <span key={cls} className="mt-legend-item">
+                <span className={`mt-legend-swatch ${cls}`}>{questions.filter((_, i) => qStatus(i) === cls).length}</span>
+                {label}
+              </span>
+            ))}
+          </div>
         </div>
 
         <div className="mt-question-card">
@@ -432,6 +497,16 @@ function MockTestPage() {
             >
               Previous
             </button>
+            <button
+              className={`mt-mark-btn ${marked.has(currentQ) ? 'on' : ''}`}
+              onClick={() => {
+                const wasMarked = marked.has(currentQ);
+                toggleMarked(currentQ);
+                if (!wasMarked) setCurrentQ(Math.min(questions.length - 1, currentQ + 1));
+              }}
+            >
+              {marked.has(currentQ) ? 'Unmark' : 'Mark for Review & Next'}
+            </button>
             {answers[currentQ] !== undefined && (
               <button
                 className="mt-clear-btn"
@@ -451,6 +526,7 @@ function MockTestPage() {
           <div className="mt-shortcuts-hint">
             <span><kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> select</span>
             <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> navigate</span>
+            <span><kbd>M</kbd> mark for review</span>
           </div>
         </div>
       </div>
@@ -478,14 +554,14 @@ function MockTestPage() {
           <h1>{paperTitle || 'Test Results'}</h1>
           <p className="tp-subtitle">
             {questions.length} questions | {formatTime(timeTaken)} time taken
-            {negMark > 0 && ` | −${negMark} per wrong answer`}
+            {` | +${posMark} per correct`}{negMark > 0 && `, −${negMark} per wrong`}
           </p>
         </div>
 
         <div className="mt-result-summary">
           <div className="mt-result-card score">
-            <div className="mt-result-value">{netScore(correct, wrong, negMark)}/{questions.length}</div>
-            <div className="mt-result-label">{negMark > 0 ? `Score (−${negMark} per wrong)` : 'Score'}</div>
+            <div className="mt-result-value">{netScore(correct, wrong, posMark, negMark)}/{questions.length * posMark}</div>
+            <div className="mt-result-label">Marks (+{posMark}{negMark > 0 ? ` / −${negMark}` : ''})</div>
           </div>
           <div className="mt-result-card accuracy">
             <div className="mt-result-value">{accuracy}%</div>
@@ -509,6 +585,12 @@ function MockTestPage() {
           </div>
         </div>
 
+        <p className="mt-marks-breakdown">
+          {correct} correct × {posMark} = <span className="correct-text">+{correct * posMark}</span>
+          {negMark > 0 && <> &nbsp;·&nbsp; {wrong} wrong × {negMark} = <span className="incorrect-text">{formatMarks(-Math.round(wrong * negMark * 100) / 100)}</span></>}
+          {' '}&nbsp;→&nbsp; <strong>{netScore(correct, wrong, posMark, negMark)} marks</strong>
+        </p>
+
         <div className="mt-topic-breakdown">
           <h2>Topic Breakdown</h2>
           <div className="mt-topic-table">
@@ -519,6 +601,7 @@ function MockTestPage() {
               <span>Wrong</span>
               <span>Skipped</span>
               <span>Accuracy</span>
+              <span>Marks</span>
             </div>
             {Object.entries(topicStats).map(([tid, st]) => {
               const attempted = st.correct + st.wrong;
@@ -531,6 +614,7 @@ function MockTestPage() {
                   <span className="incorrect-text">{st.wrong}</span>
                   <span>{st.unanswered}</span>
                   <span>{acc}%</span>
+                  <span>{netScore(st.correct, st.wrong, posMark, negMark)}/{st.total * posMark}</span>
                 </div>
               );
             })}
@@ -558,6 +642,9 @@ function MockTestPage() {
                   </span>
                   <span className={`mt-sheet-status ${status}`}>
                     {isSkipped ? 'Skipped' : isCorrect ? 'Correct' : 'Wrong'}
+                  </span>
+                  <span className={`mt-sheet-marks ${status}`}>
+                    {formatMarks(isSkipped ? 0 : isCorrect ? posMark : -negMark)}
                   </span>
                 </div>
                 <div className="mcq-question pq-q-text">{renderQuestion(q.question)}</div>

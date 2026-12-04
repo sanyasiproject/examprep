@@ -74,3 +74,9 @@
 
 /* Chips here wrap onto several rows, so they keep their natural width */
 .pp-chips .pq-chip { flex: 0 0 auto; }
+
+.pp-marking {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

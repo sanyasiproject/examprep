@@ -1,0 +1,17 @@
+.mt-trend { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 16px 8px; }
+.mt-trend-head { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px; }
+.mt-trend-head strong { color: var(--text); }
+.mt-trend-plot { position: relative; }
+.mt-trend-plot svg { width: 100%; height: auto; display: block; }
+.mt-trend-grid { stroke: var(--border); stroke-width: 1; }
+.mt-trend-axis { fill: var(--text-dim); font-size: 15px; }
+.mt-trend-line { fill: none; stroke: var(--primary-light, #818cf8); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.mt-trend-dot { fill: var(--primary-light, #818cf8); stroke: var(--bg-card); stroke-width: 2; }
+.mt-trend-hit { fill: transparent; cursor: pointer; }
+.mt-trend-tip {
+  position: absolute; transform: translate(-50%, calc(-100% - 12px)); pointer-events: none; white-space: nowrap;
+  background: var(--bg-section, #1e293b); border: 1px solid var(--border); border-radius: 8px;
+  padding: 6px 10px; font-size: 0.8rem; color: var(--text); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+.mt-trend-tip-sub { color: var(--text-dim); font-size: 0.75rem; margin-top: 2px; }
+.mt-trend-empty { color: var(--text-muted); font-size: 0.9rem; }
