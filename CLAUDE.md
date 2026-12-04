@@ -201,6 +201,9 @@ No routing changes needed — TopicPage handles all topics dynamically.
 - Pool = MCQs + practice questions; wrong practice answers are saved with section `practice`
 - Marking: +1/+2/+3/+4 per correct and None/−0.25/−0.5/−1 per wrong (`src/utils/scoring.js` → `netScore`); history records `posMark`, `negMark`, net `score` and `maxScore`
 - Last marking scheme picked on setup is saved in `examprep_marking` (`loadMarking`/`saveMarking`)
+- Filters on setup: difficulty (Very Hard counts as Hard), exam family and year (past-exam questions only) via `src/utils/mockTest.js`
+- Time per question counted each second the question is on screen; results show it per question, avg per Q and the 5 slowest
+- Running test autosaves to `examprep_active_test` + `examprep_active_test_questions`; setup shows Resume / Discard (timer pauses while away); cleared on submit
 - SSC-style palette: answered / not answered / not visited / marked / answered & marked; Mark for Review & Next button, `M` key
 - Paper mode via `?paper=<sitting>&pos=<marks>&neg=<penalty>` (Papers page defaults to SSC-style +2 / −0.5): 1 minute per question
 
