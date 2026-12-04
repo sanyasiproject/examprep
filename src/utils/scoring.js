@@ -18,3 +18,6 @@ export function loadMarking() {
 export function saveMarking(pos, neg) {
   try { localStorage.setItem(MARKING_KEY, JSON.stringify({ pos, neg })); } catch { /* storage unavailable */ }
 }
+
+// Score for display, with a real minus sign for negatives (e.g. −1.5)
+export const showScore = (n) => (n < 0 ? `−${Math.abs(n)}` : `${n}`);

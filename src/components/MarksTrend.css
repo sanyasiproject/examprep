@@ -13,5 +13,7 @@
   background: var(--bg-section, #1e293b); border: 1px solid var(--border); border-radius: 8px;
   padding: 6px 10px; font-size: 0.8rem; color: var(--text); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
+.mt-trend-tip.right { transform: translate(calc(-100% + 12px), calc(-100% - 12px)); }
+.mt-trend-tip.left { transform: translate(-12px, calc(-100% - 12px)); }
 .mt-trend-tip-sub { color: var(--text-dim); font-size: 0.75rem; margin-top: 2px; }
 .mt-trend-empty { color: var(--text-muted); font-size: 0.9rem; }

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { showScore } from '../utils/scoring';
 import './MarksTrend.css';
 
 const W = 640;
@@ -31,8 +32,8 @@ function MarksTrend({ history }) {
   return (
     <div className="mt-trend">
       <div className="mt-trend-head">
-        <span>Latest <strong>{latest}%</strong></span>
-        <span>Best <strong>{best}%</strong></span>
+        <span>Latest <strong>{showScore(latest)}%</strong></span>
+        <span>Best <strong>{showScore(best)}%</strong></span>
         <span>Last {points.length} tests</span>
       </div>
       <div className="mt-trend-plot">
@@ -40,7 +41,7 @@ function MarksTrend({ history }) {
           {ticks.map(t => (
             <g key={t}>
               <line className="mt-trend-grid" x1={PAD.left} x2={W - PAD.right} y1={y(t)} y2={y(t)} />
-              <text className="mt-trend-axis" x={PAD.left - 8} y={y(t) + 4} textAnchor="end">{Math.round(t)}%</text>
+              <text className="mt-trend-axis" x={PAD.left - 8} y={y(t) + 4} textAnchor="end">{showScore(Math.round(t))}%</text>
             </g>
           ))}
           <path className="mt-trend-line" d={path} />
@@ -55,10 +56,10 @@ function MarksTrend({ history }) {
         </svg>
         {hover !== null && (
           <div
-            className="mt-trend-tip"
+            className={`mt-trend-tip ${x(hover) > W * 0.7 ? 'right' : x(hover) < W * 0.3 ? 'left' : ''}`}
             style={{ left: `${(x(hover) / W) * 100}%`, top: `${(y(marksPct(points[hover])) / H) * 100}%` }}
           >
-            <strong>{marksPct(points[hover])}%</strong> · {points[hover].score}/{points[hover].maxScore} marks
+            <strong>{showScore(marksPct(points[hover]))}%</strong> · {showScore(points[hover].score)}/{points[hover].maxScore} marks
             <div className="mt-trend-tip-sub">
               {points[hover].paper || `${points[hover].totalQ} Qs`} · {fmtDate(points[hover].date)}
             </div>
