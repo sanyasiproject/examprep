@@ -4,6 +4,7 @@ import { subjects } from '../data/subjects';
 import { useTopicData } from '../utils/useTopicData';
 import PracticeStats from '../components/PracticeStats';
 import ProgressBackup from '../components/ProgressBackup';
+import MarksTrend from '../components/MarksTrend';
 import { renderQuestion } from '../components/PracticeQuestions';
 import '../components/PracticeQuestions.css';
 import './TopicPage.css';
@@ -196,6 +197,11 @@ function DashboardPage() {
                 </div>
               </div>
 
+              <div className="db-section">
+                <h2>Marks Trend</h2>
+                <MarksTrend history={history} />
+              </div>
+
               {weakTopics.length > 0 && (
                 <div className="db-section">
                   <h2>Topic Performance</h2>
@@ -236,6 +242,9 @@ function DashboardPage() {
                     </div>
                     <div className="db-history-stats">
                       <span><strong>{h.correct}</strong>/{h.totalQ} correct</span>
+                      {h.score !== undefined && (
+                        <span><strong>{h.score}</strong>/{h.maxScore ?? h.totalQ} marks</span>
+                      )}
                       <span className="db-history-acc">{h.accuracy}%</span>
                       <span>{formatTime(h.timeTaken)}</span>
                     </div>

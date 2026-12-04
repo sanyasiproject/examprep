@@ -199,11 +199,13 @@ No routing changes needed — TopicPage handles all topics dynamically.
 - Export as PDF (window.print with @media print styles, 40px side padding)
 - Auto-saves test history and wrong answers to localStorage
 - Pool = MCQs + practice questions; wrong practice answers are saved with section `practice`
-- Negative marking: None / −0.25 / −0.5 / −1 per wrong; history records `negMark` and net `score`
-- Paper mode via `?paper=` (from the Papers page): 1 minute per question
+- Marking: +1/+2/+3/+4 per correct and None/−0.25/−0.5/−1 per wrong (`src/utils/scoring.js` → `netScore`); history records `posMark`, `negMark`, net `score` and `maxScore`
+- Last marking scheme picked on setup is saved in `examprep_marking` (`loadMarking`/`saveMarking`)
+- SSC-style palette: answered / not answered / not visited / marked / answered & marked; Mark for Review & Next button, `M` key
+- Paper mode via `?paper=<sitting>&pos=<marks>&neg=<penalty>` (Papers page defaults to SSC-style +2 / −0.5): 1 minute per question
 
 ### Dashboard (DashboardPage.js)
-- Overview: tests taken, questions attempted, correct/wrong, avg accuracy, avg time, topic performance bars
+- Overview: tests taken, questions attempted, correct/wrong, avg accuracy, avg time, marks trend chart (`MarksTrend`, last 20 tests with marks), topic performance bars
 - Practice: totals and a per-topic table (attempted/total, correct, wrong, accuracy, solved) from practice progress, plus a "Revise my mistakes" link
 - Backup panel: Export / Import progress (JSON file)
 - Test History: list of past tests with date, score, topics

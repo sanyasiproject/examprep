@@ -7,12 +7,14 @@ import './TopicPage.css';
 import './PapersPage.css';
 
 const MIN_QUESTIONS = 10;
+const POSITIVE_OPTIONS = [1, 2, 3, 4];
 const NEGATIVE_OPTIONS = [0, 0.25, 0.5, 1];
 
 // Previous-year sittings rebuilt from the practice questions' exam tags
 function PapersPage() {
   const { data, loading } = useTopicData(ALL_TOPIC_IDS);
   const [family, setFamily] = useState('all');
+  const [pos, setPos] = useState(2);
   const [neg, setNeg] = useState(0.5);
 
   const papers = useMemo(() => {
@@ -50,12 +52,20 @@ function PapersPage() {
             </button>
           ))}
         </div>
+        <div className="pp-marking">
+        <label className="pp-neg">
+          Marks per correct
+          <select className="pq-select" value={pos} onChange={e => setPos(Number(e.target.value))}>
+            {POSITIVE_OPTIONS.map(p => <option key={p} value={p}>+{p} per correct</option>)}
+          </select>
+        </label>
         <label className="pp-neg">
           Negative marking
           <select className="pq-select" value={neg} onChange={e => setNeg(Number(e.target.value))}>
             {NEGATIVE_OPTIONS.map(n => <option key={n} value={n}>{n === 0 ? 'None' : `−${n} per wrong`}</option>)}
           </select>
         </label>
+        </div>
       </div>
 
       <div className="pp-list">
@@ -65,8 +75,8 @@ function PapersPage() {
               <span className="pp-family">{p.family}</span>
               <span className="pp-date">{p.date}{p.shift && ` · ${p.shift}`}</span>
             </div>
-            <span className="pp-count">{p.count} Qs · {p.count} min</span>
-            <Link className="pq-btn primary pp-start" to={`/mock-test?paper=${encodeURIComponent(p.key)}&neg=${neg}`}>
+            <span className="pp-count">{p.count} Qs · {p.count * pos} marks · {p.count} min</span>
+            <Link className="pq-btn primary pp-start" to={`/mock-test?paper=${encodeURIComponent(p.key)}&pos=${pos}&neg=${neg}`}>
               Start →
             </Link>
           </div>
