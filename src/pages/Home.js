@@ -1,16 +1,18 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { subjects } from '../data/subjects';
+import { practiceCounts, mcqCounts } from '../data/practiceCounts';
 import './Home.css';
+
+const total = (counts) => Object.values(counts).reduce((a, b) => a + b, 0);
 
 function Home() {
   const availableTopics = subjects.reduce((sum, s) => sum + s.topics.filter(t => t.available).length, 0);
-  const totalMcqs = availableTopics * 200;
   const stats = [
     { label: "Subjects", value: String(subjects.length), icon: "📚" },
     { label: "Topics", value: String(availableTopics), icon: "📋" },
-    { label: "MCQs", value: totalMcqs.toLocaleString() + "+", icon: "✅" },
-    { label: "Difficulty", value: "Hard", icon: "🔥" },
+    { label: "Practice Questions", value: total(practiceCounts).toLocaleString('en-IN'), icon: "🧮" },
+    { label: "MCQs", value: total(mcqCounts).toLocaleString('en-IN'), icon: "✅" },
   ];
 
   return (

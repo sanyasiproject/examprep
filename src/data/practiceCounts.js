@@ -19,3 +19,26 @@ export const practiceCounts = {
   "ages": 50,
   "average": 199
 };
+
+export const mcqCounts = {
+  "series": 200,
+  "blood-relations": 200,
+  "coding-decoding": 200,
+  "syllogism": 200,
+  "inequality": 200,
+  "direction-sense": 200,
+  "puzzles": 200,
+  "seating-arrangement": 200,
+  "vocabulary": 200,
+  "reading-comprehension": 200,
+  "grammar": 200,
+  "sentence-correction": 200,
+  "para-jumbles": 200,
+  "cloze-test": 200,
+  "current-affairs": 200,
+  "indian-history": 200,
+  "geography": 200,
+  "indian-polity": 200,
+  "economy": 200,
+  "science": 200
+};
