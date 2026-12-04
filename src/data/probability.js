@@ -357,7 +357,7 @@ export const practiceQuestions = [
     "answer": "8/15",
     "solution": "P(Sudarsan not selected) = 1 − 1/3 = 2/3.\nP(Abraham not selected) = 1 − 1/5 = 4/5.\nThe events are independent, so P(neither) = 2/3 × 4/5 = 8/15.",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 3,
@@ -372,7 +372,7 @@ export const practiceQuestions = [
     "answer": "16",
     "solution": "Sort the 11 values: 1, 7, 9, 11, 16, 16, 16, 51, 81, 101, 121.\nWith 11 (odd) values, the median is the 6th value.\nMedian = 16.",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 4,
@@ -417,7 +417,7 @@ export const practiceQuestions = [
     "answer": "28.33",
     "solution": "Highest frequency is 11, so the modal class is 25-30.\nl = 25, f1 = 11, f0 = 9 (previous class), f2 = 10 (next class), h = 5.\nMode = l + [(f1 − f0)/(2f1 − f0 − f2)] × h\n= 25 + [2/(22 − 9 − 10)] × 5 = 25 + 10/3\n= 28.33.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -441,7 +441,7 @@ export const practiceQuestions = [
       "1.48",
       "2.21",
       "4.12",
-      "4.12"
+      "1.84"
     ],
     "correct": 0,
     "answer": "1.48",
@@ -492,7 +492,7 @@ export const practiceQuestions = [
     "answer": "remains the same as that of the original set",
     "solution": "With 11 values, the median is the 6th value in sorted order.\nOnly the largest five (7th to 11th) are increased by 3, so they stay above the 6th value.\nThe 6th value is unchanged, so the median stays 73.2.",
     "exam": "CGL Tier II - 7 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 12,
@@ -597,7 +597,7 @@ export const practiceQuestions = [
     "answer": "195",
     "solution": "Marks: 13, 11, 16, 15, 18, 12, 13, 14, 10, 22, 15, 21, 20, 17, 24.\nCount each value: 13 appears twice and 15 appears twice; every other value appears once.\nSo the data has two modes, 13 and 15.\nProduct of the modes = 13 × 15 = 195.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 19,
@@ -612,7 +612,7 @@ export const practiceQuestions = [
     "answer": "11",
     "solution": "Mode = L + [(f1 − f0)/(2f1 − f0 − f2)] × h.\nGiven L = 46.5, f1 = 34, f0 = 32, f2 = 25, Mode = 48.5.\n2f1 − f0 − f2 = 68 − 32 − 25 = 11 and f1 − f0 = 2.\n48.5 = 46.5 + (2/11) × h, so 2 = (2/11) × h.\nh = 11.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -657,7 +657,7 @@ export const practiceQuestions = [
     "answer": "1/26",
     "solution": "If two cards are drawn, P(at least one of the two named cards) = 1 − C(50,2)/C(52,2) = 1 − 1225/1326 = 101/1326, which is not among the options.\nThe intended reading is that one card is drawn.\nFavourable cards: the ace of diamonds and the queen of spades = 2.\nProbability = 2/52 = 1/26.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 23,
@@ -672,7 +672,7 @@ export const practiceQuestions = [
     "answer": "35",
     "solution": "Ascending order: 07, 11, 25, 29, 31, 39, 46, 85, 87, 94.\nThere are 10 values (even), so the median is the mean of the 5th and 6th values.\nMedian = (31 + 39)/2 = 35.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 24,
@@ -687,7 +687,7 @@ export const practiceQuestions = [
     "answer": "21",
     "solution": "Data: 15, 30, 20, 10, 25, 35, 18, 21, 28.\nSorted: 10, 15, 18, 20, 21, 25, 28, 30, 35.\nn = 9 (odd), so median = ((9 + 1)/2)th = 5th value.\nMedian = 21.",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -702,7 +702,7 @@ export const practiceQuestions = [
     "answer": "117.65",
     "solution": "Sorted: 12.3, 13.5, 114.1, 116.6, 118.7, 121.3, 129.75, 136.6.\nn = 8 (even), so median = average of the 4th and 5th values.\nMedian = (116.6 + 118.7)/2 = 235.3/2 = 117.65.",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 26,
@@ -717,7 +717,7 @@ export const practiceQuestions = [
     "answer": "3/8",
     "solution": "Given P(A) = 3/8, P(B) = 1/2, P(A ∩ B) = 1/4.\nP(A ∪ B) = 3/8 + 1/2 − 1/4 = 5/8.\nP(Ā ∩ B̄) = 1 − P(A ∪ B) = 1 − 5/8 = 3/8.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -732,7 +732,7 @@ export const practiceQuestions = [
     "answer": "15",
     "solution": "Data: 21, 15, 16, 48, 6, 15, 44, 16, 6, 5, 15, 16, 21, 6, 15, 43.\nCounts: 15 appears 4 times; 16 and 6 appear 3 times each; 21 twice; the rest once.\nThe most frequent value is 15, so mode = 15.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -747,7 +747,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Mode is the value with the highest frequency.\nHere the number of patients is the frequency for each number of days of confinement.\nThe highest frequency is 7 patients, which corresponds to 8 days.\nMode = 8.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 29,
@@ -792,7 +792,7 @@ export const practiceQuestions = [
     "answer": "8 and 7",
     "solution": "Data: 8, 6, 8, 7, 8, 6, 8, 7, 6.\nSorted: 6, 6, 6, 7, 7, 8, 8, 8, 8.\n8 occurs most often (4 times), so mode = 8.\nn = 9, so median is the 5th value = 7.\nMode and median are 8 and 7.",
     "exam": "NTPC - 30 March 2021 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 32,
@@ -822,7 +822,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "Ordered data: 0, 0, 1, 1, 2, 2, x, 3, 3, 4, 5, 7 (12 values).\nMedian = average of the 6th and 7th values = (2 + x)/2.\n(2 + x)/2 = 2.5, so 2 + x = 5.\nx = 3.",
     "exam": "NTPC - 3 April 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -867,7 +867,7 @@ export const practiceQuestions = [
     "answer": "26",
     "solution": "Sum of 14 numbers = 14 × 11 = 154.\nAfter adding one number, sum of 15 numbers = 15 × 12 = 180.\nAdded number = 180 − 154 = 26.",
     "exam": "NTPC - 18 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 37,
@@ -942,7 +942,7 @@ export const practiceQuestions = [
     "answer": "93.3333",
     "solution": "Data 2, 4, 5, 6, 8, 17 has variance 23.33 (sum of squared deviations from mean 7 = 140, and 140/6 = 23.33).\nThe new data 4, 8, 10, 12, 16, 34 is every value multiplied by 2.\nMultiplying data by k multiplies the variance by k², here 2² = 4.\nNew variance = 140 × 4/6 = 560/6 ≈ 93.33.",
     "exam": "NTPC - 11 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -972,7 +972,7 @@ export const practiceQuestions = [
     "answer": "11",
     "solution": "Let the 5th number be x; numbers: 18, 16, 22, 13, x.\nMean 16 means total = 5 × 16 = 80.\n18 + 16 + 22 + 13 = 69, so 69 + x = 80.\nx = 11.",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 44,
@@ -1032,7 +1032,7 @@ export const practiceQuestions = [
     "answer": "2.5",
     "solution": "Numbers: 3, 1, 1, 5, 2, 7.\nSorted: 1, 1, 2, 3, 5, 7 (6 values, even).\nMedian = average of the 3rd and 4th values = (2 + 3)/2 = 2.5.",
     "exam": "ALP - 20 Aug 2018 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 48,
@@ -1047,7 +1047,7 @@ export const practiceQuestions = [
     "answer": "31",
     "solution": "Sum of 15 observations = 434 + x and the mean is x.\nx = (434 + x)/15, so 15x = 434 + x.\n14x = 434.\nx = 31.",
     "exam": "ALP - 20 Aug 2018 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 49,

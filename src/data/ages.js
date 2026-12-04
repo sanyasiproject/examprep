@@ -166,7 +166,7 @@ export const practiceQuestions = [
     "answer": "7 : 3",
     "solution": "Let the present ages be F (father) and S (son).\n10 years ago: F − 10 = 3(S − 10), so F − 3S = −20.\n10 years hence: F + 10 = 2(S + 10), so F − 2S = 10.\nSubtracting: S = 30, then F = 10 + 60 = 70.\nRatio F : S = 70 : 30 = 7 : 3.",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -196,7 +196,7 @@ export const practiceQuestions = [
     "answer": "18 years, 54 years",
     "solution": "Let the younger boy be x, so the older is 3x.\n9 years ago: 3x − 9 = 5(x − 9) = 5x − 45.\n2x = 36, so x = 18.\nAges are 18 years and 54 years.",
     "exam": "CHSL - 1 July 2024 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 4,
@@ -241,7 +241,7 @@ export const practiceQuestions = [
     "answer": "26 years",
     "solution": "A + B + C = 20 × 3 = 60.\nTwo years ago: (A − 2) + (B − 2) = (C − 2) + 6, so A + B = C + 8.\nSubstitute: C + 8 + C = 60, so 2C = 52.\nC = 26 years.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -286,7 +286,7 @@ export const practiceQuestions = [
     "answer": "37 : 32",
     "solution": "Let the ages be 6x and 5x, so 11x = 55 and x = 5.\nPresent ages: 30 and 25.\nAfter 7 years: 37 and 32.\nRatio = 37 : 32.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 10,
@@ -346,7 +346,7 @@ export const practiceQuestions = [
     "answer": "14",
     "solution": "Let Arun = A and Bharti = B, with A + B = 24 and A > B.\nWhen both ages are doubled the difference is 8: 2A − 2B = 8, so A − B = 4.\nAdding: 2A = 28.\nA = 14 years.",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 14,
@@ -376,7 +376,7 @@ export const practiceQuestions = [
     "answer": "25.2 years",
     "solution": "Total age of the 6 members now = 6 × 25 = 150 years.\nRemove the youngest (4 years): the other 5 total 150 − 4 = 146 years.\nJust before the youngest was born (4 years ago), each of those 5 was 4 years younger: 146 − 5 × 4 = 126 years.\nAverage then = 126/5 = 25.2 years.",
     "exam": "CHSL - 02 Aug 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
   },
   {
     "id": 16,
@@ -421,7 +421,7 @@ export const practiceQuestions = [
     "answer": "26 years",
     "solution": "Let the present ages of A and B be 5x and 8x.\nAfter 8 years: (5x + 8)/(8x + 8) = 3/4.\nCross-multiply: 20x + 32 = 24x + 24 ⇒ 4x = 8 ⇒ x = 2.\nSum of present ages = 13x = 13 × 2 = 26 years.",
     "exam": "GD Con - 17 Jan 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 19,
@@ -466,7 +466,7 @@ export const practiceQuestions = [
     "answer": "15 years",
     "solution": "Let the present ages of A and B be 2x and 3x.\nAfter 5 years: (2x + 5)/(3x + 5) = 3/4.\n4(2x + 5) = 3(3x + 5) ⇒ 8x + 20 = 9x + 15 ⇒ x = 5.\nB's present age = 3x = 15 years.",
     "exam": "CGL - 02 Dec 2022 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 22,
@@ -511,7 +511,7 @@ export const practiceQuestions = [
     "answer": "6",
     "solution": "Let there be n people with average x, so the total is nx.\nA person of 32 is replaced by one of 56, and the average rises by 4.\nNew total: nx − 32 + 56 = n(x + 4).\nSo 4n = 24 ⇒ n = 6 persons.",
     "exam": "CHSL - 24 May 2022 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 25,
@@ -556,7 +556,7 @@ export const practiceQuestions = [
     "answer": "51",
     "solution": "Total age of 36 students = 36 × 14 = 504 years.\nWith the teacher, 37 people average 15, total = 37 × 15 = 555 years.\nTeacher's age = 555 − 504 = 51 years.",
     "exam": "CHSL - 3 June 2022 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 28,
@@ -616,7 +616,7 @@ export const practiceQuestions = [
     "answer": "38 years",
     "solution": "Total age of 29 students = 29 × 26 = 754 years.\nWith the teacher, 30 people average 26.4: total = 30 × 26.4 = 792 years.\nTeacher's age = 792 − 754 = 38 years.",
     "exam": "MTS - 21 July 2022 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -691,7 +691,7 @@ export const practiceQuestions = [
     "answer": "52",
     "solution": "Let the present ages of A and B be 7x and 8x.\nAfter 6 years: (7x + 6)/(8x + 6) = 8/9.\n9(7x + 6) = 8(8x + 6) ⇒ 63x + 54 = 64x + 48 ⇒ x = 6.\nA = 7 × 6 = 42 years.\nC is 10 years older than A: C = 42 + 10 = 52 years.",
     "exam": "CGL - 17 Aug 2021 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 37,
@@ -706,7 +706,7 @@ export const practiceQuestions = [
     "answer": "82",
     "solution": "Let the present ages of A and B be 9x and 10x.\nAfter 8 years: (9x + 8)/(10x + 8) = 11/12.\n12(9x + 8) = 11(10x + 8) ⇒ 108x + 96 = 110x + 88 ⇒ 2x = 8 ⇒ x = 4.\nA = 36, B = 40 now; after 3 years A = 39, B = 43.\nSum = 39 + 43 = 82 years.",
     "exam": "CHSL - 15 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 38,
@@ -736,7 +736,7 @@ export const practiceQuestions = [
     "answer": "49",
     "solution": "One year ago A : B = 4x : 3x, so now A = 4x + 1 and B = 3x + 1.\nAfter 7 years: (4x + 8)/(3x + 8) = 9/7.\n7(4x + 8) = 9(3x + 8) ⇒ 28x + 56 = 27x + 72 ⇒ x = 16.\nB's present age = 3 × 16 + 1 = 49 years.",
     "exam": "GD Con - 18 Nov 2021 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 40,
@@ -781,7 +781,7 @@ export const practiceQuestions = [
     "answer": "50",
     "solution": "Total age of 27 students = 27 × 22 = 594 years.\nWith the teacher the average rises by 1 to 23 for 28 people.\nNew total = 28 × 23 = 644 years.\nTeacher's age = 644 − 594 = 50 years.",
     "exam": "NTPC - 29 March 2021 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 43,
@@ -811,7 +811,7 @@ export const practiceQuestions = [
     "answer": "20 years",
     "solution": "Let Swati's age be a and Aparna's age be b, with a × b = 120.\nThree times Aparna's age is 2 less than Swati's: 3b = a − 2 ⇒ a = 3b + 2.\nSubstitute: b(3b + 2) = 120 ⇒ 3b² + 2b − 120 = 0 ⇒ (b − 6)(3b + 20) = 0.\nAge is positive, so b = 6.\nSwati's age = 120/6 = 20 years.",
     "exam": "NTPC - 18 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 45,
@@ -826,7 +826,7 @@ export const practiceQuestions = [
     "answer": "14 years",
     "solution": "Let Vikas's and Rahul's ages 4 years ago be 3x and 5x; now they are 3x + 4 and 5x + 4.\nSix years from now: (3x + 10)/(5x + 10) = 4/5.\n5(3x + 10) = 4(5x + 10) ⇒ 15x + 50 = 20x + 40 ⇒ 5x = 10 ⇒ x = 2.\nRahul's present age = 5 × 2 + 4 = 14 years.",
     "exam": "NTPC - 12 April 2021 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -841,7 +841,7 @@ export const practiceQuestions = [
     "answer": "30 years",
     "solution": "Father's age = 54 years; mother is 2 years younger: 54 − 2 = 52 years.\nYounger sister's age = half the mother's age = 52/2 = 26 years.\nThe sisters differ by 4 years.\nOlder sister's age = 26 + 4 = 30 years.",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 47,
@@ -871,7 +871,7 @@ export const practiceQuestions = [
     "answer": "24 years",
     "solution": "Let the father's age be x and Ram's age y; the father is twice Ram's age: x = 2y.\nEight years ago: x − 8 = 2.5(y − 8).\nSubstitute: 2y − 8 = 2.5y − 20 ⇒ 0.5y = 12.\ny = 24, so Ram is 24 years old.",
     "exam": "ALP - 14 Aug 2018 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 49,

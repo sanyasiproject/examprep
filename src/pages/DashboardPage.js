@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { subjects } from '../data/subjects';
 import { useTopicData } from '../utils/useTopicData';
 import PracticeStats from '../components/PracticeStats';
+import ProgressBackup from '../components/ProgressBackup';
+import { renderQuestion } from '../components/PracticeQuestions';
+import '../components/PracticeQuestions.css';
 import './TopicPage.css';
 import './DashboardPage.css';
 
@@ -138,6 +141,8 @@ function DashboardPage() {
         <h1>Dashboard</h1>
         <p className="tp-subtitle">Your performance overview and revision</p>
       </div>
+
+      <ProgressBackup />
 
       <div className="db-tabs">
         <button className={`db-tab ${tab === 'overview' ? 'active' : ''}`} onClick={() => setTab('overview')}>
@@ -283,7 +288,7 @@ function DashboardPage() {
                         {q.difficulty}
                       </span>
                     </div>
-                    <p className="mcq-question">{q.question}</p>
+                    <div className="mcq-question pq-q-text">{renderQuestion(q.question)}</div>
                     <div className="mcq-options">
                       {q.options.map((opt, i) => {
                         let optClass = 'mcq-option';

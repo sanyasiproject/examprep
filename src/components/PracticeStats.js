@@ -70,6 +70,10 @@ function PracticeStats() {
         </div>
       </div>
 
+      {sum('wrong') > 0 && (
+        <Link to="/revise" className="db-revise-link">🔁 Revise my mistakes ({sum('wrong')}) →</Link>
+      )}
+
       <div className="db-section">
         <h2>By Topic</h2>
         <div className="db-practice-table-wrap">

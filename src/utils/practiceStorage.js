@@ -11,6 +11,15 @@ export function readPracticeProgress(topicId) {
   }
 }
 
+// Save a new attempt for one question (used by Revise my mistakes)
+export function writePracticeAttempt(topicId, qId, optionIndex) {
+  try {
+    const p = readPracticeProgress(topicId);
+    const next = { ...p, attempts: { ...p.attempts, [qId]: optionIndex } };
+    localStorage.setItem(PREFIX + topicId, JSON.stringify(next));
+  } catch { /* storage unavailable */ }
+}
+
 // Topic ids that have any saved practice progress
 export function topicsWithPracticeProgress() {
   try {

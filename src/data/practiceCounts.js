@@ -8,6 +8,7 @@ export const practiceCounts = {
   "ratio-proportion": 248,
   "mixtures-alligations": 50,
   "probability": 50,
+  "permutation-combination": 100,
   "pipes-cisterns": 50,
   "number-system": 346,
   "data-interpretation": 146,

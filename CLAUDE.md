@@ -23,6 +23,8 @@ React exam prep app for competitive exams (SSC, Bank PO, IBPS, CAT). Dark/light 
 /dashboard       → DashboardPage.js
 /favorites       → FavoritesPage.js
 /search          → SearchPage.js
+/papers          → PapersPage.js   (previous-year sittings → /mock-test?paper=<sitting>&neg=<penalty>)
+/revise          → RevisePage.js   (retry every wrong practice answer)
 ```
 All pages except Home/Subjects/SubjectDetail are lazy-loaded (`React.lazy` in App.js), so each page must import the CSS it uses — e.g. Mock Test, Dashboard and Favorites import `TopicPage.css` for the shared `mcq-option` styles.
 
@@ -37,6 +39,11 @@ All pages except Home/Subjects/SubjectDetail are lazy-loaded (`React.lazy` in Ap
 | `src/utils/practiceStorage.js` | Read-only helpers for saved practice progress (Dashboard, topic cards) |
 | `src/components/PracticeQuestions.js` | Practice/Solved tabs: filters, pagination, go-to, timer, favourites, `|`-row tables |
 | `src/components/PracticeStats.js` | Dashboard "Practice" tab: per-topic attempted/correct/wrong/accuracy |
+| `src/pages/PapersPage.js` | Lists exam sittings (≥10 questions) from practice questions' `exam` tags; starts them in Mock Test |
+| `src/pages/RevisePage.js` | All wrong practice answers across topics; a correct retry updates that topic's progress |
+| `src/components/ProgressBackup.js` | Dashboard Export/Import of all `examprep_*` localStorage data as JSON |
+| `src/utils/papers.js` | `sittingKey(exam)` normalises tags like "CPO - 03 Oct 2023 - Shift 1" → "CPO - 3 Oct 2023 - Shift 1" |
+| `scripts/check-data.js` | `npm run check-data`: quality rules for every practice question (also run by `npm test`) |
 | `src/pages/SearchPage.js` | Search across every question (loads all topics on that page only) |
 | `src/pages/TopicPage.js` | Renders ANY topic — loads its data with `useTopicData([topicId])` |
 | `src/pages/TopicPage.css` | All topic page styles (theory, formulas, MCQs, favorites, score tracker) |
@@ -64,7 +71,8 @@ export const mcqQuestions = [{id, question, options, correct, explanation, diffi
 ### Practice questions (math topics)
 - Source: Rakesh Yadav quant book (SSC previous-year questions), English only; every entry checked against the book's answer key and re-solved independently. Solutions are rewritten, not copied.
 - Format: `{ id, question, options: [4], correct: 0-3, answer (= options[correct]), solution: "step\nstep", exam: "CHSL - 1 July 2024 - Shift 1", difficulty: "Easy"|"Medium"|"Hard" }`
-- `difficulty` is an estimate (rated from question/solution text), not from the book.
+- `difficulty` is a judgement (each question read and rated individually), not from the book.
+- Permutation & Combination has 100 original questions (exam: "Practice set") — the book has no such chapter.
 - Combined chapters keep book numbering with offsets: Speed-Time-Distance (Boats 201+, Train 251+, Race 301+), Number System (HCF/LCM 251+), Geometry (Mensuration 201+, Coordinate 401+), Time & Work (Work & Wages 101+).
 - Data Interpretation questions embed their chart as `a | b | c` rows; PracticeQuestions renders 2+ such rows as a table.
 - Rules: no Hindi, 4 options, `answer === options[correct]`, the correct option text must not appear twice, solutions never mention "the book".
@@ -191,10 +199,13 @@ No routing changes needed — TopicPage handles all topics dynamically.
 - Export as PDF (window.print with @media print styles, 40px side padding)
 - Auto-saves test history and wrong answers to localStorage
 - Pool = MCQs + practice questions; wrong practice answers are saved with section `practice`
+- Negative marking: None / −0.25 / −0.5 / −1 per wrong; history records `negMark` and net `score`
+- Paper mode via `?paper=` (from the Papers page): 1 minute per question
 
 ### Dashboard (DashboardPage.js)
 - Overview: tests taken, questions attempted, correct/wrong, avg accuracy, avg time, topic performance bars
-- Practice: totals and a per-topic table (attempted/total, correct, wrong, accuracy, solved) from practice progress
+- Practice: totals and a per-topic table (attempted/total, correct, wrong, accuracy, solved) from practice progress, plus a "Revise my mistakes" link
+- Backup panel: Export / Import progress (JSON file)
 - Test History: list of past tests with date, score, topics
 - Wrong Answers: auto-collected from mock tests, filter by topic, retry (auto-removes if correct), clear all
 
@@ -207,7 +218,7 @@ No routing changes needed — TopicPage handles all topics dynamically.
 ### Other
 - Dark/Light mode toggle (Navbar) — persists in localStorage
 - Home page stats calculated dynamically from subjects data
-- Navbar: Home, Subjects, Mock Test, Dashboard, Search, Favorites, Theme Toggle
+- Navbar: Home, Subjects, Mock Test, Papers, Dashboard, Search, Favorites, Theme Toggle
 - Favorite keys use section `easy`, `hard` or `practice`
 
 ---
@@ -228,7 +239,7 @@ No routing changes needed — TopicPage handles all topics dynamically.
 
 ### Mathematics (18 topics) ✅
 Speed Time & Distance, Percentage, Profit & Loss, Simple & Compound Interest, Time & Work, Ratio & Proportion, Pipes & Cisterns, Mixtures & Alligations, Partnership, Problems on Ages, Average, Number System, Algebra, Geometry & Mensuration, Permutation & Combination, Probability, Trigonometry, Data Interpretation
-- 2,960 practice questions across 17 topics (Permutation & Combination has none — no source chapter). Old math MCQs were removed.
+- 3,060 practice questions across all 18 maths topics (2,960 from the book + 100 original Permutation & Combination). Old math MCQs were removed.
 
 ### English (6/6) ✅
 Reading Comprehension, Grammar & Usage, Vocabulary (500 words + MCQs), Sentence Correction, Para Jumbles, Cloze Test
@@ -238,6 +249,13 @@ Blood Relations, Coding-Decoding, Direction Sense, Seating Arrangement, Syllogis
 
 ### General Awareness (6/6) ✅
 Current Affairs, Indian History, Geography, Indian Polity, Economy & Banking, General Science
+
+---
+
+## Checks before committing
+- `npm run check-data` — data rules (no Hindi, 4 distinct options, answer = options[correct], counts in sync)
+- `npm test -- --watchAll=false` — app smoke test, data rules, practice-card behaviour (Jest needs the `react-router/dom` mapper in package.json and the TextEncoder polyfill in setupTests.js)
+- `CI=true npm run build` — fails on any lint warning
 
 ---
 
@@ -252,5 +270,3 @@ Key variables: `--bg`, `--bg-card`, `--bg-card-hover`, `--bg-section`, `--text`,
 - Notes per question (localStorage)
 - PWA / offline support
 - Formula quick sheet (all topics in one page)
-- Export/import of progress (everything lives in one browser's localStorage)
-- Render `|`-row tables inside Mock Test and Favorites (only Practice/Search render them today)

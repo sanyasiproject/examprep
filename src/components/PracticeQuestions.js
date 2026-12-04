@@ -321,7 +321,7 @@ function PracticeQuestions({ questions, progress, mode = 'practice', emptyText, 
                 <span className="pq-qno">Q{q.id}</span>
                 {q.exam && <span className="pq-exam">{q.exam}</span>}
                 {q.difficulty && (
-                  <span className={`pq-diff ${q.difficulty.toLowerCase()}`} title="Estimated difficulty">{q.difficulty}</span>
+                  <span className={`pq-diff ${q.difficulty.toLowerCase()}`} title="Difficulty">{q.difficulty}</span>
                 )}
                 {status && (
                   <span className={`pq-status ${status}`}>{status === 'correct' ? '✓ Correct' : '✗ Wrong'}</span>

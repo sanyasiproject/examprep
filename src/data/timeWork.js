@@ -213,7 +213,7 @@ export const practiceQuestions = [
     "answer": "5 5/8 days",
     "solution": "A's rate = 1/9 per day, B's rate = 1/15 per day.\nCombined rate = 1/9 + 1/15 = (5 + 3)/45 = 8/45.\nTime together = 45/8 = 5 5/8 days.",
     "exam": "CHSL - 1 July 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 4,
@@ -228,7 +228,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "Let Suresh do 1 unit/day; Arvind is 4 times as fast, so 4 units/day.\nSuresh takes 20 days, so total work = 20 units.\nTogether they do 4 + 1 = 5 units/day.\nTime = 20/5 = 4 days.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 5,
@@ -243,7 +243,7 @@ export const practiceQuestions = [
     "answer": "17",
     "solution": "Total work = LCM(13, 26) = 26 units.\nA does 26/13 = 2 units/day, B does 1 unit/day.\nWorking on alternate days, each 2-day pair gives 3 units.\nIn 16 days (8 pairs): 24 units done, 2 units left.\nOn day 17 A does exactly 2 units, so the work takes 17 days.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -258,7 +258,7 @@ export const practiceQuestions = [
     "answer": "2.5 days",
     "solution": "A does 4/5 of the work in 10 days, so A's rate = (4/5)/10 = 2/25 per day.\nB works 5 times as fast: 5 × 2/25 = 2/5 per day.\nB alone needs 1 ÷ 2/5 = 5/2 = 2.5 days.",
     "exam": "GD Con - 29 Feb 2024 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -333,7 +333,7 @@ export const practiceQuestions = [
     "answer": "25 days",
     "solution": "Rahul makes a computer in 20 days, so his rate = 1/20 per day.\nRaj is 20% less efficient: 0.8 × 1/20 = 1/25 per day.\nRaj needs 25 days.",
     "exam": "GD Con - 29 Feb 2024 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 12,
@@ -348,7 +348,7 @@ export const practiceQuestions = [
     "answer": "20 days",
     "solution": "A alone needs 20/3 days, so A's rate = 3/20 per day.\nA + B finish in 5 days, so combined rate = 1/5 = 4/20.\nB's rate = 4/20 - 3/20 = 1/20.\nB alone needs 20 days.",
     "exam": "GD Con - 29 Feb 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -408,7 +408,7 @@ export const practiceQuestions = [
     "answer": "5",
     "solution": "Total work = LCM(18, 30) = 90 units.\nA does 90/18 = 5 units/day, B does 90/30 = 3 units/day.\nB works alone for 50/3 days: 50/3 × 3 = 50 units.\nRemaining = 90 - 50 = 40 units.\nA and B together: 40/(5 + 3) = 5 days.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -468,7 +468,7 @@ export const practiceQuestions = [
     "answer": "13 2/5",
     "solution": "Total work = LCM(15, 12) = 60 units.\nAmar does 4 units/day, Prem does 5 units/day.\nOn alternate days starting with Amar, each 2-day pair gives 9 units.\nIn 13 days (6 pairs + Amar's day): 54 + 4 = 58 units.\nRemaining 2 units are done by Prem in 2/5 day.\nTotal = 13 2/5 days.",
     "exam": "CGL - 18 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -483,7 +483,7 @@ export const practiceQuestions = [
     "answer": "5 2/3",
     "solution": "Total work = LCM(4, 9) = 36 units.\nA does 9 units/day, B does 4 units/day.\nOn alternate days starting with B, each 2-day pair gives 13 units.\nIn 5 days (2 pairs + B's day): 26 + 4 = 30 units.\nRemaining 6 units are done by A in 6/9 = 2/3 day.\nTotal = 5 2/3 days.",
     "exam": "CGL - 18 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 22,
@@ -543,7 +543,7 @@ export const practiceQuestions = [
     "answer": "9",
     "solution": "Total work = LCM(10, 15) = 30 units.\nPratima does 3 units/hour, Diksha does 2 units/hour.\nPratima works 4 hours: 4 × 3 = 12 units.\nRemaining 18 units are done by Diksha in 18/2 = 9 hours.",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 26,
@@ -558,7 +558,7 @@ export const practiceQuestions = [
     "answer": "2.5",
     "solution": "Let a man's and a boy's daily rates be M and B.\n(12M + 16B) × 5 = (13M + 24B) × 4, so 60M + 80B = 52M + 96B.\n8M = 16B, so M = 2B (take B = 1, M = 2).\nTotal work = (24 + 16) × 5 = 200 units.\n29 men and 22 boys do 58 + 22 = 80 units/day.\nTime = 200/80 = 2.5 days.",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -618,7 +618,7 @@ export const practiceQuestions = [
     "answer": "14 1/3",
     "solution": "Total work = LCM(12, 18) = 36 units.\nA does 3 units/day, B does 2 units/day.\nOn alternate days (A first), each 2-day pair gives 5 units.\nIn 14 days (7 pairs): 35 units, leaving 1 unit.\nOn day 15 A does 1 unit in 1/3 day.\nTotal = 14 1/3 days.",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 31,
@@ -633,7 +633,7 @@ export const practiceQuestions = [
     "answer": "6",
     "solution": "Raima's 1 day work = 1/15, Joe's 1 day work = 1/10\nTogether per day = 1/15 + 1/10 = (2 + 3)/30 = 5/30 = 1/6\nTime taken together = 6 days",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 32,
@@ -648,7 +648,7 @@ export const practiceQuestions = [
     "answer": "Rs 600",
     "solution": "1 day work: A = 1/10, B = 1/15, C = 1/20\nWages are shared in the ratio of work done = 1/10 : 1/15 : 1/20\nMultiply by 60: ratio = 6 : 4 : 3 (total 13 parts)\nC's wage = 3/13 × 2600 = Rs 600",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 33,
@@ -663,7 +663,7 @@ export const practiceQuestions = [
     "answer": "60/11",
     "solution": "Man's 1 day work = 1/10, woman's 1 day work = 1/12\nTogether per day = 1/10 + 1/12 = (6 + 5)/60 = 11/60\nTime taken = 60/11 days",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -693,7 +693,7 @@ export const practiceQuestions = [
     "answer": "28 days",
     "solution": "Work = persons × days = 14 × 60 = 840 person-days\nWith 30 persons: D = 840/30\nD = 28 days",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 36,
@@ -723,7 +723,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Work = 12 men × 10 days = 120 man-days\nMen needed for 6 days = 120/6 = 20\nExtra men required = 20 - 12 = 8",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 38,
@@ -738,7 +738,7 @@ export const practiceQuestions = [
     "answer": "1/3",
     "solution": "Take total work = LCM(4, 12) = 12 units\nA's rate = 12/4 = 3 units/day, B's rate = 12/12 = 1 unit/day\nTogether = 4 units/day; in 2 days they do 8 units\nWork left = 12 - 8 = 4 units\nFraction left = 4/12 = 1/3",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 39,
@@ -768,7 +768,7 @@ export const practiceQuestions = [
     "answer": "2.12",
     "solution": "Take total work = LCM(4, 6, 18) = 36 units\nRates: R = 36/4 = 9, S = 36/6 = 6, T = 36/18 = 2 units/day\nCombined rate = 9 + 6 + 2 = 17 units/day\nTime = 36/17 ≈ 2.12 days",
     "exam": "CGL - 18 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 41,
@@ -888,7 +888,7 @@ export const practiceQuestions = [
     "answer": "Rs. 800",
     "solution": "Share of total wages = days worked × daily wage ratio\nX : Y : Z = 5 × 4 : 7 × 5 : 10 × 3 = 20 : 35 : 30 = 4 : 7 : 6\nTotal parts = 17 ⇒ 17k = 3400 ⇒ k = 200\nX's share = 4 × 200 = Rs 800",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 49,
@@ -903,7 +903,7 @@ export const practiceQuestions = [
     "answer": "80",
     "solution": "Susan's rate = 12/6 = 2 pages/min\nMary's rate = 6/12 = 0.5 pages/min\nTogether = 2.5 pages/min\nIn 32 minutes: 2.5 × 32 = 80 pages",
     "exam": "CGL - 19 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -933,7 +933,7 @@ export const practiceQuestions = [
     "answer": "2 8/11",
     "solution": "Let rates be M (man) and W (woman)\n10W × 6 = 6M × 5 ⇒ 60W = 30M ⇒ M/W = 2/1\nTake W = 1, M = 2 ⇒ total work = 10 × 1 × 6 = 60 units\n10 women + 6 men = 10 + 12 = 22 units/day\nTime = 60/22 = 30/11 = 2 8/11 days",
     "exam": "CGL - 19 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 52,
@@ -978,7 +978,7 @@ export const practiceQuestions = [
     "answer": "9",
     "solution": "Take total work = LCM(5, 4, 3) = 60 units\nAmit's rate = 60/5 = 12, Jeevan + Paul = 60/4 = 15, Amit + Paul = 60/3 = 20\nPaul's rate = 20 - 12 = 8\nJeevan's rate = 15 - 8 = 7\nJeevan alone = 60/7 ≈ 8.57 ≈ 9 hours",
     "exam": "CGL - 21 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 55,
@@ -1023,7 +1023,7 @@ export const practiceQuestions = [
     "answer": "15",
     "solution": "3 goats graze as much as 5 sheep ⇒ 3G = 5S ⇒ G : S = 5 : 3\nTake goat rate = 5, sheep rate = 3\nTotal work = 3 goats × 5 × 54 = 810 units\n6 goats + 8 sheep = 6 × 5 + 8 × 3 = 54 units/day\nDays = 810/54 = 15",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 58,
@@ -1038,7 +1038,7 @@ export const practiceQuestions = [
     "answer": "15",
     "solution": "Take total work = LCM(20, 30, 60) = 60 units\nRates: A = 3, B = 2, C = 1 unit/day\nIn each 3-day cycle: A, A, then A + B + C = 3 + 3 + 6 = 12 units\n60 units need 60/12 = 5 cycles\nDays = 5 × 3 = 15",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 59,
@@ -1083,7 +1083,7 @@ export const practiceQuestions = [
     "answer": "7 1/2",
     "solution": "Take total work = LCM(8, 7) = 56 units\nA's rate = 7, B's rate = 8 units/day\nEvery 2 days (A then B) = 15 units; after 6 days = 45 units\nDay 7 (A): 45 + 7 = 52 units; 4 units left\nDay 8 (B) needs 4/8 = 1/2 day\nTotal = 7 1/2 days",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1098,7 +1098,7 @@ export const practiceQuestions = [
     "answer": "11 2/3",
     "solution": "Take total work = LCM(20, 28) = 140 units\nJohn's rate = 140/20 = 7, Ravi's rate = 140/28 = 5 units/day\nTogether = 12 units/day\nTime = 140/12 = 35/3 = 11 2/3 days",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 63,
@@ -1113,7 +1113,7 @@ export const practiceQuestions = [
     "answer": "20",
     "solution": "If A alone takes D + a days and B alone takes D + b days, where D is the time together, then D = √(a × b)\nHere a = 25, b = 16\nD = √(25 × 16) = 5 × 4 = 20 days",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 64,
@@ -1128,7 +1128,7 @@ export const practiceQuestions = [
     "answer": "20 days",
     "solution": "Take total work = LCM(12, 15, 5) = 60 units\nA1's rate = 60/12 = 5, A2's rate = 60/15 = 4\nA1 + A2 + A3 = 60/5 = 12 units/day\nA3's rate = 12 - (5 + 4) = 3\nA3 alone takes 60/3 = 20 days",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 65,
@@ -1143,7 +1143,7 @@ export const practiceQuestions = [
     "answer": "24 days",
     "solution": "Take total work = LCM(18, 72) = 72 units\nMahesh + Suresh + Raju = 72/18 = 4 units/day\nMahesh + Suresh = 72/72 = 1 unit/day\nRaju's rate = 4 - 1 = 3 units/day\nRaju alone takes 72/3 = 24 days",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 66,
@@ -1158,7 +1158,7 @@ export const practiceQuestions = [
     "answer": "16 hours",
     "solution": "Total work = 12 days × 12 hours = 144 hours.\nLet the required hours per day be H for 9 days.\n9 × H = 144\nH = 16 hours per day.",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 67,
@@ -1173,7 +1173,7 @@ export const practiceQuestions = [
     "answer": "20 days",
     "solution": "Take total work = LCM(30, 60) = 60 units.\nX + Y efficiency = 60/30 = 2 units/day.\nZ efficiency = 60/60 = 1 unit/day.\nX + Y + Z = 3 units/day.\nTime = 60/3 = 20 days.",
     "exam": "MTS - 03 May 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 68,
@@ -1233,7 +1233,7 @@ export const practiceQuestions = [
     "answer": "6/7",
     "solution": "Take total work = LCM(14, 21, 42) = 42 units.\nP1 + P2 = 3, P2 + P3 = 2, P3 + P1 = 1 unit/day.\nAdding: 2(P1 + P2 + P3) = 6, so P1 + P2 + P3 = 3 units/day.\nIn 12 days they do 12 × 3 = 36 units.\nFraction = 36/42 = 6/7.",
     "exam": "MTS - 15 July 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1308,7 +1308,7 @@ export const practiceQuestions = [
     "answer": "7 days",
     "solution": "Samira finishes in 9 days; Sujata does 1/3 in 3 days, so 9 days for all.\nTake total work = 9 units; each does 1 unit/day.\nSamira works 2 days: 2 units done.\nRemaining = 7 units.\nSujata needs 7/1 = 7 days.",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 77,
@@ -1323,7 +1323,7 @@ export const practiceQuestions = [
     "answer": "20",
     "solution": "Let the initial number of men be x.\nWork is equal: x × 10 = (x + 5) × 8.\n10x = 8x + 40\n2x = 40, so x = 20.",
     "exam": "MTS - 19 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 78,
@@ -1353,7 +1353,7 @@ export const practiceQuestions = [
     "answer": "43.75%",
     "solution": "Take total work = LCM(8, 16, 32) = 32 units.\nB1 + B2 = 4, B2 + B3 = 2, B1 + B3 = 1 unit/day.\nAdding: 2(B1 + B2 + B3) = 7, so all three = 3.5 units/day.\nIn 4 days they do 3.5 × 4 = 14 units.\nPercentage = 14/32 × 100 = 43.75%.",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 80,
@@ -1458,7 +1458,7 @@ export const practiceQuestions = [
     "answer": "216",
     "solution": "Let the original number of men be x.\nx × 100 = (x - 16) × 108\n100x = 108x - 1728\n8x = 1728\nx = 216.",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 87,
@@ -1473,7 +1473,7 @@ export const practiceQuestions = [
     "answer": "14",
     "solution": "10 horses × 14 days = 10 sheep × 28 days, so a horse eats twice a sheep.\nTake horse = 2 units/day, sheep = 1 unit/day.\nTotal = 10 × 2 × 14 = 280 units.\nGiven group: 5 horses + 10 sheep = 10 + 10 = 20 units/day.\nTime = 280/20 = 14 days.",
     "exam": "MTS - 25 July 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 88,
@@ -1503,7 +1503,7 @@ export const practiceQuestions = [
     "answer": "57 days",
     "solution": "Rakshanth is twice as good, so if Verma does 1 unit/day, Rakshanth does 2.\nTogether 3 units/day for 19 days: total = 57 units.\nVerma alone needs 57/1 = 57 days.",
     "exam": "NTPC - 11 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 90,
@@ -1533,7 +1533,7 @@ export const practiceQuestions = [
     "answer": "5/6",
     "solution": "P's rate = 1/10, Q's rate = 1/15 per day.\nTogether: 1/10 + 1/15 = 3/30 + 2/30 = 1/6 per day.\nIn 5 days: 5 × 1/6 = 5/6 of the work.",
     "exam": "NTPC - 30 March 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 92,
@@ -1563,7 +1563,7 @@ export const practiceQuestions = [
     "answer": "3 : 1 : 4",
     "solution": "Let A's efficiency be 1; then B = 3 and C = 0.75.\nDays are inversely proportional to efficiency: 1 : 1/3 : 1/0.75 = 1 : 1/3 : 4/3.\nMultiply by 3: 3 : 1 : 4.",
     "exam": "NTPC - 16 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 94,
@@ -1623,7 +1623,7 @@ export const practiceQuestions = [
     "answer": "10",
     "solution": "Let the original number of men be M; the work equals M × 20 man-days.\nWith M - 5 men it took 40 days: (M - 5) × 40 = 20M.\n40M - 200 = 20M, so 20M = 200.\nM = 10.",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 98,
@@ -1713,7 +1713,7 @@ export const practiceQuestions = [
     "answer": "Rs.6000",
     "solution": "Take total work = LCM(4, 3) = 12 units.\nTripti's efficiency = 12/4 = 3 units/day; Rajan's = 12/3 = 4 units/day.\nPayment is shared in the ratio of efficiencies, 3 : 4.\nTripti's share = 14000 × 3/7 = Rs. 6000",
     "exam": "MTS - 03 May 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 104,
@@ -1788,7 +1788,7 @@ export const practiceQuestions = [
     "answer": "₹2,400",
     "solution": "Take total work = 32 units.\nK1 = 32/4 = 8, K2 = 32/8 = 4, K3 = 32/32 = 1 unit/day (sum 13).\nThe largest share goes to K1, the most efficient.\nK1's share = 3900 × 8/13 = 300 × 8 = ₹2,400",
     "exam": "MTS - 15 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 109,
@@ -1803,7 +1803,7 @@ export const practiceQuestions = [
     "answer": "₹124",
     "solution": "Take total work = LCM(16, 24, 48) = 48 units.\nP = 3, Q = 2, R = 1 unit/day; shares are 3x, 2x, x.\n3x + 2x + x = 744, so 6x = 744 and x = 124.\nThe smallest share (R) = ₹124",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 110,
@@ -1833,7 +1833,7 @@ export const practiceQuestions = [
     "answer": "Rs. 10000",
     "solution": "Take total work = LCM(18, 24, 8) = 72 units.\nA = 72/18 = 4 units/day, B = 72/24 = 3 units/day, A + B + C = 72/8 = 9 units/day.\nAll three work the same 8 days, so money is shared in the ratio of efficiency.\nA's share = 22500 × 4/9 = Rs. 10000",
     "exam": "GD Con - 10 Dec 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 112,
@@ -1968,7 +1968,7 @@ export const practiceQuestions = [
     "answer": "₹24,₹36",
     "solution": "Take total work = LCM(10, 15) = 30 units; A = 3, B = 2 units/day.\nB alone for 5 days does 10 units; 20 units remain.\nTogether (5 units/day) they finish it in 20/5 = 4 days.\nWork by A = 4 × 3 = 12 units; by B = 10 + 4 × 2 = 18 units.\nA = 60 × 12/30 = ₹24; B = 60 × 18/30 = ₹36",
     "exam": "ALP - 20 Aug 2018 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   }
 ];
 

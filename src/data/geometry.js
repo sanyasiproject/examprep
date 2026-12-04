@@ -160,7 +160,7 @@ export const practiceQuestions = [
     "answer": "27°",
     "solution": "Let the two angles be 3x and 7x; the third angle equals their sum, 10x.\n3x + 7x + 10x = 180° ⇒ 20x = 180° ⇒ x = 9°.\nSmallest angle = 3x = 27°.",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 3,
@@ -184,7 +184,7 @@ export const practiceQuestions = [
       "30°",
       "37°",
       "35°",
-      "35°"
+      "40°"
     ],
     "correct": 0,
     "answer": "30°",
@@ -205,7 +205,7 @@ export const practiceQuestions = [
     "answer": "2.4 cm",
     "solution": "Sides 3, 4, 5 cm: s = (3 + 4 + 5)/2 = 6.\nArea = √(6 × 3 × 2 × 1) = √36 = 6 cm².\nAltitude on side 5: ½ × 5 × h = 6 ⇒ h = 12/5 = 2.4 cm.",
     "exam": "CHSL - 2 July 2024 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 6,
@@ -265,7 +265,7 @@ export const practiceQuestions = [
     "answer": "64 : 9",
     "solution": "Perimeters of the similar triangles: 24 cm and 9 cm.\nRatio of corresponding sides = ratio of perimeters = 24/9 = 8/3.\nRatio of areas = (8/3)² = 64/9, i.e. 64 : 9.",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 10,
@@ -295,7 +295,7 @@ export const practiceQuestions = [
     "answer": "30°",
     "solution": "PQ and PR are tangents, so ∠OQP = ∠ORP = 90°.\nAngles of quadrilateral PQOR add to 360°: 90 + 90 + 150 + ∠QPR = 360.\n∠QPR = 360 − 330 = 30°.",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 12,
@@ -310,7 +310,7 @@ export const practiceQuestions = [
     "answer": "2 cm",
     "solution": "Radius r = 5√13, so r² = 325; PQ = 12 and RS = 20 are parallel chords on the same side of centre O.\nDistance of PQ from O: √(325 − 6²) = √289 = 17.\nDistance of RS from O: √(325 − 10²) = √225 = 15.\nDistance between chords = 17 − 15 = 2 cm.",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 13,
@@ -325,7 +325,7 @@ export const practiceQuestions = [
     "answer": "119°",
     "solution": "ABCD is cyclic: ∠CDA = 180° − ∠ABC = 180 − 85 = 95°.\nAE ∥ CD, so ∠DAE = ∠CDA = 95° (alternate angles).\n∠DAF = ∠DAE + ∠EAF = 95 + 24 = 119°.\nBAF is a straight line: ∠BAD = 180 − 119 = 61°.\nOpposite angles of a cyclic quadrilateral: ∠BCD = 180 − 61 = 119°.",
     "exam": "CHSL - 1 July 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 14,
@@ -370,7 +370,7 @@ export const practiceQuestions = [
     "answer": "12 cm",
     "solution": "The circles touch externally at O, so distance between centres d = 9 + 4 = 13 cm.\nDirect common tangent length = √(d² − (r1 − r2)²).\n= √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
     "exam": "CHSL - 1 July 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 17,
@@ -430,7 +430,7 @@ export const practiceQuestions = [
     "answer": "110°",
     "solution": "Isosceles triangle with apex A = 40°, so the base angles are equal: B = C.\n40° + 2B = 180° ⇒ B = C = 70°.\nAngle between the bisectors of B and C = 90° + A/2.\n= 90° + 20° = 110°.",
     "exam": "CHSL - 1 July 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 21,
@@ -460,7 +460,7 @@ export const practiceQuestions = [
     "answer": "12 cm, 16 cm, 20 cm",
     "solution": "A right triangle must satisfy hypotenuse² = base² + perpendicular².\nCheck 12, 16, 20: 12² + 16² = 144 + 256 = 400 = 20².\nSo option 3 forms a right-angled triangle.",
     "exam": "CHSL - 1 July 2024 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -490,7 +490,7 @@ export const practiceQuestions = [
     "answer": "12",
     "solution": "Here DB is read as OB, the line joining the centres, meeting AC at E.\nA radius is perpendicular to the tangent at its point of contact, so ∠OAE = ∠BCE = 90°.\n∠AEO = ∠CEB (vertically opposite), so △OAE ∼ △BCE (AA).\nOA/BC = AE/EC ⇒ 8/x = 12/18.\nx = 8 × 18/12 = 12 cm.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 25,
@@ -535,7 +535,7 @@ export const practiceQuestions = [
     "answer": "B and D",
     "solution": "A: incorrect, the interior angles of a triangle sum to 180°.\nB: correct, an obtuse angle is greater than 90°.\nC: incorrect, again the angle sum of a triangle is 180°.\nD: correct, an acute angle is less than 90°.\nSo only B and D are correct.",
     "exam": "CPO - 28 Jun 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -580,7 +580,7 @@ export const practiceQuestions = [
     "answer": "8√3",
     "solution": "Diameter AB = 7 + 7 = 14 and AC : CB = 4 : 3, so 7x = 14 ⇒ x = 2.\nAC = 8, CB = 6, so OC = AC − OA = 8 − 7 = 1.\nThe chord PQ ⊥ AB at C, so in △POC: PC² = PO² − OC² = 49 − 1 = 48 ⇒ PC = √48 = 4√3.\nThe perpendicular from the centre bisects the chord: PQ = 2 × 4√3 = 8√3 cm.",
     "exam": "CPO - 28 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 31,
@@ -595,7 +595,7 @@ export const practiceQuestions = [
     "answer": "14 : 25",
     "solution": "For similar triangles, ratio of areas = (ratio of corresponding sides)².\nRatio of sides = √(196/625) = 14/25.\nSo the sides are in the ratio 14 : 25.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 32,
@@ -610,7 +610,7 @@ export const practiceQuestions = [
     "answer": "0",
     "solution": "For a triangle, the sum of any two sides must exceed the third.\nAB + BC = 9 + 11 = 20 = AC, so A, B, C are collinear.\nThree collinear points cannot lie on a circle.\nSo the number of such circles is 0.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 33,
@@ -625,7 +625,7 @@ export const practiceQuestions = [
     "answer": "18 cm",
     "solution": "A circle touches all four sides, so ABCD is a tangential quadrilateral.\nTangents from each vertex are equal, which gives AB + CD = BC + AD.\n18 + CD = 21 + 15 = 36.\nCD = 36 − 18 = 18 cm.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -640,7 +640,7 @@ export const practiceQuestions = [
     "answer": "Only (i) and (iii)",
     "solution": "∠OPR = ∠ORP, so OP = OR and △POR is isosceles: (i) is true.\nIn △PQO and △RQO: PQ = RQ, PO = RO and QO is common, so △PQO ≅ △RQO (SSS): (iii) is true.\nThe data only puts O on the perpendicular bisector of PR; any point on it inside the triangle works, so O need not be the centroid: (ii) is not necessarily true.\nHence only (i) and (iii) are correct.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 35,
@@ -730,7 +730,7 @@ export const practiceQuestions = [
     "answer": "20√2 cm",
     "solution": "For a square inscribed in a circle, the diagonal is the diameter, so radius = diagonal/2 = side/√2.\nside/√2 = 5 ⇒ side = 5√2 cm.\nPerimeter = 4 × 5√2 = 20√2 cm.",
     "exam": "CGL Tier II - 6 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 41,
@@ -775,7 +775,7 @@ export const practiceQuestions = [
     "answer": "2√3 cm",
     "solution": "Height of equilateral △PQR = (√3/2) × 6 = 3√3 cm.\nIn an equilateral triangle the centroid divides the median (= height) in the ratio 2 : 1 from the vertex.\nPL = (2/3) × 3√3 = 2√3 cm.",
     "exam": "CGL Tier II - 6 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 44,
@@ -835,7 +835,7 @@ export const practiceQuestions = [
     "answer": "16 cm",
     "solution": "Let O be the common centre and BC the chord of the larger circle touching the smaller circle at D.\nOD ⊥ BC with OD = 6 cm (radius of the smaller circle) and OB = 10 cm.\nBD² = OB² − OD² = 100 − 36 = 64 ⇒ BD = 8 cm.\nThe perpendicular from the centre bisects the chord, so BC = 2 × 8 = 16 cm.",
     "exam": "CGL - 14 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 48,
@@ -850,7 +850,7 @@ export const practiceQuestions = [
     "answer": "BC = YZ",
     "solution": "Given ∠C = ∠Z and AC = XZ.\nFor SAS congruence we need the other side enclosing the equal angle.\nThe angle C lies between AC and BC, and Z between XZ and YZ.\nSo BC = YZ makes △ABC ≅ △XYZ by SAS.",
     "exam": "CGL - 14 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -895,7 +895,7 @@ export const practiceQuestions = [
     "answer": "47.5°",
     "solution": "AB is a diameter, so ∠BOP = 180° − ∠AOP = 180° − 95° = 85°.\nOP = OB (radii), so △OBP is isosceles: ∠OBP = ∠OPB = x.\n85° + 2x = 180° ⇒ x = 47.5°.\n∠OBP = 47.5°.",
     "exam": "CGL - 14 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 52,
@@ -925,7 +925,7 @@ export const practiceQuestions = [
     "answer": "12 cm",
     "solution": "△ABC ≅ △PQR, so AC = PR = 5 cm and BC = 13 cm.\n∠A = 90°, so BC is the hypotenuse.\nAB = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
     "exam": "CGL - 14 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -940,7 +940,7 @@ export const practiceQuestions = [
     "answer": "25 cm",
     "solution": "The perpendicular from the centre bisects the chord, so AP = 40/2 = 20 cm and OP = 15 cm.\nr² = OP² + AP² = 225 + 400 = 625.\nr = 25 cm.",
     "exam": "CGL - 14 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 55,
@@ -955,7 +955,7 @@ export const practiceQuestions = [
     "answer": "66°",
     "solution": "G is the centre, and the angle at the centre is twice the angle at the circumference on the same arc.\n∠ACB = ∠AGB/2.\n= 132°/2 = 66°.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 56,
@@ -970,14 +970,14 @@ export const practiceQuestions = [
     "answer": "25 cm",
     "solution": "The perpendicular from the centre bisects the chord, so AP = 14/2 = 7 cm and OP = 24 cm.\nr² = 7² + 24² = 49 + 576 = 625.\nr = 25 cm.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 57,
     "question": "If △XYZ ≅ △LMR, then m + x + p = ______.\nIn △XYZ: XY = 2m + 1, XZ = 7, YZ = 2p + 2. In △LMR: RM = 8, ML = 5, RL = 2x − 1.",
     "options": [
       "7",
-      "7",
+      "11",
       "9",
       "13"
     ],
@@ -985,7 +985,7 @@ export const practiceQuestions = [
     "answer": "9",
     "solution": "△XYZ ≅ △LMR, so corresponding sides are equal.\nXY = LM ⇒ 2m + 1 = 5 ⇒ m = 2.\nYZ = MR ⇒ 2p + 2 = 8 ⇒ p = 3.\nZX = RL ⇒ 2x − 1 = 7 ⇒ x = 4.\nm + x + p = 2 + 4 + 3 = 9.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 58,
@@ -1000,7 +1000,7 @@ export const practiceQuestions = [
     "answer": "8 cm²",
     "solution": "A, B, C are the midpoints of PQ, QR and PR.\nBy the midpoint theorem each side of △ABC is half of a side of △PQR.\nThe three midpoints split △PQR into 4 congruent triangles: △PAC, △AQB, △CBR and △ABC.\nArea of △ABC = 32/4 = 8 cm².",
     "exam": "CGL - 18 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 59,
@@ -1015,7 +1015,7 @@ export const practiceQuestions = [
     "answer": "4√14",
     "solution": "The chord PQ of the larger circle touches the smaller circle at M, so OM ⊥ PQ and M is the midpoint of PQ.\nOM = 13 (smaller radius), OP = 15 (larger radius).\nPM² = 15² − 13² = 225 − 169 = 56 ⇒ PM = √56 = 2√14.\nPQ = 2 × PM = 4√14 cm.",
     "exam": "CGL - 18 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 60,
@@ -1030,7 +1030,7 @@ export const practiceQuestions = [
     "answer": "10√2 cm",
     "solution": "For circles touching externally, d = r1 + r2 = 15.\nDirect common tangent PQ = √(d² − (r1 − r2)²) = √(15² − 5²) = √200.\nThis equals 2√(r1 × r2) = 2√50.\nPQ = 10√2 cm.",
     "exam": "CGL - 18 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 61,
@@ -1045,7 +1045,7 @@ export const practiceQuestions = [
     "answer": "49 : 256",
     "solution": "AD : DB = 7 : 9, so AD : AB = 7 : 16.\nDE ∥ BC, so △ADE ∼ △ABC and DE/BC = AD/AB = 7/16.\nIn △DEF and △CBF, ∠FDE = ∠FCB and ∠FED = ∠FBC (alternate angles), so △DEF ∼ △CBF.\nRatio of areas = (DE/BC)² = (7/16)² = 49/256.\nArea △DEF : Area △CBF = 49 : 256.",
     "exam": "CGL - 18 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1075,7 +1075,7 @@ export const practiceQuestions = [
     "answer": "60°",
     "solution": "Each angle of the equilateral △PQR is 60°, so ∠PRQ = 60°.\n∠PRQ and ∠PSQ are subtended by the same chord PQ on the same side.\nAngles in the same segment are equal, so ∠PSQ = 60°.",
     "exam": "CGL - 18 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 64,
@@ -1090,7 +1090,7 @@ export const practiceQuestions = [
     "answer": "17 units",
     "solution": "Sides 16, 30, 34: 16² + 30² = 256 + 900 = 1156 = 34².\nSo the triangle is right-angled with hypotenuse 34.\nCircumradius of a right triangle = hypotenuse/2 = 34/2 = 17 units.",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 65,
@@ -1105,7 +1105,7 @@ export const practiceQuestions = [
     "answer": "2√153",
     "solution": "Radii are 16 and 8, distance between centres d = 26 cm.\nDirect common tangent AB = √(d² − (r1 − r2)²).\nAB = √(26² − 8²) = √(676 − 64) = √612.\n612 = 4 × 153, so AB = 2√153 cm.",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 66,
@@ -1135,7 +1135,7 @@ export const practiceQuestions = [
     "answer": "Radius is the longest chord of a circle.",
     "solution": "Circumference is proportional to radius, so the circumference ratio equals the radius ratio (true).\nThe perpendicular from the centre to a chord bisects it (true).\nCircles with equal radii are congruent (true).\nThe longest chord is the diameter, not the radius, so option 1 is the incorrect statement.",
     "exam": "CGL - 17 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 68,
@@ -1150,7 +1150,7 @@ export const practiceQuestions = [
     "answer": "90°",
     "solution": "In △PQR, ∠QPR = 180° − 60° − 30° = 90°.\n△PQR ≅ △STU, with ∠PQR = ∠STU = 60°, so Q ↔ T, P ↔ S and R ↔ U.\nCorresponding angles are equal, so ∠TSU = ∠QPR = 90°.",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 69,
@@ -1165,7 +1165,7 @@ export const practiceQuestions = [
     "answer": "6 cm",
     "solution": "Both circles share centre O; draw OP ⊥ AB.\nThe perpendicular from the centre bisects the chord AB.\nAB = 12 cm, so AP = 12/2 = 6 cm.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 70,
@@ -1195,7 +1195,7 @@ export const practiceQuestions = [
     "answer": "5 cm",
     "solution": "The radius OT is perpendicular to the tangent PT.\nIn right △PTO: PO² = OT² + PT².\nOT² = 13² − 12² = 169 − 144 = 25.\nRadius OT = 5 cm.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 72,
@@ -1255,7 +1255,7 @@ export const practiceQuestions = [
     "answer": "25°",
     "solution": "For two circles touching externally at P, a direct common tangent AB subtends 90° at P, so ∠APB = 90°.\nIn △APB: ∠ABP = 180° − 90° − 65°.\n∠ABP = 25°.",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 76,
@@ -1270,7 +1270,7 @@ export const practiceQuestions = [
     "answer": "126°",
     "solution": "∠B + ∠C = 180° − 72° = 108°.\nOB and OC bisect ∠B and ∠C, so ∠OBC + ∠OCB = 108°/2 = 54°.\nIn △OBC: ∠BOC = 180° − 54° = 126°.\n(Shortcut: ∠BOC = 90° + ∠A/2 = 90° + 36° = 126°.)",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 77,
@@ -1300,7 +1300,7 @@ export const practiceQuestions = [
     "answer": "156°",
     "solution": "Radii OA and OB are perpendicular to the tangents PA and PB.\nIn quadrilateral OAPB the angles sum to 360°.\n∠AOB = 360° − 90° − 90° − 24° = 180° − 24° = 156°.",
     "exam": "CGL - 20 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 79,
@@ -1345,7 +1345,7 @@ export const practiceQuestions = [
     "answer": "2√11 cm",
     "solution": "The line of centres OK is the perpendicular bisector of the common chord PQ, meeting it at S.\nPS = 10/2 = 5 cm, OP = PK = 6 cm.\nOS² = 6² − 5² = 11, so OS = √11; similarly SK = √11.\nDistance between centres OK = √11 + √11 = 2√11 cm.",
     "exam": "CGL - 19 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 82,
@@ -1375,7 +1375,7 @@ export const practiceQuestions = [
     "answer": "50 cm",
     "solution": "The perpendicular OC from the centre bisects chord AB, so AC = 40/2 = 20 cm.\nIn right △OAC: OA² = 20² + 15² = 400 + 225 = 625.\nRadius OA = 25 cm.\nDiameter = 2 × 25 = 50 cm.",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 84,
@@ -1420,7 +1420,7 @@ export const practiceQuestions = [
     "answer": "∠B = ∠D",
     "solution": "Given AB/DE = BC/FD.\nIn △ABC the angle between AB and BC is ∠B.\nIn △DEF the angle between DE and FD is ∠D.\nBy SAS similarity the included angles must be equal: ∠B = ∠D.",
     "exam": "CGL - 19 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 87,
@@ -1435,7 +1435,7 @@ export const practiceQuestions = [
     "answer": "12√3 cm",
     "solution": "∠B = 90°, ∠A = 60°, so ∠C = 30°.\nSides opposite 30°, 60°, 90° are in ratio 1 : √3 : 2.\nAB (opposite 30°) = 12, so BC (opposite 60°) = 12√3 cm.",
     "exam": "CGL - 21 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 88,
@@ -1450,7 +1450,7 @@ export const practiceQuestions = [
     "answer": "15.82 cm",
     "solution": "Half-chords: AE = 14, CF = 11; let OE = d, then OF = d + 4 (both chords on the same side).\nr² = d² + 14² and r² = (d + 4)² + 11².\nd² + 196 = d² + 8d + 16 + 121, so 8d = 59 and d = 59/8.\nr = √(196 + (59/8)²) = √250.39 ≈ 15.82 cm.",
     "exam": "CGL - 21 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1480,7 +1480,7 @@ export const practiceQuestions = [
     "answer": "10 cm",
     "solution": "Tangents from a point are equal: PD = PF, QD = QE, RE = RF.\nSemi-perimeter s = (18 + 13 + 15)/2 = 23 cm.\nPD + QR = PD + QE + RE = s, so PD = s − QR.\nPD = 23 − 13 = 10 cm.",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 91,
@@ -1540,7 +1540,7 @@ export const practiceQuestions = [
     "answer": "The area of an isosceles triangle with sides 2a, 2a and 3a is 3√3a²/2.",
     "solution": "Option 1: height h < l and base b < l, so area = bh/2 < l²/2 (true).\nOption 2: 5² + 12² = 13², so it is right-angled with the other two angles acute (true).\nOption 3: the medial triangle has area 1/4 of the original (true).\nOption 4: base 3a, equal sides 2a; height = √(4a² − 9a²/4) = (√7/2)a.\nArea = (1/2) × 3a × (√7/2)a = (3√7/4)a², not (3√3/2)a², so option 4 is false.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 95,
@@ -1555,7 +1555,7 @@ export const practiceQuestions = [
     "answer": "20",
     "solution": "△ABC ≅ △PQR with ∠A = ∠P = 90°, so AC = PR = 21 cm.\nIn right △ABC (hypotenuse BC = 29): AB² = 29² − 21².\nAB² = 841 − 441 = 400.\nAB = 20 cm.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 96,
@@ -1585,7 +1585,7 @@ export const practiceQuestions = [
     "answer": "20√3",
     "solution": "Distance between centres = 35, radii 25 and 20.\nDirect common tangent = √(35² − (25 − 20)²).\n= √(1225 − 25) = √1200.\n= 20√3 cm.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 98,
@@ -1615,7 +1615,7 @@ export const practiceQuestions = [
     "answer": "10 cm",
     "solution": "The radius OS of the small circle is perpendicular to the chord PQ at its midpoint S.\nIn right △OPS: PS² = 13² − 12² = 25, so PS = 5 cm.\nPQ = 2 × 5 = 10 cm.",
     "exam": "CHSL - 02 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 100,
@@ -1630,7 +1630,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Line through B and O cuts the circle at Q (near) and P (far).\nBQ = OB − r = 10 − 6 = 4; BP = OB + r = 16.\nTangent–secant theorem: AB² = BP × BQ = 16 × 4 = 64.\nAB = 8 cm.",
     "exam": "CHSL - 02 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 101,
@@ -1645,7 +1645,7 @@ export const practiceQuestions = [
     "answer": "20√11 cm²",
     "solution": "△OAB has sides 12, 12, 20; s = 44/2 = 22.\nArea = √(22 × 10 × 10 × 2) = √4400.\n√4400 = √(400 × 11) = 20√11 cm².",
     "exam": "CHSL - 02 Aug 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 102,
@@ -1705,7 +1705,7 @@ export const practiceQuestions = [
     "answer": "√1105/4",
     "solution": "Half-chords: AP = 12/2 = 6 cm, CQ = 6/2 = 3 cm; let OP = d, then OQ = d + 2 (CD is farther from the centre).\nr² = d² + 36 and r² = (d + 2)² + 9.\nd² + 36 = d² + 4d + 13, so 4d = 23 and d = 23/4.\nr² = (23/4)² + 36 = 529/16 + 576/16 = 1105/16.\nr = √1105/4 cm.",
     "exam": "CHSL - 02 Aug 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 106,
@@ -1720,7 +1720,7 @@ export const practiceQuestions = [
     "answer": "65°",
     "solution": "AC is a diameter, so ∠ABC = 90° (angle in a semicircle).\n∠BAC = 180° − 90° − 65° = 25°.\nThe tangent AT is perpendicular to the radius, so ∠CAT = 90°.\n∠BAT = 90° − 25° = 65° (equals ∠ACB by the alternate segment theorem).",
     "exam": "CHSL - 02 Aug 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 107,
@@ -1750,7 +1750,7 @@ export const practiceQuestions = [
     "answer": "8√6 cm",
     "solution": "Circles touch externally, so distance between centres D = R + r = 12 + 8 = 20 cm.\nDirect common tangent = √(D² − (R − r)²)\n= √(20² − 4²) = √(400 − 16) = √384\n= 8√6 cm",
     "exam": "CHSL - 03 Aug 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 109,
@@ -1765,7 +1765,7 @@ export const practiceQuestions = [
     "answer": "107°",
     "solution": "∠BAC and ∠BDC are angles on the same arc BC in the same segment, so ∠BAC = ∠BDC = 73°.\nIn △ABC: ∠BAC + ∠ABC + ∠ACB = 180°.\n73° + (∠ABC + ∠ACB) = 180°.\n∠ABC + ∠ACB = 107°.",
     "exam": "CHSL - 03 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 110,
@@ -1795,7 +1795,7 @@ export const practiceQuestions = [
     "answer": "18√7",
     "solution": "R = 24 cm, r = 18 cm, distance between centres d = 48 cm.\nDirect common tangent = √(d² − (R − r)²)\n= √(48² − 6²) = √(2304 − 36) = √2268\n2268 = 324 × 7, so length = 18√7 cm",
     "exam": "CHSL - 03 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 112,
@@ -1810,7 +1810,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "Radius OQ = 3 cm is perpendicular to tangent PQ, so △OQP is right-angled at Q.\nOP² = OQ² + PQ²\n25 = 9 + PQ², so PQ² = 16\nPQ = 4 cm",
     "exam": "CHSL - 03 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 113,
@@ -1840,7 +1840,7 @@ export const practiceQuestions = [
     "answer": "3.6 cm",
     "solution": "DP bisects ∠D, so it divides EF in the ratio of the adjacent sides: EP/PF = DE/DF.\nLet EP = x, then PF = 9 − x.\nx/(9 − x) = 14/21 = 2/3\n3x = 18 − 2x, so 5x = 18\nx = 3.6 cm",
     "exam": "CHSL - 03 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 115,
@@ -1885,7 +1885,7 @@ export const practiceQuestions = [
     "answer": "20°",
     "solution": "△SQR is isosceles with ∠QSR = 60°, so ∠SRQ = (180° − 60°)/2 = 60°.\n△PQR is isosceles with ∠QPR = 100°, so ∠PRQ = (180° − 100°)/2 = 40°.\nP lies inside △SQR on the same side of QR, so ∠SRP = ∠SRQ − ∠PRQ\n= 60° − 40° = 20°",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 118,
@@ -1930,7 +1930,7 @@ export const practiceQuestions = [
     "answer": "√108 + √189",
     "solution": "The line of centres O₁O₂ bisects the common chord AB at right angles at C, so AC = 12/2 = 6 cm.\nIn △O₁AC (radius 15): O₁C² = 15² − 6² = 225 − 36 = 189, so O₁C = √189.\nIn △O₂AC (radius 12): O₂C² = 12² − 6² = 144 − 36 = 108, so O₂C = √108.\nDistance O₁O₂ = O₁C + O₂C = √108 + √189 cm.",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 121,
@@ -1960,7 +1960,7 @@ export const practiceQuestions = [
     "answer": "4√6",
     "solution": "Radii 6 cm and 4 cm, distance between centres D = 14 cm.\nTransverse common tangent = √(D² − (r₁ + r₂)²)\n= √(196 − 100) = √96\n= 4√6 cm",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 123,
@@ -1990,7 +1990,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Radius OA = 5 cm is perpendicular to the tangent at A, and AB = 12 cm.\nOB² = OA² + AB² = 25 + 144 = 169, so OB = 13 cm.\nR lies on the circle on segment OB, so OR = 5 cm.\nBR = OB − OR = 13 − 5 = 8 cm",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 125,
@@ -2080,7 +2080,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "The perpendicular from the centre bisects the chord AB.\nHalf-chord² = r² − d² = 1.7² − 0.8² = 2.89 − 0.64 = 2.25\nHalf-chord = 1.5 cm\nAB = 2 × 1.5 = 3 cm",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 131,
@@ -2110,7 +2110,7 @@ export const practiceQuestions = [
     "answer": "QR and PQ",
     "solution": "Let the angles be 3x, 4x, 8x: 15x = 180°, so x = 12°.\n∠P = 36°, ∠Q = 48°, ∠R = 96°.\nSmallest side is opposite the smallest angle: QR (opposite ∠P).\nLongest side is opposite the largest angle: PQ (opposite ∠R).\nSo smallest and longest sides are QR and PQ.",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 133,
@@ -2155,7 +2155,7 @@ export const practiceQuestions = [
     "answer": "2√35 cm",
     "solution": "The circles touch internally, so PQ = 6 − 4 = 2 cm.\nThe perpendicular bisector of PQ meets PQ at M with PM = 1 cm and is perpendicular to PQ.\nSo AB is a chord of the bigger circle (centre P, radius 6) at distance PM = 1 cm from P, bisected at M.\nAM² = PA² − PM² = 36 − 1 = 35, so AM = √35.\nAB = 2 × AM = 2√35 cm.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 136,
@@ -2170,7 +2170,7 @@ export const practiceQuestions = [
     "answer": "√11",
     "solution": "Chord PQ = 10 cm of the outer circle touches the inner circle at S, so OS ⊥ PQ and S is the midpoint of PQ.\nPS = 5 cm, OP = 6 cm (outer radius).\nOS² = OP² − PS² = 36 − 25 = 11\nOS = √11 cm (radius of the inner circle)",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 137,
@@ -2185,7 +2185,7 @@ export const practiceQuestions = [
     "answer": "90°",
     "solution": "Draw the common tangent at C meeting AB at P. Tangents from P are equal: PA = PC = PB.\nIn △PAC, ∠PCA = ∠PAC = 55°.\nIn △PBC, let ∠PBC = ∠PCB = a.\nAngle sum in △ABC: 55° + 55° + a + a = 180°, so a = 35°.\n∠ACB = 55° + 35° = 90°",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 138,
@@ -2230,7 +2230,7 @@ export const practiceQuestions = [
     "answer": "14 cm",
     "solution": "Radii are 30/2 = 15 cm and 26/2 = 13 cm; the common chord CD = 24 cm is bisected by AB at M, so CM = 12 cm.\nIn △ACM: AM² = 15² − 12² = 81, so AM = 9.\nIn △BCM: MB² = 13² − 12² = 25, so MB = 5.\nAB = AM + MB = 9 + 5 = 14 cm",
     "exam": "CPO - 05 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 141,
@@ -2275,7 +2275,7 @@ export const practiceQuestions = [
     "answer": "AB = PQ by SAS",
     "solution": "Given ∠P = ∠A and AC = PR.\n∠A lies between sides AB and AC; ∠P lies between sides PQ and PR.\nFor SAS we also need the other side enclosing the equal angle equal: AB = PQ.\nSo the triangles are congruent by SAS when AB = PQ.",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 144,
@@ -2365,7 +2365,7 @@ export const practiceQuestions = [
     "answer": "120°",
     "solution": "In △ABC, ∠ACD is the exterior angle at C, so x + z = 110°.\nIn △ABD, the exterior angle at D equals the sum of the opposite interior angles ∠BAD and ∠ABD.\n∠BAD = x + y and ∠ABD = z, so x + y + z = 120°.\n(Check: y = 120° − 110° = 10°.)",
     "exam": "CGL - 01 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 151,
@@ -2380,7 +2380,7 @@ export const practiceQuestions = [
     "answer": "3 : 4",
     "solution": "The bisector of ∠BAC meets BC at D, with BD = 6 and BC = 14.\nDC = BC − BD = 14 − 6 = 8.\nBy the angle bisector theorem, AB/AC = BD/DC = 6/8.\nSo AB : AC = 3 : 4.",
     "exam": "CGL - 01 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 152,
@@ -2395,7 +2395,7 @@ export const practiceQuestions = [
     "answer": "50°",
     "solution": "For two circles touching externally with common tangent AB and point of contact P, ∠APB = 90°.\nIn △APB, ∠PAB = 40°.\n∠ABP = 180° − 90° − 40° = 50°.",
     "exam": "CGL - 01 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 153,
@@ -2410,7 +2410,7 @@ export const practiceQuestions = [
     "answer": "23/17",
     "solution": "In the right triangle, PR = 17 (hypotenuse), PQ = 15 and RQ = 8, with ∠RPQ = α.\nsin α = opposite/hypotenuse = 8/17.\ncos α = adjacent/hypotenuse = 15/17.\nsin α + cos α = 8/17 + 15/17 = 23/17.",
     "exam": "CGL - 01 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 154,
@@ -2425,7 +2425,7 @@ export const practiceQuestions = [
     "answer": "24.5 cm",
     "solution": "Let the radii be R1 and R2.\n2πR1 = 198, so R1 = 198 × 7/(2 × 22) = 31.5 cm.\n2πR2 = 352, so R2 = 352 × 7/(2 × 22) = 56 cm.\nDifference of radii = 56 − 31.5 = 24.5 cm.",
     "exam": "CGL - 01 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 155,
@@ -2440,7 +2440,7 @@ export const practiceQuestions = [
     "answer": "10 cm",
     "solution": "The chord subtends 60° at the centre O, and OA = OB = 10 cm (radii).\nIn isosceles △OAB, ∠OAB = ∠OBA = (180° − 60°)/2 = 60°.\nAll angles are 60°, so △OAB is equilateral.\nChord AB = OA = 10 cm.",
     "exam": "CGL - 01 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 156,
@@ -2455,7 +2455,7 @@ export const practiceQuestions = [
     "answer": "30°",
     "solution": "In △ABC, AB = AC and O is the midpoint of BC; OD ⊥ AB, OE ⊥ AC and ∠BOD = 60°.\nIn right △OBD, ∠OBD = 90° − 60° = 30°, so ∠ABC = ∠ACB = 30°.\n∠BAC = 180° − 2 × 30° = 120°.\nAO is the median of an isosceles triangle, so it bisects ∠A: ∠OAE = 60°.\nIn right △OEA, ∠AOE = 90° − 60° = 30°.",
     "exam": "CGL - 02 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 157,
@@ -2500,7 +2500,7 @@ export const practiceQuestions = [
     "answer": "145.92 cm²",
     "solution": "Side of square ABCD = 16 cm; the quadrant APCQ has radius equal to the diagonal AC.\nRadius = 16√2 cm, so r² = 512.\nArea of quadrant = πr²/4 = 3.14 × 512/4 = 3.14 × 128 = 401.92 cm².\nArea of square = 16² = 256 cm².\nShaded area = 401.92 − 256 = 145.92 cm².",
     "exam": "CGL - 02 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 160,
@@ -2515,7 +2515,7 @@ export const practiceQuestions = [
     "answer": "100°",
     "solution": "For incentre I of △ABC, ∠BIC = 90° + (1/2)∠BAC.\nHere O is the incentre of △PQR and ∠POR = 140°.\n140° = 90° + (1/2)∠PQR, so (1/2)∠PQR = 50°.\n∠PQR = 100°.",
     "exam": "CGL - 02 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 161,
@@ -2545,7 +2545,7 @@ export const practiceQuestions = [
     "answer": "3 : 2",
     "solution": "Areas of similar triangles are in the ratio of the squares of corresponding sides.\nSides are in ratio √3 : √2.\nArea ratio = (√3)² : (√2)² = 3 : 2.",
     "exam": "CGL - 02 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 163,
@@ -2560,7 +2560,7 @@ export const practiceQuestions = [
     "answer": "8 cm",
     "solution": "OP = 17 cm from the centre and the tangent PM = 15 cm.\nRadius OM ⊥ tangent PM, so △OMP is right-angled at M.\nr² = 17² − 15² = 289 − 225 = 64.\nr = 8 cm.",
     "exam": "CGL - 02 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 164,
@@ -2620,7 +2620,7 @@ export const practiceQuestions = [
     "answer": "36 + 12π cm",
     "solution": "Three equal circles of radius r = 6 cm are tied together by a string.\nString length = 2πr + 6r (three arcs make one full circle, plus three straight segments of length 2r each).\n= 2π × 6 + 6 × 6 = 12π + 36 cm.",
     "exam": "CGL - 03 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 168,
@@ -2650,7 +2650,7 @@ export const practiceQuestions = [
     "answer": "18 cm",
     "solution": "G is the centroid and BE is a median; the centroid divides a median in 2 : 1 from the vertex.\nLet BE = 3x, so BG = 2x and GE = x.\nBG = 12, so 2x = 12 and x = 6.\nBE = 3x = 18 cm.",
     "exam": "CGL - 03 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 170,
@@ -2665,7 +2665,7 @@ export const practiceQuestions = [
     "answer": "2 4/13",
     "solution": "△ABC is right-angled at B and tan A = BC/AB = 5/12, so take BC = 5 and AB = 12.\nHypotenuse AC = √(5² + 12²) = √169 = 13.\nsin A = BC/AC = 5/13; sin C = AB/AC = 12/13; sin B = sin 90° = 1.\nSum = 5/13 + 1 + 12/13 = 30/13 = 2 4/13.",
     "exam": "CGL - 03 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 171,
@@ -2710,7 +2710,7 @@ export const practiceQuestions = [
     "answer": "7 cm",
     "solution": "AD bisects ∠A, so AB/AC = BD/DC (angle bisector theorem).\nAB = 8.4, AC = 5.6 and DC = 2.8: 8.4/BD = 5.6/2.8 = 2.\nBD = 4.2 cm.\nBC = BD + DC = 4.2 + 2.8 = 7 cm.",
     "exam": "CGL - 05 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 174,
@@ -2740,7 +2740,7 @@ export const practiceQuestions = [
     "answer": "∜3 : ∜2",
     "solution": "For similar triangles, ratio of areas = (ratio of corresponding sides)².\nSo ratio of sides = √(ratio of areas).\nAreas are in ratio √3 : √2.\nSides = (√3)^(1/2) : (√2)^(1/2) = ∜3 : ∜2.",
     "exam": "CGL - 05 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 176,
@@ -2755,7 +2755,7 @@ export const practiceQuestions = [
     "answer": "150°",
     "solution": "The triangles are congruent, so ∠A = ∠D, ∠B = ∠E and ∠C = ∠F, with ∠B = ∠E = 30°.\nIn △ABC: ∠A + ∠C = 180° − 30° = 150°.\nReplace ∠A by the equal angle ∠D.\nSo ∠D + ∠C = 150°.",
     "exam": "CGL - 05 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 177,
@@ -2800,7 +2800,7 @@ export const practiceQuestions = [
     "answer": "10 cm",
     "solution": "△ABC ∼ △QRP, with BC corresponding to RP.\nRatio of areas = BC²/PR², so 9/4 = 15²/PR² = 225/PR².\nPR² = 225 × 4/9 = 100.\nPR = 10 cm.",
     "exam": "CGL - 05 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 180,
@@ -2815,7 +2815,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "A tangent to a circle touches it at one point.\nThe only other tangent parallel to it touches the circle at the diametrically opposite point.\nSo there is exactly 1 tangent parallel to a given tangent.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 181,
@@ -2830,7 +2830,7 @@ export const practiceQuestions = [
     "answer": "35 cm",
     "solution": "△ABC ∼ △DEF, so the ratio of perimeters equals the ratio of corresponding sides.\nAB/DE = Perimeter(ABC)/Perimeter(DEF): 9.1/6.5 = P/25.\nP = 25 × 9.1/6.5 = 25 × 1.4 = 35 cm.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 182,
@@ -2845,7 +2845,7 @@ export const practiceQuestions = [
     "answer": "200 metres",
     "solution": "Circumferences are in the ratio of the radii, so outer radius : inner radius = 5 : 4.\nLet the radii be 5x and 4x.\nThe width of the track is 50 m: 5x − 4x = 50, so x = 50.\nInner radius = 4x = 200 m.",
     "exam": "CGL - 06 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 183,
@@ -2860,7 +2860,7 @@ export const practiceQuestions = [
     "answer": "95°",
     "solution": "A + B + C = 180°.\nGiven A − B = 45°, so A = B + 45; and B − C = 15°, so C = B − 15.\n(B + 45) + B + (B − 15) = 180, so 3B + 30 = 180 and B = 50°.\nA = 50° + 45° = 95° (the largest angle).",
     "exam": "CGL - 03 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 184,
@@ -2875,7 +2875,7 @@ export const practiceQuestions = [
     "answer": "6 cm",
     "solution": "PT is a tangent and PAB a secant with PA = 3 cm and AB = 9 cm, so PB = 12 cm.\nTangent–secant theorem: PT² = PA × PB.\nPT² = 3 × 12 = 36.\nPT = 6 cm.",
     "exam": "CGL - 03 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 185,
@@ -2890,7 +2890,7 @@ export const practiceQuestions = [
     "answer": "10 cm",
     "solution": "Area of △ABC = (1/2) × base × height = 80 cm².\nTake BC = 16 cm as base; the height on it is AD (AD ⊥ BC).\n80 = (1/2) × 16 × AD = 8 × AD.\nAD = 10 cm.",
     "exam": "CGL - 03 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 186,
@@ -2905,7 +2905,7 @@ export const practiceQuestions = [
     "answer": "Infinite",
     "solution": "Any circle through two fixed points has its centre on the perpendicular bisector of the segment joining them.\nEvery point on that bisector gives a different circle through both points.\nSo infinitely many circles can be drawn.",
     "exam": "CGL - 06 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 187,
@@ -2920,7 +2920,7 @@ export const practiceQuestions = [
     "answer": "5 cm",
     "solution": "Radius = 25 cm; chord AB = 40 cm and chord CD = 30 cm are parallel and on the same side of the centre O.\nDistance of AB from O: OM = √(25² − 20²) = √225 = 15 cm.\nDistance of CD from O: ON = √(25² − 15²) = √400 = 20 cm.\nDistance between the chords = 20 − 15 = 5 cm.",
     "exam": "CGL - 06 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 188,
@@ -2935,7 +2935,7 @@ export const practiceQuestions = [
     "answer": "10",
     "solution": "MT is a tangent (MT = 12) and MAB a secant with MA = 8.\nMT² = MA × MB, so 144 = 8 × MB.\nMB = 18.\nAB = MB − MA = 18 − 8 = 10 cm.",
     "exam": "CGL - 06 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 189,
@@ -2950,7 +2950,7 @@ export const practiceQuestions = [
     "answer": "5 : 7",
     "solution": "AD bisects ∠A, so BD/DC = AB/AC (angle bisector theorem).\nBD : DC = 10 : 14 = 5 : 7.\nStrictly, BD : BC = 5 : (5 + 7) = 5 : 12, which is not among the options; the intended ratio is BD : DC.\nSo the answer is 5 : 7.",
     "exam": "CGL - 03 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 191,
@@ -2980,7 +2980,7 @@ export const practiceQuestions = [
     "answer": "Rhombus",
     "solution": "Let each side of equilateral △ABC be a.\nD and E are midpoints of AB and BC, so BD = BE = a/2.\nBy the midpoint theorem, DF ∥ BC with DF = BC/2 = a/2, and EF ∥ AB with EF = AB/2 = a/2.\nSo BEFD has both pairs of opposite sides parallel and all four sides equal to a/2.\n∠DBE = 60°, not 90°, so it is not a square.\nHence BEFD is a rhombus.",
     "exam": "NTPC - 29 March 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 193,
@@ -3070,7 +3070,7 @@ export const practiceQuestions = [
     "answer": "24°",
     "solution": "Angles are in the ratio 2 : 5 : 8; let them be 2x, 5x, 8x.\n15x = 180°, so x = 12°.\nAngles are 24°, 60°, 96°.\nSmallest angle = 24°.",
     "exam": "NTPC - 16 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 199,
@@ -3100,7 +3100,7 @@ export const practiceQuestions = [
     "answer": "∠PSR = 90°",
     "solution": "As printed, PR = PQ does not force any of the given angles to be 90°; the intended condition is RP = RQ.\nWith RP = RQ, △PRQ is isosceles with apex R.\nS is the midpoint of PQ, so RS is the median from the apex to the base.\nIn an isosceles triangle this median is also perpendicular to the base, so RS ⊥ PQ.\nHence ∠PSR = 90°.",
     "exam": "NTPC - 12 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 201,
@@ -3130,7 +3130,7 @@ export const practiceQuestions = [
     "answer": "40√3",
     "solution": "Base is an equilateral triangle of side 4 cm, so perimeter = 12 cm\nLateral surface area = perimeter × height ⇒ 120 = 12 × h ⇒ h = 10 cm\nBase area = (√3/4) × 4² = 4√3 cm²\nVolume = base area × height = 4√3 × 10 = 40√3 cm³",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 203,
@@ -3160,7 +3160,7 @@ export const practiceQuestions = [
     "answer": "Rs. 8000",
     "solution": "Diameter 10 m, so radius r = 5 m\nSurface area = 4πr² = 4π × 25 = 100π m²\nRate = 80/π rupees per m²\nCost = 100π × 80/π = Rs. 8000",
     "exam": "CHSL - 2 July 2024 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 205,
@@ -3190,7 +3190,7 @@ export const practiceQuestions = [
     "answer": "1437 1/3",
     "solution": "Largest sphere in a cube has diameter = side = 14 cm, so r = 7 cm\nV = (4/3)πr³ = (4/3) × (22/7) × 343\nV = 4312/3 = 1437 1/3 cm³",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 207,
@@ -3235,7 +3235,7 @@ export const practiceQuestions = [
     "answer": "60π cm²",
     "solution": "CSA : Volume = 2πrh : πr²h = 2/r\n2/r = 2/3 ⇒ r = 3 cm\nr : h = 3 : 7 ⇒ h = 7 cm\nTSA = 2πr(h + r) = 2π × 3 × 10 = 60π cm²",
     "exam": "CHSL - 1 July 2024 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 210,
@@ -3265,7 +3265,7 @@ export const practiceQuestions = [
     "answer": "210",
     "solution": "Let the cuboid sides be 3x, 4x, 5x\nCuboid surface area = 2(12x² + 20x² + 15x²) = 94x²\nThis equals cube surface area 6 × 6² = 216 ⇒ x² = 216/94 ≈ 2.298, x ≈ 1.516\nVolume = 3x × 4x × 5x = 60x³ ≈ 60 × 3.483 ≈ 209, nearest option 210",
     "exam": "CHSL - 1 July 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 212,
@@ -3385,7 +3385,7 @@ export const practiceQuestions = [
     "answer": "64 : 225",
     "solution": "Volumes are in ratio r₁³ : r₂³ = 512 : 3375.\nTaking cube roots, r₁ : r₂ = 8 : 15.\nSurface areas are in ratio r₁² : r₂².\n= 64 : 225.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 220,
@@ -3467,7 +3467,7 @@ export const practiceQuestions = [
     "question": "A cylinder has a radius of 7 cm and the area of its curved surface is 396 cm². The volume of the cylinder is:",
     "options": [
       "1381 cm³",
-      "1381 cm³",
+      "1391 cm³",
       "1386 cm³",
       "1396 cm³"
     ],
@@ -3550,7 +3550,7 @@ export const practiceQuestions = [
     "answer": "65488.5 cm³",
     "solution": "Radius = 63/2 = 31.5 cm.\nVolume of hemisphere = (2/3)πr³.\n= (2/3) × (22/7) × 31.5³ = (44/21) × 31255.875.\n= 65488.5 cm³.",
     "exam": "GD Con - 29 Feb 2024 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 231,
@@ -3565,7 +3565,7 @@ export const practiceQuestions = [
     "answer": "7.14 cm",
     "solution": "Base = (5/7) × height.\nArea = (1/2) × (5h/7) × h = 5h²/14 = 18.207.\nh² = 18.207 × 14/5 = 50.9796.\nh ≈ 7.14 cm.",
     "exam": "GD Con - 21 Feb 2024 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 232,
@@ -3580,7 +3580,7 @@ export const practiceQuestions = [
     "answer": "29, 17",
     "solution": "Let the parallel sides be x and y, with x − y = 12.\nArea = (1/2)(x + y) × 60 = 1380, so x + y = 46.\nAdding: 2x = 58, x = 29.\ny = 46 − 29 = 17. Sides are 29 cm and 17 cm.",
     "exam": "CGL Tier II - 6 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 233,
@@ -3610,7 +3610,7 @@ export const practiceQuestions = [
     "answer": "√21b/2",
     "solution": "b = 2h = l/2, so l = 2b and h = b/2.\nDiagonal = √(l² + b² + h²) = √(4b² + b² + b²/4).\n= √(21b²/4).\n= (√21 × b)/2.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 235,
@@ -3640,7 +3640,7 @@ export const practiceQuestions = [
     "answer": "72.96%",
     "solution": "Surface area ∝ r².\nNew radius = 0.52r, so new area = 0.52² = 0.2704 of the old.\nDecrease = 1 − 0.2704 = 0.7296.\nSo the surface area decreases by 72.96% (same as successive −48%, −48%).",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 237,
@@ -3655,7 +3655,7 @@ export const practiceQuestions = [
     "answer": "1100",
     "solution": "The inner edges of the 1 m path form a rectangle 118 m × 102 m.\nPerimeter = 2(118 + 102) = 440 m.\nCost = 440 × 2.5 = Rs 1100.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 238,
@@ -3685,7 +3685,7 @@ export const practiceQuestions = [
     "answer": "3 : 1",
     "solution": "Prism volume = base area × height.\nPyramid volume = (1/3) × base area × height.\nSame base and height, so ratio = 1 : 1/3 = 3 : 1.",
     "exam": "CGL Tier II - 7 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 240,
@@ -3775,7 +3775,7 @@ export const practiceQuestions = [
     "answer": "1728",
     "solution": "Big cube volume = 48³ = 110592 cm³.\nEach small cube = 64 cm³ (side 4 cm).\nNumber = 110592/64 = 1728.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 246,
@@ -3790,7 +3790,7 @@ export const practiceQuestions = [
     "answer": "310.464 cm³",
     "solution": "Volume of sphere = (4/3)πr³ with r = 4.2 cm.\n4.2³ = 74.088.\nV = (4/3) × (22/7) × 74.088 = 310.464 cm³.",
     "exam": "CGL - 14 July 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 247,
@@ -3798,7 +3798,7 @@ export const practiceQuestions = [
     "options": [
       "125π/(12√2) cm³",
       "125π/(6√3) cm³",
-      "125π/(12√2) cm³",
+      "125π/(3√2) cm³",
       "125π/(6√2) cm³"
     ],
     "correct": 3,
@@ -3925,7 +3925,7 @@ export const practiceQuestions = [
     "answer": "2.5 cm",
     "solution": "Melting conserves volume, so the cubes of the diameters add up.\n3³ = (3/2)³ + 2³ + d³.\n27 = 3.375 + 8 + d³, so d³ = 15.625 = 125/8.\nd = 5/2 = 2.5 cm.",
     "exam": "CGL - 17 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 256,
@@ -3970,7 +3970,7 @@ export const practiceQuestions = [
     "answer": "9 cm, 12 cm and 15 cm",
     "solution": "Let the cube sides be 3x, 4x, 5x.\nNew cube volume = 27x³ + 64x³ + 125x³ = 216x³, so its side = 6x.\nDiagonal = √3 × side = 18√3, so side = 18 = 6x.\nx = 3, sides are 9, 12 and 15 cm.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 259,
@@ -4060,7 +4060,7 @@ export const practiceQuestions = [
     "answer": "18",
     "solution": "Let length = L, width = L − 2.\nPerimeter 2(L + L − 2) = 68, so 2L − 2 = 34.\nL = 18 m (width 16 m).",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 265,
@@ -4075,7 +4075,7 @@ export const practiceQuestions = [
     "answer": "47 times",
     "solution": "Let dimensions be x, 2x, 3x; volume = 6x³.\nIncreases of 200%, 300%, 300% give 3x, 8x, 12x.\nNew volume = 288x³.\nIncrease = (288x³ − 6x³)/6x³ = 282/6 = 47 times.",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 266,
@@ -4120,7 +4120,7 @@ export const practiceQuestions = [
     "answer": "384 m²",
     "solution": "Cuboid volume = 8 × 8 × 16 = 1024 m³.\nCube volume = 1024/2 = 512, so side = 8 m.\nTSA of cube = 6 × 8² = 384 m².",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 269,
@@ -4135,7 +4135,7 @@ export const practiceQuestions = [
     "answer": "10 : 1",
     "solution": "Volume ∝ r²h.\nRatio = (2² × 5) : (1² × 2).\n= 20 : 2 = 10 : 1.",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 270,
@@ -4150,7 +4150,7 @@ export const practiceQuestions = [
     "answer": "30 m",
     "solution": "Let breadth = x, length = 3x.\nArea = 3x² = 2700.\nx² = 900, so x = 30 m.",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 271,
@@ -4165,7 +4165,7 @@ export const practiceQuestions = [
     "answer": "174",
     "solution": "Original surface area = 6 × 5² = 150 cm².\nRemoving a 1 cm cube from the middle of a face removes 1 cm² but exposes 5 new faces: net +4 cm².\nFor all 6 faces: +24 cm².\nNew surface area = 150 + 24 = 174 cm².",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 272,
@@ -4180,7 +4180,7 @@ export const practiceQuestions = [
     "answer": "95.31%",
     "solution": "Volume ∝ r² × h = r × r × h.\nEach factor rises 25%, so volume becomes (5/4)³ = 125/64 times.\nIncrease = (125 − 64)/64 = 61/64.\n= 95.31%.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 273,
@@ -4195,7 +4195,7 @@ export const practiceQuestions = [
     "answer": "2,425.5 cm³",
     "solution": "r = 21/2 cm.\nVolume of hemisphere = (2/3)πr³.\n= (2/3) × (22/7) × (21/2)³ = 2425.5 cm³.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 274,
@@ -4330,7 +4330,7 @@ export const practiceQuestions = [
     "answer": "179.67 cm³",
     "solution": "The largest sphere that fits in a cube of edge 7 cm has diameter 7 cm.\nRadius = 3.5 cm.\nVolume = (4/3) × (22/7) × 3.5³ = (4/3) × (22/7) × 42.875.\n= 179.67 cm³.",
     "exam": "CHSL - 03 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 283,
@@ -4345,7 +4345,7 @@ export const practiceQuestions = [
     "answer": "12 cm²",
     "solution": "Isosceles triangle: equal sides 5 cm, base 8 cm.\nThe altitude to the base bisects it, so each half is 4 cm.\nHeight = √(5² − 4²) = √9 = 3 cm.\nArea = (1/2) × 8 × 3 = 12 cm².",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 284,
@@ -4360,7 +4360,7 @@ export const practiceQuestions = [
     "answer": "13.42%",
     "solution": "Two successive percentage increases x% and y% give a net change of x + y + xy/100.\nHere x = 7 and y = 6.\nNet change = 7 + 6 + 42/100 = 13 + 0.42.\n= 13.42% increase.",
     "exam": "CHSL - 04 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 285,
@@ -4390,7 +4390,7 @@ export const practiceQuestions = [
     "answer": "4∛388",
     "solution": "The big cube's volume equals the sum of the three small cubes' volumes.\n15³ + 18³ + 25³ = 3375 + 5832 + 15625 = 24832 cm³.\nSide = ∛24832 = ∛(64 × 388).\n= 4∛388 cm.",
     "exam": "CHSL - 04 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 287,
@@ -4405,7 +4405,7 @@ export const practiceQuestions = [
     "answer": "27",
     "solution": "Number of small balls = volume of big ball ÷ volume of one small ball.\nBig radius = 9 cm, small radius = 3 cm.\nn = (4/3)π × 9³ ÷ (4/3)π × 3³ = (9/3)³.\n= 27.",
     "exam": "CHSL - 04 Aug 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 288,
@@ -4435,7 +4435,7 @@ export const practiceQuestions = [
     "answer": "924.5",
     "solution": "Perimeter of the square = 172 cm, so side = 172/4 = 43 cm.\nArea of the square = 43² = 1849 cm².\nArea of the triangle = half the square's area.\n= 1849/2 = 924.5 cm².",
     "exam": "CHSL - 04 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 290,
@@ -4495,7 +4495,7 @@ export const practiceQuestions = [
     "answer": "8 : 5",
     "solution": "Volume of a cylinder = πr²h.\nr₁ : r₂ = 4 : 5 and h₁ : h₂ = 5 : 2.\nV₁ : V₂ = (4² × 5) : (5² × 2) = 80 : 50.\n= 8 : 5.",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 294,
@@ -4540,7 +4540,7 @@ export const practiceQuestions = [
     "answer": "4620",
     "solution": "Frustum: radii 7 cm and 28 cm, height 45 cm.\nVolume = (1/3)π × 45 × (7² + 28² + 7 × 28) = 15π × 1029.\nCylinder radius 3x, height 5x: volume = π × 9x² × 5x = 45πx³.\n45x³ = 15 × 1029, so x³ = 343 and x = 7.\nCylinder radius = 21 cm, height = 35 cm.\nCSA = 2πrh = 2 × (22/7) × 21 × 35 = 4620 cm².",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 297,
@@ -4615,7 +4615,7 @@ export const practiceQuestions = [
     "answer": "1155",
     "solution": "Total area painted = cost ÷ rate = 18425 ÷ 25 = 737 m² (total surface area).\n2πr(r + h) = 737 with h = 30 m: 2 × (22/7) × r × (r + 30) = 737.\nr(r + 30) = 117.25, which gives r = 3.5 m (3.5 × 33.5 = 117.25).\nVolume = πr²h = (22/7) × 12.25 × 30.\n= 1155 m³.",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 302,
@@ -4660,7 +4660,7 @@ export const practiceQuestions = [
     "answer": "12474",
     "solution": "(4/3) × (22/7) × r³ = 130977.\nr³ = 130977 × 21/88 = 31255.875, so r = 31.5 cm.\nSurface area = 4πr² = 4 × (22/7) × 31.5 × 31.5.\n= 12474 cm².",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 305,
@@ -4675,7 +4675,7 @@ export const practiceQuestions = [
     "answer": "64π cm²",
     "solution": "Volume = (4/3)πr³ = (256/3)π.\nr³ = 64, so r = 4 cm.\nSurface area = 4πr² = 4π × 16.\n= 64π cm².",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 306,
@@ -4690,7 +4690,7 @@ export const practiceQuestions = [
     "answer": "49 : 16",
     "solution": "A hemispherical balloon has only a curved surface: area = 2πr², so area ∝ r².\nRadius changes from 4 cm to 7 cm.\nNew : original = 7² : 4².\n= 49 : 16.",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 307,
@@ -4780,7 +4780,7 @@ export const practiceQuestions = [
     "answer": "75π/4",
     "solution": "Diagonal of the 4 cm × 3 cm rectangle = √(16 + 9) = 5 cm.\nThis diagonal is the hemisphere's diameter, so r = 5/2 cm.\nTSA of hemisphere = 3πr² = 3π × 25/4.\n= 75π/4 cm².",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 313,
@@ -4810,7 +4810,7 @@ export const practiceQuestions = [
     "answer": "72",
     "solution": "Hemisphere radius = 36/2 = 18 cm; bottle radius = 3 cm, height 6 cm.\nVolume of hemisphere = (2/3)π × 18³ = 3888π.\nVolume of one bottle = π × 3² × 6 = 54π.\nNumber of bottles = 3888/54 = 72.",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 315,
@@ -4870,7 +4870,7 @@ export const practiceQuestions = [
     "answer": "528/7 cm²",
     "solution": "r = 3 cm, h = 4 cm.\nSlant height l = √(9 + 16) = 5 cm.\nTSA = πr(r + l) = (22/7) × 3 × 8.\n= 528/7 cm².",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 319,
@@ -4900,7 +4900,7 @@ export const practiceQuestions = [
     "answer": "64 : 1",
     "solution": "Volume of a sphere = πd³/6, so volume ∝ d³.\nDiameter of P = 4 × diameter of Q.\nVolume of P : volume of Q = 4³ : 1.\n= 64 : 1.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 321,
@@ -4915,7 +4915,7 @@ export const practiceQuestions = [
     "answer": "300 m²",
     "solution": "Diagonal = 20 m; perpendiculars from the opposite vertices = 12 m and 18 m.\nArea of quadrilateral = (1/2) × diagonal × (sum of perpendiculars).\n= (1/2) × 20 × (12 + 18) = 300 m².",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 322,
@@ -4960,7 +4960,7 @@ export const practiceQuestions = [
     "answer": "512",
     "solution": "Sphere radius = 32/2 = 16 cm; ball radius = 4/2 = 2 cm.\nNumber of balls = (16/2)³ (volumes ∝ r³).\n= 8³ = 512.",
     "exam": "CPO - 05 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 325,
@@ -4990,7 +4990,7 @@ export const practiceQuestions = [
     "answer": "6.75 cm",
     "solution": "Sphere radius 9 cm is dropped into a cylinder of radius 12 cm; let the water rise by H.\nVolume of sphere = volume of water displaced: (4/3)π × 9³ = π × 12² × H.\n972 = 144H.\nH = 6.75 cm.",
     "exam": "CPO - 05 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 327,
@@ -5080,7 +5080,7 @@ export const practiceQuestions = [
     "answer": "54",
     "solution": "Sphere radius R = 12 cm; hemisphere radius r = 4 cm.\n(4/3)πR³ = N × (2/3)πr³.\nN = 2 × (12/4)³ = 2 × 27.\n= 54.",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 333,
@@ -5095,7 +5095,7 @@ export const practiceQuestions = [
     "answer": "CSA - 308 cm²; TSA - 462 cm²",
     "solution": "Radius of hemisphere r = 7 cm, so r² = 49.\nCSA of hemisphere = 2πr² = 2 × (22/7) × 49 = 308 cm².\nTSA of hemisphere = 3πr² = 3 × (22/7) × 49 = 462 cm².",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 334,
@@ -5140,7 +5140,7 @@ export const practiceQuestions = [
     "answer": "26.27 cm",
     "solution": "Diagonal of a cuboid = √(l² + b² + h²).\n= √(13² + 11² + 20²) = √(169 + 121 + 400) = √690.\n√690 ≈ 26.27 cm.",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 337,
@@ -5155,7 +5155,7 @@ export const practiceQuestions = [
     "answer": "300 metres",
     "solution": "Circumference ∝ radius, so R : r = 17 : 15.\nWidth of path = R − r = 2 units = 40 m, so 1 unit = 20 m.\nInner radius r = 15 × 20 = 300 m.",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 338,
@@ -5170,7 +5170,7 @@ export const practiceQuestions = [
     "answer": "1212.75 cm³",
     "solution": "Height h = 3.5 cm, radius r = 3 × 3.5 = 10.5 cm.\nVolume = πr²h = (22/7) × 10.5 × 10.5 × 3.5.\n= 1212.75 cm³.",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 339,
@@ -5215,7 +5215,7 @@ export const practiceQuestions = [
     "answer": "1408 cm²",
     "solution": "Radius r = 16/2 = 8 cm, height h = 20 cm.\nTSA of cylinder = 2πr(r + h) = 2 × (22/7) × 8 × 28.\n= 352 × 4 = 1408 cm².",
     "exam": "GD Con - 23 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 342,
@@ -5290,7 +5290,7 @@ export const practiceQuestions = [
     "answer": "36 cm",
     "solution": "Volume of cube = 24³ = 13824 cm³.\nVolume of cuboid = l × 32 × 12 = 384l.\nEquate: 384l = 13824, so l = 36 cm.",
     "exam": "MTS - 15 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 347,
@@ -5335,7 +5335,7 @@ export const practiceQuestions = [
     "answer": "111",
     "solution": "Radius = 42/2 = 21.\nCircumference = 2 × (22/7) × 21 = 132.\nDifference = 132 − 21 = 111.",
     "exam": "MTS - 18 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 350,
@@ -5350,7 +5350,7 @@ export const practiceQuestions = [
     "answer": "512 : 729",
     "solution": "Surface area ∝ r², so r1 : r2 = √64 : √81 = 8 : 9.\nVolume ∝ r³.\nVolume ratio = 8³ : 9³ = 512 : 729.",
     "exam": "MTS - 18 July 2022 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 351,
@@ -5440,7 +5440,7 @@ export const practiceQuestions = [
     "answer": "120 cm",
     "solution": "Let breadth = x, length = 4x.\nArea = 4x² = 576, so x² = 144 and x = 12.\nBreadth = 12 cm, length = 48 cm.\nPerimeter = 2(48 + 12) = 120 cm.",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 357,
@@ -5455,7 +5455,7 @@ export const practiceQuestions = [
     "answer": "60 feet",
     "solution": "Area of trapezium = (1/2) × h × (sum of parallel sides).\n1785 = (1/2) × 35 × (42 + x).\n42 + x = 1785 × 2/35 = 102.\nx = 60 feet.",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 358,
@@ -5515,7 +5515,7 @@ export const practiceQuestions = [
     "answer": "176 cm",
     "solution": "Circumference of the circle = perimeter of the equilateral triangle.\n2 × (22/7) × 84 = 528 cm.\n3 × side = 528, so side = 176 cm.",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 362,
@@ -5530,7 +5530,7 @@ export const practiceQuestions = [
     "answer": "270",
     "solution": "Let length = 5x and breadth = 6x.\nPerimeter: 2(5x + 6x) = 22x = 66, so x = 3.\nLength = 15 m, breadth = 18 m.\nArea = 15 × 18 = 270 m².",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 363,
@@ -5590,7 +5590,7 @@ export const practiceQuestions = [
     "answer": "1540 cm³",
     "solution": "Height = radius + 3 = 10 cm, so radius = 7 cm.\nVolume = πr²h = (22/7) × 49 × 10.\n= 22 × 7 × 10 = 1540 cm³.",
     "exam": "MTS - 20 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 367,
@@ -5605,7 +5605,7 @@ export const practiceQuestions = [
     "answer": "17 m",
     "solution": "Area of big circle = sum of the three areas.\nπR² = π × 8² + π × 9² + π × 12².\nR² = 64 + 81 + 144 = 289.\nR = 17 m.",
     "exam": "MTS - 20 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 368,
@@ -5680,7 +5680,7 @@ export const practiceQuestions = [
     "answer": "₹ 12,000",
     "solution": "l = 80 m, b = 70 m, h = 80 m.\nArea of four walls = 2(l + b) × h = 2 × 150 × 80 = 24000 m².\nCost at ₹0.5 per m² = 24000 × 0.5 = ₹12,000.",
     "exam": "MTS - 25 July 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 373,
@@ -5710,7 +5710,7 @@ export const practiceQuestions = [
     "answer": "195.00 sq.m",
     "solution": "Inner garden is 10 m × 8 m with a 2.5 m path all around.\nOuter length = 10 + 2 × 2.5 = 15 m.\nOuter width = 8 + 2 × 2.5 = 13 m.\nTotal area = 15 × 13 = 195 m².",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 375,
@@ -5725,7 +5725,7 @@ export const practiceQuestions = [
     "answer": "Rs. 77,000",
     "solution": "Radius = 28/2 = 14 m.\nArea = (22/7) × 14 × 14 = 616 m².\nCost = 616 × 125 = Rs 77,000.",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 376,
@@ -5785,7 +5785,7 @@ export const practiceQuestions = [
     "answer": "250",
     "solution": "Tank dimensions: 1 m × 1/2 m × 1/2 m.\nVolume = 1 × 1/2 × 1/2 = 1/4 m³.\n1 m³ = 1000 litres, so capacity = 1000/4 = 250 litres.",
     "exam": "NTPC - 3 April 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 380,
@@ -5815,7 +5815,7 @@ export const practiceQuestions = [
     "answer": "25 cm",
     "solution": "Length = 168/7 = 24 cm.\nDiagonal = √(24² + 7²) = √(576 + 49).\n= √625 = 25 cm.",
     "exam": "NTPC - 30 March 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 382,
@@ -5845,7 +5845,7 @@ export const practiceQuestions = [
     "answer": "9000 sq.m.",
     "solution": "Area of ground = 125 × 75 = 9375 m².\nStrip 3 m wide along the longer side = 125 × 3 = 375 m².\nRemaining area = 9375 − 375 = 9000 m².",
     "exam": "NTPC - 31 March 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 384,
@@ -5965,7 +5965,7 @@ export const practiceQuestions = [
     "answer": "32.76%",
     "solution": "Both length and breadth fall by 18%.\nNet change = −18 − 18 + (−18 × −18)/100 = −36 + 3.24.\n= −32.76%, so the area falls by 32.76%.",
     "exam": "UP SI - 29 Nov 2021 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 392,
@@ -6010,7 +6010,7 @@ export const practiceQuestions = [
     "answer": "30605.58",
     "solution": "TSA of hemisphere = 3πr² with r = 57 cm, π = 3.14.\n= 3 × 3.14 × 3249.\n= 30605.58 cm².",
     "exam": "UP SI - 1 Dec 2021 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 395,
@@ -6055,7 +6055,7 @@ export const practiceQuestions = [
     "answer": "13.51%",
     "solution": "Length and breadth each fall by 7%.\nNet change in area = −7 − 7 + (7 × 7)/100 = −14 + 0.49.\n= −13.51%, a decrease of 13.51%.",
     "exam": "UP SI - 22 Nov 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 398,
@@ -6160,7 +6160,7 @@ export const practiceQuestions = [
     "answer": "3x + 5y = 1",
     "solution": "From 8x + y = 15, y = 15 − 8x\nSubstitute in 7x + 11y = 3: 7x + 165 − 88x = 3 ⇒ 81x = 162 ⇒ x = 2\ny = 15 − 16 = −1, so P = (2, −1)\nCheck options: 3(2) + 5(−1) = 6 − 5 = 1\nOnly 3x + 5y = 1 passes through P",
     "exam": "CGL Tier II - 3 Feb 2022",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 405,
@@ -6175,7 +6175,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "Intersection of 2x + 5y = 12 and x + y = 3: subtract 2(x + y) = 6 to get 3y = 6 ⇒ y = 2, x = 1\nx-intercept of 2x + 5y = 12 is (6, 0); of x + y = 3 is (3, 0)\nVertices: (1, 2), (3, 0), (6, 0)\nBase on x-axis = 6 − 3 = 3, height = 2\nArea = 1/2 × 3 × 2 = 3 sq. units",
     "exam": "CGL Tier II - 3 Feb 2022",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 406,
@@ -6190,7 +6190,7 @@ export const practiceQuestions = [
     "answer": "14",
     "solution": "2x − 3y + 6 = 0 meets y = 0 at (−3, 0)\n4x + y = 16 meets y = 0 at (4, 0)\nIntersection: y = 16 − 4x ⇒ 2x − 3(16 − 4x) + 6 = 0 ⇒ 14x = 42 ⇒ x = 3, y = 4\nVertices: (−3, 0), (4, 0), (3, 4)\nBase = 4 − (−3) = 7, height = 4\nArea = 1/2 × 7 × 4 = 14 sq. units",
     "exam": "CGL Tier II - 29 Jan 2022",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 407,
@@ -6205,7 +6205,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "2x + 5y = 12 and x + y = 3 meet at (1, 2) (subtracting 2(x + y) = 6 gives 3y = 6)\nWith y = 0: 2x + 5y = 12 gives (6, 0); x + y = 3 gives (3, 0)\nVertices: (1, 2), (3, 0), (6, 0)\nArea = 1/2 × base 3 × height 2 = 3 sq. units",
     "exam": "CGL Tier II - 16 Nov 2020",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 408,
@@ -6220,7 +6220,7 @@ export const practiceQuestions = [
     "answer": "5",
     "solution": "3x − 2y = 8 ...(1), 4x + 3y = 5 ...(2)\n3 × (1) + 2 × (2): 9x + 8x = 24 + 10 ⇒ 17x = 34 ⇒ x = 2\nFrom (1): 6 − 2y = 8 ⇒ y = −1\nSo α = 2, β = −1\n2α − β = 4 + 1 = 5",
     "exam": "CGL Tier II - 16 Nov 2020",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 409,
@@ -6250,7 +6250,7 @@ export const practiceQuestions = [
     "answer": "(5, 9)",
     "solution": "Reflection of (x, y) in the line y = a is (x, 2a − y)\nHere a = 3, point (5, −3)\nImage = (5, 2 × 3 − (−3)) = (5, 9)",
     "exam": "CGL Tier II - 18 Nov 2020",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   }
 ];
 

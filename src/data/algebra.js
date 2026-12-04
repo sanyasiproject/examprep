@@ -175,7 +175,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "From α + β + γ = 0, γ = −(α + β), so γ² = α² + β² + 2αβ.\nNumerator: 3β² + α² + γ² = 4β² + 2α² + 2αβ = 2(2β² + α² + αβ).\nDenominator: 2β² − αγ = 2β² + α(α + β) = 2β² + α² + αβ.\nRatio = 2.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 4,
@@ -220,7 +220,7 @@ export const practiceQuestions = [
     "answer": "999",
     "solution": "Use x³ + y³ + z³ − 3xyz = ½(x + y + z)[(x − y)² + (y − z)² + (z − x)²].\nx + y + z = 110 + 111 + 112 = 333.\nSquared differences: 1 + 1 + 4 = 6.\nValue = ½ × 333 × 6 = 999.",
     "exam": "CPO - 28 Jun 2024 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -235,7 +235,7 @@ export const practiceQuestions = [
     "answer": "±6",
     "solution": "A sum of three squares is 0 only if each square is 0.\nSo a = 18, b = 12, c = 6.\na + b + c = 36.\n(a + b + c)^(1/2) = √36 = 6; the options list it as ±6 (both square roots of 36), so the answer is ±6.",
     "exam": "CPO - 28 Jun 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 8,
@@ -250,7 +250,7 @@ export const practiceQuestions = [
     "answer": "48,925",
     "solution": "x − y = 25, so x² + y² − 2xy = 625.\nx² + y² = 625 + 2 × 444 = 1513.\nx³ − y³ = (x − y)(x² + y² + xy) = 25 × (1513 + 444).\n= 25 × 1957 = 48925.",
     "exam": "CPO - 28 Jun 2024 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 9,
@@ -310,7 +310,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "(2x + y)² = 4x² + y² + 4xy.\n= 40 + 4 × 6 = 64.\nTaking the positive root, 2x + y = 8.",
     "exam": "CGL Tier II - 6 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -355,7 +355,7 @@ export const practiceQuestions = [
     "answer": "120/7",
     "solution": "Given 7b − 1/(4b) = 7.\nMultiply by 4/7: 4b − 1/(7b) = 4.\nSquare: 16b² + 1/(49b²) − 2 × 4b × 1/(7b) = 16.\n16b² + 1/(49b²) = 16 + 8/7 = 120/7.",
     "exam": "CGL - 14 July 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 16,
@@ -385,7 +385,7 @@ export const practiceQuestions = [
     "answer": "83",
     "solution": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca).\n256 = 90 + 2(ab + bc + ca).\n2(ab + bc + ca) = 166, so ab + bc + ca = 83.",
     "exam": "CGL - 14 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 18,
@@ -415,7 +415,7 @@ export const practiceQuestions = [
     "answer": "-3√5",
     "solution": "x² + 1/x² = 7.\nAdd 2: (x + 1/x)² = 9, so x + 1/x = 3.\nSubtract 2: (x − 1/x)² = 5; since 0 < x < 1, 1/x > x, so x − 1/x = −√5.\nx² − 1/x² = (x + 1/x)(x − 1/x) = 3 × (−√5) = −3√5.",
     "exam": "CGL - 17 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 20,
@@ -430,7 +430,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "a² + b² + c² − ab − bc − ca = ½[(a − b)² + (b − c)² + (c − a)²] = 0.\nSo a = b = c; let each equal k (k ≠ 0).\nNumerator: (11 + 13 + 17)k⁴ = 41k⁴.\nDenominator: (17 + 9 + 15)k⁴ = 41k⁴.\nValue = 41k⁴/41k⁴ = 1.",
     "exam": "CGL - 18 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -445,7 +445,7 @@ export const practiceQuestions = [
     "answer": "-8886",
     "solution": "x − 1/x = −6; square: x² + 1/x² = 36 + 2 = 38.\nCube: x³ − 1/x³ = (−6)³ + 3(−6) = −216 − 18 = −234.\nx⁵ − 1/x⁵ = (x³ − 1/x³)(x² + 1/x²) − (x − 1/x).\n= −234 × 38 + 6 = −8892 + 6 = −8886.",
     "exam": "CGL - 18 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 22,
@@ -490,7 +490,7 @@ export const practiceQuestions = [
     "answer": "-6726",
     "solution": "x + 1/x = −6, so x² + 1/x² = 36 − 2 = 34.\nx³ + 1/x³ = (−6)³ − 3(−6) = −216 + 18 = −198.\nx⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x).\n= 34 × (−198) + 6 = −6732 + 6 = −6726.",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 25,
@@ -550,7 +550,7 @@ export const practiceQuestions = [
     "answer": "1561√14",
     "solution": "x⁴ + 1/x⁴ = 142, so (x² + 1/x²)² = 144 and x² + 1/x² = 12.\n(x + 1/x)² = 12 + 2 = 14, so x + 1/x = √14.\nx³ + 1/x³ = (√14)³ − 3√14 = 14√14 − 3√14 = 11√14.\nx⁷ + 1/x⁷ = (x³ + 1/x³)(x⁴ + 1/x⁴) − (x + 1/x).\n= 11√14 × 142 − √14 = 1562√14 − √14 = 1561√14.",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 29,
@@ -565,7 +565,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "(x + y + z)² = x² + y² + z² + 2(xy + yz + zx).\nWith the given values: 16 = 12 + 2(xy + yz + zx).\n2(xy + yz + zx) = 4, so xy + yz + zx = 2.",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 30,
@@ -610,7 +610,7 @@ export const practiceQuestions = [
     "answer": "717√2",
     "solution": "x⁴ + 1/x⁴ = 254, so (x² + 1/x²)² = 256 and x² + 1/x² = 16.\n(x + 1/x)² = 18, so x + 1/x = 3√2.\nx³ + 1/x³ = (3√2)³ − 3(3√2) = 54√2 − 9√2 = 45√2.\nx⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x).\n= 16 × 45√2 − 3√2 = 720√2 − 3√2 = 717√2.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 33,
@@ -625,7 +625,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "x + 1/x = 2 gives (x − 1)² = 0, so x = 1.\nThen x⁷ + 1/x⁷ = 1 + 1 = 2.",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 34,
@@ -670,7 +670,7 @@ export const practiceQuestions = [
     "answer": "43/9",
     "solution": "3y − 3/y = 5, so y − 1/y = 5/3.\nSquare: y² + 1/y² − 2 = 25/9.\ny² + 1/y² = 25/9 + 18/9 = 43/9.",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 37,
@@ -715,7 +715,7 @@ export const practiceQuestions = [
     "answer": "396√6",
     "solution": "x − 1/x = 2√2; cube: x³ − 1/x³ = (2√2)³ + 3(2√2) = 16√2 + 6√2 = 22√2.\n(x + 1/x)² = (x − 1/x)² + 4 = 12, so x + 1/x = 2√3 (x > 1).\nx³ + 1/x³ = (2√3)³ − 3(2√3) = 24√3 − 6√3 = 18√3.\nx⁶ − 1/x⁶ = (x³ + 1/x³)(x³ − 1/x³) = 18√3 × 22√2 = 396√6.",
     "exam": "CGL - 20 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 40,
@@ -730,7 +730,7 @@ export const practiceQuestions = [
     "answer": "41/4",
     "solution": "2y + 2/y = 7, so y + 1/y = 7/2.\nSquare: y² + 1/y² + 2 = 49/4.\ny² + 1/y² = 49/4 − 8/4 = 41/4.",
     "exam": "CGL - 20 July 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -745,7 +745,7 @@ export const practiceQuestions = [
     "answer": "198",
     "solution": "Rationalise: p = (√2 + 1)/(√2 − 1) = (√2 + 1)² = 3 + 2√2.\nSimilarly q = (√2 − 1)² = 3 − 2√2.\np + q = 6 and pq = 9 − 8 = 1.\np²/q + q²/p = (p³ + q³)/pq = (p + q)³ − 3pq(p + q) over pq.\n= (216 − 18)/1 = 198.",
     "exam": "CGL - 18 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 42,
@@ -760,7 +760,7 @@ export const practiceQuestions = [
     "answer": "140√2",
     "solution": "Given x + 1/x = 2√2 with x > 1.\nCube: x³ + 1/x³ = (2√2)³ − 3(2√2) = 16√2 − 6√2 = 10√2.\n(x − 1/x)² = (x + 1/x)² − 4 = 8 − 4 = 4, so x − 1/x = 2 (positive since x > 1).\nx³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x) = 8 + 6 = 14.\nx⁶ − 1/x⁶ = (x³ + 1/x³)(x³ − 1/x³) = 10√2 × 14 = 140√2.",
     "exam": "CGL - 19 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 43,
@@ -790,7 +790,7 @@ export const practiceQuestions = [
     "answer": "24384√7",
     "solution": "Given x + 1/x = 3√2.\nx⁸ − 1/x⁸ = (x⁴ + 1/x⁴)(x² + 1/x²)(x² − 1/x²).\nx² + 1/x² = (3√2)² − 2 = 16.\nx⁴ + 1/x⁴ = 16² − 2 = 254.\n(x² − 1/x²)² = (x⁴ + 1/x⁴) − 2 = 252, so x² − 1/x² = 6√7.\nx⁸ − 1/x⁸ = 254 × 16 × 6√7 = 24384√7.",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 45,
@@ -805,7 +805,7 @@ export const practiceQuestions = [
     "answer": "−21√5",
     "solution": "x² − 7x + 1 = 0; divide by x: x + 1/x = 7.\n(x − 1/x)² = (x + 1/x)² − 4 = 49 − 4 = 45, so x − 1/x = ±3√5.\nSince 0 < x < 1, 1/x > x, so x − 1/x = −3√5.\nx² − 1/x² = (x + 1/x)(x − 1/x) = 7 × (−3√5) = −21√5.",
     "exam": "CGL - 19 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 46,
@@ -880,7 +880,7 @@ export const practiceQuestions = [
     "answer": "10a² − 14ab",
     "solution": "(a − 2b)(b − 3a) = −3a² + 7ab − 2b².\n(a + b)(a − 3b) = a² − 2ab − 3b².\n(b − 3a)(4a − 5b) = −12a² + 19ab − 5b².\nFirst + second − third = (−3a² + a² + 12a²) + (7ab − 2ab − 19ab) + (−2b² − 3b² + 5b²).\n= 10a² − 14ab.",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 51,
@@ -910,7 +910,7 @@ export const practiceQuestions = [
     "answer": "10",
     "solution": "Given a − 2b = 8 and 2ab = 9, so ab = 9/2.\n(a + 2b)² = (a − 2b)² + 8ab.\n= 64 + 8 × 9/2 = 64 + 36 = 100.\na + 2b = 10.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 53,
@@ -925,7 +925,7 @@ export const practiceQuestions = [
     "answer": "(2/3)^12",
     "solution": "(2/3)^−4 = (3/2)⁴.\nx = (3/2)² × (3/2)⁴ = (3/2)⁶.\nx^−2 = (3/2)^−12 = (2/3)^12.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -940,7 +940,7 @@ export const practiceQuestions = [
     "answer": "32 1/7",
     "solution": "Given √(a/b) = 8/3 − √(b/a), so √(a/b) + √(b/a) = 8/3; also a − b = 10.\nSquare: a/b + b/a + 2 = 64/9, so (a² + b²)/ab = 46/9.\nFrom (a − b)² = 100: a² + b² = 100 + 2ab.\n9(100 + 2ab) = 46ab, so 900 = 28ab.\nab = 900/28 = 225/7 = 32 1/7.",
     "exam": "CHSL - 04 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 55,
@@ -970,7 +970,7 @@ export const practiceQuestions = [
     "answer": "25.5",
     "solution": "Given a + 1/a = 6.\nSquare: a² + 1/a² + 2 = 36, so a² + 1/a² = 34.\nRequired value = (3/4)(a² + 1/a²) = (3/4) × 34.\n= 51/2 = 25.5.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 57,
@@ -985,7 +985,7 @@ export const practiceQuestions = [
     "answer": "23030√23",
     "solution": "Given x + 1/x = 5√2.\n(x − 1/x)² = 50 − 4 = 46, so x − 1/x = √46.\nx³ + 1/x³ = (5√2)³ − 3(5√2) = 250√2 − 15√2 = 235√2.\nx³ − 1/x³ = (√46)³ + 3√46 = 46√46 + 3√46 = 49√46.\nx⁶ − 1/x⁶ = 235√2 × 49√46 = 11515√92 = 11515 × 2√23 = 23030√23.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 58,
@@ -1105,7 +1105,7 @@ export const practiceQuestions = [
     "answer": "81",
     "solution": "From the given relation, √(a/b) − √(b/a) = 8/3, and a + b = 30.\nSquare: a/b + b/a − 2 = 64/9, so (a² + b²)/ab = 82/9.\nSo a² + b² = 82ab/9.\n(a + b)² = 900 gives 82ab/9 + 2ab = 900, i.e. 100ab/9 = 900.\nab = 81.",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 66,
@@ -1135,7 +1135,7 @@ export const practiceQuestions = [
     "answer": "21",
     "solution": "Given a + b = 10 and a² + b² = 58.\n(a + b)² = a² + b² + 2ab gives 100 = 58 + 2ab.\n2ab = 42, so ab = 21.",
     "exam": "CHSL - 03 Aug 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 68,
@@ -1180,7 +1180,7 @@ export const practiceQuestions = [
     "answer": "4√3",
     "solution": "From x³ = 270 + y³: x³ − y³ = 270. From x = 6 + y: x − y = 6.\n(x − y)³ = x³ − y³ − 3xy(x − y): 216 = 270 − 18xy.\nxy = 54/18 = 3.\n(x + y)² = (x − y)² + 4xy = 36 + 12 = 48.\nx + y = √48 = 4√3.",
     "exam": "CHSL - 03 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 71,
@@ -1210,7 +1210,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "p + q + r = 0, so any values meeting this condition give the same result; take p = 0, q = 1, r = −1.\np²/(p² − qr) = 0/(0 + 1) = 0.\nq²/(q² − pr) = 1/(1 − 0) = 1.\nr²/(r² − pq) = 1/(1 − 0) = 1.\nSum = 0 + 1 + 1 = 2.",
     "exam": "CHSL - 03 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 73,
@@ -1285,7 +1285,7 @@ export const practiceQuestions = [
     "answer": "14472250",
     "solution": "Use a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca) with a = 335, b = 215, c = 180.\na + b + c = 730.\na² + b² + c² = 112225 + 46225 + 32400 = 190850.\nab + bc + ca = 72025 + 38700 + 60300 = 171025.\nValue = 730 × (190850 − 171025) = 730 × 19825 = 14472250.",
     "exam": "CHSL - 04 Aug 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
   },
   {
     "id": 78,
@@ -1330,7 +1330,7 @@ export const practiceQuestions = [
     "answer": "4a²",
     "solution": "Numerator is a difference of squares: [(a² + b² − c²) − (a² − b² + c²)][(a² + b² − c²) + (a² − b² + c²)].\nFirst bracket = 2b² − 2c²; second bracket = 2a².\nNumerator = 4a²(b² − c²).\nDivide by (b² − c²): result = 4a².",
     "exam": "CHSL - 4 Aug 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 81,
@@ -1360,7 +1360,7 @@ export const practiceQuestions = [
     "answer": "−6(1 − x²)",
     "solution": "Expand (1 + x)³ = 1 + 3x + 3x² + x³.\nExpand (1 − x)³ = 1 − 3x + 3x² − x³.\nAdding them: 2 + 6x²; then subtract 8 as in the expression.\n2 + 6x² − 8 = 6x² − 6.\n= −6(1 − x²).",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 83,
@@ -1375,7 +1375,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "The value does not depend on the particular a, b, c, so take a = b = c.\nEach term becomes a²/(4a² − a²) = a²/(3a²) = 1/3.\nSum of three terms = 1/3 + 1/3 + 1/3.\n= 1.",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 84,
@@ -1405,7 +1405,7 @@ export const practiceQuestions = [
     "answer": "9",
     "solution": "x/(4y) = 3/4 gives x = 3y.\n2x + 3y = 6y + 3y = 9y.\nx − 2y = 3y − 2y = y.\n(2x + 3y)/(x − 2y) = 9y/y = 9.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 86,
@@ -1435,7 +1435,7 @@ export const practiceQuestions = [
     "answer": "2√5",
     "solution": "Given a − 1/a = 4.\nSquare: a² + 1/a² − 2 = 16, so a² + 1/a² = 18.\n(a + 1/a)² = 18 + 2 = 20.\na + 1/a = √20 = 2√5.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 88,
@@ -1450,7 +1450,7 @@ export const practiceQuestions = [
     "answer": "54/25",
     "solution": "x(5 − 2/x) = 5/x gives 5x − 2 = 5/x.\nSo 5x − 5/x = 2, i.e. x − 1/x = 2/5.\nSquare: x² + 1/x² − 2 = 4/25.\nx² + 1/x² = 4/25 + 2 = 54/25.",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1465,7 +1465,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "x² + y² + z² = xy + yz + zx means (1/2)[(x − y)² + (y − z)² + (z − x)²] = 0, so x = y = z.\nTake x = y = z = 1.\nNumerator 10x⁴ + 5y⁴ + 7z⁴ = 22.\nDenominator 13x²y² + 6y²z² + 3z²x² = 22.\nValue = 22/22 = 1.",
     "exam": "CGL - 05 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 90,
@@ -1495,7 +1495,7 @@ export const practiceQuestions = [
     "answer": "569",
     "solution": "Given 4x − 7y = 11 and xy = 8.\n(4x − 7y)² = 16x² + 49y² − 56xy.\n121 = 16x² + 49y² − 448.\n16x² + 49y² = 569.",
     "exam": "CGL - 06 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 92,
@@ -1510,7 +1510,7 @@ export const practiceQuestions = [
     "answer": "(k⁶⁴ − 1/k⁶⁴)/(k + 1/k)",
     "solution": "Multiply and divide the product by (k + 1/k).\n(k − 1/k)(k + 1/k) = k² − 1/k².\n(k² − 1/k²)(k² + 1/k²) = k⁴ − 1/k⁴.\nRepeating with (k⁴ + 1/k⁴), (k⁸ + 1/k⁸), (k¹⁶ + 1/k¹⁶), (k³² + 1/k³²) doubles the power each time.\nFinal numerator = k⁶⁴ − 1/k⁶⁴, so the product = (k⁶⁴ − 1/k⁶⁴)/(k + 1/k).",
     "exam": "CGL - 06 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 93,
@@ -1645,7 +1645,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "k + 1/k = −2 gives k² + 2k + 1 = 0, i.e. (k + 1)² = 0.\nSo k = −1.\nNumerator k² + 4k − 2 = 1 − 4 − 2 = −5.\nDenominator k² + k − 5 = 1 − 1 − 5 = −5.\nValue = −5/−5 = 1.",
     "exam": "CGL - 01 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 102,
@@ -1690,7 +1690,7 @@ export const practiceQuestions = [
     "answer": "0",
     "solution": "x + y = 36 can be written as (x − 27) + (y − 9) = 0.\nIf p + q = 0 then p³ + q³ = 0.\nSo (x − 27)³ + (y − 9)³ = 0.",
     "exam": "CGL - 01 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 105,
@@ -1705,7 +1705,7 @@ export const practiceQuestions = [
     "answer": "3a",
     "solution": "a³ − 7a − 6 = a(a² − 1) − 6(a + 1).\n= (a + 1)[a(a − 1) − 6] = (a + 1)(a² − a − 6).\n= (a + 1)(a − 3)(a + 2).\nSum of the factors = (a + 1) + (a − 3) + (a + 2) = 3a.",
     "exam": "CGL - 01 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 106,
@@ -1720,7 +1720,7 @@ export const practiceQuestions = [
     "answer": "23",
     "solution": "x² − 5x + 1 = 0; divide by x: x + 1/x = 5.\nx³ + 1/x³ = 5³ − 3 × 5 = 110.\n(x⁶ + x⁴ + x² + 1)/(5x³) = (1/5)(x³ + x + 1/x + 1/x³).\n= (1/5)(110 + 5) = 115/5 = 23.",
     "exam": "CGL - 01 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 107,
@@ -1750,7 +1750,7 @@ export const practiceQuestions = [
     "answer": "39",
     "solution": "Given a + b = 5 and ab = 6.\na² + b² = (a + b)² − 2ab = 25 − 12 = 13.\n3(a² + b²) = 3 × 13 = 39.",
     "exam": "CGL - 02 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 109,
@@ -1765,7 +1765,7 @@ export const practiceQuestions = [
     "answer": "776",
     "solution": "Let x = 428 and y = 348.\nThe expression is (x³ + y³)/(x² − xy + y²).\nSince x³ + y³ = (x + y)(x² − xy + y²), it simplifies to x + y.\n= 428 + 348 = 776.",
     "exam": "CGL - 01 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 110,
@@ -1825,7 +1825,7 @@ export const practiceQuestions = [
     "answer": "710647",
     "solution": "Given x⁴ + 1/x⁴ = 2207.\n(x² + 1/x²)² = 2207 + 2 = 2209, so x² + 1/x² = 47.\n(x + 1/x)² = 47 + 2 = 49, so x + 1/x = 7.\nx³ + 1/x³ = 7³ − 3 × 7 = 343 − 21 = 322.\nx⁷ + 1/x⁷ = (x³ + 1/x³)(x⁴ + 1/x⁴) − (x + 1/x).\n= 322 × 2207 − 7 = 710654 − 7 = 710647.",
     "exam": "CGL - 02 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 114,
@@ -1855,7 +1855,7 @@ export const practiceQuestions = [
     "answer": "18",
     "solution": "Given K + 1/K = 3.\nK³ + 1/K³ = (K + 1/K)³ − 3(K + 1/K).\n= 27 − 9 = 18.",
     "exam": "CGL - 02 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 116,
@@ -1870,7 +1870,7 @@ export const practiceQuestions = [
     "answer": "18",
     "solution": "Given a + b + c = 6, a² + b² + c² = 14, ab + bc + ca = 11.\na³ + b³ + c³ − 3abc = (a + b + c)[a² + b² + c² − (ab + bc + ca)].\n= 6 × (14 − 11) = 6 × 3 = 18.",
     "exam": "CGL - 02 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 117,
@@ -1900,7 +1900,7 @@ export const practiceQuestions = [
     "answer": "2 cos 3θ",
     "solution": "Given x + 1/x = 2cosθ.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 8cos³θ − 6cosθ.\n= 2(4cos³θ − 3cosθ).\nSince 4cos³θ − 3cosθ = cos3θ, the value is 2cos3θ.",
     "exam": "CGL - 03 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 119,
@@ -1930,7 +1930,7 @@ export const practiceQuestions = [
     "answer": "0",
     "solution": "X + 1/X = −2 gives (X + 1)² = 0, so X = −1.\nX^17 + X^(−17) = −1 + (−1) = −2.\nX^12 + X^(−12) = 1 + 1 = 2.\nTotal = −2 + 2 = 0.",
     "exam": "CGL - 03 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 121,
@@ -1945,7 +1945,7 @@ export const practiceQuestions = [
     "answer": "9",
     "solution": "Given x − y = 1 and x² + y² = 41.\n(x − y)² = x² + y² − 2xy gives 1 = 41 − 2xy, so 2xy = 40.\n(x + y)² = x² + y² + 2xy = 41 + 40 = 81.\nx + y = 9.",
     "exam": "CGL - 03 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 122,
@@ -1960,7 +1960,7 @@ export const practiceQuestions = [
     "answer": "m²x² + 2mnx + n²",
     "solution": "Square the binomial: (mx + n)² = m²x² + 2mnx + n².\nSo m²x² + 2mnx + n² = (mx + n)(mx + n).\nHence (mx + n) is a factor of m²x² + 2mnx + n².",
     "exam": "CGL - 03 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 123,
@@ -1975,7 +1975,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "If x + y + z = 0 then x³ + y³ + z³ = 3xyz.\nx²/(yz) + y²/(xz) + z²/(xy) = (x³ + y³ + z³)/(xyz).\n= 3xyz/xyz = 3.",
     "exam": "CGL - 03 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 124,
@@ -2020,7 +2020,7 @@ export const practiceQuestions = [
     "answer": "18",
     "solution": "Given k⁴ + 1/k⁴ = 47.\n(k² + 1/k²)² = 47 + 2 = 49, so k² + 1/k² = 7.\n(k + 1/k)² = 7 + 2 = 9, so k + 1/k = 3.\nk³ + 1/k³ = 3³ − 3 × 3 = 27 − 9 = 18.",
     "exam": "CGL - 05 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 127,
@@ -2065,7 +2065,7 @@ export const practiceQuestions = [
     "answer": "ab − a − b + 1 = (a − 1)(b − 1)",
     "solution": "Expand the right side of option 1: (a − 1)(b − 1) = ab − a − b + 1.\nThis equals the left side, so option 1 is an identity.\nHence option 1 is correct.",
     "exam": "CGL - 05 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 130,
@@ -2125,7 +2125,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "x + 1/x = 2 gives x² − 2x + 1 = 0, i.e. (x − 1)² = 0.\nSo x = 1.\nx^57 + 1/x^57 = 1 + 1 = 2.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 134,
@@ -2155,7 +2155,7 @@ export const practiceQuestions = [
     "answer": "182/125",
     "solution": "5x² + 7x + 5 = 0; divide by 5x: x + 1/x = −7/5.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x).\n= −343/125 + 21/5 = (−343 + 525)/125.\n= 182/125.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 136,
@@ -2170,7 +2170,7 @@ export const practiceQuestions = [
     "answer": "64",
     "solution": "Given 2a + 3b = 10 and ab = 3.\n(2a + 3b)² = 4a² + 9b² + 12ab.\n100 = 4a² + 9b² + 36.\n4a² + 9b² = 64.",
     "exam": "CGL - 06 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 137,
@@ -2215,7 +2215,7 @@ export const practiceQuestions = [
     "answer": "1152",
     "solution": "Take x = 12, y = −8, z = −4; then x + y + z = 0.\nSo x³ + y³ + z³ = 3xyz.\n12³ − 8³ − 4³ = 3 × 12 × (−8) × (−4).\n= 1152.",
     "exam": "CGL - 03 Dec 2022 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 140,
@@ -2245,7 +2245,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Given 4x² + y² = 40 and xy = 6.\n(2x + y)² = 4x² + y² + 4xy = 40 + 24 = 64.\n2x + y = 8.",
     "exam": "CGL - 06 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 142,
@@ -2275,7 +2275,7 @@ export const practiceQuestions = [
     "answer": "41",
     "solution": "From the given equation, 4a + 5/a = 14 − 5 = 9.\n(4a + 5/a)² = 16a² + 25/a² + 2 × 4 × 5.\n81 = 16a² + 25/a² + 40.\n16a² + 25/a² = 41.",
     "exam": "CGL - 03 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 144,
@@ -2320,7 +2320,7 @@ export const practiceQuestions = [
     "answer": "2744",
     "solution": "Given x + y = 14.\nCube both sides: (x + y)³ = 14³ = 2744.\nExpand: x³ + y³ + 3xy(x + y) = 2744.\nPut x + y = 14: x³ + y³ + 42xy = 2744.",
     "exam": "CHSL - 31 May 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 147,
@@ -2350,7 +2350,7 @@ export const practiceQuestions = [
     "answer": "40",
     "solution": "Use (a + b + c)² = a² + b² + c² + 2(ab + bc + ca).\nPut a + b + c = 10 and ab + bc + ca = 30: 100 = a² + b² + c² + 60.\nSo a² + b² + c² = 100 − 60 = 40.",
     "exam": "CHSL - 25 May 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 149,
@@ -2365,7 +2365,7 @@ export const practiceQuestions = [
     "answer": "750",
     "solution": "Let each losing candidate get x votes; the winner gets 2x.\nTotal votes = x + x + 2x = 4x.\n4x = 1500, so x = 375.\nWinner's votes = 2 × 375 = 750.",
     "exam": "CHSL - 25 May 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 150,
@@ -2440,7 +2440,7 @@ export const practiceQuestions = [
     "answer": "4 6/125",
     "solution": "Given x + 1/x = 11/5.\nx³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x).\n= 1331/125 − 33/5 = 1331/125 − 825/125.\n= 506/125 = 4 6/125.",
     "exam": "CHSL - 26 May 2022 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 155,
@@ -2455,7 +2455,7 @@ export const practiceQuestions = [
     "answer": "9",
     "solution": "1 + x² + x⁴ = (1 + x + x²)(1 − x + x²).\nSo 585 = (1 + x + x²) × 65.\n1 + x + x² = 585 ÷ 65 = 9.",
     "exam": "CHSL - 26 May 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 156,
@@ -2515,7 +2515,7 @@ export const practiceQuestions = [
     "answer": "120",
     "solution": "Given (r² − 8r + 1)/(8r) = 14.\nDivide the top by r: (r + 1/r − 8)/8 = 14.\nr + 1/r − 8 = 112.\nr + 1/r = 120.",
     "exam": "CHSL - 26 May 2022 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 160,
@@ -2590,7 +2590,7 @@ export const practiceQuestions = [
     "answer": "536",
     "solution": "Given p⁴ + 1/p⁴ = 4354.\nAdd 2: (p² + 1/p²)² = 4356, so p² + 1/p² = 66.\nSubtract 2: (p − 1/p)² = 64, so p − 1/p = 8.\np³ − 1/p³ = (p − 1/p)³ + 3(p − 1/p) = 512 + 24 = 536.",
     "exam": "CHSL - 31 May 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 165,
@@ -2665,7 +2665,7 @@ export const practiceQuestions = [
     "answer": "40",
     "solution": "Expand 4(z + 7)(2z − 1) = 4(2z² + 13z − 7) = 8z² + 52z − 28.\nCompare with Az² + Bz + C: A = 8, B = 52, C = −28.\nA² − B − C = 64 − 52 + 28 = 40.",
     "exam": "CHSL - 30 May 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 170,
@@ -2680,7 +2680,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Put x = 9 and write 10 = 9 + 1.\n9⁵ − (9 + 1)9⁴ + (9 + 1)9³ − (9 + 1)9² + (9 + 1)9 − 1.\n= 9⁵ − 9⁵ − 9⁴ + 9⁴ + 9³ − 9³ − 9² + 9² + 9 − 1.\nEverything cancels except 9 − 1 = 8.",
     "exam": "CHSL - 30 May 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 171,
@@ -2725,7 +2725,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Given p³ + 3p² + 3p = 26.\nAdd 1: p³ + 3p² + 3p + 1 = 27, i.e. (p + 1)³ = 27.\np + 1 = 3, so p = 2.\np² + 2p = 4 + 4 = 8.",
     "exam": "CHSL - 30 May 2022 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 174,
@@ -2740,7 +2740,7 @@ export const practiceQuestions = [
     "answer": "19 (19/27)",
     "solution": "Given x − 1/x = 7/3.\nx³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x).\n= 343/27 + 7 = 343/27 + 189/27 = 532/27.\n= 19 19/27.",
     "exam": "CHSL - 26 May 2022 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 175,
@@ -2830,7 +2830,7 @@ export const practiceQuestions = [
     "answer": "(x − 7)(x + 3)",
     "solution": "x² − 14x + 49 = (x − 7)² and x² + 6x + 9 = (x + 3)².\nThe product is (x − 7)²(x + 3)² = [(x − 7)(x + 3)]².\nIts square root is (x − 7)(x + 3).",
     "exam": "CHSL - 2 June 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 181,
@@ -2980,7 +2980,7 @@ export const practiceQuestions = [
     "answer": "(3x + 16) and (x + 4)",
     "solution": "Split the middle term: 28x = 12x + 16x (since 12 × 16 = 3 × 64).\n3x² + 12x + 16x + 64 = 3x(x + 4) + 16(x + 4).\n= (3x + 16)(x + 4).\nNo printed option matches exactly; the intended option is (3x + 16) and (x + 4).",
     "exam": "NTPC - 30 March 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 191,
@@ -3055,7 +3055,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "2x² + 5x − 12 = (x + 4)(2x − 3).\nx² + x − 12 = (x + 4)(x − 3).\nTheir HCF is (x + 4).\nSince the HCF is (x + a), a = 4.",
     "exam": "NTPC - 16 April 2021 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 196,
@@ -3100,7 +3100,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "x + 1/x = 2 holds only for x = 1.\nThen x³ + 1/x³ = 2 and x¹⁸ + 1/x¹⁸ = 2.\nRatio = 2/2 = 1.",
     "exam": "NTPC - 12 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 199,

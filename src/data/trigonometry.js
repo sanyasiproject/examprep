@@ -250,7 +250,7 @@ export const practiceQuestions = [
     "answer": "20(√3 + 1)",
     "solution": "Let tower AB have height H; C and D are points on the ground with ∠ACB = 45°, ∠ADB = 30° and CD = 40 m.\nIn △ABC: tan 45° = H/BC, so BC = H.\nIn △ABD: tan 30° = H/(H + 40), so H + 40 = H√3.\nH = 40/(√3 − 1) = 40(√3 + 1)/2.\nH = 20(√3 + 1) m.",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -310,7 +310,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "cot A = 7 ⇒ cos A = 7 sin A.\nNumerator: 5cosA + 4sinA = 35 sinA + 4 sinA = 39 sinA.\nDenominator: cos³A + 7sin³A + 6sinA = 343sin³A + 7sin³A + 6sinA = 350sin³A + 6sinA.\nDivide by sinA: value = 39/(350sin²A + 6).\nsin²A + 49sin²A = 1 ⇒ sin²A = 1/50.\nValue = 39/(7 + 6) = 39/13 = 3.",
     "exam": "CHSL - 1 July 2024 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 6,
@@ -355,7 +355,7 @@ export const practiceQuestions = [
     "answer": "-1",
     "solution": "The expression is (1 + cotA − cosecA)(1 + tanA + secA) − 3(sin²A + cos²A); the product is an identity, so take A = 45°.\n(1 + 1 − √2)(1 + 1 + √2) = (2 − √2)(2 + √2) = 4 − 2 = 2.\nsin²A + cos²A = 1, so the last term is 3.\nValue = 2 − 3 = −1.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 9,
@@ -370,7 +370,7 @@ export const practiceQuestions = [
     "answer": "144/25",
     "solution": "sin α = 5/13 ⇒ cos α = √(1 − 25/169) = 12/13.\ncosec α = 13/5.\ncot α = cos α/sin α = 12/5.\ncos α · cosec α · cot α = (12/13)(13/5)(12/5) = 144/25.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 10,
@@ -385,7 +385,7 @@ export const practiceQuestions = [
     "answer": "(a² + b² − 2)/2",
     "solution": "sin x + sin y = a ⇒ sin²x + sin²y + 2 sin x sin y = a².\ncos x + cos y = b ⇒ cos²x + cos²y + 2 cos x cos y = b².\nAdd: (sin²x + cos²x) + (sin²y + cos²y) + 2(sin x sin y + cos x cos y) = a² + b².\n2 + 2(sin x sin y + cos x cos y) = a² + b².\nsin x sin y + cos x cos y = (a² + b² − 2)/2.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 11,
@@ -460,7 +460,7 @@ export const practiceQuestions = [
     "answer": "45° and 15°",
     "solution": "tan(A + B) = √3 ⇒ A + B = 60°.\ntan(A − B) = 1/√3 ⇒ A − B = 30°.\nAdd: 2A = 90° ⇒ A = 45°.\nB = 60° − 45° = 15°.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 16,
@@ -475,7 +475,7 @@ export const practiceQuestions = [
     "answer": "172.5",
     "solution": "Let lighthouse AO have height h; ships B and C are on opposite sides with elevations 60° and 30°, BC = 230√3 m.\nIn △AOC: tan30° = h/OC ⇒ OC = h√3.\nIn △AOB: tan60° = h/OB ⇒ OB = h/√3.\nOB + OC = h(√3 + 1/√3) = 4h/√3 = 230√3.\n4h = 690 ⇒ h = 172.5 m.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 17,
@@ -490,7 +490,7 @@ export const practiceQuestions = [
     "answer": "sec²θ + cos²θ = 1",
     "solution": "Standard identities: sin²θ + cos²θ = 1, cosec²θ − cot²θ = 1, sec²θ − tan²θ = 1.\nsec²θ + cos²θ = 1 is not an identity (e.g. θ = 0 gives 1 + 1 = 2).\nSo the incorrect formula is sec²θ + cos²θ = 1.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 18,
@@ -505,7 +505,7 @@ export const practiceQuestions = [
     "answer": "70√3 m",
     "solution": "Let the building height be h; the observer is 70 m away and the elevation is 60°.\ntan60° = h/70.\nh = 70√3 m.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 19,
@@ -520,7 +520,7 @@ export const practiceQuestions = [
     "answer": "40√3/3",
     "solution": "Pole AB = 17.75 m, tower CD = 57.75 m, distance BD = x.\nFrom A the top C is seen at 60°; vertical rise = 57.75 − 17.75 = 40 m.\ntan60° = 40/x ⇒ x = 40/√3.\nx = 40√3/3 m.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -535,7 +535,7 @@ export const practiceQuestions = [
     "answer": "340(3 + √3)",
     "solution": "Building AB = 680 m, tower CD; AE is horizontal from A with E on CD.\nFrom A elevation of C is 45° ⇒ CE = AE = BD = x, so CD = 680 + x.\nFrom B elevation of C is 60° ⇒ CD = x√3.\n680 + x = x√3 ⇒ x = 680/(√3 − 1) = 340(√3 + 1).\nCD = 680 + 340√3 + 340 = 1020 + 340√3 = 340(3 + √3).",
     "exam": "CGL Tier II - 7 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -550,7 +550,7 @@ export const practiceQuestions = [
     "answer": "b² − a²",
     "solution": "a cotφ + b cosecφ = p and b cotφ + a cosecφ = q.\nSquare and subtract: p² − q² = a²cot²φ + b²cosec²φ − b²cot²φ − a²cosec²φ (the 2ab cotφ cosecφ terms cancel).\np² − q² = (b² − a²)(cosec²φ − cot²φ).\ncosec²φ − cot²φ = 1, so p² − q² = b² − a².",
     "exam": "CGL Tier II - 7 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 22,
@@ -580,7 +580,7 @@ export const practiceQuestions = [
     "answer": "84√3",
     "solution": "Pole AB = 24√3 ft, tower CD = h, distance BD = 60 ft.\nFrom A the top C is seen at 60°: tan60° = (h − 24√3)/60.\nh − 24√3 = 60√3.\nh = 84√3 ft.",
     "exam": "CGL Tier II - 6 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 24,
@@ -610,7 +610,7 @@ export const practiceQuestions = [
     "answer": "36 m",
     "solution": "Two equal pillars of height h are 150 m apart; a point between them is a m from one and (150 − a) m from the other.\nElevation tangents: h/(150 − a) = 2/5 and h/a = 3/5.\nEquate h: (2/5)(150 − a) = (3/5)a ⇒ 300 − 2a = 3a ⇒ a = 60.\nh = (3/5) × 60 = 36 m.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 26,
@@ -625,7 +625,7 @@ export const practiceQuestions = [
     "answer": "160 m",
     "solution": "Tower AB; building DE of height 10 m at horizontal distance DC = 50√3 m; C lies on AB level with D.\nAngle of depression of D from A is 60°, so ∠ADC = 60° (alternate angles).\ntan60° = AC/(50√3) ⇒ AC = 50√3 × √3 = 150 m.\nTower height = AC + CB = 150 + 10 = 160 m.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 27,
@@ -640,7 +640,7 @@ export const practiceQuestions = [
     "answer": "100/(3√91)",
     "solution": "sin x = 3/10, so perpendicular = 3 and hypotenuse = 10.\nBase = √(10² − 3²) = √91.\ntan x = 3/√91 and cot x = √91/3.\ntan x + cot x = (9 + 91)/(3√91) = 100/(3√91).",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 28,
@@ -670,7 +670,7 @@ export const practiceQuestions = [
     "answer": "75°",
     "solution": "sin(a + b) = 1 = sin 90°, so a + b = 90°.\ncos(a − b) = 1/2 = cos 60°, so a − b = 60°.\nAdding: 2a = 150°.\na = 75°.",
     "exam": "CGL - 14 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 30,
@@ -715,7 +715,7 @@ export const practiceQuestions = [
     "answer": "-9/50",
     "solution": "sin t + cos t = 4/5.\nSquare: sin²t + cos²t + 2 sin t cos t = 16/25.\n1 + 2 sin t cos t = 16/25.\n2 sin t cos t = −9/25, so sin t cos t = −9/50.",
     "exam": "CGL - 17 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 33,
@@ -730,7 +730,7 @@ export const practiceQuestions = [
     "answer": "b² − a²",
     "solution": "p = a cotθ + b cosecθ, q = b cotθ + a cosecθ.\np² − q² = (a² − b²)cot²θ + (b² − a²)cosec²θ (the 2ab cotθ cosecθ terms cancel).\n= (b² − a²)(cosec²θ − cot²θ).\nSince cosec²θ − cot²θ = 1, p² − q² = b² − a².",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 34,
@@ -745,7 +745,7 @@ export const practiceQuestions = [
     "answer": "sec²θ + cos²θ = 1",
     "solution": "Test each option with θ = 45°.\nsec²45° − tan²45° = 2 − 1 = 1 (true).\nsin²45° + cos²45° = 1/2 + 1/2 = 1 (true).\ncosec²45° − cot²45° = 2 − 1 = 1 (true).\nsec²45° + cos²45° = 2 + 1/2 = 5/2 ≠ 1, so this one is incorrect.",
     "exam": "CGL - 17 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 35,
@@ -850,7 +850,7 @@ export const practiceQuestions = [
     "answer": "cos 2A",
     "solution": "cos(36° + A) = sin(54° − A) and cos(36° − A) = sin(54° + A).\nExpression = cos(54° + A)cos(54° − A) + sin(54° + A)sin(54° − A).\nThis is cos(X − Y) with X = 54° + A, Y = 54° − A.\n= cos(2A).",
     "exam": "CGL - 14 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 42,
@@ -865,7 +865,7 @@ export const practiceQuestions = [
     "answer": "9/2",
     "solution": "As printed, sin²37° appears twice; the intended expression is sec²54° − cot²36° + (3/2) sin²37° × sec²53° + (2/√3) tan60°.\ncot 36° = tan 54°, so sec²54° − cot²36° = sec²54° − tan²54° = 1.\nsec 53° = cosec 37°, so (3/2) sin²37° × sec²53° = (3/2) × 1 = 3/2.\n(2/√3) tan 60° = (2/√3) × √3 = 2.\nTotal = 1 + 3/2 + 2 = 9/2.",
     "exam": "CGL - 14 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 43,
@@ -880,7 +880,7 @@ export const practiceQuestions = [
     "answer": "1022",
     "solution": "secφ + cosφ = 32.\nSquare: sec²φ + cos²φ + 2 secφ cosφ = 1024.\nsecφ cosφ = 1, so sec²φ + cos²φ = 1024 − 2.\n= 1022.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 44,
@@ -910,7 +910,7 @@ export const practiceQuestions = [
     "answer": "17/5",
     "solution": "cot A = 12/5: base 12, perpendicular 5.\nHypotenuse = √(144 + 25) = 13.\nsin A = 5/13, cos A = 12/13, cosec A = 13/5.\n(sin A + cos A) × cosec A = (17/13) × (13/5) = 17/5.",
     "exam": "CGL - 18 July 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -955,7 +955,7 @@ export const practiceQuestions = [
     "answer": "4 cos²x sin 4x",
     "solution": "sin 2x + sin 6x = 2 sin 4x cos 2x (sum-to-product).\nExpression = 2 sin 4x cos 2x + 2 sin 4x = 2 sin 4x (cos 2x + 1).\ncos 2x + 1 = 2cos²x.\nSo the value = 4 cos²x sin 4x.",
     "exam": "CGL - 18 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 49,
@@ -985,7 +985,7 @@ export const practiceQuestions = [
     "answer": "18°",
     "solution": "sin(5x − 25°) = cos(5y + 25°) with both angles acute.\nSo (5x − 25°) + (5y + 25°) = 90°.\n5x + 5y = 90°.\nx + y = 18°.",
     "exam": "CGL - 18 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 51,
@@ -1000,7 +1000,7 @@ export const practiceQuestions = [
     "answer": "tan²A = 1 − sec²A",
     "solution": "Check each identity.\n1 − sec²A = −tan²A, not tan²A, so option 1 is incorrect.\ntanA × cosA = (sinA/cosA) × cosA = sinA (true).\ncosec²A − 1 = cot²A (true).\ncosA × secA = 1 (true).\nSo option 1 is the incorrect one.",
     "exam": "CGL - 18 July 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 52,
@@ -1060,7 +1060,7 @@ export const practiceQuestions = [
     "answer": "1732",
     "solution": "Let the distance from the building be x m; height = 1000 m, angle of elevation = 30°.\ntan 30° = 1000/x.\n1/√3 = 1000/x, so x = 1000√3.\nx = 1000 × 1.732 = 1732 m.",
     "exam": "CGL - 17 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 56,
@@ -1075,7 +1075,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "sin⁴θ + cos⁴θ = (sin²θ + cos²θ)² − 2sin²θcos²θ.\n= 1 − 2sin²θcos²θ.\nSo the numerator equals the denominator 1 − 2sin²θcos²θ.\nValue = 1.",
     "exam": "CGL - 17 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 57,
@@ -1090,7 +1090,7 @@ export const practiceQuestions = [
     "answer": "tan5° + sin15°",
     "solution": "cot 85° = cot(90° − 5°) = tan 5°.\ncos 75° = cos(90° − 15°) = sin 15°.\nSo cot 85° + cos 75° = tan 5° + sin 15°.",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 58,
@@ -1135,7 +1135,7 @@ export const practiceQuestions = [
     "answer": "0.5",
     "solution": "sec(90° − θ) = cosecθ, so numerator = cosec²θ − cot²θ = 1.\nsin 55° = cos 35°, so sin²35° + sin²55° = sin²35° + cos²35° = 1.\nDenominator = 2 × 1 = 2.\nValue = 1/2 = 0.5.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 61,
@@ -1150,7 +1150,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "Remove full turns of 360°: 2910° = 8×360° + 30°, so cosec 2910° = cosec 30° = 2.\n4260° = 11×360° + 300°, so sec 4260° = sec 300° = sec 60° = 2.\n2565° = 7×360° + 45°, so tan 2565° = tan 45° = 1.\n1755° = 4×360° + 315°, so cot 1755° = cot 315° = −1.\nSum = 2 + 2 + 1 − 1 = 4.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1165,7 +1165,7 @@ export const practiceQuestions = [
     "answer": "a²/(b√(b² − a²))",
     "solution": "sin 23° = a/b, so cos 23° = √(b² − a²)/b.\nsin 67° = cos 23°.\nsec 23° − sin 67° = 1/cos23° − cos23° = (1 − cos²23°)/cos23° = sin²23°/cos23°.\n= (a²/b²) × b/√(b² − a²).\n= a²/(b√(b² − a²)).",
     "exam": "CGL - 14 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 63,
@@ -1180,7 +1180,7 @@ export const practiceQuestions = [
     "answer": "256/481",
     "solution": "cosβ = 15 secα and sinβ = 16 secα.\nDivide: tanβ = 16/15, so perpendicular 16, base 15.\nHypotenuse² = 256 + 225 = 481.\nsin²β = 256/481.",
     "exam": "CGL - 14 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 64,
@@ -1225,7 +1225,7 @@ export const practiceQuestions = [
     "answer": "1 − sin α cos α",
     "solution": "sin³α + cos³α = (sinα + cosα)(sin²α + cos²α − sinα cosα).\nDivide by (sinα + cosα): result = sin²α + cos²α − sinα cosα.\n= 1 − sinα cosα.",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 67,
@@ -1285,7 +1285,7 @@ export const practiceQuestions = [
     "answer": "112/81",
     "solution": "secθ = 4/3, so tan²θ = sec²θ − 1 = 16/9 − 1 = 7/9.\ntan²θ + tan⁴θ = tan²θ(1 + tan²θ) = tan²θ sec²θ.\n= 7/9 × 16/9 = 112/81.",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 71,
@@ -1300,7 +1300,7 @@ export const practiceQuestions = [
     "answer": "2 + √3",
     "solution": "cot 15° = cot(45° − 30°) = (cot45° cot30° + 1)/(cot30° − cot45°).\n= (√3 + 1)/(√3 − 1).\nMultiply by (√3 + 1)/(√3 + 1): (√3 + 1)²/(3 − 1) = (4 + 2√3)/2.\n= 2 + √3.",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1315,7 +1315,7 @@ export const practiceQuestions = [
     "answer": "2/3",
     "solution": "tan45° = 1, cos30° = √3/2, sec30° = 2/√3, cot60° = 1/√3.\n(4/3)(1) + 3(3/4) − 2(4/3) − (3/4)(1/3).\n= 4/3 + 9/4 − 8/3 − 1/4.\n= (16 + 27 − 32 − 3)/12 = 8/12 = 2/3.",
     "exam": "CGL - 18 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 73,
@@ -1345,7 +1345,7 @@ export const practiceQuestions = [
     "answer": "1.33",
     "solution": "tan²60° = 3, cos²30° = 3/4, sec²30° = 4/3, cot²60° = 1/3.\n(2/3)(3) + 3(3/4) − 2(4/3) − (3/4)(1/3).\n= 2 + 9/4 − 8/3 − 1/4 = 2 + 2 − 8/3.\n= 4/3 ≈ 1.33.",
     "exam": "CGL - 20 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1465,7 +1465,7 @@ export const practiceQuestions = [
     "answer": "36 cm",
     "solution": "At the same time, shadow/height is the same for both poles.\nL/52.5 = 19.2/28.\nL = 19.2 × 52.5 ÷ 28 = 1008 ÷ 28 = 36.\nThe heights are in metres, so the shadow is 36 m; the options print the unit as cm, so choose 36.",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 83,
@@ -1480,7 +1480,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "Use cos41 = cos(90 − 49) = sin49 and sin51 = sin(90 − 39) = cos39.\ncos41/sin49 = sin49/sin49 = 1.\nsin51/cos39 = cos39/cos39 = 1.\nSum = 1 + 1 = 2.",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 84,
@@ -1555,7 +1555,7 @@ export const practiceQuestions = [
     "answer": "tanx sinx",
     "solution": "sec x − cos x = sec x − 1/sec x = (sec²x − 1)/sec x.\nsec²x − 1 = tan²x, and 1/sec x = cos x, so it equals tan²x × cos x.\ntan²x cos x = tan x × (sin x/cos x) × cos x = tan x sin x.",
     "exam": "CGL - 21 July 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 89,
@@ -1570,7 +1570,7 @@ export const practiceQuestions = [
     "answer": "3/5",
     "solution": "secA + tanA = 3.\nSince sec²A − tan²A = 1, secA − tanA = 1/3.\nAdding: 2secA = 3 + 1/3 = 10/3 ⇒ secA = 5/3.\ncosA = 1/secA = 3/5.",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 90,
@@ -1615,7 +1615,7 @@ export const practiceQuestions = [
     "answer": "6 meters",
     "solution": "The wire (12 m) is the hypotenuse, making 30° with the ground; the pole height H is opposite the 30° angle.\nsin30° = H/12.\n1/2 = H/12 ⇒ H = 6 m.",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 93,
@@ -1705,7 +1705,7 @@ export const practiceQuestions = [
     "answer": "1/√3",
     "solution": "cot63° = cot(90° − 27°) = tan27° and cot77° = cot(90° − 13°) = tan13°.\nProduct = cot13° tan13° × cot27° tan27° × cot60°.\nEach cot × tan pair is 1.\nValue = cot60° = 1/√3.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 99,
@@ -1720,7 +1720,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "sinA + sin²A = 1 ⇒ sinA = 1 − sin²A = cos²A.\ncos⁴A = (cos²A)² = sin²A.\ncos²A + cos⁴A = sinA + sin²A = 1.",
     "exam": "CHSL - 02 Aug 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 100,
@@ -1750,7 +1750,7 @@ export const practiceQuestions = [
     "answer": "0",
     "solution": "Let cosθ + secθ = √3; note cosθ × secθ = 1.\nCube: cos³θ + sec³θ + 3(cosθ secθ)(cosθ + secθ) = (√3)³ = 3√3.\ncos³θ + sec³θ + 3√3 = 3√3.\ncos³θ + sec³θ = 0.",
     "exam": "CHSL - 02 Aug 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 102,
@@ -1765,7 +1765,7 @@ export const practiceQuestions = [
     "answer": "28°",
     "solution": "cos3α = sin(90° − 3α).\nsin(90° − 3α) = sin(α − 22°) ⇒ 90° − 3α = α − 22°.\n4α = 112° ⇒ α = 28°.",
     "exam": "CHSL - 02 Aug 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 103,
@@ -1810,7 +1810,7 @@ export const practiceQuestions = [
     "answer": "tan A",
     "solution": "1 + tan²A = sec²A, so the expression is sec²A/(cosec²A × tanA).\nsec²A/cosec²A = sin²A/cos²A = tan²A.\nSo the value is tan²A/tanA = tanA.",
     "exam": "CHSL - 03 Aug 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 106,
@@ -1825,7 +1825,7 @@ export const practiceQuestions = [
     "answer": "6",
     "solution": "sin⁶A + cos⁶A = 1 − 3sin²A cos²A.\nsin⁴A + cos⁴A = 1 − 2sin²A cos²A.\nExpression = 4 − 12sin²A cos²A − 6 + 12sin²A cos²A + 8.\n= 4 − 6 + 8 = 6.",
     "exam": "CHSL - 02 Aug 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 107,
@@ -1855,7 +1855,7 @@ export const practiceQuestions = [
     "answer": "7/5",
     "solution": "Square sinθ − cosθ = 1/5: 1 − 2sinθcosθ = 1/25.\nSo 2sinθcosθ = 24/25.\n(sinθ + cosθ)² = 1 + 24/25 = 49/25.\nsinθ + cosθ = 7/5 (taking the positive root).",
     "exam": "CHSL - 02 Aug 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 109,
@@ -1990,7 +1990,7 @@ export const practiceQuestions = [
     "answer": "7/(2√3)",
     "solution": "cos0° = 1, cos30° = √3/2, tan45° = 1, cosec60° = 2/√3, cot90° = 0.\nSum = 1 + √3/2 − 1 + 2/√3 + 0 = √3/2 + 2/√3.\n= (3 + 4)/(2√3) = 7/(2√3).",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 119,
@@ -2020,7 +2020,7 @@ export const practiceQuestions = [
     "answer": "0",
     "solution": "The product runs from cot1° to cot179°, so it includes cot90°.\ncot90° = 0.\nAny product with a zero factor is 0.",
     "exam": "CHSL - 04 Aug 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 121,
@@ -2065,7 +2065,7 @@ export const practiceQuestions = [
     "answer": "18",
     "solution": "Square tanθ − cotθ = 4: tan²θ + cot²θ − 2tanθcotθ = 16.\ntanθ × cotθ = 1, so tan²θ + cot²θ − 2 = 16.\ntan²θ + cot²θ = 18.",
     "exam": "CHSL - 04 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 124,
@@ -2095,7 +2095,7 @@ export const practiceQuestions = [
     "answer": "(1 + √3)/2",
     "solution": "secθ + tanθ = √3 ⇒ secθ − tanθ = 1/√3 (since sec²θ − tan²θ = 1).\nAdding: 2secθ = √3 + 1/√3 = 4/√3 ⇒ secθ = 2/√3, so θ = 30°.\nsinθ = 1/2, cosθ = √3/2.\nsinθ + cosθ = (1 + √3)/2.",
     "exam": "CHSL - 04 Aug 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 126,
@@ -2140,7 +2140,7 @@ export const practiceQuestions = [
     "answer": "45°",
     "solution": "Test the options; try A = 45°.\ntan45° = 1, cos45° = 1/√2 so cos⁴45° = 1/4.\n2tan²A + 4cos⁴A = 2 × 1 + 4 × 1/4 = 3, matching the given value.\nSo A = 45°.",
     "exam": "CHSL - 4 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 129,
@@ -2170,7 +2170,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "sinθ + 1/sinθ = 2 ⇒ (sinθ − 1)² = 0 ⇒ sinθ = 1.\nThen cosecθ = 1.\nsin⁵θ + cosec⁵θ = 1 + 1 = 2.",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 131,
@@ -2260,7 +2260,7 @@ export const practiceQuestions = [
     "answer": "3",
     "solution": "sin25° = sin(90° − 65°) = cos65°, so cos65°/sin25° = 1.\ncos71° = cos(90° − 19°) = sin19°, so 5sin19°/cos71° = 5.\nsin62° = sin(90° − 28°) = cos28°, so 3cos28°/sin62° = 3.\nValue = 1 + 5 − 3 = 3.",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 137,
@@ -2290,7 +2290,7 @@ export const practiceQuestions = [
     "answer": "sin A",
     "solution": "sinA + sin²A = 1 ⇒ sinA = 1 − sin²A = cos²A.\ncos⁴A + cos⁶A = (cos²A)² + (cos²A)³ = sin²A + sin³A.\n= sinA(sinA + sin²A) = sinA × 1.\n= sinA.",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 139,
@@ -2305,7 +2305,7 @@ export const practiceQuestions = [
     "answer": "(2 + √5)/(2√5)",
     "solution": "In △ABC, ∠B = 90° and AB : BC = 1 : 2, so take AB = 1, BC = 2.\nAC² = 1² + 2² = 5, so AC = √5.\ncos A = AB/AC = 1/√5.\ntan C = AB/BC = 1/2.\ncos A + tan C = 1/√5 + 1/2 = (2 + √5)/(2√5).",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 140,
@@ -2320,7 +2320,7 @@ export const practiceQuestions = [
     "answer": "0",
     "solution": "sin 53° = sin(90° − 37°) = cos 37°, so cos 37°/sin 53° = 1.\ncos 47° = cos(90° − 43°) = sin 43°.\ncos 47° × cosec 43° = sin 43° × (1/sin 43°) = 1.\nValue = 1 − 1 = 0.",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 141,
@@ -2335,7 +2335,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "tan 45° = 1, sin 60° = √3/2, cos 60° = 1/2, cot 30° = √3.\nLeft side: k × 1 × √3/2 = (√3/2)k.\nRight side: (1/2) × √3 = √3/2.\nSo (√3/2)k = √3/2, giving k = 1.",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 142,
@@ -2365,7 +2365,7 @@ export const practiceQuestions = [
     "answer": "1/(2√30)",
     "solution": "cos A = 1/11 = base/hypotenuse, so base = 1, hypotenuse = 11.\nPerpendicular² = 11² − 1² = 120, so perpendicular = √120 = 2√30.\ncot A = base/perpendicular = 1/(2√30).",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 144,
@@ -2380,7 +2380,7 @@ export const practiceQuestions = [
     "answer": "√[(1 − sin2A)/cos2A]",
     "solution": "Write tan A = sin A/cos A: (1 − tan A)/(1 + tan A) = (cos A − sin A)/(cos A + sin A).\nMultiply top and bottom by (cos A − sin A): (cos A − sin A)²/(cos²A − sin²A).\nNumerator = cos²A + sin²A − 2 sin A cos A = 1 − sin 2A.\nDenominator = cos 2A.\nSo the value is √((1 − sin 2A)/cos 2A).",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 145,
@@ -2395,7 +2395,7 @@ export const practiceQuestions = [
     "answer": "4/5",
     "solution": "cosec A + cot A = 3 ... (1)\nSince cosec²A − cot²A = 1, (cosec A − cot A)(cosec A + cot A) = 1, so cosec A − cot A = 1/3 ... (2)\nAdd (1) and (2): 2 cosec A = 10/3, so cosec A = 5/3 and sin A = 3/5.\nBase = √(5² − 3²) = 4, so cos A = 4/5.",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 146,
@@ -2440,7 +2440,7 @@ export const practiceQuestions = [
     "answer": "(p² + 1)/(2p)",
     "solution": "sec A − tan A = p ... (1)\nSince sec²A − tan²A = 1, sec A + tan A = 1/p ... (2)\nAdd (1) and (2): 2 sec A = p + 1/p = (p² + 1)/p.\nsec A = (p² + 1)/(2p).",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 149,
@@ -2455,7 +2455,7 @@ export const practiceQuestions = [
     "answer": "10",
     "solution": "sec 89° = cosec 1°, so sin 1° × sec 89° = 1.\ncosec 79° = sec 11°, so cos 11° × cosec 79° = 1.\ntan 69° = cot 21°, so tan 21° × tan 69° = 1.\nValue = 2(1) + 3(1) + 5(1) = 10.",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 150,
@@ -2470,7 +2470,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "sin²(90° − 39°) = cos²39°, so the numerator = sin²39° + cos²39° = 1.\ncos²(90° − 35°) = sin²35°, so the denominator = cos²35° + sin²35° = 1.\nThe fraction is 1.\nAs printed, tan25° tan75° ≈ 1.74 and no option fits; the intended term is 3tan15° tan75°.\ntan75° = cot15°, so 3tan15° tan75° = 3.\nValue = 1 + 3 = 4.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 151,
@@ -2500,7 +2500,7 @@ export const practiceQuestions = [
     "answer": "10",
     "solution": "tan θ + cot θ = 2 holds for θ = 45° (1 + 1 = 2), so tan θ = cot θ = 1.\n2 tan²⁵θ = 2 × 1 = 2.\n3 cot²⁰θ = 3 × 1 = 3.\n5 tan³⁰θ cot¹⁵θ = 5 × 1 × 1 = 5.\nTotal = 2 + 3 + 5 = 10.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 153,
@@ -2530,7 +2530,7 @@ export const practiceQuestions = [
     "answer": "1/2",
     "solution": "(2 sin A − cos A)/(sin A + cos A) = 1.\nCross-multiply: 2 sin A − cos A = sin A + cos A.\nSo sin A = 2 cos A.\ncot A = cos A/sin A = 1/2.",
     "exam": "CPO - 05 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 155,
@@ -2560,7 +2560,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "tan 45° = 1, cos 30° = √3/2, sin 60° = √3/2.\n2 tan²45° = 2 × 1 = 2.\ncos²30° − sin²60° = 3/4 − 3/4 = 0.\nValue = 2 + 0 = 2.",
     "exam": "CPO - 05 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 157,
@@ -2590,7 +2590,7 @@ export const practiceQuestions = [
     "answer": "1/2",
     "solution": "sin β = 1/3 = perpendicular/hypotenuse, so P = 1, H = 3.\nBase = √(9 − 1) = √8 = 2√2.\nsec β = 3/(2√2), tan β = 1/(2√2).\nsec β − tan β = 2/(2√2) = 1/√2.\n(sec β − tan β)² = 1/2.",
     "exam": "CPO - 05 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 159,
@@ -2605,7 +2605,7 @@ export const practiceQuestions = [
     "answer": "2√3",
     "solution": "sin A = √3/2 gives A = 60°.\ncosec 60° = 2/√3, cot 60° = 1/√3.\ncosec A + cot A = 3/√3 = √3.\n2(cosec A + cot A) = 2√3.",
     "exam": "CPO - 05 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 160,
@@ -2650,7 +2650,7 @@ export const practiceQuestions = [
     "answer": "√7/3",
     "solution": "Square sin θ + cos θ = √11/3: 1 + 2 sin θ cos θ = 11/9.\nSo 2 sin θ cos θ = 2/9.\n(cos θ − sin θ)² = 1 − 2 sin θ cos θ = 1 − 2/9 = 7/9.\ncos θ − sin θ = √7/3 (taking the positive root, as in the options).",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 163,
@@ -2695,7 +2695,7 @@ export const practiceQuestions = [
     "answer": "2/87",
     "solution": "Divide numerator and denominator by cos²A to get tan²A terms.\nValue = (5 tan²A − 2)/(15 tan²A + 3).\ntan²A = 4/9.\nNumerator = 20/9 − 18/9 = 2/9; denominator = 60/9 + 27/9 = 87/9.\nValue = 2/87.",
     "exam": "CGL - 05 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 166,
@@ -2725,7 +2725,7 @@ export const practiceQuestions = [
     "answer": "45°",
     "solution": "Let x = sec²α, so cos²α = 1/x and x + 1/x = 5/2.\nThis gives x = 2 or x = 1/2; sec²α ≥ 1, so sec²α = 2.\ncos²α = 1/2, so α = 45°.\nCheck: sec²45° + cos²45° = 2 + 1/2 = 5/2.",
     "exam": "CGL - 21 April 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 169,
@@ -2740,7 +2740,7 @@ export const practiceQuestions = [
     "answer": "tanθ",
     "solution": "tan(−x) = −tan x, so tan(θ − 14π) = −tan(14π − θ).\ntan has period π, so tan(14π − θ) = tan(−θ) = −tan θ.\nSo tan(θ − 14π) = −(−tan θ) = tan θ.",
     "exam": "CGL - 03 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 170,
@@ -2770,7 +2770,7 @@ export const practiceQuestions = [
     "answer": "8/15",
     "solution": "sin θ = 8/17: perpendicular = 8, hypotenuse = 17.\nBase² = 17² − 8² = 289 − 64 = 225, so base = 15.\ntan θ = perpendicular/base = 8/15.",
     "exam": "CGL - 05 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 172,
@@ -2785,7 +2785,7 @@ export const practiceQuestions = [
     "answer": "42°",
     "solution": "If sec A = cosec B then A + B = 90°.\nHere the angles are 2θ and (θ − 36°).\n2θ + θ − 36° = 90°, so 3θ = 126°.\nθ = 42°.",
     "exam": "CGL - 05 Dec 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 173,
@@ -2800,7 +2800,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "tan θ + cot θ = 2 holds for θ = 45°, so tan θ = cot θ = 1.\ntan²45° + cot²45° = 1 + 1 = 2.\n2 tan⁵45° cot⁴45° = 2 × 1 × 1 = 2.\nTotal = 2 + 2 = 4.",
     "exam": "CGL - 05 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 174,
@@ -2815,7 +2815,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "cos 55° = cos(90° − 35°) = sin 35°, so cos 55° sin 35° = sin²35°.\ncos²35° + sin²35° = 1.\ntan 34° = tan(90° − 56°) = cot 56°, so tan 34°/cot 56° = 1.\nValue = 1 + 1 = 2.",
     "exam": "CGL - 05 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 175,
@@ -2830,7 +2830,7 @@ export const practiceQuestions = [
     "answer": "2 cosecθ",
     "solution": "Rationalise each root: √((1 + cos θ)/(1 − cos θ)) = (1 + cos θ)/sin θ, using 1 − cos²θ = sin²θ.\nSimilarly √((1 − cos θ)/(1 + cos θ)) = (1 − cos θ)/sin θ.\nSum = (1 + cos θ + 1 − cos θ)/sin θ = 2/sin θ.\n= 2 cosec θ.",
     "exam": "CGL - 05 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 176,
@@ -2845,7 +2845,7 @@ export const practiceQuestions = [
     "answer": "2cot 2x",
     "solution": "cos x cosec x = cos x/sin x = cot x.\nsin x sec x = sin x/cos x = tan x = 1/cot x.\ncot x − 1/cot x = (cot²x − 1)/cot x.\nSince cot 2x = (cot²x − 1)/(2 cot x), this equals 2 cot 2x.",
     "exam": "CGL - 05 Dec 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 177,
@@ -2890,7 +2890,7 @@ export const practiceQuestions = [
     "answer": "7",
     "solution": "8 cot θ = 6, so cot θ = 3/4.\nDivide top and bottom of (sin θ + cos θ)/(sin θ − cos θ) by sin θ: (1 + cot θ)/(1 − cot θ).\n= (1 + 3/4)/(1 − 3/4) = (7/4)/(1/4) = 7.",
     "exam": "CGL - 05 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 180,
@@ -2905,7 +2905,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "cos θ = 1/sec θ, so sec θ − 2/sec θ = 7/2.\nMultiply by 2 sec θ: 2 sec²θ − 7 sec θ − 4 = 0.\nFactor: (sec θ − 4)(2 sec θ + 1) = 0.\nsec θ = 4 or −1/2; |sec θ| ≥ 1, so sec θ = 4.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 181,
@@ -2920,7 +2920,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "sec 3θ = cosec(4θ − 15°) means the two angles are complementary.\n3θ + 4θ − 15° = 90°, so 7θ = 105° and θ = 15°.\ntan 3θ = tan 45° = 1.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 182,
@@ -2935,7 +2935,7 @@ export const practiceQuestions = [
     "answer": "(2 + √3)/4",
     "solution": "cos 15° = (√3 + 1)/(2√2).\ncos²15° = (√3 + 1)²/8 = (4 + 2√3)/8.\n= (2 + √3)/4.",
     "exam": "CGL - 06 Dec 2022 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 183,
@@ -2950,7 +2950,7 @@ export const practiceQuestions = [
     "answer": "1",
     "solution": "If A + B = 90°, cot A × cot B = 1 (since cot B = tan A).\ncot 13° × cot 77° = 1 and cot 27° × cot 63° = 1.\ncot 45° = 1.\nProduct = 1 × 1 × 1 = 1.",
     "exam": "CGL - 06 Dec 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 184,
@@ -2980,7 +2980,7 @@ export const practiceQuestions = [
     "answer": "2",
     "solution": "cos 20° = cos(90° − 70°) = sin 70°, so cos 20°/sin 70° = 1.\nsin(90° − θ) = cos θ, so cos θ/sin(90° − θ) = 1.\nValue = 1 + 1 = 2.",
     "exam": "CGL - 06 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 186,
@@ -3010,7 +3010,7 @@ export const practiceQuestions = [
     "answer": "- 6.83",
     "solution": "cot²30° = 3, so the left side = (k − 3k)/(1 + 3) = −2k/4 = −k/2.\nRight side: sin²60° + 4 tan²45° − cosec²60° = 3/4 + 4 − 4/3.\n= (9 + 48 − 16)/12 = 41/12.\n−k/2 = 41/12, so k = −41/6 ≈ −6.83.",
     "exam": "CGL - 03 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 188,
@@ -3025,7 +3025,7 @@ export const practiceQuestions = [
     "answer": "82/81",
     "solution": "cot B = 9/1: base = 9, perpendicular = 1.\nHypotenuse = √(81 + 1) = √82.\nsec B = hypotenuse/base = √82/9.\nsec²B = 82/81.",
     "exam": "CGL - 03 Dec 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 189,
@@ -3130,7 +3130,7 @@ export const practiceQuestions = [
     "answer": "2cos²θ",
     "solution": "sin(90° − 2θ) = cos 2θ.\nSo sin(90° − 2θ) + 1 = cos 2θ + 1.\ncos 2θ = 2cos²θ − 1.\nValue = 2cos²θ − 1 + 1 = 2cos²θ.",
     "exam": "NTPC - 3 April 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 196,
@@ -3145,7 +3145,7 @@ export const practiceQuestions = [
     "answer": "15√3 m",
     "solution": "Let tower AB = x, with the two observation points D and C on the base line; DC = 30 m, ∠ADB = 60°, ∠ACB = 30°.\ntan 30° = x/BC, so BC = x√3.\ntan 60° = x/BD, so BD = x/√3.\nBC − BD = 30: x√3 − x/√3 = 2x/√3 = 30.\nx = 15√3 m.",
     "exam": "NTPC - 16 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 197,
@@ -3160,7 +3160,7 @@ export const practiceQuestions = [
     "answer": "20√3 m",
     "solution": "Let the lighthouse BC = 20 m and the ship be at A, with AC = x.\nAngle of depression from B = 30°, so angle of elevation of B from A = 30° (alternate angles).\ntan 30° = BC/AC, so 1/√3 = 20/x.\nx = 20√3 m.",
     "exam": "NTPC - 12 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 198,
@@ -3175,7 +3175,7 @@ export const practiceQuestions = [
     "answer": "43.3 m",
     "solution": "Tower AB = x, distance BC = 25 m, angle of elevation at C = 60°.\ntan 60° = AB/BC, so √3 = x/25.\nx = 25√3 = 25 × 1.732 ≈ 43.3 m.",
     "exam": "NTPC - 12 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 199,

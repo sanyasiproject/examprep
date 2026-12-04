@@ -234,7 +234,7 @@ export const practiceQuestions = [
     "answer": "55 years",
     "solution": "Sum of ages of 12 workers = 35½ × 12 = 426\nAfter the new worker joins, 13 workers average 37, so total = 37 × 13 = 481\nAge of new worker = 481 − 426 = 55 years",
     "exam": "CHSL - 1 July 2024 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 6,
@@ -309,7 +309,7 @@ export const practiceQuestions = [
     "answer": "21",
     "solution": "Total of the 48 numbers = 48 × 78 = 3744\nSubtracting X from each number reduces the total by 48X\n(3744 − 48X)/48 = 57, so 3744 − 48X = 2736\n48X = 1008, so X = 21",
     "exam": "GD Con - 29 Feb 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 11,
@@ -339,7 +339,7 @@ export const practiceQuestions = [
     "answer": "47",
     "solution": "Let the nine consecutive numbers be x, x + 1, ..., x + 8\nTheir sum = 9x + 36\n(9x + 36)/9 = 51, so 9x + 36 = 459\n9x = 423, so x = 47 is the smallest number",
     "exam": "GD Con - 29 Feb 2024 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -354,7 +354,7 @@ export const practiceQuestions = [
     "answer": "58",
     "solution": "Runs in 6 matches = 6 × 37 = 222\nRequired total after 7 matches = 7 × 40 = 280\nRuns needed in the 7th match = 280 − 222 = 58",
     "exam": "GD Con - 29 Feb 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 14,
@@ -384,7 +384,7 @@ export const practiceQuestions = [
     "answer": "Rs. 18,000",
     "solution": "Total income of 35 employees = 35K\nWith the manager, total income = 36 × 19000 = 684000\nSo 35K + 54000 = 684000, giving 35K = 630000\nK = 630000/35 = 18000",
     "exam": "GD Con - 21 Feb 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 16,
@@ -474,7 +474,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "Total of 8 numbers = 8 × 18 = 144\nTotal of remaining 7 numbers = 7 × 20 = 140\nExcluded number = 144 − 140 = 4",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 22,
@@ -534,7 +534,7 @@ export const practiceQuestions = [
     "answer": "53",
     "solution": "Total weight = 49 + 42 + 61 + 55 + 58 = 265\nNumber of girls = 5\nAverage = 265/5 = 53",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 26,
@@ -549,7 +549,7 @@ export const practiceQuestions = [
     "answer": "44",
     "solution": "First five even natural numbers: 2, 4, 6, 8, 10\nSquares: 4, 16, 36, 64, 100\nSum = 220\nAverage = 220/5 = 44",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 27,
@@ -564,7 +564,7 @@ export const practiceQuestions = [
     "answer": "72.5",
     "solution": "Total of 40 students = 40 × 52 = 2080 kg\nNew average with teacher = 52 + 0.5 = 52.5 kg, so total of 41 = 41 × 52.5 = 2152.5 kg\nTeacher's weight = 2152.5 − 2080 = 72.5 kg\nShortcut: 52 + 41 × 0.5 = 72.5 kg",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 28,
@@ -594,7 +594,7 @@ export const practiceQuestions = [
     "answer": "20 Kg",
     "solution": "Let group A have x members and group B have 2x members\nTotal weight of A = 12x, of B = 24 × 2x = 48x\nCombined average = (12x + 48x)/(3x) = 60x/3x = 20 kg",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 30,
@@ -624,7 +624,7 @@ export const practiceQuestions = [
     "answer": "64",
     "solution": "Primes between 51 and 77: 53, 59, 61, 67, 71, 73 (6 primes)\nSum = 384\nAverage = 384/6 = 64",
     "exam": "CHSL - 02 Aug 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 32,
@@ -699,7 +699,7 @@ export const practiceQuestions = [
     "answer": "12 years",
     "solution": "Total age of 30 students = 30 × 12 = 360\nTwo groups of 5: totals 5 × 10 = 50 and 5 × 14 = 70\nRemaining 20 students total = 360 − 50 − 70 = 240\nAverage = 240/20 = 12 years",
     "exam": "CHSL - 4 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 37,
@@ -744,7 +744,7 @@ export const practiceQuestions = [
     "answer": "28",
     "solution": "Total of 49 students = 49 × 53 = 2597 kg\nNew average = 53 − 0.5 = 52.5, so total of 50 = 50 × 52.5 = 2625 kg\nNew student's weight = 2625 − 2597 = 28 kg",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 40,
@@ -774,7 +774,7 @@ export const practiceQuestions = [
     "answer": "49.5 kg",
     "solution": "Total of 8 students = 8 × 48 = 384 kg\nAdded: 4 × 44 = 176 kg and 4 × 58 = 232 kg\nNew total = 384 + 176 + 232 = 792 kg for 16 students\nAverage = 792/16 = 49.5 kg",
     "exam": "CPO - 05 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 42,
@@ -864,7 +864,7 @@ export const practiceQuestions = [
     "answer": "64 years",
     "solution": "Total age of 6 brothers = 6 × 15 = 90\nWith the father, total of 7 = 7 × 22 = 154\nFather's age = 154 − 90 = 64 years",
     "exam": "MTS - 03 May 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 48,
@@ -984,7 +984,7 @@ export const practiceQuestions = [
     "answer": "52 kg",
     "solution": "Total of truck and 4 cars = 5 × 48 = 240\nAverage of 4 cars = 48 − 1 = 47, so total = 4 × 47 = 188\nTruck's weight = 240 − 188 = 52",
     "exam": "GD Con - 13 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 56,
@@ -1044,7 +1044,7 @@ export const practiceQuestions = [
     "answer": "90 kg",
     "solution": "Weights are 7x, 8x, 5x\n(7x + 8x + 5x)/3 = 80, so 20x = 240 and x = 12\nRam and Shyam: (7x + 8x)/2 = 15 × 12/2 = 90 kg",
     "exam": "GD Con - 16 jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 60,
@@ -1059,7 +1059,7 @@ export const practiceQuestions = [
     "answer": "99 kg",
     "solution": "Let the average of 10 people be x; the new person W replaces one of 20 kg\n(10x − 20 + W)/10 = x + 7.9\n10x − 20 + W = 10x + 79\nW = 99 kg",
     "exam": "GD Con - 16 jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 61,
@@ -1074,7 +1074,7 @@ export const practiceQuestions = [
     "answer": "228",
     "solution": "Let the total number of workers be x; total salary = 3000x\n12 officers earn 12 × 12000 = 144000\nRemaining (x − 12) earn 2500 each\n3000x = 144000 + 2500(x − 12) = 114000 + 2500x\n500x = 114000, so x = 228",
     "exam": "GD Con - 13 Jan 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1134,7 +1134,7 @@ export const practiceQuestions = [
     "answer": "1000",
     "solution": "Take the six consecutive odd numbers as x, x+2, x+4, x+6, x+8, x+10\nSum = 6x + 30 = 6 × 68 = 408\n6x = 378, so x = 63\nSmallest = 63, largest = 73, difference = 10\nCube of the difference = 10³ = 1000",
     "exam": "GD Con - 23 Jan 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 66,
@@ -1164,7 +1164,7 @@ export const practiceQuestions = [
     "answer": "₹74",
     "solution": "Split 50 kg in ratio 4 : 3 : 3 → A = 20 kg, B = 15 kg, C = 15 kg\nCost of A = 20 × 80 = 1600\nCost of B = 15 × 60 = 900\nCost of C = 15 × 80 = 1200\nTotal cost = 3700\nAverage price per kg = 3700/50 = Rs 74",
     "exam": "GD Con - 23 Jan 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 68,
@@ -1194,7 +1194,7 @@ export const practiceQuestions = [
     "answer": "60 kg",
     "solution": "Total weight of 100 employees = 100 × 62 = 6200 kg\nTotal weight of 25 employees = 25 × 52 = 1300 kg\nCombined total = 7500 kg for 125 employees\nAverage = 7500/125 = 60 kg",
     "exam": "GD Con - 24 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 70,
@@ -1224,7 +1224,7 @@ export const practiceQuestions = [
     "answer": "16.42",
     "solution": "Primes up to 40: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37 (12 primes)\nSum = 197\nAverage = 197/12 = 16.416… ≈ 16.42",
     "exam": "GD Con - 17 Jan 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1239,7 +1239,7 @@ export const practiceQuestions = [
     "answer": "26.4",
     "solution": "Take 100x members: men = 86x, women = 14x\nTotal age of men = 86x × 25 = 2150x\nTotal age of women = 14x × 35 = 490x\nAverage age = (2150x + 490x)/100x = 2640/100 = 26.4",
     "exam": "GD Con - 17 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 73,
@@ -1254,7 +1254,7 @@ export const practiceQuestions = [
     "answer": "30",
     "solution": "Scores: 12, 9, 52, 34, 30, 22, 0, 56, 16, 27, 72 (11 scores)\nSum = 330\nAverage = 330/11 = 30",
     "exam": "GD Con - 1 Feb 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 74,
@@ -1284,7 +1284,7 @@ export const practiceQuestions = [
     "answer": "Rs. 5,210.66",
     "solution": "Total income of 74 persons = 74 × 5200 = 384800\nAdd the manager's 6000: total = 390800 for 75 persons\nAverage = 390800/75 = 5210.66 (approx.)",
     "exam": "GD Con - 24 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 76,
@@ -1329,7 +1329,7 @@ export const practiceQuestions = [
     "answer": "34",
     "solution": "Average of cubes of first n naturals = n(n + 1)²/4; for n = 5: 5 × 36/4 = 45\nAverage of squares of first n naturals = (n + 1)(2n + 1)/6; for n = 5: 6 × 11/6 = 11\nDifference = 45 − 11 = 34",
     "exam": "GD Con - 6 Feb 2023 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 79,
@@ -1344,7 +1344,7 @@ export const practiceQuestions = [
     "answer": "2 : 1",
     "solution": "Class A average 50, class B average 80, combined average 60\nBy alligation, A : B = (80 − 60) : (60 − 50)\n= 20 : 10 = 2 : 1",
     "exam": "GD Con - 1 Feb 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 81,
@@ -1359,7 +1359,7 @@ export const practiceQuestions = [
     "answer": "68.8 kg",
     "solution": "Total weight of 45 students = 45 × 55 = 2475 kg\nWith the teacher, average becomes 55 + 0.3 = 55.3 kg for 46 persons\nNew total = 46 × 55.3 = 2543.8 kg\nTeacher's weight = 2543.8 − 2475 = 68.8 kg",
     "exam": "GD Con - 25 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 82,
@@ -1374,7 +1374,7 @@ export const practiceQuestions = [
     "answer": "Rs 8.125",
     "solution": "12 pencils cost 60 and 20 pens cost 200\nTotal cost = 60 + 200 = 260\nTotal items = 12 + 20 = 32\nAverage price per item = 260/32 = Rs 8.125",
     "exam": "GD Con - 24 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 83,
@@ -1389,7 +1389,7 @@ export const practiceQuestions = [
     "answer": "80",
     "solution": "Marks: 70, 85, 95, 86, 74, 83, 67\nSum = 560\nAverage = 560/7 = 80",
     "exam": "GD Con - 24 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 84,
@@ -1419,7 +1419,7 @@ export const practiceQuestions = [
     "answer": "169.5",
     "solution": "Take 100 members: 90 men and 10 women\nTotal height of men = 90 × 170 = 15300\nTotal height of women = 10 × 165 = 1650\nAverage height = (15300 + 1650)/100 = 169.5",
     "exam": "GD Con - 1 Feb 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 86,
@@ -1464,7 +1464,7 @@ export const practiceQuestions = [
     "answer": "85 kgs",
     "solution": "Total of 20 people = 20 × 75 = 1500 kg\nTotal of 10 people = 10 × 70 = 700 kg\nTotal of 5 people = 5 × 75 = 375 kg\nRemaining 5 people = 1500 − 1075 = 425 kg\nTheir average = 425/5 = 85 kg",
     "exam": "GD Con - 25 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 89,
@@ -1494,7 +1494,7 @@ export const practiceQuestions = [
     "answer": "7.57",
     "solution": "Weighted total = 4 × 9 + 3 × 8 + 3 × 6 + 4 × 7 = 36 + 24 + 18 + 28 = 106\nSum of weights = 4 + 3 + 3 + 4 = 14\nWeighted average = 106/14 ≈ 7.57",
     "exam": "GD Con - 27 Jan 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 91,
@@ -1509,7 +1509,7 @@ export const practiceQuestions = [
     "answer": "83",
     "solution": "Total of 11 players = 11 × 32 = 352\nRuns of the other 10 players: 11 + 51 + 2 + 96 + 21 + 33 + 0 + 32 + 9 + 14 = 269\n11th player's runs = 352 − 269 = 83",
     "exam": "GD Con - 27 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 92,
@@ -1539,7 +1539,7 @@ export const practiceQuestions = [
     "answer": "52.5 kg",
     "solution": "Total weight of 75 boys = 75 × 60 = 4500 kg\nTotal weight of 45 girls = 45 × 40 = 1800 kg\nClass average = 6300/120 = 52.5 kg",
     "exam": "GD Con - 30 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 94,
@@ -1629,7 +1629,7 @@ export const practiceQuestions = [
     "answer": "₹591",
     "solution": "Shirts: 15 × 520 = 7800\nPants: 20 × 600 = 12000\nKurtas: 15 × 650 = 9750\nTotal = 29550 for 50 articles\nAverage = 29550/50 = ₹591",
     "exam": "GD Con - 31 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 100,
@@ -1659,7 +1659,7 @@ export const practiceQuestions = [
     "answer": "72",
     "solution": "Total marks = 14 × 80 + 16 × 65 = 1120 + 1040 = 2160\nNumber of students = 30\nAverage = 2160/30 = 72",
     "exam": "GD Con - 31 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 102,
@@ -1689,7 +1689,7 @@ export const practiceQuestions = [
     "answer": "63.5",
     "solution": "Total of 5 subjects = 5 × 62 = 310\nAdd the sixth subject: 310 + 71 = 381\nAverage of 6 subjects = 381/6 = 63.5",
     "exam": "GD Con - 2 Feb 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 104,
@@ -1749,7 +1749,7 @@ export const practiceQuestions = [
     "answer": "50",
     "solution": "After excluding the 26th and 27th terms, 44 terms remain\nTheir sum = 25 × 45 + 18 × 56 + 67 = 1125 + 1008 + 67 = 2200\nAverage = 2200/44 = 50",
     "exam": "CGL - 13 April 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 108,
@@ -1794,7 +1794,7 @@ export const practiceQuestions = [
     "answer": "71",
     "solution": "52 + 71 + 43 + 22 + a + b = 6 × 55 = 330, so a + b = 330 − 188 = 142\n42 + 45 + 49 + 51 + 42 + c + d = 7 × 53 = 371, so c + d = 371 − 229 = 142\nAverage of a, b, c, d = (142 + 142)/4 = 71",
     "exam": "CGL - 11 April 2022 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 111,
@@ -1854,7 +1854,7 @@ export const practiceQuestions = [
     "answer": "31",
     "solution": "Let the 18 consecutive numbers be a, a+1, …, a+17\nTheir average = (first + last)/2 = (2a + 17)/2 = 22.5\n2a + 17 = 45, so a = 14\nLargest number = 14 + 17 = 31",
     "exam": "CGL - 18 April 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 115,
@@ -1884,7 +1884,7 @@ export const practiceQuestions = [
     "answer": "56",
     "solution": "Write the eight consecutive odd numbers as n − 7, n − 5, n − 3, n − 1, n + 1, n + 3, n + 5, n + 7.\nTheir sum is 8n, so the average is n.\nAverage = 28, so n = 28.\nLargest = 28 + 7 = 35, smallest = 28 − 7 = 21.\nSum of largest and smallest = 35 + 21 = 56.",
     "exam": "CGL - 18 April 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 117,
@@ -1899,7 +1899,7 @@ export const practiceQuestions = [
     "answer": "7",
     "solution": "Weighted average = Σ(score × weight) ÷ Σ(weights).\nProducts: 8 × 2 = 16, 8 × 3 = 24, 6 × 3 = 18, 6.5 × 4 = 26.\nSum of products = 84; sum of weights = 2 + 3 + 3 + 4 = 12.\nWeighted average = 84 ÷ 12 = 7.",
     "exam": "CGL - 06 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 118,
@@ -1914,7 +1914,7 @@ export const practiceQuestions = [
     "answer": "18.68",
     "solution": "Wrong total = 25 × 19 = 475.\nRemove the wrongly entered marks 18 and 19: 475 − 37 = 438.\nAdd the correct marks 14 and 15: 438 + 29 = 467.\nCorrect average = 467 ÷ 25 = 18.68.",
     "exam": "CGL - 01 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 119,
@@ -1929,7 +1929,7 @@ export const practiceQuestions = [
     "answer": "188",
     "solution": "Total runs in 27 innings = 47 × 27 = 1269.\nTotal runs in the other 25 innings = 42 × 25 = 1050.\nRuns in the 2 excluded innings = 1269 − 1050 = 219.\nLet the lowest score be x; highest = x + 157, so 2x + 157 = 219.\nx = 31, so highest score = 31 + 157 = 188.",
     "exam": "CGL - 01 Dec 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 120,
@@ -1944,7 +1944,7 @@ export const practiceQuestions = [
     "answer": "41",
     "solution": "Original total weight = 49 × 39 = 1911 kg.\nWeight of the 7 who left = 7 × 40 = 280 kg.\nWeight of the 7 who joined = 7 × 54 = 378 kg.\nNew total = 1911 − 280 + 378 = 2009 kg.\nNew average = 2009 ÷ 49 = 41 kg.",
     "exam": "CGL - 02 Dec 2022 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 121,
@@ -1959,7 +1959,7 @@ export const practiceQuestions = [
     "answer": "135kg",
     "solution": "Let the average of the 5 men be x, so their total is 5x.\nReplacing a 150 kg man by a new man of weight N lowers the average by 3.\n5x − 150 + N = 5(x − 3) = 5x − 15.\nN = 150 − 15 = 135 kg.",
     "exam": "CGL - 05 Dec 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 122,
@@ -1989,7 +1989,7 @@ export const practiceQuestions = [
     "answer": "36",
     "solution": "Let there be x boys (average 60) and y girls (average 65).\n62(x + y) = 60x + 65y gives 2x = 3y, so x : y = 3 : 2.\nTotal students = 60, so boys = 3/5 × 60 = 36.",
     "exam": "CGL - 03 Dec 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 124,
@@ -2049,7 +2049,7 @@ export const practiceQuestions = [
     "answer": "10",
     "solution": "Let the number of girls be x.\nTotal marks: 15 × 26 + 36x = 30(15 + x).\n390 + 36x = 450 + 30x.\n6x = 60, so x = 10 girls.",
     "exam": "CHSL - 24 May 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 128,
@@ -2064,7 +2064,7 @@ export const practiceQuestions = [
     "answer": "21",
     "solution": "Total marks of 60 girls = 60 × 15 = 900.\nTotal marks of 40 boys = 40 × 30 = 1200.\nCombined total = 2100 for 100 students.\nCombined average = 2100 ÷ 100 = 21.",
     "exam": "CHSL - 26 May 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 129,
@@ -2079,7 +2079,7 @@ export const practiceQuestions = [
     "answer": "₹6991",
     "solution": "Required total for 6 weeks = 8500 × 6 = 51000.\nSum of the first five weeks = 8435 + 8927 + 8855 + 9230 + 8562 = 44009.\nSixth-week sale = 51000 − 44009 = Rs 6991.",
     "exam": "CHSL - 26 May 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 130,
@@ -2109,7 +2109,7 @@ export const practiceQuestions = [
     "answer": "59 kg",
     "solution": "Total weight of 39 students = 39 × 51 = 1989 kg.\nTotal with the teacher = 40 × 51.2 = 2048 kg.\nTeacher's weight = 2048 − 1989 = 59 kg.",
     "exam": "CHSL - 24 May 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 132,
@@ -2124,7 +2124,7 @@ export const practiceQuestions = [
     "answer": "75",
     "solution": "Girls = 40% of 50 = 20, boys = 30.\nLet the girls' average be 5x and the boys' average be 4x.\n20 × 5x + 30 × 4x = 50 × 66, so 220x = 3300.\nx = 15, so the girls' average = 5 × 15 = 75.",
     "exam": "CHSL - 24 May 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 133,
@@ -2154,7 +2154,7 @@ export const practiceQuestions = [
     "answer": "(nP + mQ)/(m + n)",
     "solution": "n quantities with average P have total nP.\nm quantities with average Q have total mQ.\nCombined total = nP + mQ over m + n quantities.\nAverage = (nP + mQ)/(m + n).",
     "exam": "CHSL - 25 May 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 135,
@@ -2169,7 +2169,7 @@ export const practiceQuestions = [
     "answer": "61",
     "solution": "Total weight of 15 athletes and 3 trainers = 18 × 60 = 1080 kg.\nWeight of the 4 new athletes = 4 × 63 = 252 kg.\nNew total = 1080 + 252 = 1332 kg for 22 people.\nAverage = 1332 ÷ 22 ≈ 60.55 ≈ 61 kg.",
     "exam": "CHSL - 26 May 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 136,
@@ -2199,7 +2199,7 @@ export const practiceQuestions = [
     "answer": "67",
     "solution": "Totals: 30 × 55 = 1650, 50 × 70 = 3500, 70 × 70 = 4900.\nCombined total = 1650 + 3500 + 4900 = 10050.\nTotal students = 30 + 50 + 70 = 150.\nAverage = 10050 ÷ 150 = 67.",
     "exam": "CHSL - 26 May 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 138,
@@ -2244,7 +2244,7 @@ export const practiceQuestions = [
     "answer": "89.84",
     "solution": "Boys' total = 29 × 89 = 2581.\nGirls' total = 21 × 91 = 1911.\nCombined total = 4492 for 50 students.\nAverage = 4492 ÷ 50 = 89.84.",
     "exam": "CHSL - 24 May 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 141,
@@ -2349,7 +2349,7 @@ export const practiceQuestions = [
     "answer": "64",
     "solution": "Total of 6 integers = 6 × 48 = 288; let the 6th be x.\nAverage of the other five = (288 − x)/5.\nThis equals 70% of x: (288 − x)/5 = 7x/10.\n2(288 − x) = 7x, so 9x = 576.\nx = 64.",
     "exam": "CHSL - 2 June 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 148,
@@ -2364,7 +2364,7 @@ export const practiceQuestions = [
     "answer": "28",
     "solution": "Let the average over 9 innings be x.\nAfter scoring 100 in the 10th innings: (9x + 100)/10 = x + 8.\n9x + 100 = 10x + 80, so x = 20.\nNew average = 20 + 8 = 28.",
     "exam": "CHSL - 3 June 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 149,
@@ -2379,7 +2379,7 @@ export const practiceQuestions = [
     "answer": "78",
     "solution": "Total of 25 numbers = 25 × 18 = 450.\nFirst 12 total = 12 × 14 = 168; last 12 total = 12 × 17 = 204.\n13th number = 450 − 168 − 204 = 78.",
     "exam": "CHSL - 3 June 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 150,
@@ -2394,7 +2394,7 @@ export const practiceQuestions = [
     "answer": "88.25",
     "solution": "Class total = 85 × 50 = 4250.\nBoys' total = 82 × 26 = 2132.\nGirls' total = 4250 − 2132 = 2118.\nGirls' average = 2118 ÷ 24 = 88.25.",
     "exam": "CHSL - 3 June 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 151,
@@ -2409,7 +2409,7 @@ export const practiceQuestions = [
     "answer": "38.7",
     "solution": "Total of 15 observations = 15 × 41 = 615.\nSum of the removed numbers = 21 + 24 + 39 + 47 + 97 = 228.\nRemaining total = 615 − 228 = 387 for 10 numbers.\nAverage = 387 ÷ 10 = 38.7.",
     "exam": "MTS - 15 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 152,
@@ -2469,7 +2469,7 @@ export const practiceQuestions = [
     "answer": "8.7",
     "solution": "Runs in the first 20 overs = 20 × 2.4 = 48.\nRuns still needed for the target of 308 = 308 − 48 = 260.\nRequired rate over the remaining 30 overs = 260 ÷ 30 ≈ 8.67.\nSo about 8.7 runs per over.",
     "exam": "MTS - 15 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 156,
@@ -2529,7 +2529,7 @@ export const practiceQuestions = [
     "answer": "16 kg",
     "solution": "Total weight of 6 persons = 6 × 30 = 180 kg.\nWith the new person, total = 7 × 28 = 196 kg.\nNew person's weight = 196 − 180 = 16 kg.",
     "exam": "MTS - 18 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 160,
@@ -2589,7 +2589,7 @@ export const practiceQuestions = [
     "answer": "15",
     "solution": "Let the fifth term be x.\nTotal of 5 terms = 5 × 15 = 75.\n12 + 17 + 23 + 8 + x = 75, so 60 + x = 75.\nx = 15.",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 164,
@@ -2604,7 +2604,7 @@ export const practiceQuestions = [
     "answer": "95",
     "solution": "Let boys = 3x and girls = 2x.\nTotal marks of boys = 90 × 3x = 270x.\nTotal marks of the class = 92 × 5x = 460x.\nTotal marks of girls = 460x − 270x = 190x.\nAverage of girls = 190x ÷ 2x = 95.",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 165,
@@ -2619,7 +2619,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Average of X, Y, Z = 2X, so X + Y + Z = 6X, giving Y + Z = 5X.\nAverage of Y and Z = 20, so Y + Z = 40.\nHence 5X = 40.\nX = 8.",
     "exam": "MTS - 19 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 166,
@@ -2664,7 +2664,7 @@ export const practiceQuestions = [
     "answer": "19",
     "solution": "Even numbers between 11 and 27: 12, 14, 16, 18, 20, 22, 24, 26 (8 numbers).\nTheir sum = 152.\nAverage = 152 ÷ 8 = 19.\n(Shortcut: evenly spaced list, average = (12 + 26)/2 = 19.)",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 169,
@@ -2679,7 +2679,7 @@ export const practiceQuestions = [
     "answer": "19",
     "solution": "Adding the same number to every observation raises the average by that number.\nAdding 7 to each number raises the average by 7.\nNew average = old average + 7 = 19.",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 170,
@@ -2724,7 +2724,7 @@ export const practiceQuestions = [
     "answer": "15.5",
     "solution": "Let the eight consecutive integers be x, x + 1, …, x + 7.\nTheir average = (8x + 28)/8 = x + 7/2.\nx + 7/2 = 27/2, so x = 10.\nIntegers: 10 to 17; the largest four are 14, 15, 16, 17.\nAverage = 62 ÷ 4 = 15.5.",
     "exam": "MTS - 20 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 173,
@@ -2769,7 +2769,7 @@ export const practiceQuestions = [
     "answer": "16",
     "solution": "Sum of 12 numbers = 15 × 12 = 180.\nSum of first four = 13 × 4 = 52.\nSum of remaining eight = 180 − 52 = 128.\nAverage = 128 ÷ 8 = 16.",
     "exam": "MTS - 21 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 176,
@@ -2784,7 +2784,7 @@ export const practiceQuestions = [
     "answer": "60",
     "solution": "Total of 10 papers = 80 × 10 = 800.\nTotal of the other 8 papers = 81 × 8 = 648.\nHighest + lowest = 800 − 648 = 152.\nLowest = 152 − 92 = 60.",
     "exam": "MTS - 21 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 177,
@@ -2799,7 +2799,7 @@ export const practiceQuestions = [
     "answer": "18",
     "solution": "Let the nine numbers be y, y + 2, …, y + 16.\nSum = 9y + 72 = 24 × 9 = 216, so y + 8 = 24 and y = 16.\nSmallest three: 16, 18, 20.\nTheir average = (3y + 6)/3 = y + 2 = 18.",
     "exam": "MTS - 21 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 178,
@@ -2814,7 +2814,7 @@ export const practiceQuestions = [
     "answer": "170",
     "solution": "(F1 + F2)/2 − (F2 + F3)/2 = 40.\nF2 cancels: (F1 − F3)/2 = 40, so F1 − F3 = 80.\nF3 = 90, so F1 = 80 + 90 = 170.",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 179,
@@ -2829,7 +2829,7 @@ export const practiceQuestions = [
     "answer": "58",
     "solution": "Sum of 10 numbers = 40 × 10 = 400.\nSum of remaining 9 = 38 × 9 = 342.\nRemoved number = 400 − 342 = 58.",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 180,
@@ -2844,7 +2844,7 @@ export const practiceQuestions = [
     "answer": "8",
     "solution": "Subtracting Z from every number lowers the average by Z.\n36 − Z = 28.\nZ = 8.\n(Check with totals: 30 × 36 − 30Z = 30 × 28.)",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 181,
@@ -2859,7 +2859,7 @@ export const practiceQuestions = [
     "answer": "32 kg",
     "solution": "A = C + 12, B = C + 6, D = C − 10.\nA + B + C + D = 33 × 4 = 132.\n4C + 8 = 132, so C = 31 kg.\nA = 43 kg, D = 21 kg.\nAverage of A and D = (43 + 21)/2 = 32 kg.",
     "exam": "MTS - 25 July 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 182,
@@ -2934,7 +2934,7 @@ export const practiceQuestions = [
     "answer": "68",
     "solution": "Take 100 students; total = 58 × 100 = 5800.\n20 students score 60 × 20 = 1200.\n30 students score 40 × 30 = 1200.\nRemaining 50 students score 5800 − 2400 = 3400.\nMean = 3400 ÷ 50 = 68.",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 187,
@@ -2964,7 +2964,7 @@ export const practiceQuestions = [
     "answer": "52",
     "solution": "Weight of 32 students = 32 × 53.25 = 1704 kg.\nWeight of 16 students = 16 × 49.5 = 792 kg.\nAverage = (1704 + 792) ÷ 48 = 2496 ÷ 48 = 52 kg.",
     "exam": "UP SI - 2 Dec 2021 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 189,
@@ -2979,7 +2979,7 @@ export const practiceQuestions = [
     "answer": "5491",
     "solution": "Required total for 6 months = 6700 × 6 = 40200.\nSum of 5 months = 6635 + 7127 + 7055 + 7430 + 6462 = 34709.\nSixth month sale = 40200 − 34709 = 5491.",
     "exam": "UP SI - 16 Nov 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 190,
@@ -3024,7 +3024,7 @@ export const practiceQuestions = [
     "answer": "229",
     "solution": "Weight of 139 players = 139 × 89 = 12371 kg.\nWith the manager, 140 people average 90: 140 × 90 = 12600 kg.\nManager = 12600 − 12371 = 229 kg.\n(Shortcut: 89 + 140 × 1 = 229.)",
     "exam": "UP SI - 17 Nov 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 193,
@@ -3039,7 +3039,7 @@ export const practiceQuestions = [
     "answer": "272",
     "solution": "Total height of 47 towers = 47 × 272 = 12784 m.\nFirst 23 towers = 23 × 272 = 6256 m; last 23 towers = 6256 m.\n24th tower = 12784 − (6256 + 6256) = 272 m.",
     "exam": "UP SI - 29 Nov 2021 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 194,
@@ -3114,7 +3114,7 @@ export const practiceQuestions = [
     "answer": "75.222",
     "solution": "Total marks = 70 × 70 + 75 × 75 + 80 × 80 = 4900 + 5625 + 6400 = 16925.\nTotal students = 70 + 75 + 80 = 225.\nAverage = 16925 ÷ 225 ≈ 75.222.",
     "exam": "UP SI - 22 Nov 2021 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 199,
@@ -3144,7 +3144,7 @@ export const practiceQuestions = [
     "answer": "22.5",
     "solution": "A + B + C + D = 16 × 4 = 64.\nA + B = 9.5 × 2 = 19.\nC + D = 64 − 19 = 45.\nAverage of C and D = 45 ÷ 2 = 22.5.",
     "exam": "ALP - 17 Aug 2018 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   }
 ];
 

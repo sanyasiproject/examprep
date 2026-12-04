@@ -523,7 +523,7 @@ export const practiceQuestions = [
     "answer": "30%",
     "solution": "Expenditure : savings = 2 : 1, so take expenditure = 2x, savings = x, income = 3x.\nNew income = 1.2 × 3x = 3.6x\nNew expenditure = 1.15 × 2x = 2.3x\nNew savings = 3.6x − 2.3x = 1.3x\nIncrease in savings = (1.3x − x)/x × 100 = 30%",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 2,
@@ -568,7 +568,7 @@ export const practiceQuestions = [
     "answer": "70000",
     "solution": "Let monthly income = X.\nFood = 35% of X, leaving 65% of X = 13X/20.\nTransport = 4/13 of 13X/20 = X/5 = 20% of X\nBalance after food and transport = X − 0.35X − 0.20X = 0.45X\nSavings = 20% of 0.45X = 0.09X = 6300\nX = 6300/0.09 = 70000",
     "exam": "CHSL - 2 July 2024 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 5,
@@ -583,7 +583,7 @@ export const practiceQuestions = [
     "answer": "25%",
     "solution": "Let Arun's salary = 100.\nAfter a 50% cut: 50\nAfter a 50% raise: 50 × 1.5 = 75\nNet loss = (100 − 75)/100 × 100 = 25%",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 6,
@@ -598,7 +598,7 @@ export const practiceQuestions = [
     "answer": "Rs. 5,00,000",
     "solution": "Let salary = S.\nHousehold 60% + rent 20% = 0.80S spent, leaving 0.20S.\nDonation = 80% of 0.20S = 0.16S\nLeft = 0.20S − 0.16S = 0.04S = 20,000\nS = 20,000/0.04 = Rs. 5,00,000",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 7,
@@ -688,7 +688,7 @@ export const practiceQuestions = [
     "answer": "25 25/27 %",
     "solution": "New price = 1.35 × old price.\nTo keep expenditure fixed, consumption must become 1/1.35 of the old.\nReduction = (1 − 1/1.35) × 100 = 0.35/1.35 × 100\n= 35/135 × 100 = 700/27 = 25 25/27%",
     "exam": "CHSL - 1 July 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 13,
@@ -703,7 +703,7 @@ export const practiceQuestions = [
     "answer": "5778125",
     "solution": "Two years of 7.5% growth: net change = 7.5 + 7.5 + (7.5 × 7.5)/100 = 15.5625%\nIncrease = 15.5625% of 5000000 = 778125\nPopulation in 2022 = 5000000 + 778125 = 5778125",
     "exam": "CHSL - 1 July 2024 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 14,
@@ -778,7 +778,7 @@ export const practiceQuestions = [
     "answer": "Increased by 12.41 %",
     "solution": "Let strength in 2012 = 100.\n2013 (+15%): 115\n2014 (−15%): 115 × 0.85 = 97.75\n2015 (+15%): 97.75 × 1.15 = 112.41 (approx.)\nChange vs 2012 = 112.41 − 100 = 12.41% increase",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 19,
@@ -793,7 +793,7 @@ export const practiceQuestions = [
     "answer": "6125",
     "solution": "Let the original population = P.\nAfter 5% died: 0.95P\nAfter 20% of the rest fled: 0.95P × 0.80 = 0.76P\n0.76P = 4655\nP = 4655/0.76 = 6125",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 20,
@@ -808,7 +808,7 @@ export const practiceQuestions = [
     "answer": "3000",
     "solution": "Let Ranita's income = x, Bhaskar's = y.\n57% of x = 76% of y → 57x = 76y → x = 4y/3\nGiven (x − 400)/y = 6/5 → 5x − 2000 = 6y\n5(4y/3) − 2000 = 6y → 20y/3 − 6y = 2000\n2y/3 = 2000 → y = Rs. 3000",
     "exam": "CPO - 27 Jun 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 21,
@@ -838,7 +838,7 @@ export const practiceQuestions = [
     "answer": "111",
     "solution": "Let the number to add = x.\n95% of 480 + x = 70% of 810\n456 + x = 567\nx = 111",
     "exam": "GD Con - 29 Feb 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 23,
@@ -868,7 +868,7 @@ export const practiceQuestions = [
     "answer": "80",
     "solution": "50% of 60 students = 30 take history; the other 30 take geography.\nHistory total = 30 × 85 = 2550\nGeography total = 30 × 75 = 2250\nOverall average = (2550 + 2250)/60 = 4800/60 = 80",
     "exam": "GD Con - 29 Feb 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -883,7 +883,7 @@ export const practiceQuestions = [
     "answer": "1800",
     "solution": "P1 got 62.5% less than P2, so P1 = 37.5% of P2.\nP1 = 0.375 × 8160 = 3060\nP1 got 70% more than P3, so P1 = 1.7 × P3\nP3 = 3060/1.7 = 1800",
     "exam": "GD Con - 29 Feb 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 26,
@@ -928,7 +928,7 @@ export const practiceQuestions = [
     "answer": "700",
     "solution": "Let the number = x.\n32% of x + 476 = x\n476 = x − 0.32x = 0.68x\nx = 476/0.68 = 700",
     "exam": "GD Con - 29 Feb 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 29,
@@ -988,7 +988,7 @@ export const practiceQuestions = [
     "answer": "9 : 7 : 14",
     "solution": "Take Maths, English, Chemistry seats as 600, 400, 700.\nAfter +20%, +40%, +60%: 600 × 1.2 = 720, 400 × 1.4 = 560, 700 × 1.6 = 1120\nRatio = 720 : 560 : 1120\nDivide by 80: 9 : 7 : 14",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 33,
@@ -1048,7 +1048,7 @@ export const practiceQuestions = [
     "answer": "15228",
     "solution": "Let Bhaskar's votes = 100x; Saral got 2% fewer = 98x.\nArjun got 50% more than Saral = 1.5 × 98x = 147x\nBhaskar − Saral = 2x = 1296 → x = 648\nArjun − Bhaskar = 47x = 47 × 648 = 30456\nHalf of the difference = 30456/2 = 15228",
     "exam": "CGL - 14 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 37,
@@ -1078,7 +1078,7 @@ export const practiceQuestions = [
     "answer": "Rs. 2,10,000",
     "solution": "Suhani's tax = 30% of 90000 = 27000\nLet Ritika's income = y; her tax = 0.4y.\nCombined tax at 37%: 27000 + 0.4y = 0.37(90000 + y) = 33300 + 0.37y\n0.03y = 6300\ny = Rs 2,10,000",
     "exam": "CGL - 17 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 39,
@@ -1093,7 +1093,7 @@ export const practiceQuestions = [
     "answer": "47.2%",
     "solution": "Combine 12% and 20%: 12 + 20 − (12 × 20)/100 = 32 − 2.4 = 29.6%\nCombine 29.6% and 25%: 29.6 + 25 − (29.6 × 25)/100 = 54.6 − 7.4 = 47.2%\nSingle equivalent discount = 47.2%",
     "exam": "CGL - 17 July 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 40,
@@ -1123,7 +1123,7 @@ export const practiceQuestions = [
     "answer": "3 1/3 % increase",
     "solution": "Income : expenditure = 8 : 5; take 8x and 5x, so savings = 3x.\nNew income = 8x × 1.2 = 9.6x\nNew expenditure = 5x × 1.3 = 6.5x\nNew savings = 9.6x − 6.5x = 3.1x\nIncrease = 0.1x/3x × 100 = 10/3 = 3 1/3%",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -1138,7 +1138,7 @@ export const practiceQuestions = [
     "answer": "49%",
     "solution": "Combine 15% and 20%: 15 + 20 − (15 × 20)/100 = 32%\nCombine 32% and 25%: 32 + 25 − (32 × 25)/100 = 57 − 8 = 49%\nSingle equivalent discount = 49%",
     "exam": "CGL - 14 July 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 43,
@@ -1153,7 +1153,7 @@ export const practiceQuestions = [
     "answer": "42%",
     "solution": "Old savings = 45000 − 33000 = 12000\nNew income = 45000 × 1.2 = 54000\nNew expenditure = 33000 × 1.12 = 36960\nNew savings = 54000 − 36960 = 17040\nIncrease = (17040 − 12000)/12000 × 100 = 5040/12000 × 100 = 42%",
     "exam": "CGL - 18 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 44,
@@ -1183,7 +1183,7 @@ export const practiceQuestions = [
     "answer": "60%",
     "solution": "People on the electoral roll = 300000\nVotes cast = 85% of 300000 = 255000\nValid votes = 90% of 255000 = 229500\nDharam's votes = 137700\nRequired % = 137700/229500 × 100 = 60%",
     "exam": "CGL - 18 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -1198,7 +1198,7 @@ export const practiceQuestions = [
     "answer": "2,00,000",
     "solution": "Let the electoral roll be 100x.\nVotes cast = 90% of 100x = 90x\nValid votes = 85% of 90x = 76.5x\nWinner's votes = 60% of 76.5x = 45.9x = 91800\nx = 2000, so roll = 100 × 2000 = 200000",
     "exam": "CGL - 17 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 47,
@@ -1213,7 +1213,7 @@ export const practiceQuestions = [
     "answer": "1 : 5",
     "solution": "M + F = 18000 and 1.05M + 1.07F = 19200\n1.05(M + F) = 18900\nSubtract: 0.02F = 19200 - 18900 = 300 → F = 15000\nM = 18000 - 15000 = 3000\nM : F = 3000 : 15000 = 1 : 5",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 48,
@@ -1228,7 +1228,7 @@ export const practiceQuestions = [
     "answer": "39 : 50",
     "solution": "Let the third number be 100.\nFirst number = 117, second number = 150\nRatio = 117 : 150\nDivide by 3: 39 : 50",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 49,
@@ -1243,7 +1243,7 @@ export const practiceQuestions = [
     "answer": "6 58/107 %",
     "solution": "Expenditure = price × consumption is fixed.\nPrice rises from 100 to 107, so consumption falls from 107 to 100.\nDecrease = 7 on 107\n% decrease = 7/107 × 100 = 700/107 = 6 58/107%",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -1273,7 +1273,7 @@ export const practiceQuestions = [
     "answer": "26.28%",
     "solution": "Old saving = 80000 - 45000 = 35000\nNew income = 80000 × 1.16 = 92800\nNew expenditure = 45000 × 1.08 = 48600\nNew saving = 92800 - 48600 = 44200\nIncrease = 9200 → 9200/35000 × 100 = 26.285...%\nTo 2 decimal places (as per the options) = 26.28%",
     "exam": "CGL - 19 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 52,
@@ -1303,7 +1303,7 @@ export const practiceQuestions = [
     "answer": "640",
     "solution": "Pass mark = 35% of maximum marks.\nStudent got 210 and failed by 14, so pass mark = 224\n0.35 × M = 224\nM = 224/0.35 = 640",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -1318,7 +1318,7 @@ export const practiceQuestions = [
     "answer": "47",
     "solution": "65% of 350 = 227.5 and 40% of 120 = 48\nx% of 250 = 2.5x\n227.5 - 2.5x + 48 = 158\n2.5x = 275.5 - 158 = 117.5\nx = 47",
     "exam": "CGL - 19 July 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 55,
@@ -1333,7 +1333,7 @@ export const practiceQuestions = [
     "answer": "14%",
     "solution": "Old saving = 12000 - 8000 = 4000\nNew income = 12000 × 1.10 = 13200\nNew expenditure = 8000 × 1.08 = 8640\nNew saving = 13200 - 8640 = 4560\n% increase = 560/4000 × 100 = 14%",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 56,
@@ -1348,7 +1348,7 @@ export const practiceQuestions = [
     "answer": "20",
     "solution": "Two successive discounts a%, b% equal a + b - ab/100.\n5% and 10% → 5 + 10 - 0.5 = 14.5%\n14.5% and p% → 14.5 + p - 0.145p = 14.5 + 0.855p\n14.5 + 0.855p = 31.6 → 0.855p = 17.1\np = 20",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 57,
@@ -1408,7 +1408,7 @@ export const practiceQuestions = [
     "answer": "Increases by 5%",
     "solution": "Let the number be 100.\nAfter 25% increase = 125\nAfter 16% decrease = 125 × 0.84 = 105\nNet change = +5, i.e. increases by 5%",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 61,
@@ -1423,7 +1423,7 @@ export const practiceQuestions = [
     "answer": "31,250",
     "solution": "Let total votes = T.\nVotes cast = 0.64T; valid = 96% of that = 0.6144T\nWinner gets 64% of valid = 0.64 × 0.6144T = 0.393216T\n0.393216T = 12288\nT = 31250",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 62,
@@ -1438,7 +1438,7 @@ export const practiceQuestions = [
     "answer": "119.7%",
     "solution": "Volume ∝ d³.\nNew diameter = 1.3d\nNew volume = 1.3³ V = 2.197V\nIncrease = 1.197V → 119.7%",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 63,
@@ -1453,7 +1453,7 @@ export const practiceQuestions = [
     "answer": "Rs 150",
     "solution": "Successive 26% and 5% = 26 + 5 - (26 × 5)/100 = 29.7%\nSingle discount = 30%\nDifference = 30 - 29.7 = 0.3%\n0.3% of 50000 = Rs 150",
     "exam": "CHSL Tier II - 2 Nov 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 64,
@@ -1483,7 +1483,7 @@ export const practiceQuestions = [
     "answer": "18,270",
     "solution": "New income = 45000 × 1.22 = 54900\nNew expenditure = 33000 × 1.11 = 36630\nNew saving = 54900 - 36630 = Rs. 18270",
     "exam": "CHSL - 02 Aug 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 66,
@@ -1528,7 +1528,7 @@ export const practiceQuestions = [
     "answer": "Rs 4,28,400",
     "solution": "Cost in April 2019 = 700000\nAfter year 1 (-20%): 700000 × 0.8 = 560000\nAfter year 2 (-15%): 560000 × 0.85 = 476000\nAfter year 3 (-10%): 476000 × 0.9 = 428400",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 69,
@@ -1543,7 +1543,7 @@ export const practiceQuestions = [
     "answer": "7760",
     "solution": "Let total votes = 1000 units.\nVotes cast = 800 units; valid = 97% of 800 = 776 units\nWinner: 55% of 776 units = 426.8 units = 42680 → 1 unit = 100\nValid votes = 77600\nThird candidate = 10% of 77600 = 7760",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 70,
@@ -1618,7 +1618,7 @@ export const practiceQuestions = [
     "answer": "49.6%",
     "solution": "10% and 20% → 10 + 20 - 2 = 28%\n28% and 30% → 28 + 30 - (28 × 30)/100 = 58 - 8.4\nSingle equivalent discount = 49.6%",
     "exam": "CHSL - 4 Aug 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1633,7 +1633,7 @@ export const practiceQuestions = [
     "answer": "Rs. 4,20,000",
     "solution": "Let monthly income = I.\nAfter rent (30%): 0.7I; after food (15% of rest): 0.7 × 0.85I = 0.595I\nAfter other expenses (35% of rest): 0.595 × 0.65I = 0.38675I\n0.38675I = 162435\nI = Rs. 420000",
     "exam": "CHSL - 4 Aug 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 76,
@@ -1648,7 +1648,7 @@ export const practiceQuestions = [
     "answer": "16.16% increase",
     "solution": "Let the number be 100.\nAfter +10%: 110; after +20%: 132\nAfter -12%: 132 × 0.88 = 116.16\nNet change = +16.16%",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 77,
@@ -1708,7 +1708,7 @@ export const practiceQuestions = [
     "answer": "5%",
     "solution": "Initial % = 36/120 × 100 = 30%\nNew marks = 36 + 6 = 42\nNew % = 42/120 × 100 = 35%\nIncrease = 35 - 30 = 5 percentage points",
     "exam": "MTS - 2 May 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 81,
@@ -1723,7 +1723,7 @@ export const practiceQuestions = [
     "answer": "28.5%",
     "solution": "With fixed expenditure, consumption ∝ 1/price.\nPrice: 5 → 7, so consumption: 7 → 5\nDecrease = 2 on 7\n% decrease = 2/7 × 100 ≈ 28.57%",
     "exam": "MTS - 03 May 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 82,
@@ -1753,7 +1753,7 @@ export const practiceQuestions = [
     "answer": "Rs. 10 per kg",
     "solution": "Let the old price = x per kg; new price = 1.25x.\n200/x - 200/(1.25x) = 5\n200/x - 160/x = 5 → 40/x = 5\nx = 8\nNew price = 1.25 × 8 = Rs. 10 per kg",
     "exam": "GD Con - 11 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 84,
@@ -1768,7 +1768,7 @@ export const practiceQuestions = [
     "answer": "40.82%",
     "solution": "Let the number be 100.\nAfter two 30% increases: 100 × 1.3 × 1.3 = 169\nReduction needed = 169 - 100 = 69\n% reduction = 69/169 × 100 = 40.828...%\nClosest option = 40.82%",
     "exam": "GD Con - 11 Jan 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 85,
@@ -1798,7 +1798,7 @@ export const practiceQuestions = [
     "answer": "25,200",
     "solution": "Let total votes = 100x.\nWinner = 58x, loser = 42x\n58x - 42x = 16x = 4032\nx = 252, total votes = 25200",
     "exam": "GD Con - 23 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 87,
@@ -1843,7 +1843,7 @@ export const practiceQuestions = [
     "answer": "28000",
     "solution": "Let polled votes = 100x.\nWinner = 70x, loser = 30x\n70x - 30x = 40x = 16000 → x = 400\nWinner's votes = 70 × 400 = 28000",
     "exam": "GD Con - 17 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 90,
@@ -1858,7 +1858,7 @@ export const practiceQuestions = [
     "answer": "Increase of Rs. 3750",
     "solution": "Old fees = 10% of 150000 = 15000; old saving = 135000\nNew salary = 150000 × 1.03 = 154500\nNew fees = 15000 × 1.05 = 15750\nNew saving = 154500 - 15750 = 138750\nChange = 138750 - 135000 = +Rs. 3750",
     "exam": "GD Con - 17 Jan 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 91,
@@ -1873,7 +1873,7 @@ export const practiceQuestions = [
     "answer": "Decrease by 4%",
     "solution": "Let the number be 100.\nAfter +20%: 120\nAfter -20%: 120 × 0.8 = 96\nNet change = -4%, a decrease of 4%",
     "exam": "GD Con - 23 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 92,
@@ -1888,7 +1888,7 @@ export const practiceQuestions = [
     "answer": "Rs.90,000",
     "solution": "John's expenditure = 85% of 60000 = 51000\nLet Jack's salary = x; his expenditure = 0.9x\n0.88(60000 + x) = 51000 + 0.9x\n52800 + 0.88x = 51000 + 0.9x\n0.02x = 1800 → x = Rs. 90000",
     "exam": "GD Con - 23 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 93,
@@ -1918,7 +1918,7 @@ export const practiceQuestions = [
     "answer": "Rs. 90000",
     "solution": "Let the original price be P.\nAfter a 20% cut, the price is 80% of P.\n0.8P = 72000\nP = 72000 ÷ 0.8 = Rs. 90000",
     "exam": "GD Con - 1 Feb 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 95,
@@ -1933,7 +1933,7 @@ export const practiceQuestions = [
     "answer": "Rs. 24,000",
     "solution": "Original cost = Rs. 25000.\nAfter a 20% rise: 25000 × 120/100 = 30000\nAfter a 20% fall: 30000 × 80/100 = 24000\nPresent cost = Rs. 24,000",
     "exam": "GD Con - 1 Feb 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 96,
@@ -1948,7 +1948,7 @@ export const practiceQuestions = [
     "answer": "61236",
     "solution": "Population 3 years ago = 84000, falling 10% each year.\nPresent population = 84000 × (1 − 10/100)³\n= 84000 × (9/10)³ = 84000 × 0.729\n= 61236",
     "exam": "GD Con - 24 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 97,
@@ -1978,7 +1978,7 @@ export const practiceQuestions = [
     "answer": "10.25%",
     "solution": "Two successive increases of 5% each.\nNet change = x + y + xy/100\n= 5 + 5 + (5 × 5)/100\n= 10 + 0.25 = 10.25%",
     "exam": "GD Con - 6 Feb 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 99,
@@ -1993,7 +1993,7 @@ export const practiceQuestions = [
     "answer": "65835",
     "solution": "Start with 66000; it rises 5% and then falls 5%.\nAfter the rise: 66000 × 105/100 = 69300\nAfter the fall: 69300 × 95/100 = 65835\nPresent population = 65835",
     "exam": "GD Con - 1 Feb 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 100,
@@ -2008,7 +2008,7 @@ export const practiceQuestions = [
     "answer": "16 percent",
     "solution": "Let the salary be Rs. 100.\nAfter a 40% decrease: 60\nAfter a 40% increase: 60 × 140/100 = 84\nNet decrease = 100 − 84 = 16\nRequired percentage = 16/100 × 100 = 16%",
     "exam": "GD Con - 1 Feb 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 101,
@@ -2068,7 +2068,7 @@ export const practiceQuestions = [
     "answer": "16 2/3%",
     "solution": "Let the old price of tea be Rs. 100; after a 20% rise it is Rs. 120.\nTo keep spending the same, consumption must fall by the price rise relative to the new price.\nReduction = (120 − 100)/120 × 100\n= 20/120 × 100 = 16 2/3%",
     "exam": "GD Con - 7 Feb 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 105,
@@ -2113,7 +2113,7 @@ export const practiceQuestions = [
     "answer": "10.4% decrement",
     "solution": "Changes are +12% and −20%.\nNet change = x + y + xy/100\n= 12 − 20 + (12 × −20)/100\n= −8 − 2.4 = −10.4\nNegative sign means a decrease of 10.4%.",
     "exam": "GD Con - 7 Feb 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 108,
@@ -2143,7 +2143,7 @@ export const practiceQuestions = [
     "answer": "31.67 Percent",
     "solution": "Let weights of A and B be 5x and 3x.\nAfter a 15% total increase the sum is 92, so initial sum = 92 × 100/115 = 80.\n8x = 80 → x = 10, so A = 50 kg and B = 30 kg.\nA's new weight = 50 × 105/100 = 52.5 kg\nB's new weight = 92 − 52.5 = 39.5 kg\nB's increase = 9.5/30 × 100 ≈ 31.67%",
     "exam": "GD Con - 1 Feb 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 110,
@@ -2173,7 +2173,7 @@ export const practiceQuestions = [
     "answer": "22 223/250 %",
     "solution": "Let the price be 100.\nApply −5%, −2%, +10%, +20% in turn:\n100 × 0.95 × 0.98 × 1.10 × 1.20\n= 93.1 × 1.32 = 122.892\nNet increase = 22.892% = 22 223/250 %",
     "exam": "GD Con - 1 Feb 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 112,
@@ -2188,7 +2188,7 @@ export const practiceQuestions = [
     "answer": "9.1 percent",
     "solution": "Let the price of potatoes be 100; after a 10% rise it is 110.\nExpenditure stays the same, so consumption must fall.\nReduction = 10/110 × 100\n= 100/11 ≈ 9.09 ≈ 9.1%",
     "exam": "GD Con - 12 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 113,
@@ -2218,7 +2218,7 @@ export const practiceQuestions = [
     "answer": "Rs. 8,000",
     "solution": "Let total income be 400x.\nRent = 15% of 400x = 60x, so remainder = 340x\nOther expenses = 75% of 340x = 255x\nAmount left = 340x − 255x = 85x = 1700\nx = 20, so income = 400 × 20 = Rs. 8000",
     "exam": "GD Con - 12 Jan 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 115,
@@ -2233,7 +2233,7 @@ export const practiceQuestions = [
     "answer": "27.5%",
     "solution": "Cost of 200 guavas = Rs. 1800; let x guavas be rotten.\nGood guavas (200 − x) sold at Rs. 14 each.\nProfit: 14(200 − x) − 1800 = 230\n2800 − 14x = 2030 → 14x = 770 → x = 55\nRotten percentage = 55/200 × 100 = 27.5%",
     "exam": "GD Con - 25 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 116,
@@ -2263,7 +2263,7 @@ export const practiceQuestions = [
     "answer": "500",
     "solution": "Let the number be x.\n15% of 40% of x = 30\n0.15 × 0.40 × x = 0.06x = 30\nx = 30 ÷ 0.06 = 500",
     "exam": "GD Con - 25 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 118,
@@ -2278,7 +2278,7 @@ export const practiceQuestions = [
     "answer": "1040",
     "solution": "Let total votes be x.\nOne candidate gets 75% of x, the other 25% of x.\nDifference = 50% of x = 520\nx = 520 × 2 = 1040",
     "exam": "GD Con - 24 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 119,
@@ -2293,7 +2293,7 @@ export const practiceQuestions = [
     "answer": "33 percent",
     "solution": "Let the oranges be 100x.\nSold 40% → 60x left; threw away 10% of 60x = 6x → 54x left.\nNext day sold 50% of 54x = 27x; remaining 27x thrown away.\nTotal thrown = 6x + 27x = 33x\nPercentage = 33x/100x × 100 = 33%",
     "exam": "GD Con - 24 Jan 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 120,
@@ -2308,7 +2308,7 @@ export const practiceQuestions = [
     "answer": "Rs. 10,000",
     "solution": "Let Teena's salary be x.\nFood = 30% of x = 0.3x; rest = 0.7x\nFuel = 30% of 0.7x = 0.21x\nLeft = x − 0.3x − 0.21x = 0.49x = 4900\nx = 4900 ÷ 0.49 = Rs. 10000",
     "exam": "GD Con - 1 Feb 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 121,
@@ -2323,7 +2323,7 @@ export const practiceQuestions = [
     "answer": "28.6%",
     "solution": "Let the old petrol price be Rs. 100; after a 40% rise it is Rs. 140.\nTo keep spending fixed, consumption must fall by the rise relative to the new price.\nReduction = (140 − 100)/140 × 100\n= 40/140 × 100 ≈ 28.57% ≈ 28.6%",
     "exam": "GD Con - 1 Feb 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 122,
@@ -2383,7 +2383,7 @@ export const practiceQuestions = [
     "answer": "0.64% decrease",
     "solution": "Changes are +8% and −8%.\nNet change = x + y + xy/100\n= 8 − 8 + (8 × −8)/100\n= −0.64\nNet result: a 0.64% decrease.",
     "exam": "GD Con - 25 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 126,
@@ -2473,7 +2473,7 @@ export const practiceQuestions = [
     "answer": "3000, 2500",
     "solution": "Let males = 100x and females = 100y.\n100x + 100y = 5500 → x + y = 55 ...(1)\nAfter +11% males and +20% females: 111x + 120y = 6330 ...(2)\n120 × (1) gives 120x + 120y = 6600; subtract (2): 9x = 270 → x = 30\ny = 55 − 30 = 25\nMales = 3000, females = 2500",
     "exam": "GD Con - 27 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 132,
@@ -2503,7 +2503,7 @@ export const practiceQuestions = [
     "answer": "145.3",
     "solution": "Let the 2020 price be 100x.\n2021 price = 110% of 100x = 110x\n2022 price = 115% of 110x = 126.5x\n126.5x − 100x = 35 → 26.5x = 35 → x ≈ 1.32075\n2021 price = 110 × 1.32075 ≈ 145.28 ≈ 145.3",
     "exam": "GD Con - 27 Jan 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 134,
@@ -2518,7 +2518,7 @@ export const practiceQuestions = [
     "answer": "12500",
     "solution": "Let the 2011 population be x, growing 2% a year for 3 years.\nx × (1.02)³ = 13265\n(1.02)³ = 1.061208\nx = 13265 ÷ 1.061208 ≈ 12499.9 ≈ 12500",
     "exam": "GD Con - 27 Jan 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 135,
@@ -2533,7 +2533,7 @@ export const practiceQuestions = [
     "answer": "Rs 800",
     "solution": "15% of X = 20% of Y = 30% of Z gives X : Y : Z = 1/15 : 1/20 : 1/30 = 4 : 3 : 2.\nLet incomes be 4x, 3x, 2x; total 9x = 9000 → x = 1000.\nY's income = 3x = 3000\nY's savings = income − expenditure = 3000 − 2200 = Rs. 800",
     "exam": "GD Con - 30 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 136,
@@ -2548,7 +2548,7 @@ export const practiceQuestions = [
     "answer": "2003.97",
     "solution": "Start = 2000.\nYear 1 (+0.2%): × 501/500\nYear 2 (+0.4%): × 251/250\nYear 3 (−0.4%): × 249/250\n2000 × 1.002 × 1.004 × 0.996 ≈ 2003.97",
     "exam": "GD Con - 30 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 137,
@@ -2563,7 +2563,7 @@ export const practiceQuestions = [
     "answer": "33.17%",
     "solution": "Old savings = 15400 − 7200 = 8200\nNew income = 15400 × 1.20 = 18480\nNew expenditure = 7200 × 1.05 = 7560\nNew savings = 18480 − 7560 = 10920\nIncrease = 2720/8200 × 100 ≈ 33.17%",
     "exam": "GD Con - 30 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 138,
@@ -2623,7 +2623,7 @@ export const practiceQuestions = [
     "answer": "72.5 percent",
     "solution": "Petrol at start = 20 litres; petrol left = 5.5 litres.\nPetrol used = 20 − 5.5 = 14.5 litres\nPercent change = 14.5/20 × 100 = 72.5%\nSo the petrol in the tank decreased by 72.5%",
     "exam": "GD Con - 30 Jan 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 142,
@@ -2638,7 +2638,7 @@ export const practiceQuestions = [
     "answer": "16000",
     "solution": "Rashika got 54%, so Nikita got 46%.\nMargin = 54% − 46% = 8% of total = 1280\n1% = 160\nTotal votes = 160 × 100 = 16000",
     "exam": "GD Con - 30 Jan 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 143,
@@ -2668,7 +2668,7 @@ export const practiceQuestions = [
     "answer": "Decrease of 1.69%",
     "solution": "Let the salary be 100.\nAfter +13%: 113\nAfter −13%: 113 × 87/100 = 98.31\nChange = 100 − 98.31 = 1.69, a decrease of 1.69%",
     "exam": "GD Con - 30 Jan 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 145,
@@ -2683,7 +2683,7 @@ export const practiceQuestions = [
     "answer": "288",
     "solution": "Total votes = 1200.\nWinner = 28% of 1200 = 336\nRemaining = 1200 − 336 = 864\nShared equally by 3 candidates: 864 ÷ 3 = 288",
     "exam": "GD Con - 31 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 146,
@@ -2698,7 +2698,7 @@ export const practiceQuestions = [
     "answer": "Rs 7,803",
     "solution": "March salary = Rs. 7500, rising 2% each month.\nApril: 7500 × 1.02 = 7650\nMay: 7650 × 1.02 = 7803\nMay salary = Rs. 7803",
     "exam": "GD Con - 31 Jan 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 147,
@@ -2713,7 +2713,7 @@ export const practiceQuestions = [
     "answer": "Rs 3,000",
     "solution": "Let income = 100 units.\nRent = 20% → 80 units left\nHousehold items = 75% of 80 = 60 units\nSavings = 80 − 60 = 20 units = Rs. 600\n1 unit = 30, so income = 100 × 30 = Rs. 3000",
     "exam": "GD Con - 31 Jan 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 148,
@@ -2743,7 +2743,7 @@ export const practiceQuestions = [
     "answer": "20 percent",
     "solution": "Expenditure = price × consumption; with expenditure fixed, consumption varies inversely with price.\nTake old price = 100, new price = 125 (25% rise).\nConsumption must change in the ratio 100 : 125.\nCut = 25/125 × 100 = 20%",
     "exam": "GD Con - 31 Jan 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 150,
@@ -2773,7 +2773,7 @@ export const practiceQuestions = [
     "answer": "13.64%",
     "solution": "Price rises from Rs. 95 to Rs. 110 per litre; expenditure must stay the same.\nConsumption reduces by (new price − old price)/new price.\nReduction = (110 − 95)/110 × 100 = 15/110 × 100\n= 13.64%",
     "exam": "GD Con - 2 Feb 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 152,
@@ -2788,7 +2788,7 @@ export const practiceQuestions = [
     "answer": "10%",
     "solution": "Population grows from 10 lakh to 12.10 lakh in 2 years at r% per year.\n10 × (1 + r/100)² = 12.10\n(1 + r/100)² = 1.21\n1 + r/100 = 1.1 → r = 10%",
     "exam": "GD Con - 2 Feb 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 153,
@@ -2818,7 +2818,7 @@ export const practiceQuestions = [
     "answer": "38 3/5 %",
     "solution": "For successive increases a% and b%, net change = a + b + ab/100.\n5% and 10%: 5 + 10 + (5 × 10)/100 = 15.5%\n15.5% and 20%: 15.5 + 20 + (15.5 × 20)/100 = 38.6%\nCheck: 1.05 × 1.10 × 1.20 = 1.386\n38.6% = 38 3/5 %",
     "exam": "GD Con - 2 Feb 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 155,
@@ -2833,7 +2833,7 @@ export const practiceQuestions = [
     "answer": "281688000",
     "solution": "Population in 2010 = 256080000\nIt grows by 10% by 2020.\nPopulation in 2020 = 256080000 × 110/100\n= 281688000",
     "exam": "GD Con - 2 Feb 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 156,
@@ -2848,7 +2848,7 @@ export const practiceQuestions = [
     "answer": "45125",
     "solution": "Present population = 50000, falling 5% each year.\nAfter 2 years = 50000 × 95/100 × 95/100\n= 50000 × 0.9025\n= 45125",
     "exam": "GD Con - 2 Feb 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 157,
@@ -2878,7 +2878,7 @@ export const practiceQuestions = [
     "answer": "348145",
     "solution": "Value 2 years ago = Rs. 3,62,500; depreciation 2% per year.\nAfter 1 year: 362500 × 0.98 = 355250\nAfter 2 years: 355250 × 0.98 = 348145\nPresent value = Rs. 3,48,145",
     "exam": "GD Con - 31 Jan 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 159,
@@ -2893,7 +2893,7 @@ export const practiceQuestions = [
     "answer": "40%",
     "solution": "Votes of the two candidates = 2200 + 1600 = 3800 = all valid votes.\nValid votes are 95% of the total: 0.95 × T = 3800 → T = 4000\nLosing candidate's share of total votes = 1600/4000 × 100 = 40%",
     "exam": "MTS - 15 July 2022 - Shift 3",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 160,
@@ -2923,7 +2923,7 @@ export const practiceQuestions = [
     "answer": "276",
     "solution": "Start with 200; increase by 15%, then by 20%.\nQ = 200 × 115/100 × 120/100\n= 200 × 23/20 × 6/5\n= 276",
     "exam": "MTS - 15 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 162,
@@ -2938,7 +2938,7 @@ export const practiceQuestions = [
     "answer": "4.76%",
     "solution": "Take Aman's salary = 200 and Amit's = 150 (as given ratio).\nAman after 10% rise = 220\nAmit after 40% rise = 210\nAman's salary exceeds Amit's by (220 − 210)/210 × 100\n= 10/210 × 100 = 4.76%",
     "exam": "MTS - 18 July 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 163,
@@ -2968,7 +2968,7 @@ export const practiceQuestions = [
     "answer": "500",
     "solution": "85% passed, so 15% failed.\n15% of total = 75\n1% = 75/15 = 5\nTotal = 5 × 100 = 500 students",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 165,
@@ -2998,7 +2998,7 @@ export const practiceQuestions = [
     "answer": "436",
     "solution": "Number of students = 50.\nEach student gets 16% of 50 = 8 chocolates → 50 × 8 = 400\nEach teacher gets 12% of 50 = 6 chocolates; 6 teachers → 6 × 6 = 36\nTotal chocolates = 400 + 36 = 436",
     "exam": "MTS - 19 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 167,
@@ -3013,7 +3013,7 @@ export const practiceQuestions = [
     "answer": "10.7%",
     "solution": "Let B's salary = 100.\nA earns 12% more: A = 112\nDifference = 12\nB is less than A by 12/112 × 100 = 10.71% ≈ 10.7%",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 168,
@@ -3058,7 +3058,7 @@ export const practiceQuestions = [
     "answer": "6.5% decrease",
     "solution": "Take price = Rs 100 and consumption = 100 kg → expenditure = Rs 10000.\nNew price = Rs 110, new consumption = 85 kg.\nNew expenditure = 110 × 85 = Rs 9350\nDecrease = 10000 − 9350 = 650\nPercentage decrease = 650/10000 × 100 = 6.5%",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 171,
@@ -3073,7 +3073,7 @@ export const practiceQuestions = [
     "answer": "80%",
     "solution": "Let last year's males = x and females = y.\nThis year: males = 1.2x, females = 1.425y, total = 1.3(x + y)\n1.2x + 1.425y = 1.3x + 1.3y\n0.125y = 0.1x → x/y = 5/4\nFemales as % of males = y/x × 100 = 4/5 × 100 = 80%",
     "exam": "MTS - 19 July 2022 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 172,
@@ -3118,7 +3118,7 @@ export const practiceQuestions = [
     "answer": "42.86%",
     "solution": "Production is proportional to working hours.\nLet production = 100; after a 30% fall it is 70.\nIncrease needed to get back to 100 = 30 on a base of 70.\nRequired % = 30/70 × 100 = 300/7 = 42.86%",
     "exam": "MTS - 21 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 175,
@@ -3163,7 +3163,7 @@ export const practiceQuestions = [
     "answer": "600",
     "solution": "Let maximum marks = 100x; pass mark = 60% = 60x.\nA student scoring 345 fails by 15, so pass mark = 345 + 15 = 360\n60x = 360 → x = 6\nMaximum marks = 100 × 6 = 600",
     "exam": "MTS - 21 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 178,
@@ -3178,7 +3178,7 @@ export const practiceQuestions = [
     "answer": "800",
     "solution": "Prakhar scored 82% of total marks = 656.\nLet total = 100x → 82x = 656\nx = 8\nTotal marks = 100 × 8 = 800",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 179,
@@ -3193,7 +3193,7 @@ export const practiceQuestions = [
     "answer": "250",
     "solution": "Let total apples = m.\nUnsold apples = 44% of m = 0.44m\n0.44m = 110\nm = 110/0.44 = 250",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 180,
@@ -3298,7 +3298,7 @@ export const practiceQuestions = [
     "answer": "750",
     "solution": "Divisor − remainder is the same in each case: 6 − 2 = 7 − 3 = 8 − 4 = 9 − 5 = 12 − 8 = 4.\nSo the number X = LCM − 4.\nLCM of 6, 7, 8, 9, 12 = 504\nLeast X = 504 − 4 = 500\n150% of 500 = 750",
     "exam": "NTPC - 18 April 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 187,
@@ -3313,7 +3313,7 @@ export const practiceQuestions = [
     "answer": "16%",
     "solution": "Let the boyfriend's salary = 100.\nSunita earns 75/4 % = 18.75% more: 118.75\nDifference = 18.75\nBoyfriend earns less by 18.75/118.75 × 100 = 3/19 × 100 ≈ 15.79% ≈ 16%",
     "exam": "NTPC - 18 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 188,
@@ -3328,7 +3328,7 @@ export const practiceQuestions = [
     "answer": "36%",
     "solution": "Let earnings = 100.\nDecrease by 60%: 40; then increase by 60%: 40 × 1.6 = 64\nNet loss = 100 − 64 = 36\nLoss % = 36%",
     "exam": "NTPC - 16 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 189,
@@ -3343,7 +3343,7 @@ export const practiceQuestions = [
     "answer": "43.2",
     "solution": "Required = 20% of 30% of 40% of 50% of 3600\n= 0.2 × 0.3 × 0.4 × 0.5 × 3600\n= 0.012 × 3600\n= 43.2",
     "exam": "UP SI - 2 Dec 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 190,
@@ -3358,7 +3358,7 @@ export const practiceQuestions = [
     "answer": "35900",
     "solution": "Let monthly income = 100 units.\nSpending = 15 + 20 + 30 = 65 units, savings = 35 units.\n35 units = Rs 12565 → 1 unit = 359\nIncome = 100 × 359 = Rs 35900",
     "exam": "UP SI - 16 Nov 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 191,
@@ -3373,7 +3373,7 @@ export const practiceQuestions = [
     "answer": "1900",
     "solution": "Passed A = 80%, passed B = 77%, failed both = 18%.\nPassed at least one = 100 − 18 = 82%\nPassed both = 80 + 77 − 82 = 75%\n75% = 1425 → 1% = 19\nTotal candidates = 1900",
     "exam": "UP SI - 13 Nov 2021 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 192,
@@ -3388,7 +3388,7 @@ export const practiceQuestions = [
     "answer": "50000",
     "solution": "Let total savings = x; 19% + 23% + 21% = 63% is used, and Rs 7400 remains.\nRemaining = 37% of x = 7400 → x = 20000\nSavings are 40% of salary: 0.4 × salary = 20000\nSalary = 20000/0.4 = Rs 50000",
     "exam": "UP SI - 17 Nov 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 193,
@@ -3403,7 +3403,7 @@ export const practiceQuestions = [
     "answer": "1800",
     "solution": "Passed A = 66%, passed B = 51%, failed both = 8%.\nPassed at least one section = 100 − 8 = 92%\nPassed both sections = 66 + 51 − 92 = 25%\nThe 450 students who passed are those who passed both sections (intended reading).\n25% of total = 450 → total = 450 × 100/25 = 1800",
     "exam": "UP SI - 25 Nov 2021 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 194,
@@ -3433,7 +3433,7 @@ export const practiceQuestions = [
     "answer": "75000",
     "solution": "Let savings = X; donations = 22% + 23% + 24% = 69% of X.\nRemaining 31% of X = 9300 → X = 30000\nSavings are 40% of salary: 0.4 × salary = 30000\nSalary = Rs 75000",
     "exam": "UP SI - 1 Dec 2021 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 196,
@@ -3448,7 +3448,7 @@ export const practiceQuestions = [
     "answer": "129.6",
     "solution": "Required = 30% of 40% of 150% of 200% of 360\n= 0.3 × 0.4 × 1.5 × 2 × 360\n= 0.36 × 360\n= 129.6",
     "exam": "UP SI - 21 Nov 2021 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 197,
@@ -3478,7 +3478,7 @@ export const practiceQuestions = [
     "answer": "25000",
     "solution": "Donations = 18% + 18% + 18% = 54% of savings.\nRemaining 46% of savings = 9200 → savings = 20000\nSavings are 80% of salary: 0.8 × salary = 20000\nSalary = Rs 25000",
     "exam": "UP SI - 23 Nov 2021 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 199,
@@ -3493,7 +3493,7 @@ export const practiceQuestions = [
     "answer": "850",
     "solution": "Let maximum marks = 100x.\nAdithya scored 78% = 78x = 663\nx = 8.5\nMaximum marks = 100 × 8.5 = 850",
     "exam": "ALP - 14 Aug 2018 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 200,

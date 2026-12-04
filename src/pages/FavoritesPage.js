@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useTopicData } from '../utils/useTopicData';
+import { renderQuestion } from '../components/PracticeQuestions';
+import '../components/PracticeQuestions.css';
 import './TopicPage.css';
 
 const FAVORITES_KEY = 'examprep_favorites';
@@ -144,7 +146,7 @@ function FavoritesPage() {
                     &#9829;
                   </button>
                 </div>
-                <p className="mcq-question">{fav.question}</p>
+                <div className="mcq-question pq-q-text">{renderQuestion(fav.question)}</div>
                 <div className="mcq-options">
                   {fav.options.map((opt, i) => {
                     let optClass = 'mcq-option';

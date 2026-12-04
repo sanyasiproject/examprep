@@ -561,7 +561,7 @@ export const practiceQuestions = [
     "answer": "₹5,600",
     "solution": "Successive discounts of 20% and 10% = 20 + 10 - (20 × 10)/100 = 28%.\nDifference from the single 27% discount = 1%.\n1% of bill = ₹56.\nBill = 56 × 100 = ₹5,600.",
     "exam": "CHSL Tier II - 10 Jan 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 3,
@@ -591,7 +591,7 @@ export const practiceQuestions = [
     "answer": "28 4/7 %",
     "solution": "Let the original marked price = 100.\nRaised marked price = 100 × 1.4 = 140.\nTo sell at the original marked price, SP = 100, so discount = 140 - 100 = 40.\nDiscount % = 40/140 × 100 = 200/7 = 28 4/7%.",
     "exam": "CHSL - 1 July 2024 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 5,
@@ -636,7 +636,7 @@ export const practiceQuestions = [
     "answer": "40%",
     "solution": "Let CP of one pen = X, SP of one pen = Y.\nSP of 100 pens = CP of 140 pens: 100Y = 140X, so Y = 7X/5.\nProfit per pen = 7X/5 - X = 2X/5.\nProfit % = (2X/5) ÷ X × 100 = 40%.",
     "exam": "CHSL - 1 July 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 8,
@@ -651,7 +651,7 @@ export const practiceQuestions = [
     "answer": "1.22",
     "solution": "Let CP = x and MP = y.\n10% discount: SP = 0.9y.\n10% profit: SP = 1.1x.\n0.9y = 1.1x, so y/x = 11/9 ≈ 1.22.",
     "exam": "CHSL - 1 July 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 9,
@@ -696,7 +696,7 @@ export const practiceQuestions = [
     "answer": "20%",
     "solution": "Price after first 10% discount = 2500 × 0.9 = 2250.\nCustomer pays 1800, so second discount = 2250 - 1800 = 450.\nSecond discount % = 450/2250 × 100 = 20%.",
     "exam": "CPO - 27 Jun 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 12,
@@ -876,7 +876,7 @@ export const practiceQuestions = [
     "answer": "48.6%",
     "solution": "Let MP = x.\nCP = x - 26% of x = 0.74x.\nSP = x + 10% of x = 1.10x.\nProfit = 1.10x - 0.74x = 0.36x.\nProfit % = 0.36/0.74 × 100 ≈ 48.65% ≈ 48.6%.",
     "exam": "GD Con - 29 Feb 2024 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 24,
@@ -891,7 +891,7 @@ export const practiceQuestions = [
     "answer": "60 percent",
     "solution": "Let MP = x; CP = 60% of MP = 0.6x.\n4% discount: SP = 0.96x.\nProfit = 0.96x - 0.6x = 0.36x.\nProfit % = 0.36x/0.6x × 100 = 60%.",
     "exam": "GD Con - 29 Feb 2024 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 25,
@@ -1041,7 +1041,7 @@ export const practiceQuestions = [
     "answer": "5 : 12",
     "solution": "P sells to Q at 50% profit: Q's cost = 1.5 × P's cost.\nQ sells to R at 60% profit: R's cost = 1.6 × Q's cost.\nR's cost = 1.5 × 1.6 × P's cost = 2.4 × P's cost.\nP's cost : R's cost = 1 : 2.4 = 5 : 12.",
     "exam": "GD Con - 29 Feb 2024 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 35,
@@ -1071,7 +1071,7 @@ export const practiceQuestions = [
     "answer": "11 percent",
     "solution": "Let there be x articles each costing y; total CP = xy.\n70% sold at 20% profit: SP = 0.7x × 1.2y = 0.84xy.\n30% sold at 10% loss: SP = 0.3x × 0.9y = 0.27xy.\nTotal SP = 1.11xy, profit = 0.11xy.\nProfit % = 0.11xy/xy × 100 = 11%.",
     "exam": "GD Con - 21 Feb 2024 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 37,
@@ -1101,7 +1101,7 @@ export const practiceQuestions = [
     "answer": "25",
     "solution": "CP per pen = 1/35 rupee.\nFor 40% profit, SP per pen = 1.4/35 = 1/25 rupee.\nPens sold for Re 1 = 1 ÷ (1/25) = 25.",
     "exam": "GD Con - 21 Feb 2024 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 39,
@@ -1131,7 +1131,7 @@ export const practiceQuestions = [
     "answer": "23.08%",
     "solution": "First sale: CP 5000, SP 6000, profit = 1000.\nSecond sale: CP 8000, SP 10000, profit = 2000.\nTotal profit = 3000 on total CP = 13000.\nOverall profit % = 3000/13000 × 100 = 300/13 ≈ 23.08%.",
     "exam": "CGL Tier II - 2 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 41,
@@ -1146,7 +1146,7 @@ export const practiceQuestions = [
     "answer": "3600",
     "solution": "Chain the equalities: 8 kg rice = 5 kg pulse, 15 kg pulse = 2 kg tea, 3 kg tea = 6 kg walnuts.\nScaling: 72 kg rice = 45 kg pulse = 6 kg tea = 12 kg walnuts.\nRice costs Rs 180 per 3 kg = Rs 60/kg, so 72 kg rice = Rs 4320.\n12 kg walnuts = Rs 4320, so 1 kg walnuts = Rs 360.\n10 kg walnuts = 360 × 10 = Rs 3600.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 42,
@@ -1161,7 +1161,7 @@ export const practiceQuestions = [
     "answer": "45.88%",
     "solution": "Two successive discounts x and y equal x + y - xy/100.\n12% and 18%: 12 + 18 - 216/100 = 27.84%.\n27.84% and 25%: 27.84 + 25 - (27.84 × 25)/100 = 52.84 - 6.96 = 45.88%.",
     "exam": "CGL Tier II - 3 March 2023 - Shift 1",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 43,
@@ -1206,7 +1206,7 @@ export const practiceQuestions = [
     "answer": "Rs.13,000",
     "solution": "2 LED + 1 Mobile = 31000 ...(1)\n1 LED + 2 Mobile = 35000 ...(2)\nDouble (2): 2 LED + 4 Mobile = 70000.\nSubtract (1): 3 Mobile = 39000.\n1 Mobile = Rs 13000.",
     "exam": "CGL Tier II - 7 March 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 46,
@@ -1266,7 +1266,7 @@ export const practiceQuestions = [
     "answer": "21%",
     "solution": "Let CP = 100; MP is 42% higher = 142.\nDiscount 15%: SP = 0.85 × 142 = 120.7.\nProfit = 120.7 - 100 = 20.7.\nProfit % = 20.7% ≈ 21%.",
     "exam": "CGL Tier II - 26 Oct 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 50,
@@ -1311,7 +1311,7 @@ export const practiceQuestions = [
     "answer": "50%",
     "solution": "Let SP = S, profit = P, so CP = S - P.\nDoubling SP makes profit 4P: 2S - 4P = S - P (CP unchanged).\nSo S = 3P and CP = 3P - P = 2P.\nProfit % = P/2P × 100 = 50%.",
     "exam": "CGL - 17 July 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
   },
   {
     "id": 53,
@@ -1326,7 +1326,7 @@ export const practiceQuestions = [
     "answer": "2% gain",
     "solution": "Let CP = 100; MP = 120.\nDiscount 15%: SP = 120 × 85/100 = 102.\nProfit = 102 - 100 = 2.\nProfit % = 2%, a gain.",
     "exam": "CGL - 17 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 54,
@@ -1356,7 +1356,7 @@ export const practiceQuestions = [
     "answer": "Only B",
     "solution": "Scheme A: 4 free out of 10 = 40% discount.\nScheme B: 5 free out of 10 = 50% discount.\nScheme C: successive 18% and 24% = 18 + 24 - 432/100 = 37.68%.\nThe largest discount is in Scheme B only.",
     "exam": "CGL - 20 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 56,
@@ -1371,7 +1371,7 @@ export const practiceQuestions = [
     "answer": "Loss 5%",
     "solution": "Selling at Rs 5520 gives 20% gain, so 1.2 × CP = 5520.\nCP = Rs 4600.\nNew SP = Rs 4370, loss = 4600 - 4370 = 230.\nLoss % = 230/4600 × 100 = 5%.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 57,
@@ -1386,7 +1386,7 @@ export const practiceQuestions = [
     "answer": "33 1/3 %",
     "solution": "MP = Rs 4500; after 20% discount price = 4500 × 0.8 = 3600.\nFinal SP = Rs 2400, so second discount = 3600 - 2400 = 1200.\nSecond discount % = 1200/3600 × 100 = 33 1/3%.",
     "exam": "CGL - 20 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 58,
@@ -1416,7 +1416,7 @@ export const practiceQuestions = [
     "answer": "7000",
     "solution": "Let CP = 100 units; MP = 160 units.\nAfter 10% and 20% discounts: SP = 160 × 0.9 × 0.8 = 115.2 units.\nGain = 15.2 units = Rs 1064, so 1 unit = Rs 70.\nCP = 100 × 70 = Rs 7000.",
     "exam": "CGL - 19 July 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 60,
@@ -1431,7 +1431,7 @@ export const practiceQuestions = [
     "answer": "810",
     "solution": "Successive 12% and 8% discounts: 12 + 8 - 96/100 = 19.04%.\nSP ≈ 1000 × (1 - 0.1904) = 809.6.\nTo the nearest option, SP ≈ Rs 810.",
     "exam": "CGL - 18 July 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 61,
@@ -1536,7 +1536,7 @@ export const practiceQuestions = [
     "answer": "1.0925x",
     "solution": "1000 g of rice costs Rs x; the machine shows 1000 g but gives 950 g.\nCost of 950 g = 0.95x.\nWith 15% profit, SP = 0.95x × 1.15 = 1.0925x.",
     "exam": "CGL - 20 July 2023 - Shift 4",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 68,
@@ -1581,7 +1581,7 @@ export const practiceQuestions = [
     "answer": "24,800",
     "solution": "SP of Rs 22400 gives 12% profit, so 112% of CP = 22400.\nCP = 22400 × 100/112 = Rs 20000.\nDouble profit = 24%: new SP = 20000 × 1.24 = Rs 24800.",
     "exam": "CGL - 21 July 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 71,
@@ -1596,7 +1596,7 @@ export const practiceQuestions = [
     "answer": "57.81%",
     "solution": "Combine two discounts with x + y - xy/100.\n25% and 25%: 50 - 625/100 = 43.75%.\n43.75% and 25%: 68.75 - 10.9375 = 57.8125%.\nCheck: 1 - 0.75³ = 1 - 0.421875 = 0.578125.\nSingle discount ≈ 57.81%.",
     "exam": "CGL - 21 July 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 72,
@@ -1611,7 +1611,7 @@ export const practiceQuestions = [
     "answer": "4",
     "solution": "Let A's CP = 100 units.\nA sells to B at 25% profit: B's CP = 125.\nC pays 30% more than A's cost: 130.\nB's profit % = (130 - 125)/125 × 100 = 4%.",
     "exam": "CGL - 21 July 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 73,
@@ -1641,7 +1641,7 @@ export const practiceQuestions = [
     "answer": "37000",
     "solution": "Let refrigerator = R, mobile = M.\n10R + 4M = 210000 ...(1); 6R + 2M = 122000 ...(2)\nDouble (2): 12R + 4M = 244000; subtract (1): 2R = 34000, R = 17000.\nFrom (2): 2M = 122000 - 102000 = 20000, M = 10000.\nR + 2M = 17000 + 20000 = Rs 37000.",
     "exam": "CHSL Tier II - 26 Jun 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 75,
@@ -1656,7 +1656,7 @@ export const practiceQuestions = [
     "answer": "Rs 24,678.72",
     "solution": "MP = Rs 36000, successive discounts 18%, 12%, 5%.\nSP = 36000 × 0.82 × 0.88 × 0.95.\nSP = Rs 24678.72.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   },
   {
     "id": 76,
@@ -1671,7 +1671,7 @@ export const practiceQuestions = [
     "answer": "Rs.269.56",
     "solution": "List price = Rs 1574.80; publisher's discount 20% = 314.96.\nCost to seller = 1574.80 - 314.96 = 1259.84.\nAdd freight Rs 45.40: total cost = 1305.24.\nHe sells at list price 1574.80.\nProfit = 1574.80 - 1305.24 = Rs 269.56.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 77,
@@ -1701,7 +1701,7 @@ export const practiceQuestions = [
     "answer": "12.5%",
     "solution": "Let CP = 100x; MP = 120% of CP = 120x.\nFor 5% profit, SP = 105x.\nDiscount = 120x - 105x = 15x.\nDiscount % = 15x/120x × 100 = 12.5%.",
     "exam": "CHSL - 02 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 79,
@@ -1716,7 +1716,7 @@ export const practiceQuestions = [
     "answer": "6 2/5 %",
     "solution": "Let CP = 100; MP is 80% more = 180.\nDiscount 48%: SP = 180 × 52/100 = 93.6.\nLoss = 100 - 93.6 = 6.4.\nLoss % = 6.4% = 6 2/5%.",
     "exam": "CHSL - 02 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 80,
@@ -1821,7 +1821,7 @@ export const practiceQuestions = [
     "answer": "Loss, 10%",
     "solution": "Marked price = ₹15,750, which is 150% of cost price.\nCP = 15750 ÷ 1.5 = ₹10,500.\nAfter 40% discount, SP = 60% of 15750 = ₹9,450.\nLoss = 10500 − 9450 = ₹1,050.\nLoss% = 1050/10500 × 100 = 10%.",
     "exam": "CHSL - 03 Aug 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 87,
@@ -1836,7 +1836,7 @@ export const practiceQuestions = [
     "answer": "25% loss",
     "solution": "CP = ₹320 per kg.\nSP = ₹6 per 25 g; 1 kg = 40 × 25 g, so SP = 6 × 40 = ₹240 per kg.\nLoss = 320 − 240 = ₹80 per kg.\nLoss% = 80/320 × 100 = 25%.",
     "exam": "CHSL - 02 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 88,
@@ -1911,7 +1911,7 @@ export const practiceQuestions = [
     "answer": "10 10/19 %",
     "solution": "Buying tape is 5 cm too long, so for the price of 100 cm he gets 105 cm.\nSelling tape is 5 cm short, so he gives 95 cm for the price of 100 cm.\nShortcut for a cm extra on buying and a cm short on selling: gain% = 2a/(100 − a) × 100.\nWith a = 5: gain% = 10/95 × 100 = (105 − 95)/95 × 100 = 1000/95 = 200/19 = 10 10/19 %.",
     "exam": "CHSL - 03 Aug 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Hard"
   },
   {
     "id": 93,
@@ -1926,7 +1926,7 @@ export const practiceQuestions = [
     "answer": "8%",
     "solution": "MP of bag = ₹1,500; after 20% discount price = 1500 × 0.8 = ₹1,200.\nCustomer wants to pay ₹1,104.\nExtra discount needed = 1200 − 1104 = ₹96.\nAdditional discount% = 96/1200 × 100 = 8%.",
     "exam": "CHSL - 03 Aug 2023 - Shift 4",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 94,
@@ -1956,7 +1956,7 @@ export const practiceQuestions = [
     "answer": "5% loss",
     "solution": "Investments are in ratio 1 : 3; total = 4 parts.\nProfit on first = 10% of 1 = 0.1.\nLoss on second = 10% of 3 = 0.3.\nNet loss = 0.3 − 0.1 = 0.2.\nLoss% = 0.2/4 × 100 = 5%.",
     "exam": "CHSL - 03 Aug 2023 - Shift 4",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": 96,
@@ -1971,7 +1971,7 @@ export const practiceQuestions = [
     "answer": "₹ 1,092",
     "solution": "Profit at ₹1,032 equals loss at ₹648, so CP is their average.\nCP = (1032 + 648)/2 = ₹840.\nFor 30% profit, SP = 840 × 1.3.\nSP = 840 + 252 = ₹1,092.",
     "exam": "CHSL - 03 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 97,
@@ -2001,7 +2001,7 @@ export const practiceQuestions = [
     "answer": "16 2/3%",
     "solution": "Let CP = 100.\nLoss 30% gives SP = 70.\nDiscount 40% means SP = 60% of MP, so MP = 70/0.6 = 350/3.\nMP is above CP by 350/3 − 100 = 50/3.\nRequired % = 50/3 % = 16 2/3 %.",
     "exam": "CHSL - 03 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 99,
@@ -2016,7 +2016,7 @@ export const practiceQuestions = [
     "answer": "33.33%",
     "solution": "MRP per bottle = ₹20; buy 2 get 1 free.\nCustomer receives 3 items (MRP 3 × 20 = ₹60) but pays for 2 (₹40).\nDiscount = ₹20 on ₹60.\nDiscount% = 20/60 × 100 = 33.33%.",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 100,
@@ -2031,7 +2031,7 @@ export const practiceQuestions = [
     "answer": "₹2,600",
     "solution": "At SP ₹1,300 the loss is 35%, so 65% of CP = 1300.\nCP = 1300/0.65 = ₹2,000.\nThe required SP (30% gain) is 130% of CP.\nSP = 1300 × 130/65 = ₹2,600.",
     "exam": "CHSL - 03 Aug 2023 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 101,
@@ -2091,7 +2091,7 @@ export const practiceQuestions = [
     "answer": "69.50",
     "solution": "As printed, total = 560 + 190 + 145 = ₹895, giving a discount of ₹89.50, which is not an option.\nThe intended prices are ₹90 for the exercise book and ₹45 for the pen.\nTotal price = 560 + 90 + 45 = ₹695.\nDiscount at 10% = 695 × 10/100 = ₹69.50.",
     "exam": "CHSL - 04 Aug 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 105,
@@ -2106,7 +2106,7 @@ export const practiceQuestions = [
     "answer": "14.54%",
     "solution": "Cost ₹40/kg, claimed SP ₹42/kg; he gives 550 g in place of 600 g.\nCost of goods given ∝ 40 × 550; money received ∝ 42 × 600.\nCP : SP = 22000 : 25200 = 55 : 63.\nProfit% = (63 − 55)/55 × 100 = 14.54%.",
     "exam": "CHSL - 04 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 106,
@@ -2121,7 +2121,7 @@ export const practiceQuestions = [
     "answer": "12.5%",
     "solution": "Cost of 50 pens = MP of 44 pens, so CP/MP = 44/50 = 22/25.\nHe sells at 1% discount: MP/CP = (100 + P)/(100 − 1).\n25/22 = (100 + P)/99.\n100 + P = 99 × 25/22 = 112.5.\nProfit = 12.5%.",
     "exam": "CHSL - 04 Aug 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 107,
@@ -2151,7 +2151,7 @@ export const practiceQuestions = [
     "answer": "20% profit",
     "solution": "Let CP = ₹1 per g; claimed 1 kg, but weight is 35% lighter, so he gives 650 g.\nActual cost = ₹650.\nHe sells at 22% loss on 1 kg: SP = 78% of 1000 = ₹780.\nProfit = 780 − 650 = ₹130.\nProfit% = 130/650 × 100 = 20%.",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 109,
@@ -2181,7 +2181,7 @@ export const practiceQuestions = [
     "answer": "3.36%",
     "solution": "Let original price (CP) = 100; increased by 70% gives 170.\nDiscounts 5% and 20%: 5 + 20 − 1 = 24% combined.\nCombine 24% with the extra 20%: 24 + 20 − 4.8 = 39.2%.\nSP = 170 × 60.8/100 = 103.36.\nGain% = 103.36 − 100 = 3.36%.",
     "exam": "CPO - 3 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 111,
@@ -2196,7 +2196,7 @@ export const practiceQuestions = [
     "answer": "70%",
     "solution": "Let 100 items cost ₹1 each, total CP = ₹100.\nOverall profit 19%, so total SP = ₹119.\n30 items go bad, so 70 items fetch ₹119.\nCP of those 70 items = ₹70; profit = 119 − 70 = ₹49.\nMarkup on each item sold = 49/70 × 100 = 70%.",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 112,
@@ -2226,7 +2226,7 @@ export const practiceQuestions = [
     "answer": "5%",
     "solution": "Let CP = 100x; MP is 75% more = 175x.\nAfter 40% discount, SP = 60% of 175x = 105x.\nProfit = 5x.\nProfit% = 5x/100x × 100 = 5%.",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 114,
@@ -2241,7 +2241,7 @@ export const practiceQuestions = [
     "answer": "200",
     "solution": "Let CP = 100x.\nSP at 10% profit − SP at 7% profit = 10x − 7x = 3x.\n3x = 6, so x = 2.\nCP = 100 × 2 = ₹200.",
     "exam": "CPO - 03 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 115,
@@ -2271,7 +2271,7 @@ export const practiceQuestions = [
     "answer": "₹2,00,00,000",
     "solution": "Chetan paid ₹2,64,00,000, which is Bhargav's cost plus 20%.\nBhargav's cost = 26400000 × 100/120 = ₹2,20,00,000.\nThat is Avi's SP at 10% gain.\nAvi's cost = 22000000 × 100/110 = ₹2,00,00,000.",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 117,
@@ -2286,7 +2286,7 @@ export const practiceQuestions = [
     "answer": "20%",
     "solution": "Let cost of 1000 g = 1000x.\nSelling at 10% loss, he charges 900x for what he calls 1000 g.\nHe actually gives 25% less, i.e. 750 g, costing 750x.\nProfit = 900x − 750x = 150x.\nProfit% = 150x/750x × 100 = 20%.",
     "exam": "CPO - 04 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 118,
@@ -2316,7 +2316,7 @@ export const practiceQuestions = [
     "answer": "20%",
     "solution": "Let SP of 1 m = ₹1; SP of 42 m = ₹42.\nProfit = SP of 7 m = ₹7.\nCP = 42 − 7 = ₹35.\nProfit% = 7/35 × 100 = 20%.",
     "exam": "CPO - 04 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 120,
@@ -2346,7 +2346,7 @@ export const practiceQuestions = [
     "answer": "4,704",
     "solution": "₹5,670 is CP plus 35%, so CP = 5670/1.35 = ₹4,200.\nNew SP at 12% profit = 4200 × 1.12.\nNew SP = ₹4,704.",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 122,
@@ -2361,7 +2361,7 @@ export const practiceQuestions = [
     "answer": "₹650",
     "solution": "CP = ₹450, profit 30%, discount 10%.\nMP/CP = (100 + 30)/(100 − 10) = 130/90.\nMP = 450 × 130/90 = ₹650.",
     "exam": "CPO - 04 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 123,
@@ -2436,7 +2436,7 @@ export const practiceQuestions = [
     "answer": "Loss 4%",
     "solution": "Both cars have the same SP, one at 20% gain and one at 20% loss.\nIn such a case there is always a net loss of x²/100 %.\nLoss% = 20²/100 = 400/100 = 4%.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 128,
@@ -2481,7 +2481,7 @@ export const practiceQuestions = [
     "answer": "2604",
     "solution": "Loss of 24% means 76% of CP = ₹1,596.\n1% of CP = 1596/76 = ₹21.\nFor 24% gain, SP = 124% of CP = 21 × 124.\nSP = ₹2,604.",
     "exam": "CPO - 05 Oct 2023 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 131,
@@ -2496,7 +2496,7 @@ export const practiceQuestions = [
     "answer": "₹20,000",
     "solution": "Let MP = x.\nAfter discounts of 25% and 28%: x × 0.75 × 0.72 = 10800.\nx × 0.54 = 10800.\nx = ₹20,000.",
     "exam": "CPO - 05 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 132,
@@ -2541,7 +2541,7 @@ export const practiceQuestions = [
     "answer": "18.75% loss",
     "solution": "Case I: CP = 1500 × 100/125 = Rs 1200\nCase II: CP = 2800 × 100/50 = Rs 5600\nCase III: CP = 3500 × 100/125 = Rs 2800\nTotal SP = 1500 + 2800 + 3500 = Rs 7800; total CP = 1200 + 5600 + 2800 = Rs 9600\nCP > SP, so loss = 1800\nLoss% = 1800/9600 × 100 = 18.75%",
     "exam": "CPO - 05 Oct 2023 - Shift 3",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 135,
@@ -2601,7 +2601,7 @@ export const practiceQuestions = [
     "answer": "100% profit",
     "solution": "Let CP of 50 g rice = 25 units; at 24% loss, SP = 19 units\nHe gives only 19 g but charges for 50 g\nCP of goods given ∝ 25 × 19, SP received ∝ 19 × 50\nProfit = 19 × 50 - 25 × 19 = 25 × 19\nProfit% = (25 × 19)/(25 × 19) × 100 = 100%",
     "exam": "CPO - 05 Oct 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 139,
@@ -2631,7 +2631,7 @@ export const practiceQuestions = [
     "answer": "₹5,100",
     "solution": "CP/MP = (100 - D)/(100 + P)\nCP/7200 = 85/120\nCP = 7200 × 85/120 = ₹5,100",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 141,
@@ -2661,7 +2661,7 @@ export const practiceQuestions = [
     "answer": "2658",
     "solution": "Extra ₹1,329 raises profit from 7% to 57%\n50% of CP = ₹1,329\nCP = 1329 × 2 = ₹2,658",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 143,
@@ -2676,7 +2676,7 @@ export const practiceQuestions = [
     "answer": "₹943",
     "solution": "CP/MP = (100 - D)/(100 + P) = 86/114\nCP = 1250 × 86/114\nCP = 107500/114 ≈ ₹943",
     "exam": "CPO - 03 Oct 2023 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 144,
@@ -2811,7 +2811,7 @@ export const practiceQuestions = [
     "answer": "70%",
     "solution": "CP = 86000 × 40/100 = 34,400\nAfter 40% discount: 86000 × 0.6 = 51,600; profit without card = 51600 - 34400 = 17,200\nWith extra 10% card discount: 51600 × 0.9 = 46,440; profit = 46440 - 34400 = 12,040\n12040 = 17200 × x/100\nx = 70%",
     "exam": "GD Con - 17 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 153,
@@ -2841,7 +2841,7 @@ export const practiceQuestions = [
     "answer": "₹1,500",
     "solution": "Required total SP = 50000 × 135/100 = ₹67,500\nLet normal chair price = x; 20 damaged sell at 3x/4 each = 15x\n30 good chairs = 30x\n15x + 30x = 45x = 67500\nx = ₹1,500",
     "exam": "GD Con - 17 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 155,
@@ -2856,7 +2856,7 @@ export const practiceQuestions = [
     "answer": "50 g",
     "solution": "Let the error be x g per kg, so he gives 1000 - x g\nGain% = x/(1000 - x) × 100 = 5 5/19 = 100/19\nx/(1000 - x) = 1/19\n19x = 1000 - x, so 20x = 1000\nx = 50 g",
     "exam": "GD Con - 17 Jan 2023 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 156,
@@ -2916,7 +2916,7 @@ export const practiceQuestions = [
     "answer": "₹45",
     "solution": "Let CP of one ball = x\nCP of 15 balls = 15x; loss = CP of 5 balls = 5x\nSP = 15x - 5x = 10x = 450\nx = ₹45",
     "exam": "MTS - 15 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 160,
@@ -2991,7 +2991,7 @@ export const practiceQuestions = [
     "answer": "6.25% Loss",
     "solution": "CP of 1 shirt = 8000/10 = Rs 800\nSP of 1 shirt = 9000/12 = Rs 750\nLoss = 50\nLoss% = 50/800 × 100 = 6.25%",
     "exam": "MTS - 18 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 165,
@@ -3006,7 +3006,7 @@ export const practiceQuestions = [
     "answer": "27.5%",
     "solution": "Table: CP 400, SP at 50% profit = 600\nChair: CP 1200, SP at 20% profit = 1440\nTotal SP = 2040, total CP = 1600\nProfit% = 440/1600 × 100 = 27.5%",
     "exam": "MTS - 15 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 166,
@@ -3081,7 +3081,7 @@ export const practiceQuestions = [
     "answer": "₹2,400",
     "solution": "Let CP = x; at 50% loss, SP = x/2\nLoss = x - x/2 = x/2 = 2400\nx = 4800\nSP = 4800/2 = ₹2,400",
     "exam": "MTS - 18 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 171,
@@ -3111,7 +3111,7 @@ export const practiceQuestions = [
     "answer": "20%",
     "solution": "Let SP of each mango = Re 1, so SP of 120 = Rs 120\nProfit = SP of 20 mangoes = Rs 20\nCP of 120 = 120 - 20 = Rs 100\nProfit% = 20/100 × 100 = 20%",
     "exam": "MTS - 19 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 173,
@@ -3126,7 +3126,7 @@ export const practiceQuestions = [
     "answer": "₹200",
     "solution": "Let CP = 100x; SP at 15% loss = 85x, SP at 10% gain = 110x\n110x - 85x = 25x = 50\nx = 2\nCP = 100 × 2 = ₹200",
     "exam": "MTS - 19 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 174,
@@ -3141,7 +3141,7 @@ export const practiceQuestions = [
     "answer": "50%",
     "solution": "Let original price = 100\nCP = 10% less = 90; SP = 35% more = 135\nProfit = 135 - 90 = 45\nProfit% = 45/90 × 100 = 50%",
     "exam": "MTS - 19 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 175,
@@ -3261,7 +3261,7 @@ export const practiceQuestions = [
     "answer": "44.44%",
     "solution": "Let CP = 100; with 80% profit, SP = 180.\nProfit = 180 - 100 = 80.\nProfit as a percentage of SP = 80/180 × 100 = 44.44% (approx.).",
     "exam": "MTS - 21 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 183,
@@ -3276,7 +3276,7 @@ export const practiceQuestions = [
     "answer": "40%",
     "solution": "Let each fan cost 100; total CP = 200.\nSP at 20% loss = 80; SP at 60% loss = 40; total SP = 120.\nLoss = 200 - 120 = 80.\nLoss% = 80/200 × 100 = 40%.",
     "exam": "MTS - 21 July 2022 - Shift 2",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 184,
@@ -3336,7 +3336,7 @@ export const practiceQuestions = [
     "answer": "50%",
     "solution": "Let CP = C; SP = 1.2C.\nMarked price is 25% above SP: MP = 1.25 × 1.2C = 1.5C.\nIncrease over CP = 1.5C - C = 0.5C.\nPercentage = 0.5C/C × 100 = 50%.",
     "exam": "MTS - 21 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 188,
@@ -3366,7 +3366,7 @@ export const practiceQuestions = [
     "answer": "1.44% loss",
     "solution": "Let CP = 100; marked up 12%, MP = 112.\nAfter 12% discount, SP = 112 × 0.88 = 98.56.\nLoss = 100 - 98.56 = 1.44.\nLoss% = 1.44% (loss).",
     "exam": "MTS - 21 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 190,
@@ -3396,7 +3396,7 @@ export const practiceQuestions = [
     "answer": "16.67%",
     "solution": "Let CP = 100; MP = 120.\nNo profit, no loss means SP = CP = 100.\nDiscount = 120 - 100 = 20.\nDiscount% = 20/120 × 100 = 16.67%.",
     "exam": "MTS - 20 July 2022 - Shift 3",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 192,
@@ -3411,7 +3411,7 @@ export const practiceQuestions = [
     "answer": "₹15,000",
     "solution": "Single discount of 35% on 10,00,000 = 3,50,000.\nSuccessive 30% and 5% is equivalent to 30 + 5 - (30 × 5)/100 = 33.5%.\nThat discount = 33.5% of 10,00,000 = 3,35,000.\nDifference = 3,50,000 - 3,35,000 = 15,000.",
     "exam": "MTS - 25 July 2022 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 193,
@@ -3426,7 +3426,7 @@ export const practiceQuestions = [
     "answer": "₹420",
     "solution": "Let CP = x. Profit at 1200 is 15 times the loss at 240.\n1200 - x = 15(x - 240).\n1200 - x = 15x - 3600, so 16x = 4800 and x = 300.\nFor 40% profit, SP = 300 × 1.4 = 420.",
     "exam": "MTS - 25 July 2022 - Shift 1",
-    "difficulty": "Hard"
+    "difficulty": "Medium"
   },
   {
     "id": 194,
@@ -3471,7 +3471,7 @@ export const practiceQuestions = [
     "answer": "10% Profit",
     "solution": "At SP = 36 the profit is 20%, so 36 = 120% of CP.\nCP = 36 × 100/120 = 30.\nNew SP = 33, profit = 3.\nProfit% = 3/30 × 100 = 10% profit.",
     "exam": "NTPC - 12 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": 197,
@@ -3501,7 +3501,7 @@ export const practiceQuestions = [
     "answer": "5% loss",
     "solution": "Total CP = 10 kg × 400 = 4000.\nHalf (5 kg) at 20% loss: 320 per kg, SP = 1600.\nOther 5 kg at 10% profit: 440 per kg, SP = 2200.\nTotal SP = 3800, loss = 200.\nLoss% = 200/4000 × 100 = 5% loss.",
     "exam": "NTPC - 9 April 2021 - Shift 1",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   }
 ];
 

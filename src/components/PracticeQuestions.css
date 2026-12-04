@@ -603,3 +603,6 @@
   .pq-fields { grid-template-columns: 1fr 1fr; grid-auto-flow: dense; gap: 12px; }
   .pq-field-goto { grid-column: 1 / -1; }
 }
+
+/* Question text shown outside the practice cards (Mock Test, Favorites, Dashboard) */
+.pq-q-text { white-space: pre-line; overflow-wrap: anywhere; }
