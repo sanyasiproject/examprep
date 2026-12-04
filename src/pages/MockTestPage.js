@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { sittingKey } from '../utils/papers';
-import { netScore, formatMarks, loadMarking, saveMarking } from '../utils/scoring';
+import { netScore, formatMarks, showScore, loadMarking, saveMarking } from '../utils/scoring';
 import { subjects } from '../data/subjects';
 import { ALL_TOPIC_IDS } from '../data/topicLoaders';
 import { useTopicData } from '../utils/useTopicData';
@@ -560,7 +560,7 @@ function MockTestPage() {
 
         <div className="mt-result-summary">
           <div className="mt-result-card score">
-            <div className="mt-result-value">{netScore(correct, wrong, posMark, negMark)}/{questions.length * posMark}</div>
+            <div className="mt-result-value">{showScore(netScore(correct, wrong, posMark, negMark))}/{questions.length * posMark}</div>
             <div className="mt-result-label">Marks (+{posMark}{negMark > 0 ? ` / −${negMark}` : ''})</div>
           </div>
           <div className="mt-result-card accuracy">
@@ -588,7 +588,7 @@ function MockTestPage() {
         <p className="mt-marks-breakdown">
           {correct} correct × {posMark} = <span className="correct-text">+{correct * posMark}</span>
           {negMark > 0 && <> &nbsp;·&nbsp; {wrong} wrong × {negMark} = <span className="incorrect-text">{formatMarks(-Math.round(wrong * negMark * 100) / 100)}</span></>}
-          {' '}&nbsp;→&nbsp; <strong>{netScore(correct, wrong, posMark, negMark)} marks</strong>
+          {' '}&nbsp;→&nbsp; <strong>{showScore(netScore(correct, wrong, posMark, negMark))} {netScore(correct, wrong, posMark, negMark) === 1 ? 'mark' : 'marks'}</strong>
         </p>
 
         <div className="mt-topic-breakdown">
@@ -614,7 +614,7 @@ function MockTestPage() {
                   <span className="incorrect-text">{st.wrong}</span>
                   <span>{st.unanswered}</span>
                   <span>{acc}%</span>
-                  <span>{netScore(st.correct, st.wrong, posMark, negMark)}/{st.total * posMark}</span>
+                  <span>{showScore(netScore(st.correct, st.wrong, posMark, negMark))}/{st.total * posMark}</span>
                 </div>
               );
             })}
