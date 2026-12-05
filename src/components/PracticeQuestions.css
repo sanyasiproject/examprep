@@ -395,6 +395,8 @@
 .pq-table-wrap {
   margin: 6px 0 14px;
   overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
 }
 
 .pq-table {
@@ -606,3 +608,10 @@
 
 /* Question text shown outside the practice cards (Mock Test, Favorites, Dashboard) */
 .pq-q-text { white-space: pre-line; overflow-wrap: anywhere; }
+
+/* Light mode: the bright green text was hard to read on white */
+[data-theme="light"] .pq-tile.correct .pq-tile-value,
+[data-theme="light"] .pq-diff.easy,
+[data-theme="light"] .pq-status.correct,
+[data-theme="light"] .pq-option.correct .pq-mark,
+[data-theme="light"] .pq-answer { color: var(--correct); }
