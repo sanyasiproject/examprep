@@ -1808,6 +1808,21 @@ export const practiceQuestions = [
     "solution": "Without restriction: 3^6 = 729.\nSubtract cases where some child gets nothing: 3 × 2^6 = 192.\nAdd back cases where two children get nothing: 3 × 1^6 = 3.\nWays = 729 − 192 + 3 = 540.",
     "exam": "Practice set",
     "difficulty": "Hard"
+  },
+  {
+    "id": 101,
+    "question": "How many distinct triangles can be formed by selecting any three vertices of a hexagon?",
+    "options": [
+      "20",
+      "30",
+      "60",
+      "120"
+    ],
+    "correct": 0,
+    "answer": "20",
+    "solution": "No three vertices of a hexagon are collinear.\nTriangles = 6C3 = (6 × 5 × 4)/(3 × 2 × 1) = 20",
+    "exam": "CPO - 12 Dec 2025 - Shift 2",
+    "difficulty": "Easy"
   }
 ];
 

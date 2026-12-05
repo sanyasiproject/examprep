@@ -912,6 +912,1206 @@ export const practiceQuestions = [
     "solution": "Take capacity = LCM(25, 40, 16) = 400 units.\nA = +16, B = +10, C = −25 units/hour.\nNet rate = 16 + 10 − 25 = 1 unit/hour.\nTime = 400 hours = 16 days 16 hours (16 × 24 = 384, plus 16).",
     "exam": "ALP - 17 Aug 2018 - Shift 2",
     "difficulty": "Medium"
+  },
+  {
+    "id": 51,
+    "question": "Three pipes P, Q and R can fill a cistern in 40 minutes, 80 minutes and 120 minutes, respectively. Initially, all the pipes are opened. After how much time (in minutes) should the pipes Q and R be turned off so that the cistern will be completely filled in just half an hour?",
+    "options": [
+      "12",
+      "16",
+      "14",
+      "10"
+    ],
+    "correct": 0,
+    "answer": "12",
+    "solution": "P runs all 30 min: 30/40 = 3/4 filled\nQ and R must fill 1/4\nQ + R per minute = 1/80 + 1/120 = 1/48\nt = 1/4 × 48 = 12 minutes",
+    "exam": "CGL - 10 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 52,
+    "question": "Pipe L can fill a pool in 30 hours and pipe M in 45 hours. If both the pipes are opened in an empty pool, how much time will they take to fill it?",
+    "options": [
+      "17 hours",
+      "18 hours",
+      "24 hours",
+      "20 hours"
+    ],
+    "correct": 1,
+    "answer": "18 hours",
+    "solution": "Per hour: 1/30 + 1/45 = (3 + 2)/90 = 1/18\nTime = 18 hours",
+    "exam": "CGL - 10 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 53,
+    "question": "Pipes P and Q can completely fill a water tank in 10 hours and 15 hours, respectively. A pipe R can empty a tank filled completely with water in 12 hours. Initially, the tank is empty and only pipes P and Q are opened at 6 a.m. and pipe R is also opened at 9 a.m. By what time will the tank be completely filled?",
+    "options": [
+      "3 p.m.",
+      "11 a.m.",
+      "1 p.m.",
+      "2 p.m."
+    ],
+    "correct": 0,
+    "answer": "3 p.m.",
+    "solution": "P + Q per hour = 1/10 + 1/15 = 1/6\n6 a.m. to 9 a.m.: 3 × 1/6 = 1/2 filled\nWith R: 1/6 − 1/12 = 1/12 per hour\nRemaining 1/2 takes 6 hours, so 3 p.m.",
+    "exam": "CGL - 10 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 54,
+    "question": "There are two pipes to fill a tank. Together, they can fill the tank in 15 minutes. If one pipe can fill the tank in one and a half times as fast as the other, the faster pipe alone can fill the tank in:",
+    "options": [
+      "10 minutes",
+      "20 minutes",
+      "25 minutes",
+      "32 1/2 minutes"
+    ],
+    "correct": 2,
+    "answer": "25 minutes",
+    "solution": "Let slower rate = r, faster = 1.5r\n2.5r = 1/15, so r = 1/37.5\nFaster = 1.5/37.5 = 1/25\nFaster pipe takes 25 minutes",
+    "exam": "CGL - 11 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 55,
+    "question": "Pipe A usually fills a tank in 6 hours. But due to a leak at the bottom of the tank, it takes extra 2 hours to fill the tank. If the tank is full, then how much time will it take to get emptied due to the leak?",
+    "options": [
+      "16 hours",
+      "12 hours",
+      "24 hours",
+      "20 hours"
+    ],
+    "correct": 2,
+    "answer": "24 hours",
+    "solution": "With the leak it takes 8 hours\nLeak rate = 1/6 − 1/8 = 1/24\nLeak empties the tank in 24 hours",
+    "exam": "CGL - 11 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 56,
+    "question": "The tank is filled by three pipes with different uniform flow rates. While the first two pipes are operating simultaneously, they fill the tank in the same duration that the third pipe takes to fill it alone. The second pipe can fill the tank 5 hours quicker than the first pipe, yet 4 hours slower than the third pipe. What is the time (in hours) needed for the first pipe to fill the tank?",
+    "options": [
+      "18",
+      "9",
+      "12",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "Let first pipe take x h; second x − 5, third x − 9\n1/x + 1/(x − 5) = 1/(x − 9)\nTry x = 15: 1/15 + 1/10 = 1/6 and x − 9 = 6, so it fits\nFirst pipe takes 15 hours",
+    "exam": "CGL - 11 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 57,
+    "question": "Two pipes, A and B, can fill a tank in 10 minutes and 20 minutes, respectively. The pipe C can empty the tank in 30 minutes. All the three pipes are opened at a time in the beginning. However, pipe C is closed 2 minutes before the tank is filled. In what time, will the tank be full (in minutes)?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "6"
+    ],
+    "correct": 1,
+    "answer": "8",
+    "solution": "Let tank fill in t min; C works (t − 2) min\nt/10 + t/20 − (t − 2)/30 = 1\nMultiply by 60: 6t + 3t − 2t + 4 = 60\n7t = 56, so t = 8 minutes",
+    "exam": "CGL - 12 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 58,
+    "question": "Two pipes A and B can fill a tank in 48 minutes and 66 minutes, respectively. If both the pipes are opened simultaneously, then after how many minutes should pipe B be closed so that the tank gets filled in 32 minutes?",
+    "options": [
+      "22",
+      "20",
+      "16",
+      "18"
+    ],
+    "correct": 0,
+    "answer": "22",
+    "solution": "A runs all 32 min: 32/48 = 2/3 of tank\nB must fill 1/3: time = 66/3 = 22 minutes",
+    "exam": "CGL - 12 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 59,
+    "question": "There are two pipes used to fill a tank and when operated together, they can fill the tank in 20 minutes. If one pipe can fill the tank two and a half times as quickly as the other, then the faster pipe alone can fill the tank in:",
+    "options": [
+      "34 min",
+      "30 min",
+      "32 min",
+      "28 min"
+    ],
+    "correct": 3,
+    "answer": "28 min",
+    "solution": "Rates in ratio 2.5 : 1, i.e. 5 : 2; together 7 units/min\nTank = 7 × 20 = 140 units\nFaster pipe = 140 ÷ 5 = 28 min",
+    "exam": "CGL - 13 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 60,
+    "question": "Two pipes P and Q can fill a tank in 36 minutes and 45 minutes, respectively. If both pipes are opened together, the time taken to fill the tank is:",
+    "options": [
+      "10 minutes",
+      "40.5 minutes",
+      "20 minutes",
+      "81 minutes"
+    ],
+    "correct": 2,
+    "answer": "20 minutes",
+    "solution": "Time together = (36 × 45)/(36 + 45)\n= 1620/81 = 20 minutes",
+    "exam": "CGL - 13 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 61,
+    "question": "Pipes A and B can fill a tank in 15 hours and 25 hours, respectively, whereas pipe C can empty the full tank in 40 hours. All three pipes are opened together, but pipe A is closed after 5 hours. After how many hours will the remaining part of the tank be filled?",
+    "options": [
+      "44 4/9",
+      "39 4/9",
+      "41 4/9",
+      "43 4/9"
+    ],
+    "correct": 1,
+    "answer": "39 4/9",
+    "solution": "Take tank = 600 units: A = 40, B = 24, C = −15 per hour\nIn 5 hours: 5 × 49 = 245 units\nRemaining 355 units at B + C = 9 units/hour\nTime = 355/9 = 39 4/9 hours",
+    "exam": "CGL - 17 Sep 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 62,
+    "question": "A cistern can be filled by two pipes in 8 minutes and 10 minutes, separately. Both the pipes are opened together for a certain time, but due to an obstruction, only 5/8 of the full quantity of water flowed through the former pipe and 3/5 through the latter pipe. However, the obstruction was suddenly removed, and the cistern was filled in 3 minutes from that moment. How long did it take before the full flow began?",
+    "options": [
+      "3 1/16 minutes",
+      "9 6/7 minutes",
+      "2 6/17 minutes",
+      "2 30/37 minutes"
+    ],
+    "correct": 2,
+    "answer": "2 6/17 minutes",
+    "solution": "Obstructed rate = 5/8 × 1/8 + 3/5 × 1/10 = 5/64 + 3/50 = 221/1600\nFull rate = 1/8 + 1/10 = 9/40; in 3 minutes it fills 27/40\nEarlier part = 13/40 = 520/1600\nTime = 520/221 = 40/17 = 2 6/17 minutes",
+    "exam": "CGL - 17 Sep 2024 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 63,
+    "question": "Two pipes can fill a tank in 12 hours and 18 hours, respectively, while a third pipe can empty it in 8 hours. How long (in hours) will it take to fill the empty tank if all three pipes are opened simultaneously?",
+    "options": [
+      "36",
+      "24",
+      "72",
+      "48"
+    ],
+    "correct": 2,
+    "answer": "72",
+    "solution": "Net rate = 1/12 + 1/18 − 1/8\n= (6 + 4 − 9)/72 = 1/72\nTime = 72 hours",
+    "exam": "CGL - 17 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 64,
+    "question": "Pipe X can fill a tank in 60 hours while pipe Y can fill the tank in 72 hours. Both pipes are opened together for 20 hours. How much of the tank is left empty?",
+    "options": [
+      "3/8",
+      "1/8",
+      "243/360",
+      "7/18"
+    ],
+    "correct": 3,
+    "answer": "7/18",
+    "solution": "Together per hour = 1/60 + 1/72 = 11/360\nIn 20 hours = 220/360 = 11/18 filled\nEmpty = 1 − 11/18 = 7/18",
+    "exam": "CGL - 18 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 65,
+    "question": "Pipes A and B can fill a tank in 6 hours and 8 hours, respectively. Both pipes are opened together for 3 hours. After that pipe A is closed, and B continues to fill the tank. In how many hours will the tank be filled?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "2"
+    ],
+    "correct": 0,
+    "answer": "4",
+    "solution": "In 3 hours together: 3(1/6 + 1/8) = 3 × 7/24 = 7/8\nRemaining 1/8 by B alone takes 8 × 1/8 = 1 hour\nTotal time = 3 + 1 = 4 hours",
+    "exam": "CGL - 18 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 66,
+    "question": "Pipe Q can fill the tank in 60 hours while pipe R may fill in 45 hours. Q and R pipes are opened together for 6 hours after which pipe W is also opened to empty the tank. All three pipes are opened simultaneously for 24 hours to reach the half level mark. How much time (in hours) will pipe W alone take to empty the entire tank?",
+    "options": [
+      "36",
+      "48",
+      "42",
+      "30"
+    ],
+    "correct": 0,
+    "answer": "36",
+    "solution": "Q + R per hour = 1/60 + 1/45 = 7/180\nFirst 6 hours: 42/180; next 24 hours of Q + R: 168/180\nW must remove 42/180 + 168/180 − 90/180 = 120/180 in 24 hours\nW's rate = 5/180 = 1/36, so W alone takes 36 hours",
+    "exam": "CGL - 18 Sep 2024 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 67,
+    "question": "Pipe X can fill a tank in 9 hours and Pipe Y can fill it in 21 hours. If they are opened on alternate hours and Pipe X is opened first, in how many hours shall the tank be full?",
+    "options": [
+      "10 3/7",
+      "11 3/7",
+      "9 3/7",
+      "12 3/7"
+    ],
+    "correct": 3,
+    "answer": "12 3/7",
+    "solution": "Tank = 63 units; X fills 7/hour, Y fills 3/hour\nEach 2-hour cycle = 10 units; 6 cycles (12 hours) = 60 units\nRemaining 3 units by X take 3/7 hour\nTotal = 12 3/7 hours",
+    "exam": "CGL - 19 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 68,
+    "question": "Two inlet pipes, P1 and P2, can fill a cistern in 20 hours and 30 hours, respectively. They were opened at the same time, but pipe P1 had to be closed 5 hours before the cistern was full. How many hours in total did it take for the two pipes to fill the cistern?",
+    "options": [
+      "15 hours",
+      "9 hours",
+      "12 hours",
+      "10 hours"
+    ],
+    "correct": 0,
+    "answer": "15 hours",
+    "solution": "Let total time be T hours; P1 works T − 5 hours, P2 works T hours.\n(T − 5)/20 + T/30 = 1\n3(T − 5) + 2T = 60 → 5T = 75\nT = 15 hours",
+    "exam": "CGL - 19 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 69,
+    "question": "A tank can be filled by pipe A in 4 hours and pipe B in 6 hours. At 8:00 a.m., pipe A was opened. At what time will the tank be filled if pipe B is opened at 9:00 a.m.?",
+    "options": [
+      "10:16 a.m.",
+      "10:22 a.m.",
+      "10:48 a.m.",
+      "10:18 a.m."
+    ],
+    "correct": 2,
+    "answer": "10:48 a.m.",
+    "solution": "A alone from 8 to 9 fills 1/4; 3/4 remains.\nTogether: 1/4 + 1/6 = 5/12 per hour\nTime = (3/4) ÷ (5/12) = 9/5 h = 1 h 48 min\nFilled at 10:48 a.m.",
+    "exam": "CGL - 23 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 70,
+    "question": "Three pipes, P, Q and R, together take four hours to fill a tank. All the three pipes were opened at the same time. After three hours, P was closed, and Q and R filled the remaining tank in two hours. How many hours will P alone take to fill the tank?",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "9"
+    ],
+    "correct": 2,
+    "answer": "8",
+    "solution": "In 3 hours all three fill 3/4; 1/4 remains.\nQ + R fill 1/4 in 2 hours → rate 1/8 per hour\nP's rate = 1/4 − 1/8 = 1/8 → P alone takes 8 hours",
+    "exam": "CGL - 23 Sep 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 71,
+    "question": "Two pipes A and B can fill a tank in 20 and 30 hours, respectively. Both pipes are opened to fill the tank, but when the tank is one-third full, a leak develops through which one-fourth of the water supplied by both pipes goes out. Find the total time (in hours) taken to fill the tank.",
+    "options": [
+      "11 2/5",
+      "14 2/3",
+      "12 1/3",
+      "14"
+    ],
+    "correct": 1,
+    "answer": "14 2/3",
+    "solution": "Together: 1/20 + 1/30 = 1/12 per hour; 1/3 takes 4 hours\nWith the leak, effective rate = 3/4 × 1/12 = 1/16\nRemaining 2/3 takes 32/3 = 10 2/3 hours\nTotal = 14 2/3 hours",
+    "exam": "CGL - 23 Sep 2024 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 72,
+    "question": "One pipe can fill a tank 6 times faster than another pipe. If both the pipes together can fill the tank in 40 minutes, then in how many minutes will the slower pipe alone be able to fill the tank?",
+    "options": [
+      "290",
+      "275",
+      "285",
+      "280"
+    ],
+    "correct": 3,
+    "answer": "280",
+    "solution": "Let the slower pipe's rate be 1 unit; the faster is 6 units.\nTogether 7 units fill the tank in 40 min → tank = 280 units\nSlower pipe alone = 280 minutes",
+    "exam": "CGL - 24 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 73,
+    "question": "Pipe A takes 4/5 of the time required by pipe B to fill an empty tank individually. When an outlet pipe C is also opened simultaneously with pipes A and B, it takes 4/5 more time to fill the empty tank than it takes when only pipe A and pipe B are opened together. If it takes 40 hours to fill the tank when all the three pipes are opened simultaneously, in what time (in hours) will pipe C empty the full tank, operating alone?",
+    "options": [
+      "45",
+      "75",
+      "65",
+      "50"
+    ],
+    "correct": 3,
+    "answer": "50",
+    "solution": "Let A = 4k h, B = 5k h; A + B together = 20k/9 h\nWith C: (20k/9) × 9/5 = 4k = 40 → k = 10\nA = 40 h, B = 50 h; A + B rate = 9/200\nC rate = 9/200 − 1/40 = 4/200 = 1/50\nC empties in 50 h",
+    "exam": "CGL - 24 Sep 2024 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 74,
+    "question": "Pipe A can fill a cistern in 4 hours and Pipe B can fill the same cistern in 5 hours. Pipe C can empty a full cistern in 3 hours. If all three pipes are opened together, then the time (in minutes) taken to fill the tank is: (round to the nearest minute)",
+    "options": [
+      "625",
+      "445",
+      "514",
+      "800"
+    ],
+    "correct": 2,
+    "answer": "514",
+    "solution": "Net rate = 1/4 + 1/5 − 1/3 = 7/60 per hour\nTime = 60/7 h = 3600/7 min ≈ 514 min",
+    "exam": "CGL - 24 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 75,
+    "question": "An inlet pipe can fill a water storage tank in 11 hours and an outlet pipe can empty the completely filled tank in 15 hours. If both pipes are opened simultaneously, the time taken to fill the empty tank (in hrs) is:",
+    "options": [
+      "40",
+      "41 1/4",
+      "49 3/4",
+      "45 1/2"
+    ],
+    "correct": 1,
+    "answer": "41 1/4",
+    "solution": "Net rate = 1/11 − 1/15 = 4/165\nTime = 165/4 = 41 1/4 hours",
+    "exam": "CGL - 25 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 76,
+    "question": "Two pipes X and Y can fill a tank in 14 hours and 21 hours, respectively. Both pipes are opened simultaneously to fill the tank. In how many hours will the empty tank be filled?",
+    "options": [
+      "6 2/5 hours",
+      "7 2/5 hours",
+      "8 2/5 hours",
+      "5 2/5 hours"
+    ],
+    "correct": 2,
+    "answer": "8 2/5 hours",
+    "solution": "Time = 14 × 21 ÷ (14 + 21) = 294 ÷ 35\n= 8.4 h = 8 2/5 hours",
+    "exam": "CGL - 25 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 77,
+    "question": "A tap can fill a cistern in 10 minutes and another tap can empty it in 12 minutes. If both the taps are open, the time (in hours) taken to fill the tank will be:",
+    "options": [
+      "2 hours",
+      "2.5 hours",
+      "1 hour",
+      "1.5 hours"
+    ],
+    "correct": 2,
+    "answer": "1 hour",
+    "solution": "Net rate = 1/10 − 1/12 = 1/60 per minute\nTime = 60 min = 1 hour",
+    "exam": "CGL - 25 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 78,
+    "question": "One pipe can fill a tank four times as fast as another pipe. If together the two pipes can fill the tank in 48 minutes, the slower pipe alone will be able to fill the tank in:",
+    "options": [
+      "240 minutes",
+      "144 minutes",
+      "192 minutes",
+      "288 minutes"
+    ],
+    "correct": 0,
+    "answer": "240 minutes",
+    "solution": "Let the slower pipe fill 1 unit/min and the faster 4 units/min\nTank = 5 × 48 = 240 units\nSlower pipe alone = 240 ÷ 1 = 240 minutes",
+    "exam": "CGL - 26 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 79,
+    "question": "A tank is filled in 45 minutes by two pipes, A and B. Pipe B fills the tank twice as fast as A. How much time (in minutes) will pipe A alone take to fill the tank?",
+    "options": [
+      "115",
+      "135",
+      "125",
+      "140"
+    ],
+    "correct": 1,
+    "answer": "135",
+    "solution": "Let A fill 1 unit/min and B 2 units/min\nTank = 3 × 45 = 135 units\nA alone = 135 minutes",
+    "exam": "CGL - 26 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 80,
+    "question": "Fill pipe P is 21 times faster than fill pipe Q. If Q can fill a cistern in 110 minutes, find the time it takes to fill the cistern when both fill pipes are opened together.",
+    "options": [
+      "3 minutes",
+      "5 minutes",
+      "4 minutes",
+      "6 minutes"
+    ],
+    "correct": 1,
+    "answer": "5 minutes",
+    "solution": "Q's rate = 1/110 per minute, P's rate = 21/110\nTogether = 22/110 = 1/5 per minute\nTime = 5 minutes",
+    "exam": "CGL - 9 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 81,
+    "question": "Pipes M, N and S can fill a tank in 25, 50 and 100 minutes, respectively. Initially, pipes N and S are kept open for 10 minutes, and then pipe N is shut while pipe M is opened. Pipe S is closed 15 minutes before the tank overflows. How much time (in minutes) will it take to fill the tank if the three pipes work in this pattern?",
+    "options": [
+      "27",
+      "42",
+      "30",
+      "33"
+    ],
+    "correct": 0,
+    "answer": "27",
+    "solution": "Tank = 100 units; M = 4, N = 2, S = 1 unit/min\nFirst 10 min (N + S) = 30 units\nLast 15 min (M only) = 60 units\nRemaining 10 units by M + S at 5/min = 2 min\nTotal = 10 + 2 + 15 = 27 minutes",
+    "exam": "CGL - 9 Sep 2024 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 82,
+    "question": "A pipe can fill an overhead tank in 12 hours. But due to a leak at the bottom, it is filled in 18 hours. If the tank is full, how much time will the leak take to empty it?",
+    "options": [
+      "36 hours",
+      "7.2 hours",
+      "63 hours",
+      "3.6 hours"
+    ],
+    "correct": 0,
+    "answer": "36 hours",
+    "solution": "Leak rate = 1/12 − 1/18 = (3 − 2)/36 = 1/36\nThe leak empties the full tank in 36 hours",
+    "exam": "CGL - 9 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 83,
+    "question": "A tank when full can be emptied by an outlet pipe A in 5.6 hours, while an inlet pipe B can fill the same empty tank in 7 hours. If pipes A and B are turned on alternatively for 1 hour each starting with pipe A when the tank is full, how long will it take to empty the tank?",
+    "options": [
+      "56 hours",
+      "55 hours",
+      "48 hours",
+      "47 hours"
+    ],
+    "correct": 3,
+    "answer": "47 hours",
+    "solution": "Take capacity = 28 units: A empties 5 units/hr, B fills 4 units/hr.\nEvery 2 hours the tank loses 1 unit.\nA can finish once 5 units or less remain: after 23 cycles (46 hours), 28 − 23 = 5 units remain.\nA empties these in the next hour, so total = 47 hours",
+    "exam": "CGL Tier II - 20 Jan 2025 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 84,
+    "question": "A pipe can fill a tank in 30 hours. Due to a leakage at the bottom, it is filled in 50 hours. How much time will the leakage take to empty the completely filled tank?",
+    "options": [
+      "60 hours",
+      "85 hours",
+      "70 hours",
+      "75 hours"
+    ],
+    "correct": 3,
+    "answer": "75 hours",
+    "solution": "Leak rate = 1/30 − 1/50 = (5 − 3)/150 = 1/75\nLeak empties the tank in 75 hours",
+    "exam": "CGL - 24 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 85,
+    "question": "Pipe A and pipe B running together can fill a cistern in 6 minutes. If B takes 5 minutes more than A to fill it, then the time in which A and B will fill that cistern separately will be, respectively, ______.",
+    "options": [
+      "15 min and 10 min",
+      "15 min and 20 min",
+      "25 min and 20 min",
+      "10 min and 15 min"
+    ],
+    "correct": 3,
+    "answer": "10 min and 15 min",
+    "solution": "Let A take a min; B takes a + 5.\n1/a + 1/(a + 5) = 1/6 gives a² − 7a − 30 = 0.\na = 10, so A = 10 min and B = 15 min.",
+    "exam": "CGL - 26 Jul 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 86,
+    "question": "Pipe A can fill 50% of the tank in 6 hours and pipe B can completely fill the same tank in 18 hours. If both the pipes are opened at the same time, in how much time (in minutes) will the empty tank be completely filled?",
+    "options": [
+      "420",
+      "425",
+      "432",
+      "435"
+    ],
+    "correct": 2,
+    "answer": "432",
+    "solution": "A fills the full tank in 12 h; B in 18 h.\nTogether per hour: 1/12 + 1/18 = 5/36.\nTime = 36/5 h = 7.2 h = 432 min.",
+    "exam": "CGL - 26 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 87,
+    "question": "Each inlet pipe can fill an empty cistern in 84 hours while each drain pipe can empty the same cistern from a filled condition in 105 hours. When the cistern is empty, 9 inlet pipes and 10 outlet pipes are simultaneously opened. After how many hours will the cistern be completely filled?",
+    "options": [
+      "84",
+      "88",
+      "80",
+      "90"
+    ],
+    "correct": 0,
+    "answer": "84",
+    "solution": "Net rate = 9/84 − 10/105 = 3/28 − 2/21.\n= (9 − 8)/84 = 1/84 per hour.\nTime = 84 hours.",
+    "exam": "CGL - 26 Jul 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 88,
+    "question": "P can fill a tank in 5 hours. Q can fill the same tank in 10 hours. R can empty the same tank in 20 hours. How much time will all three together take to fill the tank?",
+    "options": [
+      "4 hours",
+      "6 hours",
+      "10 hours",
+      "5 hours"
+    ],
+    "correct": 0,
+    "answer": "4 hours",
+    "solution": "Net work per hour = 1/5 + 1/10 − 1/20\n= (4 + 2 − 1)/20 = 5/20 = 1/4\nTime = 4 hours",
+    "exam": "CHSL - 13 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 89,
+    "question": "15 taps can fill a tank in 36 minutes. How many taps will be required to fill the tank in one hour?",
+    "options": [
+      "12",
+      "9",
+      "8",
+      "6"
+    ],
+    "correct": 1,
+    "answer": "9",
+    "solution": "Total work = 15 × 36 = 540 tap-minutes\nTaps needed for 60 minutes = 540 ÷ 60 = 9",
+    "exam": "CHSL - 15 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 90,
+    "question": "An inlet pipe can fill an empty tank in 51 hours while an outlet pipe drains a completely-filled tank in 76.5 hours. If both the pipes are opened simultaneously when the tank is empty, in how many hours will the tank get completely filled?",
+    "options": [
+      "178.5",
+      "127.5",
+      "102",
+      "153"
+    ],
+    "correct": 3,
+    "answer": "153",
+    "solution": "Net rate = 1/51 − 1/76.5 = 1/51 − 2/153\n= (3 − 2)/153 = 1/153\nTime = 153 hours",
+    "exam": "CHSL - 8 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 91,
+    "question": "5 pipes are required to fill a tank in 1 hour and 40 minutes. How long (in minutes) will it take to fill the same tank if 4 pipes of the same type are used?",
+    "options": [
+      "115",
+      "150",
+      "125",
+      "140"
+    ],
+    "correct": 2,
+    "answer": "125",
+    "solution": "Work = 5 pipes × 100 min = 500 pipe-minutes\nWith 4 pipes: 500 ÷ 4 = 125 minutes",
+    "exam": "MTS - 11 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 92,
+    "question": "Pipe P alone can fill a tank in 18 hours and Pipe Q alone can fill the same tank in 24 hours. If both the pipes are opened on alternate hours one at a time and pipe Q is opened for first hour, then in how much time the tank will be completely full?",
+    "options": [
+      "(64/5) hours",
+      "(78/5) hours",
+      "20 hours",
+      "(62/3) hours"
+    ],
+    "correct": 3,
+    "answer": "(62/3) hours",
+    "solution": "Tank = LCM(18, 24) = 72 units; P = 4/h, Q = 3/h.\nEvery 2 hours (Q then P) fill 7 units.\nAfter 20 hours: 70 units; 2 units left.\nQ's turn: 2/3 hour.\nTotal = 20 + 2/3 = 62/3 hours",
+    "exam": "MTS - 15 Jun 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 93,
+    "question": "Two taps P and Q can fill a tank alone in 10 hours and 12 hours respectively. If the two taps are opened at 9 a.m., then at what time should the tap P be closed to completely fill the tank at exactly 3 p.m.?",
+    "options": [
+      "2 p.m",
+      "1 p.m",
+      "3 p.m",
+      "12 p.m"
+    ],
+    "correct": 0,
+    "answer": "2 p.m",
+    "solution": "Q runs 9 a.m. to 3 p.m. = 6 hours → fills 6/12 = 1/2\nP must fill 1/2 → 5 hours\nP is closed at 9 a.m. + 5 h = 2 p.m.",
+    "exam": "MTS - 16 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 94,
+    "question": "Two pipes can fill a tank alone in 20 hours and 24 hours respectively and a outlet pipe alone can empty 20 gallons of water per hour. All the three pipes working together can fill the same empty tank in 40 hours. What is the capacity of the tank?",
+    "options": [
+      "450 gallons",
+      "300 gallons",
+      "600 gallons",
+      "480 gallons"
+    ],
+    "correct": 1,
+    "answer": "300 gallons",
+    "solution": "Outlet empties the tank in x hours: 1/20 + 1/24 − 1/x = 1/40\n1/x = (6 + 5 − 3)/120 = 1/15 → x = 15 hours\nCapacity = 15 × 20 = 300 gallons",
+    "exam": "MTS - 16 Jun 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 95,
+    "question": "Two taps J and L can fill a tank alone in 10 minutes and 12 minutes respectively. If an outlet tap K is opened and all three taps work together, then the same tank will be filled in 15 minutes. How much time will tap K alone take to empty the same tank?",
+    "options": [
+      "58/11 minutes",
+      "52/3 minutes",
+      "60/7 minutes",
+      "56/3 minutes"
+    ],
+    "correct": 2,
+    "answer": "60/7 minutes",
+    "solution": "1/10 + 1/12 − 1/K = 1/15\n1/K = 11/60 − 4/60 = 7/60\nK = 60/7 minutes",
+    "exam": "MTS - 20 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 96,
+    "question": "Pipes A and B together can fill a tank in 10 hours. Pipes B and C together can fill the same tank in 12 hours. Pipes A and C together can fill the same tank in 15 hours. In how many hours can pipe B alone fill the same tank?",
+    "options": [
+      "120/7 hours",
+      "15 hours",
+      "125/11 hours",
+      "155/13 hours"
+    ],
+    "correct": 0,
+    "answer": "120/7 hours",
+    "solution": "2(A + B + C) = 1/10 + 1/12 + 1/15 = 15/60 = 1/4\nA + B + C = 1/8\nB = 1/8 − 1/15 = 7/120\nB alone takes 120/7 hours",
+    "exam": "MTS - 4 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 97,
+    "question": "A tank is connected to 15 pipes. Some of them are inlet pipes and the rest are outlet pipes. An inlet pipe alone can fill the tank in 8 hours. An outlet pipe alone can empty the tank in 6 hours. If the tank is full and all 15 pipes are opened together, the tank is emptied in 6 hours. How many of the pipes are outlet pipes?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "answer": "7",
+    "solution": "Let inlets = x, outlets = 15 − x\nx/8 − (15 − x)/6 = −1/6\nMultiply by 24: 3x − 4(15 − x) = −4 → 7x = 56 → x = 8\nOutlet pipes = 15 − 8 = 7",
+    "exam": "CGL - 10 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 98,
+    "question": "A cistern is initially completely empty. Inlet pipes A and B fill 1/12 and 1/8 of the cistern per hour respectively, while outlet pipe C empties 1/8 of the cistern per hour. Sumit opens pipes A and B at time 0. According to his original plan, pipe C was to be switched on as soon as the cistern became 50% full, and Sumit would return exactly when the cistern became completely full.\n\nHowever, due to a fault, pipe C switches on as soon as the cistern is 1/3 full. All open pipes run continuously and together, and the water level always stays between 0% and 100%.\n\nIf Sumit returns at the time set by his original plan and closes all pipes at that moment, what percentage of the cistern will be filled at that time?",
+    "options": [
+      "75%",
+      "80%",
+      "85%",
+      "90%"
+    ],
+    "correct": 3,
+    "answer": "90%",
+    "solution": "A + B = 1/12 + 1/8 = 5/24 per hour; A + B − C = 1/12 per hour\nPlan: 1/2 ÷ 5/24 = 2.4 h, then 1/2 ÷ 1/12 = 6 h; return at 8.4 h\nActual: 1/3 ÷ 5/24 = 1.6 h; remaining 6.8 h at 1/12 per hour = 0.567\nFilled = 1/3 + 0.567 = 0.9 = 90%",
+    "exam": "CGL - 10 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 99,
+    "question": "Pipe X can fill a tank in 20 hours and pipe Y can empty the same tank in 30 hours. If both pipes are opened together in an empty tank, how much time will it take to fill the tank completely?",
+    "options": [
+      "30 hours",
+      "50 hours",
+      "40 hours",
+      "60 hours"
+    ],
+    "correct": 3,
+    "answer": "60 hours",
+    "solution": "Net rate = 1/20 − 1/30 = 1/60 per hour\nTime = 60 hours",
+    "exam": "CGL - 10 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 100,
+    "question": "Pipe A can fill a tank in 6 hours, pipe B can fill the same tank in 36 hours and pipe C can fill the same tank in 18 hours. The time taken (in hours) by them to fill one-fourth of the same tank if they operate together is:",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "answer": "1",
+    "solution": "Combined rate = 1/6 + 1/36 + 1/18 = 9/36 = 1/4 per hour\nOne-fourth of the tank takes 1 hour",
+    "exam": "CGL - 12 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 101,
+    "question": "A server's storage drive is at 0% capacity. A malicious script starts filling it with junk data at a rate that can fill the drive completely in 6 hours. 3 hours after the attack starts, the IT team activates Scrubber A, which alone can remove a full drive's data in 15 hours. 2 hours after Scrubber A is activated, they also turn on Scrubber B, which can remove a full drive's data in 5 hours. If the script keeps running, at exactly what time will the drive be 100% empty, if the attack started at 12:00 noon?",
+    "options": [
+      "7:00 PM",
+      "10:30 PM",
+      "12:00 midnight",
+      "12:30 AM"
+    ],
+    "correct": 2,
+    "answer": "12:00 midnight",
+    "solution": "12–3 PM: script fills 3/6 = 1/2 of the drive\n3–5 PM: net rate 1/6 − 1/15 = 1/10 per hour → +2/10, drive is 7/10 full\nFrom 5 PM: net rate 1/6 − 1/15 − 1/5 = −1/10 per hour\nTime to empty = (7/10) ÷ (1/10) = 7 hours → 12:00 midnight",
+    "exam": "CGL - 12 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 102,
+    "question": "Three pipes A, B and C can fill a tank in 6, 8 and 12 hours respectively. All three pipes are opened together and work for 2 hours, after which pipe C is closed. How much additional time will it take to completely fill the tank after that?",
+    "options": [
+      "6/7 hours",
+      "2/6 hours",
+      "3/5 hours",
+      "9/2 hours"
+    ],
+    "correct": 0,
+    "answer": "6/7 hours",
+    "solution": "A + B + C per hour = 1/6 + 1/8 + 1/12 = 9/24\nIn 2 hours = 18/24 = 3/4, leaving 1/4\nA + B per hour = 7/24\nTime = (1/4) ÷ (7/24) = 6/7 hours",
+    "exam": "CGL - 12 Sep 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 103,
+    "question": "Pipe X can fill a tank in 16 minutes and pipe Y can fill it in 24 minutes. A drainpipe Z can empty it in x minutes. All the three pipes are opened simultaneously at a particular point of time and after 8 minutes, pipe Z is closed. The tank becomes exactly full 4 minutes later. Find the time taken by pipe Z to empty the entirely filled tank alone.",
+    "options": [
+      "25 minutes",
+      "28 minutes",
+      "30 minutes",
+      "32 minutes"
+    ],
+    "correct": 3,
+    "answer": "32 minutes",
+    "solution": "Tank = 48 units; X fills 3/min, Y fills 2/min.\nX and Y run 12 minutes: 5 × 12 = 60 units.\nZ removed 60 − 48 = 12 units in 8 minutes = 1.5 units/min.\nZ empties the tank in 48 ÷ 1.5 = 32 minutes.",
+    "exam": "CGL - 13 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 104,
+    "question": "Pipe P can fill a pool in 6 hours, but due to a drainage pipe Q, it takes 9 hours to fill the pool. In how many hours can the drainage pipe Q alone empty the full pool?",
+    "options": [
+      "12 hours",
+      "18 hours",
+      "16 hours",
+      "24 hours"
+    ],
+    "correct": 1,
+    "answer": "18 hours",
+    "solution": "1/6 − 1/Q = 1/9\n1/Q = 1/6 − 1/9 = 1/18\nQ empties the pool in 18 hours",
+    "exam": "CGL - 13 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 105,
+    "question": "Pipe A can fill a tank in 6 hours, pipe B can fill the same tank in 30 hours and pipe C can fill the same tank in 20 hours. The time taken (in hours) by them to fill one-fourth of the same tank if they operate together is:",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correct": 3,
+    "answer": "1",
+    "solution": "Combined rate = 1/6 + 1/30 + 1/20 = (10 + 2 + 3)/60 = 1/4 tank per hour\nOne-fourth of the tank takes 1 hour",
+    "exam": "CGL - 14 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 106,
+    "question": "A tank, which can normally be filled in 15 hours, takes 5 additional hours to fill due to a leak at the bottom. If the tank is completely full, how long will the leak alone take to empty it?",
+    "options": [
+      "30 hours",
+      "40 hours",
+      "50 hours",
+      "60 hours"
+    ],
+    "correct": 3,
+    "answer": "60 hours",
+    "solution": "With the leak it takes 20 hours.\n1/15 − 1/L = 1/20 ⇒ 1/L = 1/60\nLeak empties the tank in 60 hours",
+    "exam": "CGL - 14 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 107,
+    "question": "Two pipes, A and B, can fill a tank in 8 hours and 14 hours, respectively. A third pipe C, can empty the completely filled tank in 12 hours. If all three pipes are opened together in an empty tank, then how long (in hours) will it take to fill the tank?",
+    "options": [
+      "8 16/19",
+      "9 1/19",
+      "8 9/19",
+      "8 11/19"
+    ],
+    "correct": 0,
+    "answer": "8 16/19",
+    "solution": "Net rate = 1/8 + 1/14 − 1/12\n= (21 + 12 − 14)/168 = 19/168\nTime = 168/19 = 8 16/19 hours",
+    "exam": "CGL - 15 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 108,
+    "question": "A tank can be filled in 15 hours under normal conditions. However, due to a leak at the bottom, it takes 20 hours to fill completely. If the tank is already full, how long will the leak alone take to empty it?",
+    "options": [
+      "60 hours",
+      "40 hours",
+      "50 hours",
+      "70 hours"
+    ],
+    "correct": 0,
+    "answer": "60 hours",
+    "solution": "Leak rate = 1/15 − 1/20 = 1/60 per hour\nLeak empties the tank in 60 hours",
+    "exam": "CGL - 15 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 109,
+    "question": "Pipe A can fill a tank in 18 minutes and Pipe B can fill it in 36 minutes. Both are opened together. After 6 minutes, the rate of Pipe A becomes half and Pipe B’s rate becomes double. How many more minutes are required to fill the tank?",
+    "options": [
+      "5 min",
+      "6 min",
+      "7 min",
+      "8 min"
+    ],
+    "correct": 1,
+    "answer": "6 min",
+    "solution": "Combined rate = 1/18 + 1/36 = 1/12 per min\nIn 6 min: 6/12 = 1/2 filled\nNew rate = 1/36 + 1/18 = 1/12 per min\nRemaining 1/2 takes 6 min",
+    "exam": "CGL - 17 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 110,
+    "question": "Tap X and Tap Y can fill a cistern in 12 hours and 15 hours respectively. An outlet pipe Z can empty it in 20 hours. If all three are opened together, how long will it take to fill the empty cistern?",
+    "options": [
+      "8 hours",
+      "12 hours",
+      "10 hours",
+      "15 hours"
+    ],
+    "correct": 2,
+    "answer": "10 hours",
+    "solution": "Net rate = 1/12 + 1/15 − 1/20 = (5 + 4 − 3)/60 = 6/60 = 1/10.\nTime = 10 hours.",
+    "exam": "CGL - 17 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 111,
+    "question": "Two pipes A and B can fill a tank in 10 and 15 minutes respectively. After both are opened together for 3 minutes, the rate of pipe A becomes one-third, and pipe B becomes 2.5 times its original. In how many more minutes will the tank be full?",
+    "options": [
+      "2 min 15 sec",
+      "3 min 10 sec",
+      "2 min 30 sec",
+      "1 min 45 sec"
+    ],
+    "correct": 2,
+    "answer": "2 min 30 sec",
+    "solution": "Together: 1/10 + 1/15 = 1/6 per min; in 3 min they fill 1/2.\nNew rates: A = 1/30, B = 2.5/15 = 1/6; total = 1/30 + 5/30 = 1/5 per min.\nTime for remaining 1/2 = (1/2) ÷ (1/5) = 2.5 min = 2 min 30 sec.",
+    "exam": "CGL - 19 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 112,
+    "question": "A boy and a girl are together filling a tank with water. The boy pours 5 liters of water every 4 minutes, while the girl pours 4 liters every 5 minutes. How much time will it take to fill 82 liters of water in the tank?",
+    "options": [
+      "35 min",
+      "50 min",
+      "45 min",
+      "40 min"
+    ],
+    "correct": 3,
+    "answer": "40 min",
+    "solution": "Boy: 5/4 = 1.25 L/min; girl: 4/5 = 0.8 L/min.\nTogether = 2.05 L/min.\nTime = 82 ÷ 2.05 = 40 min.",
+    "exam": "CGL - 20 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 113,
+    "question": "A pump can empty a water reservoir in 12 hours. After 4 hours, two more identical pumps are started. What is the total time taken to empty the reservoir?",
+    "options": [
+      "6 hours 40 minutes",
+      "7 hours",
+      "8 hours",
+      "5 hours 20 minutes"
+    ],
+    "correct": 0,
+    "answer": "6 hours 40 minutes",
+    "solution": "In 4 hours one pump empties 4/12 = 1/3\nRemaining 2/3 with 3 pumps at 3/12 = 1/4 per hour\nTime = (2/3) ÷ (1/4) = 8/3 h = 2 h 40 min\nTotal = 4 h + 2 h 40 min = 6 h 40 min",
+    "exam": "CGL - 21 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 114,
+    "question": "Two pipes, A and B, can fill a tank in 1 and 3 hours, respectively. If both pipes are opened together, how long will it take to fill the tank?",
+    "options": [
+      "50 minutes",
+      "40 minutes",
+      "35 minutes",
+      "45 minutes"
+    ],
+    "correct": 3,
+    "answer": "45 minutes",
+    "solution": "Together per hour = 1 + 1/3 = 4/3 tank\nTime = 3/4 hour = 45 minutes",
+    "exam": "CGL - 23 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 115,
+    "question": "A water tank has three pipes attached to it. Pipe 1 and Pipe 2 are inlet pipes that fill the tank in 5/2 hours and 10/3 hours respectively. Pipe 3 is an outlet pipe that empties the full tank in 5 hours. If all three pipes are opened together, how long will it take to fill the empty tank?",
+    "options": [
+      "1 1/2 hours",
+      "2 1/2 hours",
+      "2 hours",
+      "3 hours"
+    ],
+    "correct": 2,
+    "answer": "2 hours",
+    "solution": "Net rate = 2/5 + 3/10 − 1/5 per hour\n= 4/10 + 3/10 − 2/10 = 1/2\nTime = 2 hours",
+    "exam": "CGL - 24 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 116,
+    "question": "Two taps can fill a tub in 6 minutes and 4 minutes, respectively. A pipe can empty it in 3 minutes. If all the three are kept open simultaneously, when will the tub be full?",
+    "options": [
+      "10 min",
+      "12 min",
+      "7 min",
+      "15 min"
+    ],
+    "correct": 1,
+    "answer": "12 min",
+    "solution": "Net rate per minute = 1/6 + 1/4 − 1/3\n= (2 + 3 − 4)/12 = 1/12\nTub fills in 12 minutes",
+    "exam": "CGL - 24 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 117,
+    "question": "An inlet pipe is attached to an empty tank which can fill the tank in exactly 1 hour at the rate of 2 cm/sec. The inlet pipe has a cross section of square shape with side 4 cm. An outlet pipe with a circular cross section is also attached to the tank and it can empty the tank at the rate of 7 cm/sec. When both these pipes function simultaneously, the tank gets exactly filled after 3 hrs 12 mins. Find the radius of the cross-section of the outlet pipe.",
+    "options": [
+      "3 cm",
+      "2.5 cm",
+      "1.5 cm",
+      "1 cm"
+    ],
+    "correct": 3,
+    "answer": "1 cm",
+    "solution": "Inlet flow = 16 × 2 = 32 cm³/s; tank = 32 × 3600 = 115200 cm³\nNet flow = 115200 ÷ 11520 s = 10 cm³/s\nOutlet flow = 32 − 10 = 22 = πr² × 7\nr² = 22 × 7 ÷ (22 × 7) = 1 → r = 1 cm",
+    "exam": "CGL - 27 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 118,
+    "question": "Working alone, Pipe P can fill 15% of a tank in 4 hours, and Pipe Q can fill 18% of the same tank in 4 hours. If both pipes are opened together, what percentage of the tank will be filled in 4 hours?",
+    "options": [
+      "25%",
+      "33%",
+      "42%",
+      "56%"
+    ],
+    "correct": 1,
+    "answer": "33%",
+    "solution": "In the same 4 hours, the parts add up\n15% + 18% = 33%",
+    "exam": "CGL - 30 Sep 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 119,
+    "question": "A cistern has three taps M, N and P, through which water can be taken out from it. Tap M can fill 6 buckets in 30 minutes, tap N can fill 8 buckets in 1 hour 4 minutes and tap P can fill 2 buckets in 20 minutes. When the cistern is filled up to 4/5th of its capacity, all the three taps are opened together, as a result of which the cistern gets emptied in 2 hours 40 minutes. What is the capacity of the cistern if each bucket is identical and can hold 8 liters of water (assuming there is no wastage of water)?",
+    "options": [
+      "720 lts",
+      "680 lts",
+      "650 lts",
+      "544 lts"
+    ],
+    "correct": 1,
+    "answer": "680 lts",
+    "solution": "Rates per hour: M = 12, N = 8 × 60/64 = 7.5, P = 6 buckets\nTogether = 25.5 buckets/hour\nIn 8/3 hours: 25.5 × 8/3 = 68 buckets = 68 × 8 = 544 litres\nThis is 4/5 of capacity → capacity = 544 × 5/4 = 680 litres",
+    "exam": "CGL - 7 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 120,
+    "question": "A hemispherical tank is full of water. It is connected to a pipe that empties it at a rate of 7 litres per second. How much approximate time (in minutes) will it take to empty half the tank if the internal radius of the tank is 2.1 meters? (Use π = 22/7 and 1 m³ = 1000 litres)",
+    "options": [
+      "16 minutes",
+      "11 minutes",
+      "23 minutes",
+      "46 minutes"
+    ],
+    "correct": 2,
+    "answer": "23 minutes",
+    "solution": "Volume = (2/3)πr³ = (2/3) × (22/7) × 9.261 = 19.404 m³ = 19404 litres.\nHalf the tank = 9702 litres.\nTime = 9702/7 = 1386 s ≈ 23 minutes",
+    "exam": "CGL Tier II - 19 Jan 2026 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 121,
+    "question": "A water tank is filled 3/8th in 15 minutes. How long to fill the full tank?",
+    "options": [
+      "30 mins",
+      "35 mins",
+      "40 mins",
+      "45 mins"
+    ],
+    "correct": 2,
+    "answer": "40 mins",
+    "solution": "3/8 takes 15 min, so 1/8 takes 5 min\nFull tank = 8 × 5 = 40 min",
+    "exam": "CPO - 12 Dec 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 122,
+    "question": "A pipe can fill a tank in 2 2/3 hours, and another pipe empties it in 4 hours. If both are opened together, how long will it take to fill the tank?",
+    "options": [
+      "8 h",
+      "10 h",
+      "12 h",
+      "16 h"
+    ],
+    "correct": 0,
+    "answer": "8 h",
+    "solution": "Filling rate = 1 ÷ (8/3) = 3/8 per hour\nNet rate = 3/8 − 1/4 = 1/8 per hour\nTime = 8 hours",
+    "exam": "CPO - 9 Dec 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 123,
+    "question": "A water pipe supplies water at a constant rate. In 4.5 minutes, it fills 2 1/4 liters. At this rate, how much time will it take to fill 5.625 liters?",
+    "options": [
+      "10 minutes",
+      "11.25 minutes",
+      "12 minutes",
+      "12.5 minutes"
+    ],
+    "correct": 1,
+    "answer": "11.25 minutes",
+    "solution": "Rate = 2.25 ÷ 4.5 = 0.5 litre per minute\nTime = 5.625 ÷ 0.5 = 11.25 minutes",
+    "exam": "CPO - 9 Dec 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 124,
+    "question": "Six pipes are required to fill a tank in 1 hour 45 minutes. How long will it take if only three pipes of the same type are used?",
+    "options": [
+      "3 h 20 min",
+      "3 h 15 min",
+      "3 h 40 min",
+      "3 h 30 min"
+    ],
+    "correct": 3,
+    "answer": "3 h 30 min",
+    "solution": "Half the pipes take double the time.\n105 min × 2 = 210 min = 3 h 30 min",
+    "exam": "GD Con - 12 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 125,
+    "question": "A pipe can fill a water tank in 36 minutes, and another can fill it in 48 minutes, but a third pipe can empty it in 18 minutes. The first two pipes are kept open for 16 minutes at the beginning, and then the third pipe is also opened. How long does it take to empty the tank?",
+    "options": [
+      "85 minutes",
+      "112 minutes",
+      "120 minutes",
+      "98 minutes"
+    ],
+    "correct": 1,
+    "answer": "112 minutes",
+    "solution": "In 16 min the two pipes fill 16 × (1/36 + 1/48) = 16 × 7/144 = 7/9\nNet rate with all three = 1/36 + 1/48 − 1/18 = (4 + 3 − 8)/144 = −1/144\nTime to empty 7/9 = 7/9 × 144 = 112 minutes",
+    "exam": "GD Con - 20 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 126,
+    "question": "A pipe can fill a tank in 80 minutes. In how much time (in seconds) can it fill 25 percent of the tank?",
+    "options": [
+      "1800",
+      "1200",
+      "2200",
+      "2400"
+    ],
+    "correct": 1,
+    "answer": "1200",
+    "solution": "25% of 80 minutes = 20 minutes\n20 × 60 = 1200 seconds",
+    "exam": "GD Con - 29 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 127,
+    "question": "A pipe can fill a tank in 100 minutes. In how much time (in seconds) can it fill 80 percent of the tank?",
+    "options": [
+      "4750",
+      "4780",
+      "4800",
+      "4850"
+    ],
+    "correct": 2,
+    "answer": "4800",
+    "solution": "80% of 100 minutes = 80 minutes\n80 × 60 = 4800 seconds",
+    "exam": "GD Con - 5 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 128,
+    "question": "A pipe can empty a tank in 20 hours. What part of this tank will it empty in 5 hours?",
+    "options": [
+      "1/5",
+      "1/4",
+      "1/6",
+      "1/3"
+    ],
+    "correct": 1,
+    "answer": "1/4",
+    "solution": "Part emptied per hour = 1/20\nIn 5 hours = 5/20 = 1/4",
+    "exam": "GD Con - 6 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 129,
+    "question": "A pipe can empty 1/3 part of a tank in 45 minutes. In how much time (in minutes) will it empty the complete tank?",
+    "options": [
+      "120",
+      "130",
+      "135",
+      "150"
+    ],
+    "correct": 2,
+    "answer": "135",
+    "solution": "Full tank = 3 × 45\n= 135 minutes",
+    "exam": "GD Con - 8 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 130,
+    "question": "Pipes A and B alone can fill a tank in 4 hours and 6 hours respectively. Pipe C alone can empty the same tank in 12 hours. Firstly, both pipes A and B are opened and after 2 hours pipe C is also opened. In how much total time (in hours) will the tank be completely filled?",
+    "options": [
+      "7/2",
+      "5/2",
+      "9/4",
+      "3"
+    ],
+    "correct": 1,
+    "answer": "5/2",
+    "solution": "A + B fill 1/4 + 1/6 = 5/12 per hour\nIn 2 hours: 10/12 filled, 2/12 left\nWith C: 5/12 − 1/12 = 4/12 per hour\nTime for the rest = (2/12) ÷ (4/12) = 1/2 hour\nTotal = 2 + 1/2 = 5/2 hours",
+    "exam": "MTS - 6 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
   }
 ];
 

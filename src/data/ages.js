@@ -902,6 +902,876 @@ export const practiceQuestions = [
     "solution": "Monika's brother is 4 years younger than her, so he was born 4 years after Monika.\nThe mother was 36 when the brother was born, so she was 36 − 4 = 32 when Monika was born.\nThe father was 38 when Monika was born.\nDifference between the parents' ages = 38 − 32 = 6 years.",
     "exam": "ALP - 20 Aug 2018 - Shift 1",
     "difficulty": "Medium"
+  },
+  {
+    "id": 51,
+    "question": "The ages of two friends, Ram and Ravi, differ by 7 years. Ram’s mother Mayadevi is three times as old as Ram, and Ravi is four times as old as his brother Soham. The ages of Mayadevi and Soham differ by 65 years. Find the age of Mayadevi (in years).",
+    "options": [
+      "45",
+      "69",
+      "36",
+      "85"
+    ],
+    "correct": 1,
+    "answer": "69",
+    "solution": "Let Soham = s, so Ravi = 4s and Ram = 4s + 7\nMayadevi = 3(4s + 7) = 12s + 21\n12s + 21 − s = 65, so s = 4\nMayadevi = 69",
+    "exam": "CGL - 10 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 52,
+    "question": "The present ages (in years) of A and B are in the ratio of 3 : 4. Five years back, the ratio of their ages was 2 : 3. What is the present age (in years) of A?",
+    "options": [
+      "28",
+      "21",
+      "15",
+      "20"
+    ],
+    "correct": 2,
+    "answer": "15",
+    "solution": "Let ages be 3x and 4x\n(3x − 5)/(4x − 5) = 2/3 gives 9x − 15 = 8x − 10\nx = 5, so A = 15 years",
+    "exam": "CGL - 18 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 53,
+    "question": "In a family, the combined age of husband, wife and a son is 90 years. The husband is the oldest. The difference in the ages of the husband and wife is 1/3rd the age of their son. After 10 years, the age of the son would be half the age of his father. What is the present age of his mother (in years)?",
+    "options": [
+      "40",
+      "45",
+      "35",
+      "30"
+    ],
+    "correct": 2,
+    "answer": "35",
+    "solution": "Let son = S; then husband H = 2(S + 10) − 10 = 2S + 10\nWife W = H − S/3\nH + W + S = 90 gives 14S/3 = 70, so S = 15\nH = 40, W = 40 − 5 = 35",
+    "exam": "CGL - 19 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 54,
+    "question": "Three years ago, the age of a person was six times the age of his younger brother. Eight years later, the age of the person will be three years less than twice the age of his younger brother. Find the present ages of the person and his younger brother.",
+    "options": [
+      "4 years and 12 years",
+      "12 years and 4 years",
+      "5 years and 15 years",
+      "15 years and 5 years"
+    ],
+    "correct": 3,
+    "answer": "15 years and 5 years",
+    "solution": "P − 3 = 6(B − 3) and P + 8 = 2(B + 8) − 3\nSecond gives P = 2B + 5\n2B + 2 = 6B − 18, so B = 5, P = 15",
+    "exam": "CGL - 19 Sep 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 55,
+    "question": "The sum of the ages of 6 children born at the interval of two years each is 90 years. What is the age (in years) of the eldest child?",
+    "options": [
+      "10",
+      "16",
+      "14",
+      "20"
+    ],
+    "correct": 3,
+    "answer": "20",
+    "solution": "Ages: x, x+2, ..., x+10\n6x + 30 = 90, so x = 10\nEldest = 10 + 10 = 20",
+    "exam": "CGL - 19 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 56,
+    "question": "10 years ago, the age of Sunita was thrice the age of her daughter Tanya. 10 years hence, the age of Sunita will be twice the age of Tanya. What is the ratio of their present ages?",
+    "options": [
+      "2 : 7",
+      "7 : 2",
+      "7 : 3",
+      "3 : 7"
+    ],
+    "correct": 2,
+    "answer": "7 : 3",
+    "solution": "Let present ages be S and T.\nS − 10 = 3(T − 10) → S = 3T − 20\nS + 10 = 2(T + 10) → 3T − 10 = 2T + 20 → T = 30\nS = 70, ratio = 70 : 30 = 7 : 3",
+    "exam": "CGL - 23 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 57,
+    "question": "Hema is 20 years old and her sister Neha is 30 years old. How many years ago were their ages in the ratio of 3 : 5?",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "7"
+    ],
+    "correct": 0,
+    "answer": "5",
+    "solution": "(20 − x)/(30 − x) = 3/5\n100 − 5x = 90 − 3x → 2x = 10\nx = 5 years",
+    "exam": "CGL - 23 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 58,
+    "question": "The ratio of the ages of A and B, 3 years ago, was 5 : 7. The ratio of their ages, 13 years from now, will be 9 : 11. If the present age of C is 11 years less than that of B, then the present age of C, in years, is:",
+    "options": [
+      "31",
+      "20",
+      "23",
+      "36"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "3 years ago: A = 5k, B = 7k\n(5k + 16)/(7k + 16) = 9/11 → 55k + 176 = 63k + 144 → k = 4\nB now = 28 + 3 = 31\nC = 31 − 11 = 20",
+    "exam": "CGL - 23 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 59,
+    "question": "Amit's father is aged five times more than Amit. After 6 years, he would be three and a half times of Amit's age. After further 9 years, how many times of Amit's age would he be?",
+    "options": [
+      "2 1/4 times",
+      "2 3/7 times",
+      "2 3/4 times",
+      "3 2/7 times"
+    ],
+    "correct": 1,
+    "answer": "2 3/7 times",
+    "solution": "'Five times more' means father = A + 5A = 6A\n6A + 6 = 3.5(A + 6) → 2.5A = 15 → A = 6, father = 36\nAfter 15 years: Amit 21, father 51\n51/21 = 17/7 = 2 3/7 times",
+    "exam": "CGL - 24 Sep 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 60,
+    "question": "Ghanshyam is thrice as old as Akash. 10 years ago, Ghanshyam was four times as old as Akash. What is the difference between their current ages (in years)?",
+    "options": [
+      "65",
+      "60",
+      "50",
+      "55"
+    ],
+    "correct": 1,
+    "answer": "60",
+    "solution": "Let Akash = A, Ghanshyam = 3A\n3A − 10 = 4(A − 10) → A = 30\nGhanshyam = 90\nDifference = 90 − 30 = 60",
+    "exam": "CGL - 24 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 61,
+    "question": "One year ago, the age of B was twice that of A. After 9 years, if the ratio of the ages of B and A would be 4 : 3, then the sum of their present ages is _____ years.",
+    "options": [
+      "17",
+      "15",
+      "21",
+      "30"
+    ],
+    "correct": 0,
+    "answer": "17",
+    "solution": "B − 1 = 2(A − 1) → B = 2A − 1\n3(B + 9) = 4(A + 9) → 3B = 4A + 9\n6A − 3 = 4A + 9 → A = 6, B = 11\nSum = 17",
+    "exam": "CGL - 24 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 62,
+    "question": "Nihira is 25 years old and Punith is 30 years old. How many years ago was the ratio of their ages 3 : 4?",
+    "options": [
+      "10 years",
+      "15 years",
+      "5 years",
+      "20 years"
+    ],
+    "correct": 0,
+    "answer": "10 years",
+    "solution": "(25 − x)/(30 − x) = 3/4\n100 − 4x = 90 − 3x → x = 10",
+    "exam": "CGL - 25 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 63,
+    "question": "Seven years ago, Prachi was four times as old as her daughter was at that time. Four years from now, Prachi will be two-and-a-half times as old as her daughter would then be. Find the sum of the present ages (in years) of Prachi and her daughter.",
+    "options": [
+      "77",
+      "49",
+      "72",
+      "69"
+    ],
+    "correct": 3,
+    "answer": "69",
+    "solution": "Let present ages be P and D\nP − 7 = 4(D − 7), so P = 4D − 21\nP + 4 = 2.5(D + 4): 4D − 17 = 2.5D + 10, so D = 18\nP = 51; sum = 69",
+    "exam": "CGL - 9 Sep 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 64,
+    "question": "At present, A is thrice as old as B. C is 5 years elder than B. The sum of the ages of A, B, C is 75 years. The ratio of the age of B five years ago to the age of A three years from now is:",
+    "options": [
+      "1 : 4",
+      "2 : 3",
+      "1 : 5",
+      "4 : 7"
+    ],
+    "correct": 2,
+    "answer": "1 : 5",
+    "solution": "3B + B + (B + 5) = 75, so B = 14 and A = 42\nB five years ago = 9, A three years later = 45\nRatio = 9 : 45 = 1 : 5",
+    "exam": "CGL - 9 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 65,
+    "question": "Anil and Beena are friends, and the difference between their ages is 5 years. Anil's father Dinesh is three times as old as Anil, and Beena is twice as old as her sister Charu. The ages of Dinesh and Charu differ by 45 years. If Beena is older than Anil, then find the sum of the present ages of both Dinesh and Charu.",
+    "options": [
+      "100 years",
+      "91 years",
+      "69 years",
+      "78 years"
+    ],
+    "correct": 2,
+    "answer": "69 years",
+    "solution": "Let Anil = A. Then Beena = A + 5, Dinesh = 3A, Charu = (A + 5)/2\n3A − (A + 5)/2 = 45 → 5A − 5 = 90 → A = 19\nDinesh = 57, Charu = 12\nSum = 69 years",
+    "exam": "CGL Tier II - 18 Jan 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 66,
+    "question": "The ratio of the ages of two friends is 4 : 3 which will become 6 : 5 after 4 years. What will be the sum of their ages (in years) after 22 years from now?",
+    "options": [
+      "50",
+      "52",
+      "56",
+      "58"
+    ],
+    "correct": 3,
+    "answer": "58",
+    "solution": "(4x + 4)/(3x + 4) = 6/5 → 20x + 20 = 18x + 24 → x = 2\nPresent ages: 8 and 6, sum 14\nAfter 22 years: 14 + 44 = 58",
+    "exam": "CGL Tier II - 20 Jan 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 67,
+    "question": "Four years ago, Ravi's age was four times Kavya's age. Seven years from now, Ravi's age will be three times Kavya's age. Find the sum of their present ages.",
+    "options": [
+      "117 years",
+      "122 years",
+      "118 years",
+      "115 years"
+    ],
+    "correct": 2,
+    "answer": "118 years",
+    "solution": "R − 4 = 4(K − 4) → R = 4K − 12\nR + 7 = 3(K + 7) → 4K − 5 = 3K + 21 → K = 26\nR = 92, sum = 118 years",
+    "exam": "CHSL - 10 Jul 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 68,
+    "question": "P got married 15 years ago. Today his age is 1 3/5 times his age at the time of marriage. At present, his son's age is 1/5 of his age. 4 years ago, what was his son's age as a fraction of P's age at that time?",
+    "options": [
+      "1/9",
+      "1/8",
+      "5/9",
+      "1/10"
+    ],
+    "correct": 0,
+    "answer": "1/9",
+    "solution": "Let age at marriage = x. x + 15 = 8x/5 → x = 25, so P is 40 now\nSon = 40 ÷ 5 = 8 years\n4 years ago: son 4, P 36 → 4/36 = 1/9",
+    "exam": "CHSL - 10 Jul 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 69,
+    "question": "The average age of Ruby and Soni is 40 years. The ratio of their ages is 11 : 5 respectively. What is Soni's age (in years)?",
+    "options": [
+      "15",
+      "30",
+      "55",
+      "25"
+    ],
+    "correct": 3,
+    "answer": "25",
+    "solution": "Sum of ages = 2 × 40 = 80\nSoni = 80 × 5/16 = 25 years",
+    "exam": "CHSL - 11 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 70,
+    "question": "The sum of the present ages of a father and his son is 50 years. If after 5 years the father's age will be 5 times the son's age, what was the father's age 5 years ago?",
+    "options": [
+      "40",
+      "36",
+      "43",
+      "47"
+    ],
+    "correct": 0,
+    "answer": "40",
+    "solution": "F + S = 50 and F + 5 = 5(S + 5) → F = 5S + 20\n6S + 20 = 50 → S = 5, F = 45\n5 years ago father was 40",
+    "exam": "CHSL - 11 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 71,
+    "question": "My father is presently 25 years older than me. 5 years ago, the sum of our ages was 39 years. Find my present age.",
+    "options": [
+      "13 years",
+      "20 years",
+      "15 years",
+      "12 years"
+    ],
+    "correct": 3,
+    "answer": "12 years",
+    "solution": "Let my age = x, father's age = x + 25\n5 years ago: (x − 5) + (x + 20) = 39\n2x + 15 = 39, so x = 12 years",
+    "exam": "CHSL - 11 Jul 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 72,
+    "question": "The ratio of the ages of a father and his son is 7 : 4. The product of the numbers representing their ages is 1372. What will be the ratio of their ages after 8 years?",
+    "options": [
+      "19 : 14",
+      "19 : 13",
+      "19 : 12",
+      "19 : 11"
+    ],
+    "correct": 2,
+    "answer": "19 : 12",
+    "solution": "Ages 7k and 4k: 28k² = 1372, so k² = 49 and k = 7\nAges = 49 and 28\nAfter 8 years: 57 : 36 = 19 : 12",
+    "exam": "CHSL - 2 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 73,
+    "question": "In the year 2000, Monu's age was 3 times his sister's age. In the year 2010, his age was 24 years more than his sister's age. Find Monu's age in 2010.",
+    "options": [
+      "52 years",
+      "62 years",
+      "38 years",
+      "46 years"
+    ],
+    "correct": 3,
+    "answer": "46 years",
+    "solution": "The age gap stays 24 years\nIn 2000: 3S − S = 24 → S = 12, Monu = 36\nIn 2010: Monu = 46 years",
+    "exam": "CHSL - 4 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 74,
+    "question": "10 years ago, a man's age was 5 times his son's age. After 2 years, twice his age will be equal to 4 times his son's age. What is the present age of the son (in years)?",
+    "options": [
+      "20",
+      "16",
+      "14",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "14",
+    "solution": "Let son = S, man = M\nM − 10 = 5(S − 10) → M = 5S − 40\n2(M + 2) = 4(S + 2) → M = 2S + 2\n5S − 40 = 2S + 2 → S = 14",
+    "exam": "CHSL - 4 Jul 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 75,
+    "question": "Ten years from now, a father's age will be twice his son's age. Ten years ago, the father's age was six times the son's age. After how many years from now will the ratio of their ages be 3 : 2?",
+    "options": [
+      "30",
+      "25",
+      "35",
+      "20"
+    ],
+    "correct": 2,
+    "answer": "35",
+    "solution": "F + 10 = 2(S + 10) gives F = 2S + 10\nF − 10 = 6(S − 10) gives 2S = 6S − 60, so S = 15, F = 40\n(40 + n)/(15 + n) = 3/2\n80 + 2n = 45 + 3n, so n = 35",
+    "exam": "CHSL - 4 Jul 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 76,
+    "question": "A father's present age is 3 times his daughter's age. After 10 years, his age will be twice his daughter's age. Find the present age of the daughter.",
+    "options": [
+      "10 years",
+      "5 years",
+      "15 years",
+      "20 years"
+    ],
+    "correct": 0,
+    "answer": "10 years",
+    "solution": "Let daughter = d, father = 3d\n3d + 10 = 2(d + 10)\nd = 10 years",
+    "exam": "CHSL - 8 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 77,
+    "question": "Ram is 20 years older than Rahul. 'n' years ago, Ram's age was three times Rahul's age. '2n' years from now, the ratio of the ages of Ram and Rahul will be 15 : 11. Find the value of 'n'.",
+    "options": [
+      "20",
+      "30",
+      "10",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "Let Rahul = H, Ram = H + 20. H + 20 − n = 3(H − n) → H = n + 10\nAfter 2n years: (3n + 30) : (3n + 10) = 15 : 11\n33n + 330 = 45n + 150 → n = 15",
+    "exam": "CHSL - 8 Jul 2024 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 78,
+    "question": "If a man's age is four times the sum of the ages of his three children, and after 6 years his age will be twice the sum of the ages of his three children, then what is the man's present age?",
+    "options": [
+      "60 years",
+      "45 years",
+      "56 years",
+      "30 years"
+    ],
+    "correct": 0,
+    "answer": "60 years",
+    "solution": "Let the children's total age = S, so the man = 4S\nAfter 6 years: 4S + 6 = 2(S + 18)\n2S = 30 → S = 15\nMan's age = 60 years",
+    "exam": "CHSL Tier II - 18 Nov 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 79,
+    "question": "If the ratio of the ages of A and B is 3:4 and the sum of their ages is 28, then find the age of B.",
+    "options": [
+      "16 years",
+      "18 years",
+      "17 years",
+      "14 years"
+    ],
+    "correct": 0,
+    "answer": "16 years",
+    "solution": "Total parts = 3 + 4 = 7\nB = 4/7 × 28 = 16 years",
+    "exam": "GD Con - 26 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 80,
+    "question": "The average age of Sita and Gita is 40 years. If Ritu replaces Sita, the average age becomes 38, and if Ritu replaces Gita, the average age becomes 42. What are the ages of Sita, Gita and Ritu respectively?",
+    "options": [
+      "44 years, 36 years and 40 years",
+      "36 years, 42 years and 38 years",
+      "42 years, 36 years and 38 years",
+      "39 years, 42 years and 45 years"
+    ],
+    "correct": 0,
+    "answer": "44 years, 36 years and 40 years",
+    "solution": "S + G = 80, R + G = 76, S + R = 84\nAdding: 2(S + G + R) = 240 → S + G + R = 120\nS = 120 − 76 = 44, G = 120 − 84 = 36, R = 120 − 80 = 40",
+    "exam": "GD Con - 26 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 81,
+    "question": "The ratio of the present age of the two brothers is 11 : 13 and 6 years ago the ratio of their ages was 4 : 5. What will be the ratio of their ages after 5 years?",
+    "options": [
+      "22 : 29",
+      "31 : 34",
+      "27 : 31",
+      "17 : 19"
+    ],
+    "correct": 2,
+    "answer": "27 : 31",
+    "solution": "(11x − 6)/(13x − 6) = 4/5\n55x − 30 = 52x − 24 → x = 2\nPresent ages 22 and 26; after 5 years 27 and 31\nRatio = 27 : 31",
+    "exam": "GD Con - 27 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 82,
+    "question": "The average age of a man and his son is 48 years. The ratio of their ages is 5 : 3. What is the son's age?",
+    "options": [
+      "38 years",
+      "35 years",
+      "34 years",
+      "36 years"
+    ],
+    "correct": 3,
+    "answer": "36 years",
+    "solution": "Sum of ages = 2 × 48 = 96.\nSon's age = 3/8 × 96 = 36 years.",
+    "exam": "MTS - 12 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 83,
+    "question": "The average age of a mother and her daughter is 42 years. The ratio of their ages is 9 : 5, respectively. Find the daughter's age (in years).",
+    "options": [
+      "20",
+      "30",
+      "35",
+      "25"
+    ],
+    "correct": 1,
+    "answer": "30",
+    "solution": "Sum of ages = 2 × 42 = 84.\nDaughter's age = 5/14 × 84 = 30 years.",
+    "exam": "MTS - 12 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 84,
+    "question": "The ratio of the present ages of Ram and Shyam is 3 : 4, and 4 years ago the ratio was 2 : 3. What will be the ratio of the ages of Ram and Shyam 4 years from now?",
+    "options": [
+      "1 : 5",
+      "2 : 5",
+      "4 : 5",
+      "3 : 5"
+    ],
+    "correct": 2,
+    "answer": "4 : 5",
+    "solution": "Ages = 3x and 4x\n(3x − 4)/(4x − 4) = 2/3 → 9x − 12 = 8x − 8 → x = 4\nPresent ages 12 and 16\nAfter 4 years: 16 : 20 = 4 : 5",
+    "exam": "MTS - 1 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 85,
+    "question": "The average age of a husband and wife, and their child 3 years ago, was 27 years, and that of the wife and the child 5 years ago was 20 years. The present age of the husband is:",
+    "options": [
+      "45 years",
+      "35 years",
+      "40 years",
+      "50 years"
+    ],
+    "correct": 2,
+    "answer": "40 years",
+    "solution": "Present sum H + W + C = 3 × 27 + 9 = 90\nPresent sum W + C = 2 × 20 + 10 = 50\nH = 90 − 50 = 40 years",
+    "exam": "MTS - 21 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 86,
+    "question": "The ratio of the present age of A and B is 3 : 1. Five years ago, the ratio of their ages was 5 : 1. The age of A (in years) after eight years will be:",
+    "options": [
+      "22",
+      "38",
+      "30",
+      "40"
+    ],
+    "correct": 1,
+    "answer": "38",
+    "solution": "Let A = 3x, B = x.\n3x − 5 = 5(x − 5), so 2x = 20, x = 10\nA = 30 now, so after 8 years A = 38",
+    "exam": "MTS - 30 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 87,
+    "question": "The average of the present ages of P and Q is 56 years and their ages are in the ratio 5:3. What will be the age of Q seven years hence?",
+    "options": [
+      "52 years",
+      "42 years",
+      "54 years",
+      "49 years"
+    ],
+    "correct": 3,
+    "answer": "49 years",
+    "solution": "P + Q = 112\nQ = 3/8 × 112 = 42 years\nAfter 7 years Q = 49 years",
+    "exam": "MTS - 8 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 88,
+    "question": "The average age of a family consisting of parents and a child five years ago was 27 years. Three years ago, the average age of parents was 41. The child was born ______ years ago.",
+    "options": [
+      "2",
+      "16",
+      "4",
+      "8"
+    ],
+    "correct": 3,
+    "answer": "8",
+    "solution": "Total five years ago = 81, so total now = 81 + 15 = 96\nParents three years ago = 82, so parents now = 88\nChild now = 96 − 88 = 8, so born 8 years ago",
+    "exam": "MTS - 9 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 89,
+    "question": "A family consists of a father, mother and son. The ratio of their present ages is 8 : 5 : 2 and the present age of the father is 48 years. What will be the average age of family after 3 years?",
+    "options": [
+      "30 years",
+      "31 years",
+      "33 years",
+      "35 years"
+    ],
+    "correct": 2,
+    "answer": "33 years",
+    "solution": "8 parts = 48 → 1 part = 6\nAges: 48, 30, 12 → present average = 90 ÷ 3 = 30\nAfter 3 years the average rises by 3 → 33 years",
+    "exam": "CHSL - 10 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 90,
+    "question": "The ratio of the father's age to his son's age is 5 : 3. The product of the numbers representing their ages is 960. The ratio of their ages after 6 years will be:",
+    "options": [
+      "23 : 15",
+      "23 : 17",
+      "21 : 15",
+      "21 : 17"
+    ],
+    "correct": 0,
+    "answer": "23 : 15",
+    "solution": "Let ages be 5x and 3x; 15x² = 960, so x² = 64, x = 8\nAges are 40 and 24\nAfter 6 years: 46 : 30 = 23 : 15",
+    "exam": "CHSL - 11 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 91,
+    "question": "Three years from now, Jitin's age will be twice the average of his present age and his age 8 years ago. What was Jitin's age 5 years ago?",
+    "options": [
+      "6 years",
+      "7 years",
+      "11 years",
+      "8 years"
+    ],
+    "correct": 0,
+    "answer": "6 years",
+    "solution": "Let present age = x\nx + 3 = 2 × [x + (x − 8)]/2 = 2x − 8\nx = 11\nAge 5 years ago = 11 − 5 = 6 years",
+    "exam": "CHSL - 13 Mar 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 92,
+    "question": "The average age of 5 children of a family is 15 years. Average age of children together with their father and mother is 25 years. If the father is older than the mother by 4 years, then find the age of mother (in years).",
+    "options": [
+      "44",
+      "48",
+      "46",
+      "52"
+    ],
+    "correct": 1,
+    "answer": "48",
+    "solution": "Children total = 5 × 15 = 75\nFamily total = 7 × 25 = 175, so father + mother = 100\nFather − mother = 4, so mother = (100 − 4)/2 = 48 years",
+    "exam": "CHSL - 15 Mar 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 93,
+    "question": "If the average age of Ram, Raman and Rohan is 23 years and the average age of Raman and Rohan is 27 years, then find Ram's age 5 years ago.",
+    "options": [
+      "10 years",
+      "20 years",
+      "25 years",
+      "15 years"
+    ],
+    "correct": 0,
+    "answer": "10 years",
+    "solution": "Sum of all three = 69, Raman + Rohan = 54\nRam = 69 − 54 = 15 years\n5 years ago = 10 years",
+    "exam": "CHSL - 15 Mar 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 94,
+    "question": "The average age of Rustam and Preetam is 30 years. The average age of Preetam and Geetam is 20 years. The average age of Rustam and Geetam is 26 years. What will be the age of the youngest of the three after 5 years?",
+    "options": [
+      "21 years",
+      "22 years",
+      "26 years",
+      "25 years"
+    ],
+    "correct": 0,
+    "answer": "21 years",
+    "solution": "R + P = 60, P + G = 40, R + G = 52\nAdding: R + P + G = 76\nG = 76 − 60 = 16 (youngest); P = 24, R = 36\nAfter 5 years: 16 + 5 = 21 years",
+    "exam": "CHSL - 17 Mar 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 95,
+    "question": "The ratio of the present age of two girls is 3 : 4. After two year the ratio will be 7 : 9. Which of the following statement(s) is/are correct?\nI. Ratio of their ages after 10 year is 6 : 7.\nII. Ratio of their ages after 12 years is 6 : 7.",
+    "options": [
+      "Only II",
+      "Neither I nor II",
+      "Both I and II",
+      "Only I"
+    ],
+    "correct": 0,
+    "answer": "Only II",
+    "solution": "(3x + 2)/(4x + 2) = 7/9 → 27x + 18 = 28x + 14 → x = 4\nAges are 12 and 16\nAfter 10 years: 22 : 26 = 11 : 13, so I is false\nAfter 12 years: 24 : 28 = 6 : 7, so II is true",
+    "exam": "CHSL - 17 Mar 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 96,
+    "question": "The sum of the present ages of a father and his son is 94 years. 8 years ago their respective ages were in the ratio of 2 : 1. After 10 years what will be the ratio of ages of father and son?",
+    "options": [
+      "35 : 22",
+      "14 : 13",
+      "25 : 18",
+      "16 : 15"
+    ],
+    "correct": 0,
+    "answer": "35 : 22",
+    "solution": "F − 8 = 2(S − 8) → F = 2S − 8\n3S − 8 = 94 → S = 34, F = 60\nAfter 10 years: 70 : 44 = 35 : 22",
+    "exam": "CHSL - 17 Mar 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 97,
+    "question": "The average age of Abhay, his wife and their child 6 years ago was 42 years and that of his wife and their child 8 years ago was 30 years. Find the present age of Abhay.",
+    "options": [
+      "68 years",
+      "63 years",
+      "64 years",
+      "66 years"
+    ],
+    "correct": 0,
+    "answer": "68 years",
+    "solution": "Total of three 6 years ago = 3 × 42 = 126, so now = 126 + 18 = 144\nWife + child 8 years ago = 2 × 30 = 60, so now = 60 + 16 = 76\nAbhay = 144 − 76 = 68 years",
+    "exam": "CHSL - 20 Mar 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 98,
+    "question": "The present age of a father is twice that of his son. 8.5 years hence the ratio would be 7 : 4. Find the son's present age.",
+    "options": [
+      "25.5 years",
+      "16.5 years",
+      "20.5 years",
+      "24.6 years"
+    ],
+    "correct": 0,
+    "answer": "25.5 years",
+    "solution": "Son = S, father = 2S\n4(2S + 8.5) = 7(S + 8.5)\n8S + 34 = 7S + 59.5\nS = 25.5 years",
+    "exam": "CHSL - 7 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 99,
+    "question": "2 years ago, the ratio of X and Y's age was 7 : 5 and after 2 years their age will be in the ratio 9 : 7. What is the present age of Y?",
+    "options": [
+      "18 years",
+      "12 years",
+      "16 years",
+      "14 years"
+    ],
+    "correct": 1,
+    "answer": "12 years",
+    "solution": "Two years ago: X = 7k, Y = 5k.\nAfter 2 years: (7k + 4)/(5k + 4) = 9/7.\n49k + 28 = 45k + 36, so k = 2.\nY now = 5 × 2 + 2 = 12 years.",
+    "exam": "MTS - 13 Jun 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 100,
+    "question": "The ratio of present ages of Neelam and Rajni is 6 : 5. After six years, their ages will be in the ratio of 13 : 11. What is the present age of Rajni?",
+    "options": [
+      "45 years",
+      "75 years",
+      "30 years",
+      "60 years"
+    ],
+    "correct": 3,
+    "answer": "60 years",
+    "solution": "(6k + 6)/(5k + 6) = 13/11.\n66k + 66 = 65k + 78, so k = 12.\nRajni = 5 × 12 = 60 years.",
+    "exam": "MTS - 13 Jun 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 101,
+    "question": "The ratio of Mohit's and Sunil's present age is 4 : 5. Mohit is 7 years younger than Sunil. What will be the ratio of Mohit's age to Sunil's age after 7 years?",
+    "options": [
+      "7 : 8",
+      "5 : 6",
+      "6 : 7",
+      "8 : 9"
+    ],
+    "correct": 1,
+    "answer": "5 : 6",
+    "solution": "Ages 4k and 5k, difference k = 7\nPresent ages 28 and 35\nAfter 7 years: 35 : 42 = 5 : 6",
+    "exam": "MTS - 19 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 102,
+    "question": "The average age of a family of three members (mother, father and son) is 44 years. After the son's marriage, the average age of the family becomes 39 years. What is the age of the daughter-in-law?",
+    "options": [
+      "24 years",
+      "25 years",
+      "23 years",
+      "22 years"
+    ],
+    "correct": 0,
+    "answer": "24 years",
+    "solution": "Total of 3 = 3 × 44 = 132\nTotal of 4 = 4 × 39 = 156\nDaughter-in-law = 156 − 132 = 24 years",
+    "exam": "MTS - 5 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 103,
+    "question": "The ratio of ages of two students is 5 : 4. The difference between their ages is 8 years. What is the age of the younger student?",
+    "options": [
+      "24 years",
+      "32 years",
+      "40 years",
+      "48 years"
+    ],
+    "correct": 1,
+    "answer": "32 years",
+    "solution": "Difference of 1 part = 8 years\nYounger = 4 × 8 = 32 years",
+    "exam": "MTS - 9 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 104,
+    "question": "If 2 times the mother's age is 28 years more than 7 times her daughter's age, and 5 times the daughter's age is 5 year less than the mother's age, then what is the difference (in years) between the ages of the mother and the daughter?",
+    "options": [
+      "25",
+      "34",
+      "29",
+      "33"
+    ],
+    "correct": 2,
+    "answer": "29",
+    "solution": "2M = 7D + 28 and M = 5D + 5\n10D + 10 = 7D + 28 → D = 6, M = 35\nDifference = 29 years",
+    "exam": "CGL - 10 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 105,
+    "question": "The average age of a group consisting of 10 students and their teacher is 15 years. When the teacher's age is excluded, the average age of the students decreases by 1 year. Determine the age of the teacher.",
+    "options": [
+      "35 years",
+      "25 years",
+      "55 years",
+      "65 years"
+    ],
+    "correct": 1,
+    "answer": "25 years",
+    "solution": "Total of 11 people = 11 × 15 = 165\nTotal of 10 students = 10 × 14 = 140\nTeacher = 165 − 140 = 25 years",
+    "exam": "CGL - 5 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 106,
+    "question": "The ratio between the ages of a daughter and her father is 1:4. After 8 years, the ratio of their ages becomes 2:5. What are the ages of the daughter and father?",
+    "options": [
+      "8, 32",
+      "10, 40",
+      "12, 48",
+      "14, 56"
+    ],
+    "correct": 0,
+    "answer": "8, 32",
+    "solution": "Let ages be x and 4x.\n(x + 8)/(4x + 8) = 2/5\n5x + 40 = 8x + 16, so x = 8\nAges are 8 and 32 years.",
+    "exam": "CHSL - 21 Nov 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 107,
+    "question": "The ages of A and B are in the ratio 4 : 9. If the difference of their ages is 10 years, compare their ages after 4 years from now.",
+    "options": [
+      "12 : 19",
+      "25 : 29",
+      "6 : 11",
+      "13 : 23"
+    ],
+    "correct": 2,
+    "answer": "6 : 11",
+    "solution": "Difference = 5 parts = 10, so 1 part = 2.\nAges now = 8 and 18.\nAfter 4 years: 12 : 22 = 6 : 11.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 108,
+    "question": "The present age ratio of the mother to the daughter is 7 : 2. After 12 years, their ages will be in the ratio of 9 : 4. What is the current age of the mother?",
+    "options": [
+      "48 years",
+      "52 years",
+      "42 years",
+      "38 years"
+    ],
+    "correct": 2,
+    "answer": "42 years",
+    "solution": "Ages 7x and 2x: (7x + 12)/(2x + 12) = 9/4\n28x + 48 = 18x + 108, so x = 6\nMother = 42 years",
+    "exam": "GD Con - 12 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
   }
 ];
 

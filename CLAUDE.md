@@ -70,6 +70,7 @@ export const mcqQuestions = [{id, question, options, correct, explanation, diffi
 
 ### Practice questions (math topics)
 - Source: Rakesh Yadav quant book (SSC previous-year questions), English only; every entry checked against the book's answer key and re-solved independently. Solutions are rewritten, not copied.
+- 2025–26 papers (212 sittings; coaching reconstructions tagged "(Memory-based)", CGL Tier I 2026 PDFs tagged "(Unverified)" because their source is unconfirmed), 2023 papers (CGL, CHSL, MTS; 162 sittings) and 2024 papers (CGL, CGL Tier II, CHSL, CHSL Tier II, MTS, GD, CPO; 151 sittings): maths sections of the official response-sheet PDFs, each question re-solved and checked against the paper's ticked answer; Hindi/regional-medium papers translated to English; questions with unreadable charts, missing figures or cut-off text left out.
 - Format: `{ id, question, options: [4], correct: 0-3, answer (= options[correct]), solution: "step\nstep", exam: "CHSL - 1 July 2024 - Shift 1", difficulty: "Easy"|"Medium"|"Hard" }`
 - `difficulty` is a judgement (each question read and rated individually), not from the book.
 - Permutation & Combination has 100 original questions (exam: "Practice set") — the book has no such chapter.
@@ -244,7 +245,7 @@ No routing changes needed — TopicPage handles all topics dynamically.
 
 ### Mathematics (18 topics) ✅
 Speed Time & Distance, Percentage, Profit & Loss, Simple & Compound Interest, Time & Work, Ratio & Proportion, Pipes & Cisterns, Mixtures & Alligations, Partnership, Problems on Ages, Average, Number System, Algebra, Geometry & Mensuration, Permutation & Combination, Probability, Trigonometry, Data Interpretation
-- 3,060 practice questions across all 18 maths topics (2,960 from the book + 100 original Permutation & Combination). Old math MCQs were removed.
+- 15,050 practice questions across all 18 maths topics (2,960 from the book + 100 original Permutation & Combination + 3,614 from 2023, 3,438 from 2024 and 4,938 from 2025–26 papers). Old math MCQs were removed.
 
 ### English (6/6) ✅
 Reading Comprehension, Grammar & Usage, Vocabulary (500 words + MCQs), Sentence Correction, Para Jumbles, Cloze Test
