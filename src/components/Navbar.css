@@ -120,10 +120,15 @@
   transform: translateY(-7px) rotate(-45deg);
 }
 
+/* Phones: navbar scrolls away with the page */
 @media (max-width: 768px) {
+  .navbar { position: relative; }
+}
+
+/* Menu button up to 1023px: the full link row needs ~900px, so portrait tablets overflowed */
+@media (max-width: 1023px) {
   .navbar {
     padding: 0 16px;
-    position: relative;
   }
 
   .nav-container {
