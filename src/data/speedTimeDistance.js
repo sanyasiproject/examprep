@@ -5731,6 +5731,11211 @@ export const practiceQuestions = [
     "solution": "Shyam's speed = 200/20 = 10 m/s.\nShyam's time for 1200 m = 1200/10 = 120 s.\nRam takes 20 s less: 100 s.\nRam's speed = 1200/100 = 12 m/s.",
     "exam": "CPO - 11 Nov 2022 - Shift 1",
     "difficulty": "Medium"
+  },
+  {
+    "id": 350,
+    "question": "A bus travels 1/3 of the distance initially at a speed of 40 km/h, the next 1/3 of the distance at 50 km/h, and the final 1/3 of the distance at 60 km/h. Find the average speed of the bus for the entire journey. (Rounded off to two decimal places)",
+    "options": [
+      "48.65 km/h",
+      "54.13 km/h",
+      "51.43 km/h",
+      "46.85 km/h"
+    ],
+    "correct": 0,
+    "answer": "48.65 km/h",
+    "solution": "Equal distances: average = 3 ÷ (1/40 + 1/50 + 1/60)\n1/40 + 1/50 + 1/60 = (15 + 12 + 10)/600 = 37/600\nAverage = 1800/37 ≈ 48.65 km/h",
+    "exam": "CGL - 10 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 351,
+    "question": "In a circular race of 750 m, X and Y start from the same point and at the same time with speeds of 9 km/h and 13.5 km/h, respectively. If they are running in the same direction then, when will they meet again for the first time on the track?",
+    "options": [
+      "500 seconds",
+      "600 seconds",
+      "900 seconds",
+      "750 seconds"
+    ],
+    "correct": 1,
+    "answer": "600 seconds",
+    "solution": "Relative speed = 13.5 − 9 = 4.5 km/h = 1.25 m/s\nTime to gain one lap = 750 ÷ 1.25 = 600 s",
+    "exam": "CGL - 10 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 352,
+    "question": "A policeman noticed a thief at a distance of 500 metres. The policeman started running and the thief also started running at the same time. The thief is running at a speed of 15 km/h. It took 15 minutes for the policeman to catch the thief. Find the speed of the policeman (in km/h).",
+    "options": [
+      "10",
+      "17",
+      "11",
+      "12"
+    ],
+    "correct": 1,
+    "answer": "17",
+    "solution": "Gap 0.5 km closed in 1/4 h\nRelative speed = 0.5 ÷ 0.25 = 2 km/h\nPoliceman's speed = 15 + 2 = 17 km/h",
+    "exam": "CGL - 10 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 353,
+    "question": "Places A and B are 20 km apart on the highway. A car starts from A and another from B at the same time. If the cars travel in the same direction at different speeds, they meet in one hour. If they travelled towards each other, they met in 12 minutes. What are the speeds (in km/h) of two cars?",
+    "options": [
+      "51, 49",
+      "60, 40",
+      "55, 45",
+      "52, 48"
+    ],
+    "correct": 1,
+    "answer": "60, 40",
+    "solution": "Same direction: a − b = 20 ÷ 1 = 20\nTowards each other: a + b = 20 ÷ (12/60) = 100\na = 60, b = 40 km/h",
+    "exam": "CGL - 10 Sep 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 354,
+    "question": "The speed of a boat in still water is 18 km/h and the speed of the stream is 3 km/h. How much time (in hours) will it take to cover a distance of 105 km in downstream and in coming back?",
+    "options": [
+      "12",
+      "10",
+      "9",
+      "15"
+    ],
+    "correct": 0,
+    "answer": "12",
+    "solution": "Downstream = 21 km/h, upstream = 15 km/h\nTime = 105/21 + 105/15 = 5 + 7 = 12 hours",
+    "exam": "CGL - 10 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 355,
+    "question": "Atul gives Vishu a head-start of 20 seconds in a 900 m race and beats him by 135 m. While running the same race again Atul gives a start of 189 m and beats him by 8 seconds. In how much time can Vishu complete the full race of 900 m?",
+    "options": [
+      "2 minutes 50 seconds",
+      "3 minutes 20 seconds",
+      "3 minutes 10 seconds",
+      "3 minutes 30 seconds"
+    ],
+    "correct": 1,
+    "answer": "3 minutes 20 seconds",
+    "solution": "Let Atul take t s for 900 m and Vishu run v m/s\nRace 1: Vishu runs 765 m in t + 20 s\nRace 2: Vishu runs 711 m in t + 8 s\n765/(t + 20) = 711/(t + 8) gives t = 150, v = 765/170 = 4.5 m/s\nVishu's time = 900 ÷ 4.5 = 200 s = 3 min 20 s",
+    "exam": "CGL - 11 Sep 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 356,
+    "question": "A thief is noticed by a policeman from a distance of 200 m. The thief starts running and the policeman chases him. The thief and the policeman run at the rate of 10 km/h and 11 km/h, respectively. What is the distance (in metres) between them after 9 minutes?",
+    "options": [
+      "50",
+      "40",
+      "60",
+      "30"
+    ],
+    "correct": 0,
+    "answer": "50",
+    "solution": "Relative speed = 1 km/h = 1000 m per 60 min\nIn 9 minutes the gap closes by 150 m\nRemaining gap = 200 − 150 = 50 m",
+    "exam": "CGL - 11 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 357,
+    "question": "A boat can go 54 km upstream in 6 hours. If the speed of the stream is 4.8 km/h, then how much time (in hours) will the boat take to cover a distance of 279 km downstream?",
+    "options": [
+      "18",
+      "15",
+      "16",
+      "20"
+    ],
+    "correct": 1,
+    "answer": "15",
+    "solution": "Upstream speed = 54 ÷ 6 = 9 km/h\nBoat speed = 9 + 4.8 = 13.8 km/h\nDownstream speed = 13.8 + 4.8 = 18.6 km/h\nTime = 279 ÷ 18.6 = 15 hours",
+    "exam": "CGL - 11 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 358,
+    "question": "M and N walk along a circular track. They start at 5:00 a.m. from the same point in the opposite directions. M and N walk at a speed of 5 rounds per hour and 2 rounds per hour, respectively. How many times will they cross each other before 6.30 a.m. on the same day?",
+    "options": [
+      "3",
+      "7",
+      "10",
+      "5"
+    ],
+    "correct": 2,
+    "answer": "10",
+    "solution": "Opposite directions: relative speed = 5 + 2 = 7 rounds/hour\nThey cross once per relative round\nIn 1.5 hours: 7 × 1.5 = 10.5, so they cross 10 times",
+    "exam": "CGL - 12 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 359,
+    "question": "A thief pursued by a policeman was 150 m ahead at the start. If the ratio of the speed of the policeman to that of the thief was 5 : 4, then how far (distance in metres) could the thief go before he is caught by the policeman?",
+    "options": [
+      "200",
+      "600",
+      "400",
+      "350"
+    ],
+    "correct": 1,
+    "answer": "600",
+    "solution": "For every 4 m the thief runs, the policeman gains 1 m\nTo gain 150 m, the thief runs 4 × 150 = 600 m",
+    "exam": "CGL - 12 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 360,
+    "question": "A boatman goes 2 km against the current of the stream in 1 hour and goes 1 km along with the current in 10 minutes. How long will it take to go 6 km in stationary water?",
+    "options": [
+      "1 hr 30 min",
+      "1 hr 15 min",
+      "2 hr 30 min",
+      "1 hr 45 min"
+    ],
+    "correct": 0,
+    "answer": "1 hr 30 min",
+    "solution": "Upstream = 2 km/h, downstream = 1 km in 1/6 h = 6 km/h\nStill-water speed = (2 + 6) ÷ 2 = 4 km/h\nTime = 6 ÷ 4 = 1.5 h = 1 hr 30 min",
+    "exam": "CGL - 12 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 361,
+    "question": "A boat can travel 78 km upstream and back in a total of 32 hours. It can travel 15 km upstream and 52 km downstream in a total of 9 hours. How much distance will the boat cover in 12 hours in still water?",
+    "options": [
+      "92 km",
+      "104 km",
+      "96 km",
+      "100 km"
+    ],
+    "correct": 2,
+    "answer": "96 km",
+    "solution": "Let a = 1/upstream speed, b = 1/downstream speed\n78a + 78b = 32 and 15a + 52b = 9\nSolving: a = 1/3, b = 1/13, so speeds are 3 and 13 km/h\nStill water = (3 + 13)/2 = 8 km/h; in 12 h = 96 km",
+    "exam": "CGL - 13 Sep 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 362,
+    "question": "P and Q start running in opposite directions on a circular track from the same point. If their speeds are 10 m/s and 8 m/s, respectively, then after what time will they meet if the length of the track is 1620 m?",
+    "options": [
+      "110 seconds",
+      "70 seconds",
+      "120 seconds",
+      "90 seconds"
+    ],
+    "correct": 3,
+    "answer": "90 seconds",
+    "solution": "Opposite directions, so relative speed = 10 + 8 = 18 m/s\nTime to meet = 1620 ÷ 18 = 90 seconds",
+    "exam": "CGL - 13 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 363,
+    "question": "A boatman rows to a place 30 km distant and back in 14 hours. He finds that he can row 10 km with the stream in the same time as 4 km against the stream. Find the speed (in km/h) of the stream.",
+    "options": [
+      "4/9",
+      "9/2",
+      "2/9",
+      "9/4"
+    ],
+    "correct": 3,
+    "answer": "9/4",
+    "solution": "Downstream : upstream speed = 10 : 4 = 5 : 2; let them be 5k and 2k\n30/5k + 30/2k = 14, so 21/k = 14 and k = 1.5\nDownstream = 7.5, upstream = 3 km/h\nStream = (7.5 − 3)/2 = 9/4 km/h",
+    "exam": "CGL - 13 Sep 2024 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 364,
+    "question": "Akshara and Siddharth travel from point P to Q, a distance of 72 km at a rate of 8 km/h and 10 km/h, respectively. Siddharth reaches Q first and returns immediately and meets Akshara at R. Find the distance from P to R.",
+    "options": [
+      "65 km",
+      "64 km",
+      "63 km",
+      "66 km"
+    ],
+    "correct": 1,
+    "answer": "64 km",
+    "solution": "When they meet, together they have covered 2 × 72 = 144 km\nTime = 144 ÷ (8 + 10) = 8 hours\nPR = Akshara's distance = 8 × 8 = 64 km",
+    "exam": "CGL - 17 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 365,
+    "question": "A motorboat takes 18 hours to go downstream, and it takes 36 hours to return the same distance. Find the ratio of the speed of the boat in still water to the speed of the stream.",
+    "options": [
+      "3 : 2",
+      "3 : 1",
+      "2 : 1",
+      "2 : 3"
+    ],
+    "correct": 1,
+    "answer": "3 : 1",
+    "solution": "Same distance, so downstream speed = 2 × upstream speed\nb + s = 2(b − s), so b = 3s\nb : s = 3 : 1",
+    "exam": "CGL - 17 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 366,
+    "question": "Arvind and Chetan started running simultaneously from the same point in the same direction on a circular track of length 210 m. If Arvind takes 180 seconds to complete one round, and Chetan takes 420 seconds to complete one round, after how much time will they meet for the first time at the starting point on the track?",
+    "options": [
+      "28 minutes",
+      "15 minutes",
+      "10 minutes",
+      "21 minutes"
+    ],
+    "correct": 3,
+    "answer": "21 minutes",
+    "solution": "They meet at the start after LCM of their round times\nLCM(180, 420) = 1260 seconds\n= 21 minutes",
+    "exam": "CGL - 17 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 367,
+    "question": "A motorboat travelling at some speed can cover 24 km upstream and 40 km downstream in 17 hours. At the same speed it can travel 32 km downstream and 12 km upstream in 10 hours. The speed of the stream is:",
+    "options": [
+      "5 km/h",
+      "2 km/h",
+      "3 km/h",
+      "4 km/h"
+    ],
+    "correct": 2,
+    "answer": "3 km/h",
+    "solution": "Let upstream speed u, downstream speed d\n24/u + 40/d = 17 and 12/u + 32/d = 10\nDoubling the second: 24/u + 64/d = 20, so 24/d = 3, d = 8\n12/u = 10 − 4 = 6, so u = 2\nStream = (8 − 2)/2 = 3 km/h",
+    "exam": "CGL - 18 Sep 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 368,
+    "question": "In a circular race of 4800 m, A and B start from the same point and at the same time with speeds of 36 km/h and 54 km/h. When will they meet again for the first time on the track if they are running in the opposite direction?",
+    "options": [
+      "200 second",
+      "205 second",
+      "192 second",
+      "178 second"
+    ],
+    "correct": 2,
+    "answer": "192 second",
+    "solution": "Speeds: 36 km/h = 10 m/s, 54 km/h = 15 m/s\nOpposite directions: relative speed = 25 m/s\nTime = 4800 ÷ 25 = 192 seconds",
+    "exam": "CGL - 18 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 369,
+    "question": "A man can row a distance of 6 km in 1 hour in still water. He can row the same distance in 45 minutes with the current. Find the total time taken by him to row a distance of 16 km with the current and to return to the starting point.",
+    "options": [
+      "4 hours",
+      "4 hours and 40 minutes",
+      "6 hours and 40 minutes",
+      "6 hours"
+    ],
+    "correct": 3,
+    "answer": "6 hours",
+    "solution": "Still water speed = 6 km/h; downstream = 6 ÷ 0.75 = 8 km/h\nStream = 2 km/h, so upstream = 4 km/h\nTime = 16/8 + 16/4 = 2 + 4 = 6 hours",
+    "exam": "CGL - 18 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 370,
+    "question": "Two trains of lengths 150 m and 250 m run on parallel lines. When they run in the same direction, they take 20 seconds to cross each other and, when they run in the opposite direction, they take 5 seconds to cross each other. What is the speed of the two trains?",
+    "options": [
+      "150 km/h and 105 km/h",
+      "180 km/h and 108 km/h",
+      "150 km/h and 250 km/h",
+      "160 km/h and 106 km/h"
+    ],
+    "correct": 1,
+    "answer": "180 km/h and 108 km/h",
+    "solution": "Total length = 400 m\nSame direction: a − b = 400/20 = 20 m/s; opposite: a + b = 400/5 = 80 m/s\na = 50 m/s = 180 km/h, b = 30 m/s = 108 km/h",
+    "exam": "CGL - 19 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 371,
+    "question": "A thief is spotted by a policeman from a distance of 200 metres. When the policeman starts the chase, the thief also starts running. If the speed of the thief is 9 km/h and that of the policeman 10 km/h, how far will the thief have to run before he is overtaken?",
+    "options": [
+      "1.8 km",
+      "1.4 km",
+      "1.6 km",
+      "1.2 km"
+    ],
+    "correct": 0,
+    "answer": "1.8 km",
+    "solution": "Relative speed = 1 km/h; gap = 0.2 km\nTime to catch = 0.2 h\nThief runs 9 × 0.2 = 1.8 km",
+    "exam": "CGL - 19 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 372,
+    "question": "A thief is spotted by a policeman from a distance of 195 metres. When the policeman starts the chase, the thief also starts running. If the speed of the thief is 22 km/h and that of the policeman is 27 km/h, then how far would the thief have run (in m) before he is overtaken?",
+    "options": [
+      "858",
+      "958",
+      "951",
+      "825"
+    ],
+    "correct": 0,
+    "answer": "858",
+    "solution": "Relative speed = 27 − 22 = 5 km/h\nTime to close 195 m = 0.195/5 = 0.039 h\nThief's distance = 22 × 0.039 = 0.858 km = 858 m",
+    "exam": "CGL - 19 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 373,
+    "question": "A thief is noticed by a policeman from a distance of 92 m. The thief starts running and the policeman chases him. The thief and the policeman run at the speed of 90 km/h and 104.4 km/h, respectively. In how much time will the policeman catch the thief?",
+    "options": [
+      "21 seconds",
+      "26 seconds",
+      "22 seconds",
+      "23 seconds"
+    ],
+    "correct": 3,
+    "answer": "23 seconds",
+    "solution": "Relative speed = 104.4 − 90 = 14.4 km/h = 14.4 × 5/18 = 4 m/s\nTime = 92 ÷ 4 = 23 seconds",
+    "exam": "CGL - 23 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 374,
+    "question": "A motorboat, whose speed is 15 km/h in still water goes 50 km downstream and comes back in a total of 7 hours 30 minutes. The speed of the stream (in km/h) is:",
+    "options": [
+      "5",
+      "11",
+      "9",
+      "7"
+    ],
+    "correct": 0,
+    "answer": "5",
+    "solution": "50/(15 + s) + 50/(15 − s) = 7.5\n50 × 30/(225 − s²) = 7.5 → 225 − s² = 200\ns² = 25 → s = 5 km/h",
+    "exam": "CGL - 23 Sep 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 375,
+    "question": "A boat covers a distance of 55 km downstream in 5 hours while it takes 11 hours to cover the same distance upstream. What is the speed of the boat?",
+    "options": [
+      "8 km/h",
+      "11 km/h",
+      "7 km/h",
+      "9 km/h"
+    ],
+    "correct": 0,
+    "answer": "8 km/h",
+    "solution": "Downstream speed = 55 ÷ 5 = 11 km/h\nUpstream speed = 55 ÷ 11 = 5 km/h\nBoat speed = (11 + 5)/2 = 8 km/h",
+    "exam": "CGL - 23 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 376,
+    "question": "A thief is spotted by a policeman from a distance of 100 m. The thief starts running and the policeman chases him. If the speed of thief and policeman are 21 km/h and 23 km/h, respectively, then how far will the thief have to run before he is overtaken?",
+    "options": [
+      "1090 m",
+      "1050 m",
+      "1080 m",
+      "1020 m"
+    ],
+    "correct": 1,
+    "answer": "1050 m",
+    "solution": "Relative speed = 2 km/h\nTime to close 0.1 km = 0.05 h\nThief's distance = 21 × 0.05 = 1.05 km = 1050 m",
+    "exam": "CGL - 24 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 377,
+    "question": "Two goods trains 132 m and 108 m in length are running towards each other on parallel tracks. The first train is running at a speed of 32 km/h and the second at a speed of 40 km/h. How much time will they take to cross each other after meeting?",
+    "options": [
+      "12 s",
+      "15 s",
+      "10 s",
+      "13 s"
+    ],
+    "correct": 0,
+    "answer": "12 s",
+    "solution": "Opposite directions: relative speed = 32 + 40 = 72 km/h = 20 m/s\nTotal length = 132 + 108 = 240 m\nTime = 240 ÷ 20 = 12 s",
+    "exam": "CGL - 24 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 378,
+    "question": "A policeman is chasing a thief at a speed of 82 km/h. The thief is 1300 m away and is running at a speed of 64 km/h. In how much time will the policeman catch the thief if both are riding on bikes?",
+    "options": [
+      "300 sec",
+      "350 sec",
+      "260 sec",
+      "250 sec"
+    ],
+    "correct": 2,
+    "answer": "260 sec",
+    "solution": "Relative speed = 82 − 64 = 18 km/h = 5 m/s\nTime = 1300 ÷ 5 = 260 s",
+    "exam": "CGL - 24 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 379,
+    "question": "Suppose P starts walking at a speed of 8 km/h. After 8 hours B started travelling on a bicycle at a speed of 24 km/h. The distance from the starting point at which B can catch P is:",
+    "options": [
+      "88 km",
+      "96 km",
+      "72 km",
+      "64 km"
+    ],
+    "correct": 1,
+    "answer": "96 km",
+    "solution": "Head start = 8 × 8 = 64 km\nRelative speed = 24 − 8 = 16 km/h → time = 4 h\nDistance = 24 × 4 = 96 km",
+    "exam": "CGL - 25 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 380,
+    "question": "A policeman noticed a thief at some distance. The policeman started running to catch the thief and the thief also started running at the same time. The speed of both policeman and the thief was 12 km per hour and 10 km per hour, respectively. It took 30 minutes for the policeman to catch the thief. Find the initial distance (in metres) between them.",
+    "options": [
+      "1000",
+      "600",
+      "100",
+      "500"
+    ],
+    "correct": 0,
+    "answer": "1000",
+    "solution": "Relative speed = 12 − 10 = 2 km/h\nDistance = 2 × 1/2 = 1 km = 1000 m",
+    "exam": "CGL - 25 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 381,
+    "question": "Seema walks around a circular field at the rate of 3 rounds per hour, while Priya runs around it at the rate of 8 rounds per hour. They start in the same direction from the same point at 11:54 p.m. They shall first cross each other at:",
+    "options": [
+      "12:06 a.m.",
+      "12:06 p.m.",
+      "12:00 a.m.",
+      "11:59 p.m."
+    ],
+    "correct": 0,
+    "answer": "12:06 a.m.",
+    "solution": "Relative speed = 8 − 3 = 5 rounds per hour\nPriya gains one round in 1/5 h = 12 min\n11:54 p.m. + 12 min = 12:06 a.m.",
+    "exam": "CGL - 25 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 382,
+    "question": "Two athletes are participating in a race on a circular track of 220 m. Ravi runs at the speed of 22 m/s, while Kapil runs at the speed of 11 m/s. They start from the same point, at the same time and in the same direction. After how many seconds will they meet for the first time?",
+    "options": [
+      "15 seconds",
+      "20 seconds",
+      "16 seconds",
+      "24 seconds"
+    ],
+    "correct": 1,
+    "answer": "20 seconds",
+    "solution": "Same direction, so relative speed = 22 − 11 = 11 m/s\nRavi must gain one full lap of 220 m\nTime = 220 ÷ 11 = 20 seconds",
+    "exam": "CGL - 26 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 383,
+    "question": "A thief takes off on his bike at a certain speed, after seeing a police car at a distance of 250 m. The police car starts chasing the thief and catches him. If the thief runs 1.5 km before being caught and the speed of the police car is 70 km/h, then what is the speed of thief's bike (in km/h)?",
+    "options": [
+      "65",
+      "50",
+      "55",
+      "60"
+    ],
+    "correct": 3,
+    "answer": "60",
+    "solution": "In the same time the police car covers 1.5 + 0.25 = 1.75 km\nSpeeds are in the ratio of distances: thief/police = 1.5/1.75\nThief's speed = 70 × 1.5 ÷ 1.75 = 60 km/h",
+    "exam": "CGL - 26 Sep 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 384,
+    "question": "In a circular race of 1600 m in length, Bhaskar and Vinay start with speeds of 27 km/h and 45 km/h starting at the same time from the same point. When will they meet for the first time on the track when running in the opposite directions and the same direction, respectively?",
+    "options": [
+      "1 minute 40 seconds and 5 minutes 20 seconds",
+      "1 minute 20 seconds and 5 minutes 20 seconds",
+      "2 minutes 40 seconds and 5 minutes 40 seconds",
+      "2 minutes 20 seconds and 4 minutes 20 seconds"
+    ],
+    "correct": 1,
+    "answer": "1 minute 20 seconds and 5 minutes 20 seconds",
+    "solution": "27 km/h = 7.5 m/s, 45 km/h = 12.5 m/s\nOpposite: 1600 ÷ 20 = 80 s = 1 min 20 s\nSame direction: 1600 ÷ 5 = 320 s = 5 min 20 s",
+    "exam": "CGL - 26 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 385,
+    "question": "In a circular race of 840 m, A and B start running in the same direction at the same time from the same point at the speeds of 6 m/s and 12 m/s, respectively. After how much time will they meet next?",
+    "options": [
+      "140 s",
+      "40 s",
+      "70 s",
+      "20 s"
+    ],
+    "correct": 0,
+    "answer": "140 s",
+    "solution": "Same direction: relative speed = 12 − 6 = 6 m/s\nB must gain one full lap of 840 m\nTime = 840 ÷ 6 = 140 s",
+    "exam": "CGL - 9 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 386,
+    "question": "Varun and Sandeep started for a car race from the same point, in the same direction and at the same time on a circular track of length 1635 m with the speeds of 90 km/h and 108 km/h, respectively. After how much time (in s) will they meet again for the first time?",
+    "options": [
+      "327",
+      "325",
+      "324",
+      "326"
+    ],
+    "correct": 0,
+    "answer": "327",
+    "solution": "Relative speed = 108 − 90 = 18 km/h = 5 m/s\nTime to gain one lap = 1635 ÷ 5 = 327 s",
+    "exam": "CGL - 9 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 387,
+    "question": "A thief noticed a policeman at a distance of 600 metres. The thief started running and the policeman chased him. The thief and policeman are running at speeds of 12 km/h and 15 km/h, respectively. Find the time (in minutes) required for the policeman to catch the thief.",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correct": 2,
+    "answer": "12",
+    "solution": "Relative speed = 15 − 12 = 3 km/h\nTime = 0.6 km ÷ 3 km/h = 0.2 h = 12 minutes",
+    "exam": "CGL - 9 Sep 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 388,
+    "question": "On a 2200 m long circular track, Sarita and Kavita drove their cycles from the same point but in opposite direction with the speeds 20 km/hr and 16 km/hr, respectively. After how much time will they meet again for the first time?",
+    "options": [
+      "3 minutes 40 seconds",
+      "3 minutes 20 seconds",
+      "2 minutes 50 seconds",
+      "2 minutes 20 seconds"
+    ],
+    "correct": 0,
+    "answer": "3 minutes 40 seconds",
+    "solution": "Opposite directions, so relative speed = 20 + 16 = 36 km/hr = 10 m/s\nTime to cover one lap together = 2200 ÷ 10 = 220 s\n220 s = 3 minutes 40 seconds",
+    "exam": "CGL Tier II - 18 Jan 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 389,
+    "question": "P and Q take part in 400 m race. P runs at 12 km/hr. P gives Q a start of 20 m and still beats him by 13 seconds. The speed of Q is: (Round up to two decimal places.)",
+    "options": [
+      "10.87 km/hr",
+      "10.29 km/hr",
+      "11.38 km/hr",
+      "11.61 km/hr"
+    ],
+    "correct": 1,
+    "answer": "10.29 km/hr",
+    "solution": "P's speed = 12 km/hr = 10/3 m/s, so P takes 400 ÷ 10/3 = 120 s\nQ runs 380 m in 120 + 13 = 133 s\nQ's speed = 380/133 m/s × 18/5 ≈ 10.29 km/hr",
+    "exam": "CGL Tier II - 20 Jan 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 390,
+    "question": "A person walking at a speed of 3 km/h reaches his destination 30 minutes late, and if his speed becomes 4 km/h, he reaches 30 minutes early. Find the distance of his destination from his starting point.",
+    "options": [
+      "14 km",
+      "11 km",
+      "13 km",
+      "12 km"
+    ],
+    "correct": 3,
+    "answer": "12 km",
+    "solution": "Time difference = 30 + 30 = 60 min = 1 hour\nd/3 − d/4 = 1 → d/12 = 1\nd = 12 km",
+    "exam": "CHSL - 10 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 391,
+    "question": "A cyclist covers a distance of 10 km at an average speed of 15 km/hr and then covers the next 15 km at an average speed of 10 km/hr. Find the average speed of the whole journey.",
+    "options": [
+      "20 km/hr",
+      "10 km/hr",
+      "12.5 km/hr",
+      "11.54 km/hr"
+    ],
+    "correct": 3,
+    "answer": "11.54 km/hr",
+    "solution": "Time = 10/15 + 15/10 = 2/3 + 3/2 = 13/6 hours\nTotal distance = 25 km\nAverage speed = 25 ÷ 13/6 = 150/13 ≈ 11.54 km/hr",
+    "exam": "CHSL - 10 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 392,
+    "question": "A policeman was asked to chase a thief. Before the policeman started the chase, he learnt that the thief was 200 metres ahead of him and running at a speed of 16 km/h. The policeman started chasing at a speed of 20 km/h. How far will the thief run before being caught by the policeman?",
+    "options": [
+      "600 m",
+      "800 m",
+      "1000 m",
+      "700 m"
+    ],
+    "correct": 1,
+    "answer": "800 m",
+    "solution": "Relative speed = 20 − 16 = 4 km/h\nTime to close 0.2 km = 0.2 ÷ 4 = 0.05 h\nThief's distance = 16 × 0.05 = 0.8 km = 800 m",
+    "exam": "CHSL - 10 Jul 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 393,
+    "question": "A car covers a distance in 16 hours at a uniform speed. If the speed were increased by 20 km/h, the same distance could be covered in 12 hours. What is the total distance covered by the car?",
+    "options": [
+      "1080 km",
+      "720 km",
+      "960 km",
+      "480 km"
+    ],
+    "correct": 2,
+    "answer": "960 km",
+    "solution": "16v = 12(v + 20)\n4v = 240 → v = 60 km/h\nDistance = 16 × 60 = 960 km",
+    "exam": "CHSL - 10 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 394,
+    "question": "A man walking at 4 km/h covers a certain distance in 6 hours 15 minutes. If he covers the same distance by cycle in 5 hours 10 minutes, what is his cycling speed in km/h?",
+    "options": [
+      "3 21/31",
+      "4 26/31",
+      "2 9/31",
+      "3 11/31"
+    ],
+    "correct": 1,
+    "answer": "4 26/31",
+    "solution": "Distance = 4 × 25/4 = 25 km\nTime by cycle = 5 h 10 min = 31/6 h\nSpeed = 25 ÷ 31/6 = 150/31 = 4 26/31 km/h",
+    "exam": "CHSL - 10 Jul 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 395,
+    "question": "A policeman running at 65 km/h is chasing a thief who is 1200 m ahead of him and running at 41 km/h. Find the time taken by the policeman to catch the thief.",
+    "options": [
+      "4 minutes",
+      "1 minute",
+      "3 minutes",
+      "2 minutes"
+    ],
+    "correct": 2,
+    "answer": "3 minutes",
+    "solution": "Relative speed = 65 − 41 = 24 km/h = 400 m/min\nTime = 1200 ÷ 400 = 3 minutes",
+    "exam": "CHSL - 11 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 396,
+    "question": "By what percentage should a runner increase his speed to reduce the time taken to cover a certain distance by 25%?",
+    "options": [
+      "31%",
+      "41%",
+      "37 1/3%",
+      "33 1/3%"
+    ],
+    "correct": 3,
+    "answer": "33 1/3%",
+    "solution": "Time becomes 3/4, so speed must become 4/3.\nIncrease = 1/3 = 33 1/3%",
+    "exam": "CHSL - 11 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 397,
+    "question": "Two stations A and B are 420 km apart. A train starts from A at 11 am and travels towards B at 70 km/h. Another train starts from B at 12 noon and travels towards A at 30 km/h. At what time will the two trains meet?",
+    "options": [
+      "3.30 pm",
+      "1.30 pm",
+      "3 pm",
+      "2 pm"
+    ],
+    "correct": 0,
+    "answer": "3.30 pm",
+    "solution": "By 12 noon the first train has covered 70 km; 350 km remain.\nRelative speed = 70 + 30 = 100 km/h\nTime = 350/100 = 3.5 h after noon → 3:30 pm",
+    "exam": "CHSL - 11 Jul 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 398,
+    "question": "If the speed of a boat in still water is 3 km/h and its speed against the stream is 1 km/h, find the speed of the stream.",
+    "options": [
+      "0.25 km/h",
+      "1 km/h",
+      "2 km/h",
+      "0.5 km/h"
+    ],
+    "correct": 2,
+    "answer": "2 km/h",
+    "solution": "Upstream speed = boat speed − stream speed\n1 = 3 − s\ns = 2 km/h",
+    "exam": "CHSL - 11 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 399,
+    "question": "Tom travelled 285 km in 6 hours. In his total journey, he covers the first part by bus at a speed of 40 km/hr and the remaining part by train at a speed of 55 km/hr. What distance does he cover by train?",
+    "options": [
+      "155 km",
+      "120 km",
+      "165 km",
+      "135 km"
+    ],
+    "correct": 2,
+    "answer": "165 km",
+    "solution": "Let time by bus = t h, by train = (6 − t) h\n40t + 55(6 − t) = 285\n330 − 15t = 285, so t = 3\nTrain distance = 55 × 3 = 165 km",
+    "exam": "CHSL - 11 Jul 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 400,
+    "question": "A boat can travel 60 km downstream in 4 hours. If the speed of the boat in still water is 13 km/h, how long will it take to travel 30 km upstream?",
+    "options": [
+      "3 5/7 hours",
+      "2 8/11 hours",
+      "2 4/7 hours",
+      "3 4/7 hours"
+    ],
+    "correct": 1,
+    "answer": "2 8/11 hours",
+    "solution": "Downstream speed = 60/4 = 15 km/h\nStream speed = 15 − 13 = 2 km/h\nUpstream speed = 13 − 2 = 11 km/h\nTime = 30/11 = 2 8/11 hours",
+    "exam": "CHSL - 2 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 401,
+    "question": "A bus travelling at 6/7 of its usual speed arrives 20 minutes late. What is the usual time for the bus to complete this journey?",
+    "options": [
+      "4 hours",
+      "3 hours",
+      "1.5 hours",
+      "2 hours"
+    ],
+    "correct": 3,
+    "answer": "2 hours",
+    "solution": "At 6/7 of the speed, time becomes 7/6 of usual time T\nExtra time = T/6 = 20 minutes\nT = 120 minutes = 2 hours",
+    "exam": "CHSL - 2 Jul 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 402,
+    "question": "A policeman gets information that a thief is 1.5 km away from him. The thief starts moving by car and the policeman chases him by car. The thief and the policeman move at 90 km/h and 120 km/h respectively. At what distance (in km) will the policeman catch the thief?",
+    "options": [
+      "4.5 km",
+      "5 km",
+      "45.0 km",
+      "6 km"
+    ],
+    "correct": 3,
+    "answer": "6 km",
+    "solution": "Relative speed = 120 − 90 = 30 km/h\nTime to catch = 1.5/30 = 0.05 h\nDistance run by policeman = 120 × 0.05 = 6 km",
+    "exam": "CHSL - 2 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 403,
+    "question": "Mithila covers a distance of 50 km by bus in 90 minutes. After getting off the bus, she rests for 15 minutes and then covers another 30 km by taxi in 35 minutes. Find the average speed (in km/h) for the whole journey.",
+    "options": [
+      "32 2/7",
+      "33 2/7",
+      "34 2/7",
+      "31 2/7"
+    ],
+    "correct": 2,
+    "answer": "34 2/7",
+    "solution": "Total distance = 50 + 30 = 80 km\nTotal time = 90 + 15 + 35 = 140 minutes = 7/3 h\nAverage speed = 80 × 3/7 = 240/7 = 34 2/7 km/h",
+    "exam": "CHSL - 2 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 404,
+    "question": "Two stations T1 and T2 are 300 km apart. A car starts from station T1 at 8 am and moves towards station T2 at a speed of 45 km/hr. At 10 am another car starts from station T2 towards T1 at a speed of 60 km/hr. At what time will the two cars meet?",
+    "options": [
+      "1:00 p.m.",
+      "11:00 a.m.",
+      "12:00 p.m.",
+      "10:00 a.m."
+    ],
+    "correct": 2,
+    "answer": "12:00 p.m.",
+    "solution": "By 10 am the first car covers 45 × 2 = 90 km\nRemaining gap = 300 − 90 = 210 km\nClosing speed = 45 + 60 = 105 km/hr\nTime = 210/105 = 2 hours, so they meet at 12:00 p.m.",
+    "exam": "CHSL - 3 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 405,
+    "question": "A bus driver has to complete a journey of 240 km in 4 hours. If he drives at an average speed of 70 km per hour for the first 3 hours of his journey, at what speed (in km/h) must he travel in the last hour?",
+    "options": [
+      "50",
+      "30",
+      "60",
+      "35"
+    ],
+    "correct": 1,
+    "answer": "30",
+    "solution": "Distance in 3 hours = 70 × 3 = 210 km\nRemaining = 240 − 210 = 30 km in 1 hour\nSpeed = 30 km/h",
+    "exam": "CHSL - 3 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 406,
+    "question": "A policeman chases a thief who is 500 m ahead of him. The speed of the thief is 18 km/h and the speed of the policeman is 36 km/h. Find the time taken by the policeman to catch the thief.",
+    "options": [
+      "300 seconds",
+      "250 seconds",
+      "150 seconds",
+      "100 seconds"
+    ],
+    "correct": 3,
+    "answer": "100 seconds",
+    "solution": "Relative speed = 36 − 18 = 18 km/h = 5 m/s\nTime = 500 ÷ 5 = 100 seconds",
+    "exam": "CHSL - 3 Jul 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 407,
+    "question": "In an 800 m race, the ratio of the speeds of two competitors Ankur and Neha is 5 : 6. If Ankur is given a head start of 200 m, then Ankur will win by _________.",
+    "options": [
+      "76 m",
+      "89 m",
+      "80 m",
+      "69 m"
+    ],
+    "correct": 2,
+    "answer": "80 m",
+    "solution": "Ankur runs 800 − 200 = 600 m\nIn that time Neha runs 600 × 6/5 = 720 m\nAnkur wins by 800 − 720 = 80 m",
+    "exam": "CHSL - 3 Jul 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 408,
+    "question": "Ram and Shyam start walking in opposite directions from the same place. If Shyam walks at a speed of 5 1/4 km/hr and Ram walks at 3 km/hr, after how much time will they be 44 km apart?",
+    "options": [
+      "5 hours 20 minutes",
+      "6 hours 20 minutes",
+      "4 hours 20 minutes",
+      "3 hours 20 minutes"
+    ],
+    "correct": 0,
+    "answer": "5 hours 20 minutes",
+    "solution": "Opposite directions: speeds add, 5.25 + 3 = 8.25 km/hr\nTime = 44 ÷ 8.25 = 16/3 hours\n= 5 hours 20 minutes",
+    "exam": "CHSL - 3 Jul 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 409,
+    "question": "Shankar covers a certain distance by car at a speed of 40 km/h and returns to the starting point riding a scooter at a speed of 20 km/h. Find the average speed for the whole journey.",
+    "options": [
+      "24 2/3 km/h",
+      "26 2/3 km/h",
+      "29 2/3 km/h",
+      "22 2/3 km/h"
+    ],
+    "correct": 1,
+    "answer": "26 2/3 km/h",
+    "solution": "Same distance both ways: average = 2xy/(x + y)\n= 2 × 40 × 20 ÷ 60 = 80/3\n= 26 2/3 km/h",
+    "exam": "CHSL - 4 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 410,
+    "question": "Arun and Bhaskar ran a 3 km race. Arun gives Bhaskar a head start of 400 m and beats him by 30 seconds. On the way back, Arun gives Bhaskar a head start of 2.5 minutes and loses by 500 m. What is the difference in minutes between the times in which Arun and Bhaskar can run the race separately in one direction?",
+    "options": [
+      "2.5 minutes",
+      "3 minutes",
+      "2 minutes",
+      "1.5 minutes"
+    ],
+    "correct": 3,
+    "answer": "1.5 minutes",
+    "solution": "Let Arun take a min and Bhaskar b min for 3 km\nRace 1: Bhaskar's 2600 m takes a + 0.5 → 13b/15 = a + 0.5\nRace 2: Arun runs 2500 m while Bhaskar runs 3000 m with 2.5 min extra → 5a/6 = b − 2.5\nSolving: a = 6, b = 7.5\nDifference = 1.5 minutes",
+    "exam": "CHSL - 4 Jul 2024 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 411,
+    "question": "If a car travels at a speed of 36 km/hr, it covers a certain distance in 85 minutes. At what speed should the car be driven to reduce the travel time to 51 minutes?",
+    "options": [
+      "60 km/hr",
+      "80 km/hr",
+      "50 km/hr",
+      "70 km/hr"
+    ],
+    "correct": 0,
+    "answer": "60 km/hr",
+    "solution": "Distance is fixed, so speed × time is constant\nNew speed = 36 × 85/51 = 60 km/hr",
+    "exam": "CHSL - 4 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 412,
+    "question": "In a 100 m race, A beats B by 20 m and B beats C by 5 m. In the same race, find the distance by which A beats C.",
+    "options": [
+      "24 m",
+      "26 m",
+      "25 m",
+      "22 m"
+    ],
+    "correct": 0,
+    "answer": "24 m",
+    "solution": "When A runs 100 m, B runs 80 m\nWhen B runs 100 m, C runs 95 m, so when B runs 80 m, C runs 76 m\nA beats C by 100 − 76 = 24 m",
+    "exam": "CHSL - 4 Jul 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 413,
+    "question": "A girl walking at a speed of 9 km/h crosses a bridge in 45 minutes. Find the length of the bridge in metres.",
+    "options": [
+      "6349",
+      "6398",
+      "6750",
+      "7532"
+    ],
+    "correct": 2,
+    "answer": "6750",
+    "solution": "45 minutes = 3/4 hour\nDistance = 9 × 3/4 = 6.75 km\n= 6750 m",
+    "exam": "CHSL - 5 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 414,
+    "question": "If D drives a car at a speed of 60 km/h, he takes 45 minutes to reach a destination. Due to some urgency, he has to reach the destination in 30 minutes. What should his speed be in km/h?",
+    "options": [
+      "75",
+      "60",
+      "90",
+      "80"
+    ],
+    "correct": 2,
+    "answer": "90",
+    "solution": "Distance = 60 × 45/60 = 45 km\nRequired speed = 45 ÷ (30/60) = 90 km/h",
+    "exam": "CHSL - 5 Jul 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 415,
+    "question": "A train 550 metres long is running at a speed of 78 km/h. How many seconds will it take to cross another train 350 metres long running in the opposite direction at a speed of 30 km/h?",
+    "options": [
+      "30 seconds",
+      "20 seconds",
+      "50 seconds",
+      "40 seconds"
+    ],
+    "correct": 0,
+    "answer": "30 seconds",
+    "solution": "Relative speed = 78 + 30 = 108 km/h = 30 m/s\nTotal length = 550 + 350 = 900 m\nTime = 900 ÷ 30 = 30 seconds",
+    "exam": "CHSL - 5 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 416,
+    "question": "A motorcyclist rides his motorcycle at a speed of 90 km/hr for the first hour and at a speed of 120 km/hr for the next two hours. Find the average speed of the rider.",
+    "options": [
+      "120 km/hr",
+      "105 km/hr",
+      "110 km/hr",
+      "115 km/hr"
+    ],
+    "correct": 2,
+    "answer": "110 km/hr",
+    "solution": "Total distance = 90 + 240 = 330 km\nTotal time = 3 hours\nAverage speed = 110 km/hr",
+    "exam": "CHSL - 5 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 417,
+    "question": "A person travels from one place to another at a speed of 60 km/h and returns at a speed of 75 km/h. If the total time taken for the journey is 6 hours, find the total distance covered.",
+    "options": [
+      "300 km",
+      "400 km",
+      "240 km",
+      "250 km"
+    ],
+    "correct": 1,
+    "answer": "400 km",
+    "solution": "Let one-way distance = d.\nd/60 + d/75 = 6 → 9d/300 = 6 → d = 200 km\nTotal distance = 2 × 200 = 400 km",
+    "exam": "CHSL - 5 Jul 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 418,
+    "question": "A person divides the total distance of his journey into three equal parts and decides to cover the three parts at speeds of 80 km/h, 60 km/h and 30 km/h respectively. What is the average speed during the journey?",
+    "options": [
+      "48 km/h",
+      "40 km/h",
+      "45 km/h",
+      "49 km/h"
+    ],
+    "correct": 0,
+    "answer": "48 km/h",
+    "solution": "Average speed = 3 ÷ (1/80 + 1/60 + 1/30)\n= 3 ÷ (15/240) = 48 km/h",
+    "exam": "CHSL - 5 Jul 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 419,
+    "question": "A policeman is chasing a thief at a speed of 12 km/h, and the thief is running at a speed of 8 km/h. If the policeman starts the chase 30 minutes late, find the time taken by the policeman to catch the thief.",
+    "options": [
+      "120 minutes",
+      "90 minutes",
+      "60 minutes",
+      "100 minutes"
+    ],
+    "correct": 2,
+    "answer": "60 minutes",
+    "solution": "Thief's lead = 8 × 0.5 = 4 km\nRelative speed = 12 − 8 = 4 km/h\nTime = 4 ÷ 4 = 1 hour = 60 minutes",
+    "exam": "CHSL - 8 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 420,
+    "question": "The ratio of the speed of a boat going upstream to its speed going downstream is 2 : 3, and the sum of these two speeds is 15 km/h. What is the speed of the stream?",
+    "options": [
+      "2.5 km/h",
+      "3 km/h",
+      "1.5 km/h",
+      "3.5 km/h"
+    ],
+    "correct": 2,
+    "answer": "1.5 km/h",
+    "solution": "Upstream = 15 × 2/5 = 6 km/h; downstream = 9 km/h\nStream speed = (9 − 6) ÷ 2 = 1.5 km/h",
+    "exam": "CHSL - 8 Jul 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 421,
+    "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. A man covers a distance of 45 km and returns to the starting point. Find the total time taken by him.",
+    "options": [
+      "8 hours",
+      "9 hours",
+      "6 hours",
+      "7 hours"
+    ],
+    "correct": 0,
+    "answer": "8 hours",
+    "solution": "Downstream = 15 km/h, upstream = 9 km/h\nTime = 45/15 + 45/9 = 3 + 5\n= 8 hours",
+    "exam": "CHSL - 8 Jul 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 422,
+    "question": "A man can row a boat at a speed of 8 km/h in still water. If he takes three times as long to go upstream as to go downstream, find the speed of the stream (in km/h).",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "correct": 1,
+    "answer": "4",
+    "solution": "Same distance, so downstream speed = 3 × upstream speed\n8 + c = 3(8 − c) → 4c = 16\nc = 4 km/h",
+    "exam": "CHSL - 8 Jul 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 423,
+    "question": "In a 2 km linear race, P completes the race in 200 seconds and Q in 220 seconds. By what distance does P beat Q?",
+    "options": [
+      "191 7/11 m",
+      "173 7/11 m",
+      "181 9/11 m",
+      "167 6/11 m"
+    ],
+    "correct": 2,
+    "answer": "181 9/11 m",
+    "solution": "Q's speed = 2000/220 = 100/11 m/s\nIn 200 s Q covers 200 × 100/11 = 1818 2/11 m\nP beats Q by 2000 − 1818 2/11 = 181 9/11 m",
+    "exam": "CHSL - 9 Jul 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 424,
+    "question": "One part of a journey is covered at 68 km/h in 22.5 minutes and the remaining part at 72 km/h in 12 minutes. What is the total distance of the journey (to the nearest integer)?",
+    "options": [
+      "38 km",
+      "35 km",
+      "42 km",
+      "40 km"
+    ],
+    "correct": 3,
+    "answer": "40 km",
+    "solution": "First part = 68 × 22.5/60 = 25.5 km\nSecond part = 72 × 12/60 = 14.4 km\nTotal = 39.9 ≈ 40 km",
+    "exam": "CHSL - 9 Jul 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 425,
+    "question": "If Tara walks at a speed of 6 km/h, she misses her train by 2 minutes. However, if she walks at 8 km/h, she reaches the station 3 minutes before the train arrives. What distance does Tara cover to reach the station?",
+    "options": [
+      "3 km",
+      "2.5 km",
+      "2 km",
+      "2.75 km"
+    ],
+    "correct": 2,
+    "answer": "2 km",
+    "solution": "Time difference = 2 + 3 = 5 min = 1/12 h\nd/6 − d/8 = 1/12 → d/24 = 1/12\nd = 2 km",
+    "exam": "CHSL - 9 Jul 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 426,
+    "question": "The speed of a thief is 4/5 times the speed of a policeman. The thief covers a distance of 6 km before being caught by the policeman in 30 minutes. What was the distance (in km) between the policeman and the thief at the start?",
+    "options": [
+      "1.2",
+      "0.8",
+      "1.5",
+      "1.0"
+    ],
+    "correct": 2,
+    "answer": "1.5",
+    "solution": "Thief's speed = 6 ÷ 0.5 = 12 km/h; policeman's = 12 × 5/4 = 15 km/h\nPoliceman covers 15 × 0.5 = 7.5 km\nInitial gap = 7.5 − 6 = 1.5 km",
+    "exam": "CHSL - 9 Jul 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 427,
+    "question": "Tarun gives Hari a head-start of 60 seconds in a 2400 m race and still beats him by 40 seconds. If the speed of Hari is 6 m/s, find the speed of Tarun.",
+    "options": [
+      "7 m/s",
+      "8.5 m/s",
+      "7.5 m/s",
+      "8 m/s"
+    ],
+    "correct": 3,
+    "answer": "8 m/s",
+    "solution": "Hari's time = 2400 ÷ 6 = 400 s\nTarun runs for 400 − 60 − 40 = 300 s\nTarun's speed = 2400 ÷ 300 = 8 m/s",
+    "exam": "CHSL Tier II - 18 Nov 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 428,
+    "question": "A travels for 8 hours at the rate of 4 km/h and for 4 hours at the rate of 8 km/h. The average speed of the journey (in km/h) is:",
+    "options": [
+      "4 2/3",
+      "5 1/3",
+      "4 1/3",
+      "5 2/3"
+    ],
+    "correct": 1,
+    "answer": "5 1/3",
+    "solution": "Distance = 8 × 4 + 4 × 8 = 64 km\nTime = 12 h\nAverage speed = 64/12 = 16/3 = 5 1/3 km/h",
+    "exam": "CPO - 28 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 429,
+    "question": "Ashish covers 72 km at a speed of 45 km/h by bike, 28 km at a speed of 4 km/h by bicycle, and another 160 km at a speed of 20 km/h by car. Find his average speed (in km/h) for the whole journey. (Rounded off to two decimal places)",
+    "options": [
+      "15.66",
+      "28.33",
+      "25.25",
+      "27.65"
+    ],
+    "correct": 0,
+    "answer": "15.66",
+    "solution": "Times: 72/45 = 1.6 h, 28/4 = 7 h, 160/20 = 8 h; total 16.6 h\nDistance = 260 km\nAverage = 260 ÷ 16.6 ≈ 15.66 km/h",
+    "exam": "CPO - 28 Jun 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 430,
+    "question": "A train covers a distance of 72 km in 40 minutes. Travelling at the same speed, how many metres will the train cover in 6 seconds?",
+    "options": [
+      "210",
+      "174",
+      "192",
+      "180"
+    ],
+    "correct": 3,
+    "answer": "180",
+    "solution": "Speed = 72000 m ÷ 2400 s = 30 m/s\nIn 6 s: 30 × 6 = 180 m",
+    "exam": "CPO - 28 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 431,
+    "question": "Two trains are moving in the same direction at 60 km/h and 42 km/h. The faster train crosses a man in the slower train in 36 seconds. Find the length of the faster train.",
+    "options": [
+      "185 m",
+      "195 m",
+      "180 m",
+      "175 m"
+    ],
+    "correct": 2,
+    "answer": "180 m",
+    "solution": "Relative speed = 18 km/h = 5 m/s\nLength = 5 × 36 = 180 m",
+    "exam": "CPO - 28 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 432,
+    "question": "A boat can travel 16.9 km downstream in 52 min. If the speed of the current is 3 km/h, then how much time (in hours) will the boat take to travel 84 km upstream?",
+    "options": [
+      "6.22",
+      "6",
+      "13.5",
+      "7.5"
+    ],
+    "correct": 0,
+    "answer": "6.22",
+    "solution": "Downstream speed = 16.9 ÷ (52/60) = 19.5 km/h\nBoat speed = 16.5 km/h; upstream = 13.5 km/h\nTime = 84 ÷ 13.5 ≈ 6.22 h",
+    "exam": "CPO - 29 Jun 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 433,
+    "question": "In a 100-km journey, the average speed of S is 40 km/h. He covers the first 60 km in 40 minutes and the next 20 km in 50 minutes. What is his speed in the last 20 km (in km/h)?",
+    "options": [
+      "30",
+      "40",
+      "25",
+      "20"
+    ],
+    "correct": 3,
+    "answer": "20",
+    "solution": "Total time = 100/40 = 2.5 h = 150 min\nTime used = 90 min, so 60 min remain for 20 km\nSpeed = 20 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 434,
+    "question": "Two trains, 140 m and 120 m in length, are running in the same direction at the speed of 60 km/h and 78 km/h, respectively. In how much time will they completely cross each other?",
+    "options": [
+      "58 seconds",
+      "65 seconds",
+      "48 seconds",
+      "52 seconds"
+    ],
+    "correct": 3,
+    "answer": "52 seconds",
+    "solution": "Relative speed = 18 km/h = 5 m/s\nDistance = 140 + 120 = 260 m\nTime = 260 ÷ 5 = 52 s",
+    "exam": "CPO - 29 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 435,
+    "question": "A 320 m long train completely crosses a 240 m long train, coming from the opposite direction, in y seconds. If the first train is travelling at the speed of 44 km/h and the second train is travelling at 56.8 km/h, then what is the value of y?",
+    "options": [
+      "18",
+      "22",
+      "21",
+      "20"
+    ],
+    "correct": 3,
+    "answer": "20",
+    "solution": "Relative speed = 44 + 56.8 = 100.8 km/h = 28 m/s\nDistance = 320 + 240 = 560 m\ny = 560 ÷ 28 = 20",
+    "exam": "CPO - 29 Jun 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 436,
+    "question": "A man rows 48 km and back in 48 hours. He can row 4 km with the stream in the same time as 3 km against the stream. The speed of the stream (in km/h) is:",
+    "options": [
+      "7/21",
+      "3/29",
+      "5/21",
+      "7/24"
+    ],
+    "correct": 3,
+    "answer": "7/24",
+    "solution": "Downstream : upstream speed = 4 : 3; let them be 4k and 3k\n48/(4k) + 48/(3k) = 48 gives 7/(12k) = 1, k = 7/12\nDownstream = 7/3, upstream = 7/4 km/h\nStream = (7/3 − 7/4)/2 = 7/24 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 437,
+    "question": "The distance between two stations A and B is 800 km. A train covers the journey from A to B at a speed of 90 km/h and returns to A with a uniform speed of 65 km/h. Find the average speed of the train during the whole journey (in km/h).",
+    "options": [
+      "75.48",
+      "70.45",
+      "82.36",
+      "80.50"
+    ],
+    "correct": 0,
+    "answer": "75.48",
+    "solution": "Equal distances: average = 2ab/(a + b)\n= 2 × 90 × 65/155 = 11700/155 ≈ 75.48 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 438,
+    "question": "A 234 m long train passes a person running at 9 km/h in the opposite direction, in 6 seconds. In how much time (in seconds) will it pass another person who is moving at 23.4 km/h, in the same direction?",
+    "options": [
+      "7.8",
+      "7.2",
+      "8",
+      "8.4"
+    ],
+    "correct": 0,
+    "answer": "7.8",
+    "solution": "Relative speed (opposite) = 234/6 = 39 m/s = 140.4 km/h\nTrain speed = 140.4 − 9 = 131.4 km/h\nSame direction: 131.4 − 23.4 = 108 km/h = 30 m/s\nTime = 234 ÷ 30 = 7.8 s",
+    "exam": "CPO - 29 Jun 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 439,
+    "question": "The speed of a boat when travelling downstream is 33 km/h, whereas when travelling upstream it is 27 km/h. What is the speed of the boat in still water?",
+    "options": [
+      "30 km/h",
+      "60 km/h",
+      "12 km/h",
+      "6 km/h"
+    ],
+    "correct": 0,
+    "answer": "30 km/h",
+    "solution": "Still-water speed = (downstream + upstream)/2\n= (33 + 27)/2 = 30 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 440,
+    "question": "Two trains, P and Q, are running on parallel tracks in opposite directions with lengths of 110 m and 140 m, respectively. Train P is running at a speed of 70 km/h and took 5 seconds to cross train Q. The speed of train Q is:",
+    "options": [
+      "100 km/h",
+      "120 km/h",
+      "110 km/h",
+      "90 km/h"
+    ],
+    "correct": 2,
+    "answer": "110 km/h",
+    "solution": "Distance = 110 + 140 = 250 m in 5 s → 50 m/s = 180 km/h relative\nOpposite directions: Q = 180 − 70 = 110 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 441,
+    "question": "A man travels some distance from his house to the exhibition ground by an auto at a speed of 30 km/h and returns by a cab at a speed of 50 km/h. What is his average speed (in km/h)?",
+    "options": [
+      "37.5",
+      "40",
+      "28",
+      "38"
+    ],
+    "correct": 0,
+    "answer": "37.5",
+    "solution": "Equal distances: average = 2ab/(a + b)\n= 2 × 30 × 50/80 = 37.5 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 442,
+    "question": "The ratio of the speed of a boat to that of the current water is 35 : 8. The boat goes along with the current in 5 hours 10 minutes. What will be the time taken by the boat to come back?",
+    "options": [
+      "5 hours 15 minutes 58 seconds",
+      "9 hours 30 minutes 49 seconds",
+      "6 hours 45 minutes 10 seconds",
+      "8 hours 13 minutes 48 seconds"
+    ],
+    "correct": 3,
+    "answer": "8 hours 13 minutes 48 seconds",
+    "solution": "Downstream speed = 43k, upstream = 27k\nTime is inversely proportional to speed: 310 min × 43/27 ≈ 493.7 min\n≈ 8 hours 13.7 minutes, which matches the last option (rounded).",
+    "exam": "CPO - 29 Jun 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 443,
+    "question": "A student goes to his school by cycle. The distance from his house to school is 5 km and he covers this distance in 1 hour. While going he stops twice for 5 minutes each. Find his average speed (in km/h).",
+    "options": [
+      "5.5",
+      "6",
+      "6.5",
+      "4.5"
+    ],
+    "correct": 1,
+    "answer": "6",
+    "solution": "Riding time excludes the stops: 60 − 10 = 50 minutes\nSpeed = 5 ÷ (50/60) = 6 km/h",
+    "exam": "CPO - 29 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 444,
+    "question": "If a car runs at a speed of 60 km/h and takes 180 minutes to cover a certain distance, then what time will it take to cover the same distance at a speed of 40 km/h?",
+    "options": [
+      "4 hr 30 min",
+      "3 hr",
+      "3 hr 15 min",
+      "3 hr 45 min"
+    ],
+    "correct": 0,
+    "answer": "4 hr 30 min",
+    "solution": "Distance = 60 × 3 = 180 km\nTime = 180 ÷ 40 = 4.5 h = 4 hr 30 min",
+    "exam": "CPO - 29 Jun 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 445,
+    "question": "Aman goes to his office by car at the speed of 80 km/hr and reaches 10 minutes earlier. If he goes at the speed 30 km/hr, then he reaches 10 minutes late. What will be the speed of the car to reach on time?",
+    "options": [
+      "480/11 km/hr",
+      "240/6 km/hr",
+      "450/7 km/hr",
+      "480/13 km/hr"
+    ],
+    "correct": 0,
+    "answer": "480/11 km/hr",
+    "solution": "d/30 − d/80 = 20/60 → 5d/240 = 1/3 → d = 16 km\nAt 80 km/hr time = 12 min, so on-time = 22 min\nSpeed = 16 ÷ (22/60) = 480/11 km/hr",
+    "exam": "GD Con - 24 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 446,
+    "question": "A thief steals a car at 2:00 p.m. and drives it at 70 km per hour. The theft is discovered at 3:00 p.m. and the owner sets off in another car at 105 km an hour. At what time will the owner overtake the thief?",
+    "options": [
+      "5:00 p.m.",
+      "3:45 p.m.",
+      "3:30 p.m.",
+      "4:30 p.m."
+    ],
+    "correct": 0,
+    "answer": "5:00 p.m.",
+    "solution": "Thief's lead at 3 p.m. = 70 km\nRelative speed = 105 − 70 = 35 km/h\nTime = 70 ÷ 35 = 2 hours → 5:00 p.m.",
+    "exam": "GD Con - 24 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 447,
+    "question": "A bus left 60 minutes later than the scheduled time but in order to reach its destination 150 km away in time, it had to increase its usual speed by 5 km/hr. What is the usual speed of the bus?",
+    "options": [
+      "20 km/hr",
+      "15 km/hr",
+      "30 km/hr",
+      "25 km/hr"
+    ],
+    "correct": 3,
+    "answer": "25 km/hr",
+    "solution": "150/s − 150/(s + 5) = 1\n750 = s(s + 5) → s² + 5s − 750 = 0\ns = 25 km/hr",
+    "exam": "GD Con - 24 Feb 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 448,
+    "question": "If Raman travels with 30 percent speed of its usual speed, then he will reach 15 minutes late. What is the usual time taken by him?",
+    "options": [
+      "28 minutes",
+      "42 minutes",
+      "21 minutes",
+      "35 minutes"
+    ],
+    "correct": 3,
+    "answer": "35 minutes",
+    "solution": "Intended reading: speed is reduced by 30%, so new speed = 7/10 of usual\nTime becomes 10/7 of usual, so extra time = 3/7 of usual time\n3/7 × T = 15 → T = 35 minutes",
+    "exam": "GD Con - 24 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 449,
+    "question": "A person covers half of a certain distance at a speed of 45 km/hr. He covers 40 percent of the remaining half distance at 8 km/hr and the rest of the distance at 24 km/hr. What is his average speed for the whole journey?",
+    "options": [
+      "144/7 km/hr",
+      "128/7 km/hr",
+      "164/7 km/hr",
+      "156/7 km/hr"
+    ],
+    "correct": 0,
+    "answer": "144/7 km/hr",
+    "solution": "Let total distance = 2D\nTime = D/45 + 0.4D/8 + 0.6D/24 = D/45 + D/20 + D/40\n= (8 + 18 + 9)D/360 = 35D/360\nAverage speed = 2D ÷ (35D/360) = 720/35 = 144/7 km/hr",
+    "exam": "GD Con - 26 Feb 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 450,
+    "question": "Two trains are moving in the same direction at the speed of 34 km/hr and 86 km/hr, their lengths are 300 metres and 480 metres respectively. What will be the time taken by faster train to cross the slower train?",
+    "options": [
+      "54 seconds",
+      "48 seconds",
+      "60 seconds",
+      "36 seconds"
+    ],
+    "correct": 0,
+    "answer": "54 seconds",
+    "solution": "Relative speed = 86 − 34 = 52 km/hr = 52 × 5/18 = 130/9 m/s\nDistance = 300 + 480 = 780 m\nTime = 780 × 9/130 = 54 seconds",
+    "exam": "GD Con - 26 Feb 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 451,
+    "question": "Two trains are moving in the same direction at the speed of 40 km/hr and 90 km/hr, their lengths are 275 metres and 350 metres respectively. What will be the time taken by faster train to cross the slower train?",
+    "options": [
+      "45 seconds",
+      "36 seconds",
+      "60 seconds",
+      "54 seconds"
+    ],
+    "correct": 0,
+    "answer": "45 seconds",
+    "solution": "Relative speed = 90 − 40 = 50 km/hr = 50 × 5/18 = 125/9 m/s\nDistance = 275 + 350 = 625 m\nTime = 625 × 9/125 = 45 seconds",
+    "exam": "GD Con - 26 Feb 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 452,
+    "question": "A is three times as fast as B and B is two times as fast as C. If C completes a journey in 66 minutes, find the time taken by A for it.",
+    "options": [
+      "10 minutes",
+      "11 minutes",
+      "14 minutes",
+      "15 minutes"
+    ],
+    "correct": 1,
+    "answer": "11 minutes",
+    "solution": "Speeds A : B : C = 6 : 2 : 1\nTime is inversely proportional to speed\nA's time = 66 ÷ 6 = 11 minutes",
+    "exam": "GD Con - 26 Feb 2024 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 453,
+    "question": "Manav starts from a place A and reaches the place B in 29 hours. He travels 2/9 distance at the speed of 9 km/hr and the remaining distance at the speed of 12 km/hr. What is the distance between A and B?",
+    "options": [
+      "264 km",
+      "324 km",
+      "376 km",
+      "208 km"
+    ],
+    "correct": 1,
+    "answer": "324 km",
+    "solution": "Let distance = D\n(2D/9)/9 + (7D/9)/12 = 29\n2D/81 + 7D/108 = 29 → (8D + 21D)/324 = 29\n29D/324 = 29 → D = 324 km",
+    "exam": "GD Con - 27 Feb 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 454,
+    "question": "A bike moving at a speed of 45 km/hr covers certain distance in 4 hours. If its speed is reduced by 20 km/hr, in what time it will cover the same distance?",
+    "options": [
+      "460 minutes",
+      "432 minutes",
+      "478 minutes",
+      "446 minutes"
+    ],
+    "correct": 1,
+    "answer": "432 minutes",
+    "solution": "Distance = 45 × 4 = 180 km\nNew speed = 45 − 20 = 25 km/hr\nTime = 180 ÷ 25 = 7.2 hours = 432 minutes",
+    "exam": "GD Con - 27 Feb 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 455,
+    "question": "One third part of a certain journey is covered at the speed of 22 km/hr, one fourth part at the speed of 33 km/hr and the rest part at the speed of 55 km/hr. What will be the average speed for the whole journey?",
+    "options": [
+      "36 km/hr",
+      "39 km/hr",
+      "33 km/hr",
+      "27 km/hr"
+    ],
+    "correct": 2,
+    "answer": "33 km/hr",
+    "solution": "Rest part = 1 − 1/3 − 1/4 = 5/12\nTake total distance = 132 km: parts are 44, 33, 55 km\nTimes = 44/22 + 33/33 + 55/55 = 2 + 1 + 1 = 4 hours\nAverage speed = 132 ÷ 4 = 33 km/hr",
+    "exam": "GD Con - 27 Feb 2024 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 456,
+    "question": "A thief saw a policeman from a distance of 300 m and started running. At the same time, the policeman started chasing the thief. If the speed of the thief is 12 km/h and that of the policeman 15 km/h, then the distance (in km) covered by the policeman to catch the thief is:",
+    "options": [
+      "2.0",
+      "2.5",
+      "1.5",
+      "1.0"
+    ],
+    "correct": 2,
+    "answer": "1.5",
+    "solution": "Relative speed = 15 − 12 = 3 km/h\nTime to close 0.3 km = 0.3 ÷ 3 = 0.1 h\nPoliceman's distance = 15 × 0.1 = 1.5 km",
+    "exam": "MTS - 11 Nov 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 457,
+    "question": "I walk at a speed of 10 km/h and reach my destination in 2 hrs. If I increase my speed by 2 km/h, how early would I reach my destination?",
+    "options": [
+      "50 min",
+      "40 min",
+      "20 min",
+      "100 min"
+    ],
+    "correct": 2,
+    "answer": "20 min",
+    "solution": "Distance = 10 × 2 = 20 km\nNew time = 20 ÷ 12 h = 100 min\nEarlier by 120 − 100 = 20 min",
+    "exam": "MTS - 11 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 458,
+    "question": "Rahul and Rohit start running on a circular track (of length 360 m) from the same point simultaneously with a speed of 3 m/s and 4 m/s. After how much time from the start, they will meet again at the starting point?",
+    "options": [
+      "12 minutes",
+      "2 minutes",
+      "6 minutes",
+      "3 minutes"
+    ],
+    "correct": 2,
+    "answer": "6 minutes",
+    "solution": "Rahul's lap time = 360 ÷ 3 = 120 s\nRohit's lap time = 360 ÷ 4 = 90 s\nThey meet at the start after LCM(120, 90) = 360 s = 6 minutes",
+    "exam": "MTS - 11 Nov 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 459,
+    "question": "The speeds of three trains are in the ratio 5 : 3 : 7. What is the ratio of the time taken by them to travel the same distance?",
+    "options": [
+      "1/8 : 1/5 : 1/9",
+      "1/4 : 1/2 : 1/7",
+      "1/6 : 1/5 : 1/3",
+      "1/5 : 1/3 : 1/7"
+    ],
+    "correct": 3,
+    "answer": "1/5 : 1/3 : 1/7",
+    "solution": "For a fixed distance, time ∝ 1/speed\nTime ratio = 1/5 : 1/3 : 1/7",
+    "exam": "MTS - 11 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 460,
+    "question": "Two trains start at the same time from two stations and travel towards each other with speeds of 72 km/h and 84 km/h, respectively. When they cross each other, it is found that one train has covered 108 km more than the other. What is the distance (in km) between the two stations, and after how many hours will they meet, respectively?",
+    "options": [
+      "1440; 10",
+      "1244; 8",
+      "1404; 9",
+      "1084; 7"
+    ],
+    "correct": 2,
+    "answer": "1404; 9",
+    "solution": "Each hour the faster train gains 84 − 72 = 12 km.\nTime to gain 108 km = 108 ÷ 12 = 9 hours.\nDistance = (72 + 84) × 9 = 156 × 9 = 1404 km.",
+    "exam": "MTS - 11 Nov 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 461,
+    "question": "A man travels a certain distance at 10 km/h and returns to the starting point at 8 km/h. The total time taken by him for the entire journey is one and a half hours. The total distance (in km) covered by him is:",
+    "options": [
+      "14 2/5",
+      "12 2/3",
+      "11 1/3",
+      "13 1/3"
+    ],
+    "correct": 3,
+    "answer": "13 1/3",
+    "solution": "Let one-way distance be d. d/10 + d/8 = 3/2.\n9d/40 = 3/2 → d = 20/3 km.\nTotal distance = 2d = 40/3 = 13 1/3 km.",
+    "exam": "MTS - 11 Nov 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 462,
+    "question": "I walk at a speed of 10 km/h and reach the destination in 2 hours. If I increase my speed by 5 km/h, how early would I reach my destination?",
+    "options": [
+      "40 min",
+      "20 min",
+      "30 min",
+      "50 min"
+    ],
+    "correct": 0,
+    "answer": "40 min",
+    "solution": "Distance = 10 × 2 = 20 km.\nNew time = 20 ÷ 15 = 4/3 h = 80 min.\nEarlier by 120 − 80 = 40 min.",
+    "exam": "MTS - 12 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 463,
+    "question": "A vehicle moves at 65 km/h for 4 hours before slowing down to 52 km/h for the next 2.5 hours. Calculate the average speed.",
+    "options": [
+      "58.5 km/h",
+      "60 km/h",
+      "55 km/h",
+      "61.25 km/h"
+    ],
+    "correct": 1,
+    "answer": "60 km/h",
+    "solution": "Distance = 65 × 4 + 52 × 2.5 = 260 + 130 = 390 km.\nTime = 6.5 h.\nAverage speed = 390 ÷ 6.5 = 60 km/h.",
+    "exam": "MTS - 12 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 464,
+    "question": "A man rows downstream 27 km and upstream 18 km, taking one hour each time. What is the speed of the current?",
+    "options": [
+      "6 km/h",
+      "1.5 km/h",
+      "4.5 km/h",
+      "9 km/h"
+    ],
+    "correct": 2,
+    "answer": "4.5 km/h",
+    "solution": "Downstream speed = 27 km/h; upstream speed = 18 km/h.\nSpeed of current = (27 − 18) ÷ 2 = 4.5 km/h.",
+    "exam": "MTS - 12 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 465,
+    "question": "A man covers a total distance of 100 km on bicycle. For the first 2 h, the speed was 20 km/h and for the rest of the journey, it came down to 10 km/h. The average speed will be:",
+    "options": [
+      "13 km/h",
+      "20 km/h",
+      "15 1/8 km/h",
+      "12 1/2 km/h"
+    ],
+    "correct": 3,
+    "answer": "12 1/2 km/h",
+    "solution": "First 2 h cover 40 km; remaining 60 km at 10 km/h take 6 h.\nTotal time = 8 h.\nAverage speed = 100 ÷ 8 = 12 1/2 km/h.",
+    "exam": "MTS - 12 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 466,
+    "question": "A starts from X at 9:00 A.M. and reaches Y at 1:00 P.M., on the same day, B also starts from Y at 9:00 A.M. and reaches X at 3:00 P.M. on the same day, following the same route as A. At what time do the two meet?",
+    "options": [
+      "10:00 A.M.",
+      "11:24 A.M.",
+      "11:12 A.M.",
+      "11:30 A.M."
+    ],
+    "correct": 1,
+    "answer": "11:24 A.M.",
+    "solution": "A takes 4 h and B takes 6 h. Let the distance be 12 units: A's speed 3, B's speed 2.\nTime to meet = 12 ÷ (3 + 2) = 2.4 h = 2 h 24 min.\nThey meet at 9:00 + 2:24 = 11:24 A.M.",
+    "exam": "MTS - 12 Nov 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 467,
+    "question": "Two trains start at the same time from two stations and proceed towards each other at speeds of 120 km/hr and 80 km/hr, respectively. When they meet, it is found that one train has travelled 60 km more than the other. What is the distance (in km) between the two stations?",
+    "options": [
+      "268",
+      "387",
+      "300",
+      "452"
+    ],
+    "correct": 2,
+    "answer": "300",
+    "solution": "The faster train gains 120 − 80 = 40 km each hour.\nTime to gain 60 km = 1.5 h.\nDistance = (120 + 80) × 1.5 = 300 km.",
+    "exam": "MTS - 12 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 468,
+    "question": "A policeman travelling at a speed of 120 km/h chases a thief 5000 m away from him, and travelling at a speed of 100 km/h. What is the time taken by the policeman to catch the thief?",
+    "options": [
+      "13.5 min",
+      "10 min",
+      "15 min",
+      "20 min"
+    ],
+    "correct": 2,
+    "answer": "15 min",
+    "solution": "Relative speed = 120 − 100 = 20 km/h.\nTime = 5 km ÷ 20 km/h = 1/4 h = 15 min.",
+    "exam": "MTS - 12 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 469,
+    "question": "A 250-metre-long train running at a speed of 100 km/h crosses another train coming from the opposite direction at a speed of 62 km/h in 10 seconds. What is the length of the second train?",
+    "options": [
+      "230 metres",
+      "200 metres",
+      "240 metres",
+      "270 metres"
+    ],
+    "correct": 1,
+    "answer": "200 metres",
+    "solution": "Relative speed = 100 + 62 = 162 km/h = 45 m/s.\nDistance covered in 10 s = 450 m = sum of lengths.\nSecond train = 450 − 250 = 200 m.",
+    "exam": "MTS - 13 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 470,
+    "question": "Two trains of lengths 310 m and 340 m, respectively, are 285 m apart. They start moving towards each other on parallel tracks, at the speeds of 151 km/h and 155 km/h, respectively. In how much time will the trains cross each other completely?",
+    "options": [
+      "13 s",
+      "10 s",
+      "11 s",
+      "12 s"
+    ],
+    "correct": 2,
+    "answer": "11 s",
+    "solution": "Distance to cover = 310 + 340 + 285 = 935 m.\nRelative speed = 151 + 155 = 306 km/h = 85 m/s.\nTime = 935 ÷ 85 = 11 s.",
+    "exam": "MTS - 13 Nov 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 471,
+    "question": "Two trains start at the same time from Agra and Meerut and proceed towards each other at speeds of 16 km/h and 32 km/h, respectively. When they meet, it is found that one train has travelled 64 km more than the other. The distance between the two stations is:",
+    "options": [
+      "208km",
+      "192km",
+      "176km",
+      "156km"
+    ],
+    "correct": 1,
+    "answer": "192km",
+    "solution": "The faster train gains 32 − 16 = 16 km per hour.\nTime to gain 64 km = 4 h.\nDistance = (16 + 32) × 4 = 192 km.",
+    "exam": "MTS - 13 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 472,
+    "question": "A thief Rohan is spotted by a policeman Ramesh from a distance of 250 m. When they see each other, they start running. How much distance is covered by Rohan, who is running at the speed of 20 km/h, before being caught by Ramesh, who is running at the speed of 25 km/h?",
+    "options": [
+      "1 km",
+      "2 km",
+      "4 km",
+      "3 km"
+    ],
+    "correct": 0,
+    "answer": "1 km",
+    "solution": "Relative speed = 25 − 20 = 5 km/h.\nTime to close 0.25 km = 0.25 ÷ 5 = 0.05 h.\nRohan's distance = 20 × 0.05 = 1 km.",
+    "exam": "MTS - 13 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 473,
+    "question": "A man covers 30 km by car at a speed of 60 km/h and another 20 km by cycle. His whole journey is completed in 3 hours. What is the speed (in km/h) of the cycle?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "10"
+    ],
+    "correct": 1,
+    "answer": "8",
+    "solution": "Time by car = 30 ÷ 60 = 0.5 h\nTime by cycle = 3 − 0.5 = 2.5 h\nCycle speed = 20 ÷ 2.5 = 8 km/h",
+    "exam": "MTS - 13 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 474,
+    "question": "A person can complete a journey in 21 hours. He covers the first one-third of the journey at the speed of 40 km/h and the remaining distance at the speed of 60 km/h. What is the total distance of his journey?",
+    "options": [
+      "1080 km",
+      "1140 km",
+      "360 km",
+      "720 km"
+    ],
+    "correct": 0,
+    "answer": "1080 km",
+    "solution": "Let distance = D\n(D/3)/40 + (2D/3)/60 = 21\nD/120 + D/90 = 21 → 7D/360 = 21\nD = 1080 km",
+    "exam": "MTS - 13 Nov 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 475,
+    "question": "If two trains 200 m and 150 m long are running on parallel rails at the rate of 50 km/h and 30 km/h, respectively, find the relative speed if they are running in the same direction.",
+    "options": [
+      "25/9 m/sec",
+      "58/18 m/sec",
+      "25/18 m/sec",
+      "50/9 m/sec"
+    ],
+    "correct": 3,
+    "answer": "50/9 m/sec",
+    "solution": "Same direction: relative speed = 50 − 30 = 20 km/h\n20 × 5/18 = 50/9 m/sec",
+    "exam": "MTS - 14 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 476,
+    "question": "A bicycle goes 11 metres in 9 seconds. Find its speed in km/h.",
+    "options": [
+      "4 2/5",
+      "4 1/5",
+      "3 2/5",
+      "3 3/5"
+    ],
+    "correct": 0,
+    "answer": "4 2/5",
+    "solution": "Speed = 11/9 m/s\nIn km/h: 11/9 × 18/5 = 22/5 = 4 2/5 km/h",
+    "exam": "MTS - 14 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 477,
+    "question": "Rakesh travels the first 320 km by train at a speed of 80 km/hr and the next 250 km by bus at 50 km/hr. Ignoring the buffer time between different modes of travel, the average speed (in km/hr) for his tour was:",
+    "options": [
+      "63 1/3",
+      "69",
+      "60 1/4",
+      "61 1/2"
+    ],
+    "correct": 0,
+    "answer": "63 1/3",
+    "solution": "Time by train = 320 ÷ 80 = 4 h; by bus = 250 ÷ 50 = 5 h\nAverage speed = 570 ÷ 9 = 63 1/3 km/hr",
+    "exam": "MTS - 14 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 478,
+    "question": "A boat can travel at a speed of 13 km/h in still water. If the speed of the stream is 4 km/h, find the time taken by the boat to go 68 km downstream.",
+    "options": [
+      "3 hours",
+      "5 hours",
+      "6 hours",
+      "4 hours"
+    ],
+    "correct": 3,
+    "answer": "4 hours",
+    "solution": "Downstream speed = 13 + 4 = 17 km/h\nTime = 68 ÷ 17 = 4 hours",
+    "exam": "MTS - 14 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 479,
+    "question": "Two trains of lengths 110 m and 100 m are running towards each other on parallel lines at the speed of 50 km/h and 58 km/h, respectively. How long will they take to cross each other after they meet?",
+    "options": [
+      "7 seconds",
+      "5 seconds",
+      "4 seconds",
+      "6 seconds"
+    ],
+    "correct": 0,
+    "answer": "7 seconds",
+    "solution": "Relative speed = 50 + 58 = 108 km/h = 30 m/s\nDistance = 110 + 100 = 210 m\nTime = 210 ÷ 30 = 7 seconds",
+    "exam": "MTS - 14 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 480,
+    "question": "A train increases its regular speed by 12.5% and reaches its destination 20 minutes earlier. What is the actual time taken by the train on the journey?",
+    "options": [
+      "150 min",
+      "180 min",
+      "120 min",
+      "110 min"
+    ],
+    "correct": 1,
+    "answer": "180 min",
+    "solution": "Speed becomes 9/8 times, so time becomes 8/9 of usual\nTime saved = 1/9 of usual time = 20 min\nUsual time = 180 min",
+    "exam": "MTS - 14 Nov 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 481,
+    "question": "Two trains of lengths 125 m and 175 m respectively are running in the same direction at 40 km/h and 22 km/h respectively. How much time will they take to pass each other completely?",
+    "options": [
+      "50 sec",
+      "12 4/5 sec",
+      "55 sec",
+      "1 min"
+    ],
+    "correct": 3,
+    "answer": "1 min",
+    "solution": "Relative speed = 40 − 22 = 18 km/h = 5 m/s\nDistance = 125 + 175 = 300 m\nTime = 300 ÷ 5 = 60 s = 1 min",
+    "exam": "MTS - 14 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 482,
+    "question": "A boat can travel at a speed of 28 km/h in still water. If the speed of the stream is 4 km/h, what is the average speed (in km/h) of the boat if it travels 192 km downstream, stops there for one hour and then returns to the starting point?",
+    "options": [
+      "25.6",
+      "28.5",
+      "24.8",
+      "36.5"
+    ],
+    "correct": 0,
+    "answer": "25.6",
+    "solution": "Downstream: 192 ÷ 32 = 6 h; upstream: 192 ÷ 24 = 8 h\nTotal time with 1 h stop = 15 h\nAverage speed = 384 ÷ 15 = 25.6 km/h",
+    "exam": "MTS - 14 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 483,
+    "question": "A policeman sees a thief at a distance of 100 m and starts chasing him at a speed of 6 m/s while the thief runs at a speed of 5 m/s. What is the distance (in m) covered by the thief when he is caught?",
+    "options": [
+      "600",
+      "400",
+      "300",
+      "500"
+    ],
+    "correct": 3,
+    "answer": "500",
+    "solution": "Relative speed = 6 − 5 = 1 m/s\nTime to catch = 100 ÷ 1 = 100 s\nThief's distance = 5 × 100 = 500 m",
+    "exam": "MTS - 14 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 484,
+    "question": "Two stations A and B are 1800 km apart. A train starts from A towards B at 7 A.M. at a speed of 100 km/h. Another train starts from B towards A at 8 A.M. on the same day at a speed of 325 km/h. At what time will they cross each other?",
+    "options": [
+      "3 P.M.",
+      "12 P.M.",
+      "11 A.M.",
+      "9 A.M."
+    ],
+    "correct": 1,
+    "answer": "12 P.M.",
+    "solution": "By 8 A.M. the first train covers 100 km; 1700 km remain\nRelative speed = 100 + 325 = 425 km/h\nTime = 1700 ÷ 425 = 4 h → 12 P.M.",
+    "exam": "MTS - 14 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 485,
+    "question": "Two trains are running in opposite directions at the same speed. The length of each train is 180 m. If they cross each other in 12 seconds, what is the speed of each train (in km/h)?",
+    "options": [
+      "36",
+      "54",
+      "63",
+      "45"
+    ],
+    "correct": 1,
+    "answer": "54",
+    "solution": "Total distance = 180 + 180 = 360 m\nRelative speed = 360 ÷ 12 = 30 m/s = 2v\nv = 15 m/s = 15 × 18/5 = 54 km/h",
+    "exam": "MTS - 14 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 486,
+    "question": "A thief steals a bike at 12.40 p.m. and drives it at 45 km/h. The theft is discovered at 1 p.m. and the owner sets off in a car at 65 km/h in the direction the thief was heading. The time at which the owner can catch the thief is:",
+    "options": [
+      "1:45 p.m.",
+      "2:00 p.m.",
+      "2:10 p.m.",
+      "1:30 p.m."
+    ],
+    "correct": 0,
+    "answer": "1:45 p.m.",
+    "solution": "Head start = 20 min at 45 km/h = 15 km\nRelative speed = 65 − 45 = 20 km/h\nTime to catch = 15 ÷ 20 = 3/4 h = 45 min\nCaught at 1:45 p.m.",
+    "exam": "MTS - 14 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 487,
+    "question": "A person sees another person snatching a chain from a lady, at a distance of 300 metres. He starts running and catches the thief by running at 10 km/h after running a total distance of 1.5 km. The speed at which the thief was running was:",
+    "options": [
+      "8 km/h",
+      "9.5 km/h",
+      "9 km/h",
+      "8.5 km/h"
+    ],
+    "correct": 0,
+    "answer": "8 km/h",
+    "solution": "Time taken = 1.5 ÷ 10 = 0.15 h\nThief covered 1.5 − 0.3 = 1.2 km in the same time\nThief's speed = 1.2 ÷ 0.15 = 8 km/h",
+    "exam": "MTS - 15 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 488,
+    "question": "A runner runs a 300 metres race in 36 seconds. The runner's speed in km/h is:",
+    "options": [
+      "24",
+      "48",
+      "30",
+      "36"
+    ],
+    "correct": 2,
+    "answer": "30",
+    "solution": "Speed = 300 ÷ 36 = 25/3 m/s\nIn km/h = 25/3 × 18/5 = 30 km/h",
+    "exam": "MTS - 15 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 489,
+    "question": "Three students of class VII participated in a race during a school sports day. In a 1 km race, A wins the race with B by 100 m, and in a 300 m race, B beats C by 50 m. Then in the race of 1 km, with what margin will A beat C?",
+    "options": [
+      "700 m",
+      "250 m",
+      "150 m",
+      "750 m"
+    ],
+    "correct": 1,
+    "answer": "250 m",
+    "solution": "When A runs 1000 m, B runs 900 m\nWhen B runs 300 m, C runs 250 m, so when B runs 900 m, C runs 750 m\nA beats C by 1000 − 750 = 250 m",
+    "exam": "MTS - 15 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 490,
+    "question": "A thief running at 11 1/2 km/h is chased by a policeman at a speed of 13 1/2 km/h. If the thief is ahead by 900 m, how much time will the policeman take to catch the thief after starting the chase?",
+    "options": [
+      "22 min 30 sec",
+      "4 min 30 sec",
+      "18 min",
+      "27 min"
+    ],
+    "correct": 3,
+    "answer": "27 min",
+    "solution": "Relative speed = 13.5 − 11.5 = 2 km/h\nTime = 0.9 ÷ 2 = 0.45 h\n0.45 × 60 = 27 min",
+    "exam": "MTS - 15 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 491,
+    "question": "A thief is spotted by a policeman at a distance of 300 m. The policeman chases the thief at a speed of 10 km/h and the thief is running at a speed of 11 km/h. Then the distance between them after 12 minutes is:",
+    "options": [
+      "200 m",
+      "500 m",
+      "250 m",
+      "100 m"
+    ],
+    "correct": 1,
+    "answer": "500 m",
+    "solution": "The thief is faster, so the gap grows at 11 − 10 = 1 km/h\nIn 12 min (1/5 h) the gap grows by 1/5 km = 200 m\nDistance = 300 + 200 = 500 m",
+    "exam": "MTS - 15 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 492,
+    "question": "Two trains 280 metres and 260 metres long, respectively, are running towards each other on parallel lines, one at the speed of 58 km/hr and another at the speed of 50 km/hr. How much time (in seconds) will they take to cross each other?",
+    "options": [
+      "15",
+      "18",
+      "17",
+      "12"
+    ],
+    "correct": 1,
+    "answer": "18",
+    "solution": "Total length = 280 + 260 = 540 m\nRelative speed = 58 + 50 = 108 km/h = 30 m/s\nTime = 540 ÷ 30 = 18 s",
+    "exam": "MTS - 15 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 493,
+    "question": "A man on a tour of 400 km travels the first 120 km at 80 km/h and the next 150 km at 75 km/h. If he must spend less than 5 hours in the tour, what is the minimum speed at which he has to travel for the remaining distance?",
+    "options": [
+      "88.56 km/h",
+      "84.72 km/h",
+      "86.66 km/h",
+      "90.21 km/h"
+    ],
+    "correct": 2,
+    "answer": "86.66 km/h",
+    "solution": "Time so far = 120/80 + 150/75 = 1.5 + 2 = 3.5 h\nRemaining distance = 400 − 270 = 130 km in less than 1.5 h\nSpeed must exceed 130 ÷ 1.5 ≈ 86.66 km/h",
+    "exam": "MTS - 16 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 494,
+    "question": "Ajit walks around a circular field at the speed of two rounds per hour, while Mohit runs around it at the speed of 10 rounds per hour. They start in the same direction from the same point at 6.30 a.m. Find the time at which they cross each other.",
+    "options": [
+      "06 : 40 : 00",
+      "06 : 37 : 50",
+      "06 : 37 : 30",
+      "06 : 37 : 20"
+    ],
+    "correct": 2,
+    "answer": "06 : 37 : 30",
+    "solution": "Relative speed = 10 − 2 = 8 rounds per hour\nMohit gains one full round in 1/8 h = 7.5 min\nThey cross at 6:37:30",
+    "exam": "MTS - 16 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 495,
+    "question": "A and B are running in the same direction at the speeds of 9 km/h and 3 km/h, respectively, on a circular track of length 27 km. They will meet again after:",
+    "options": [
+      "4 hours",
+      "3.5 hours",
+      "4.5 hours",
+      "3 hours"
+    ],
+    "correct": 2,
+    "answer": "4.5 hours",
+    "solution": "Relative speed = 9 − 3 = 6 km/h\nA must gain one full lap of 27 km\nTime = 27 ÷ 6 = 4.5 hours",
+    "exam": "MTS - 16 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 496,
+    "question": "A car driver covers a total distance of 120 km. He covers the first 80 km at a uniform speed of 50 km/h and the next 40 km at a uniform speed of 40 km/h. The average speed of the car is:",
+    "options": [
+      "46 3/13 km/h",
+      "46 1/13 km/h",
+      "46 2/13 km/h",
+      "46 5/13 km/h"
+    ],
+    "correct": 2,
+    "answer": "46 2/13 km/h",
+    "solution": "Time = 80/50 + 40/40 = 1.6 + 1 = 2.6 h\nAverage speed = 120 ÷ 2.6 = 600/13\n= 46 2/13 km/h",
+    "exam": "MTS - 16 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 497,
+    "question": "A thief is fleeing on a straight road in a jeep driving at a speed of 9 m/s. He is being pursued by a police officer riding a motorbike at a speed of 10 m/s. How long would it take the police officer to catch the thief if the distance between the jeep and the motorbike at that instant is 100 m?",
+    "options": [
+      "95 s",
+      "98 s",
+      "100 s",
+      "102 s"
+    ],
+    "correct": 2,
+    "answer": "100 s",
+    "solution": "Relative speed = 10 − 9 = 1 m/s\nTime = 100 ÷ 1 = 100 s",
+    "exam": "MTS - 16 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 498,
+    "question": "A train travels at a speed of 120 km/h. How many metres will it travel in 60 minutes?",
+    "options": [
+      "140000",
+      "120000",
+      "145000",
+      "135000"
+    ],
+    "correct": 1,
+    "answer": "120000",
+    "solution": "60 minutes = 1 hour, so distance = 120 km\n120 km = 120 × 1000 = 120000 m",
+    "exam": "MTS - 16 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 499,
+    "question": "Rajneesh drove his car at a speed of 99 km/h for 2 hours and then he took a rest for one hour. Then, he further drove for 3 hours at a speed of 60 km/h. What was Rajneesh's average speed (in km/h) during his entire journey?",
+    "options": [
+      "69",
+      "65",
+      "67",
+      "63"
+    ],
+    "correct": 3,
+    "answer": "63",
+    "solution": "Distance = 99 × 2 + 60 × 3 = 198 + 180 = 378 km\nTotal time including rest = 2 + 1 + 3 = 6 h\nAverage speed = 378 ÷ 6 = 63 km/h",
+    "exam": "MTS - 16 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 500,
+    "question": "A man's average driving speed for 9 hours is 88 km/hr. During the first five hours of his journey, he drove at 74 km/hr, and last two hours he drove at 82 km/hr. What was his average speed (in km/hr) for the sixth and the seventh hour?",
+    "options": [
+      "120",
+      "101",
+      "92",
+      "129"
+    ],
+    "correct": 3,
+    "answer": "129",
+    "solution": "Total distance = 9 × 88 = 792 km\nFirst 5 h = 370 km, last 2 h = 164 km\n6th and 7th hours = 792 − 534 = 258 km\nAverage speed = 258 ÷ 2 = 129 km/hr",
+    "exam": "MTS - 17 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 501,
+    "question": "A policeman saw a thief at a distance of 800 m. When the policeman started chasing the thief, the thief started running. If the ratio of the speeds of the policeman to the thief is 3 : 2, then the distance travelled by the policeman to catch the thief is:",
+    "options": [
+      "2.4 km",
+      "2 km",
+      "3.2 km",
+      "1.6 km"
+    ],
+    "correct": 0,
+    "answer": "2.4 km",
+    "solution": "Let speeds be 3x and 2x; gap closes at x\nIn the same time the policeman covers 3 times the gap\nDistance = 3 × 800 = 2400 m = 2.4 km",
+    "exam": "MTS - 17 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 502,
+    "question": "It takes 15 seconds for a 375 m long train to pass a pole. How long will it take to pass a 975 m long platform?",
+    "options": [
+      "60 seconds",
+      "90 seconds",
+      "54 seconds",
+      "72 seconds"
+    ],
+    "correct": 2,
+    "answer": "54 seconds",
+    "solution": "Speed = 375 ÷ 15 = 25 m/s\nDistance to pass platform = 375 + 975 = 1350 m\nTime = 1350 ÷ 25 = 54 s",
+    "exam": "MTS - 17 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 503,
+    "question": "A thief steals a bike at 10:30 am and drives it at 50 km/hr. The theft is discovered after half an hour, and the bike owner starts to chase him on another bike at 60 km/hr. The time at which the thief is caught is:",
+    "options": [
+      "12:30 pm",
+      "1:00 pm",
+      "2:30 pm",
+      "1:30 pm"
+    ],
+    "correct": 3,
+    "answer": "1:30 pm",
+    "solution": "Head start in 30 min = 50 × 0.5 = 25 km (chase starts at 11:00 am)\nRelative speed = 60 − 50 = 10 km/hr\nTime to catch = 25 ÷ 10 = 2.5 h\nCaught at 11:00 am + 2.5 h = 1:30 pm",
+    "exam": "MTS - 17 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 504,
+    "question": "A thief is noticed by a policeman from a distance of 450 m. The thief starts running and the policeman chases him. The thief and the policeman run at the rate of 10 1/2 km/h and 12 1/2 km/h, respectively. What will be the distance between them after 3 minutes?",
+    "options": [
+      "200 m",
+      "100 m",
+      "350 m",
+      "150 m"
+    ],
+    "correct": 2,
+    "answer": "350 m",
+    "solution": "Relative speed = 12.5 − 10.5 = 2 km/h = 2000/60 m per minute\nGap closed in 3 min = 100 m\nDistance left = 450 − 100 = 350 m",
+    "exam": "MTS - 17 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 505,
+    "question": "A thief is noticed by a policeman from a distance of 150 m. The thief starts running, and the policeman chases him. The thief and the policeman run at the rate of 8 m/s and 10 m/s, respectively. Find the distance travelled by the thief before being caught.",
+    "options": [
+      "600 m",
+      "700 m",
+      "500 m",
+      "550 m"
+    ],
+    "correct": 0,
+    "answer": "600 m",
+    "solution": "Relative speed = 10 − 8 = 2 m/s\nTime to catch = 150 ÷ 2 = 75 s\nThief's distance = 8 × 75 = 600 m",
+    "exam": "MTS - 17 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 506,
+    "question": "A thief is spotted by a policeman from a distance of 400 metres. When the policeman starts to chase, the thief also starts running. If the speed of the thief is 18 km/h and that of the policeman 20 km/h, then how far would the thief have run before he is overtaken?",
+    "options": [
+      "2.5 km",
+      "9 km",
+      "1.8 km",
+      "3.6 km"
+    ],
+    "correct": 3,
+    "answer": "3.6 km",
+    "solution": "Relative speed = 20 − 18 = 2 km/h\nTime = 0.4 ÷ 2 = 0.2 h\nThief's distance = 18 × 0.2 = 3.6 km",
+    "exam": "MTS - 18 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 507,
+    "question": "Two bicycle riders started at speeds of 7 m/sec and 8 m/sec on a circular path in opposite directions from the same point. If the circumference of the circle is 300 m, then in what time will they first meet?",
+    "options": [
+      "12 sec",
+      "30 sec",
+      "20 sec",
+      "24 sec"
+    ],
+    "correct": 2,
+    "answer": "20 sec",
+    "solution": "Opposite directions, so relative speed = 7 + 8 = 15 m/s\nTime to first meet = 300 ÷ 15 = 20 s",
+    "exam": "MTS - 18 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 508,
+    "question": "A and B start running simultaneously, around a circular track of 1200 m, in the same direction, at a speed of 8 m/s and 12 m/s, respectively. A and B will meet at the starting point for the first time after:",
+    "options": [
+      "300 s",
+      "150 s",
+      "100 s",
+      "80 s"
+    ],
+    "correct": 0,
+    "answer": "300 s",
+    "solution": "A's lap time = 1200 ÷ 8 = 150 s\nB's lap time = 1200 ÷ 12 = 100 s\nFirst meeting at start = LCM(150, 100) = 300 s",
+    "exam": "MTS - 18 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 509,
+    "question": "A thief is running away on a straight road on a bike moving at the speed of 28 m/s. A policeman chases him in a car moving at the speed of 30 m/s. If the instantaneous separation of the bike from the car is 400 m, how long will it take for the policeman to catch the thief?",
+    "options": [
+      "200 seconds",
+      "100 seconds",
+      "300 seconds",
+      "150 seconds"
+    ],
+    "correct": 0,
+    "answer": "200 seconds",
+    "solution": "Relative speed = 30 − 28 = 2 m/s\nTime = 400 ÷ 2 = 200 s",
+    "exam": "MTS - 18 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 510,
+    "question": "How many seconds will a boy take to run one complete round around a square field of side 38 metres, if he runs at a speed of 6 km/h?",
+    "options": [
+      "61.2",
+      "50.1",
+      "91.2",
+      "71.2"
+    ],
+    "correct": 2,
+    "answer": "91.2",
+    "solution": "Perimeter = 4 × 38 = 152 m\n6 km/h = 6 × 5/18 = 5/3 m/s\nTime = 152 ÷ 5/3 = 91.2 s",
+    "exam": "MTS - 18 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 511,
+    "question": "A person walks along a rectangular field, whose dimensions are 6 km long and 3 km wide. For the first 1 hour, he walks at a speed of 2 km/hr. After 1 hour, he increases his speed to 4 km/hr. Next 1 hour, his speed is decreased to 2 km/hr. For the next 1 hour, he increases his speed to 4 km/hr. Find his average speed (in km/hr).",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "Distance = 2 + 4 + 2 + 4 = 12 km (the full perimeter 2 × (6 + 3) = 18 km is not needed)\nTime = 4 hours\nAverage speed = 12 ÷ 4 = 3 km/hr",
+    "exam": "MTS - 18 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 512,
+    "question": "Ravi goes to college from his village at the speed of 5 km/h and returns at the speed of 4 km/h. If he takes 9 hours in all, find the distance (in km) between the village and the college.",
+    "options": [
+      "18",
+      "20",
+      "9",
+      "40"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "Let distance = d km.\nd/5 + d/4 = 9 → 9d/20 = 9\nd = 20 km",
+    "exam": "MTS - 1 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 513,
+    "question": "Two trains running towards each other on parallel tracks, at speeds of 45 km/hr and 51 km/hr, take 21 seconds to cross each other. If the length of one train is 290 m, then the length (in m) of the other train is:",
+    "options": [
+      "250",
+      "230",
+      "290",
+      "270"
+    ],
+    "correct": 3,
+    "answer": "270",
+    "solution": "Relative speed = 45 + 51 = 96 km/h = 96 × 5/18 = 80/3 m/s\nTotal length = 80/3 × 21 = 560 m\nOther train = 560 − 290 = 270 m",
+    "exam": "MTS - 1 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 514,
+    "question": "A 725 m long train passes through a 235 m long tunnel in 48 sec. Find the speed of the train.",
+    "options": [
+      "82 km/h",
+      "54 km/h",
+      "66 km/h",
+      "72 km/h"
+    ],
+    "correct": 3,
+    "answer": "72 km/h",
+    "solution": "Distance = 725 + 235 = 960 m\nSpeed = 960 ÷ 48 = 20 m/s\n20 × 18/5 = 72 km/h",
+    "exam": "MTS - 1 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 515,
+    "question": "A train travelling at a speed of 60 km/h leaves station A at 7:00 a.m. and another train travelling at a speed of 84 km/h starts from station A at 9:30 a.m. in the same direction on a parallel track. At what distance (in km) from station A and after how many hours of travel of the second train will they be together? Express your answer in the same order.",
+    "options": [
+      "375, 6.25",
+      "693, 8.25",
+      "525, 6.25",
+      "495, 8.25"
+    ],
+    "correct": 2,
+    "answer": "525, 6.25",
+    "solution": "Head start of first train = 60 × 2.5 = 150 km\nRelative speed = 84 − 60 = 24 km/h\nTime = 150 ÷ 24 = 6.25 hours\nDistance = 84 × 6.25 = 525 km",
+    "exam": "MTS - 1 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 516,
+    "question": "A boat can travel at a speed of 42 km/hr in still water. If the speed of the stream is 3 km/hr, how much time (in hours and minutes) will be taken by the boat to go 157.5 km downstream, and then 78 km upstream?",
+    "options": [
+      "6 h 20 min",
+      "7 h 25 min",
+      "4 h 45 min",
+      "5 h 30 min"
+    ],
+    "correct": 3,
+    "answer": "5 h 30 min",
+    "solution": "Downstream speed = 45 km/h → 157.5 ÷ 45 = 3.5 h\nUpstream speed = 39 km/h → 78 ÷ 39 = 2 h\nTotal = 5.5 h = 5 h 30 min",
+    "exam": "MTS - 21 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 517,
+    "question": "One train is moving at twice the speed of a second train. The lengths of the trains are equal. The ratio of the time taken by these trains to cross each other when moving in the same direction and in opposite directions, respectively, is:",
+    "options": [
+      "3:2",
+      "3:1",
+      "1:3",
+      "2:3"
+    ],
+    "correct": 1,
+    "answer": "3:1",
+    "solution": "Speeds 2v and v; distance is the same both ways\nSame direction relative speed = v; opposite = 3v\nTime ratio = 1/v : 1/(3v) = 3 : 1",
+    "exam": "MTS - 21 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 518,
+    "question": "Raghav covers a distance of 45 km in 1 hour 40 minutes. Assuming he maintains a constant speed throughout his journey, what is Raghav's speed (in m/s)?",
+    "options": [
+      "6",
+      "7.2",
+      "7.5",
+      "9"
+    ],
+    "correct": 2,
+    "answer": "7.5",
+    "solution": "Distance = 45000 m\nTime = 100 min = 6000 s\nSpeed = 45000 ÷ 6000 = 7.5 m/s",
+    "exam": "MTS - 21 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 519,
+    "question": "Distance between A and B is 1200 km. If they start moving towards each other at same time, they will meet in 24 hrs. If A starts 10 hrs after B, then they will meet after another 20 hrs. What are their respective speeds?",
+    "options": [
+      "25 km/h, 35 km/h",
+      "30 km/h, 20 km/h",
+      "35 km/h, 25 km/h",
+      "40 km/h, 25 km/h"
+    ],
+    "correct": 1,
+    "answer": "30 km/h, 20 km/h",
+    "solution": "a + b = 1200 ÷ 24 = 50\nB runs 30 h and A runs 20 h: 30b + 20a = 1200\n20(a + b) + 10b = 1200 → 1000 + 10b = 1200 → b = 20\na = 30, so speeds are 30 km/h and 20 km/h",
+    "exam": "MTS - 21 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 520,
+    "question": "Geeta went to her home town at a distance of 270 km from her house. She started her journey at 10:00 a.m. and reached the destination at 02:00 p.m. by travelling 20 km by cab at a speed of 60 km/h and 240 km by train running at a speed of 80 km/h. She covered the remaining distance by an auto to reach her place. What was the speed of the auto?",
+    "options": [
+      "15 km/h",
+      "20 km/h",
+      "18 km/h",
+      "4 km/h"
+    ],
+    "correct": 0,
+    "answer": "15 km/h",
+    "solution": "Total time = 4 h\nCab = 20/60 = 1/3 h; train = 240/80 = 3 h\nAuto: 10 km in 4 − 3 − 1/3 = 2/3 h\nSpeed = 10 ÷ 2/3 = 15 km/h",
+    "exam": "MTS - 21 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 521,
+    "question": "On a 200-m-long circular track, two people start from the same point, at the same time, at speeds of 12 km/h and 15 km/h, respectively. After how much time will they meet again for the first time if they are running in the same direction?",
+    "options": [
+      "220 seconds",
+      "200 seconds",
+      "240 seconds",
+      "180 seconds"
+    ],
+    "correct": 2,
+    "answer": "240 seconds",
+    "solution": "Relative speed = 3 km/h = 3 × 5/18 = 5/6 m/s\nTime to gain one lap = 200 ÷ 5/6\n= 240 seconds",
+    "exam": "MTS - 21 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 522,
+    "question": "During the evening patrolling, a policeman noticed a thief snatching a lady's mobile phone at a distance of 200 m. The thief starts running at a speed of 15 km/hr. If the policeman is chasing him at a speed of 16 km/hr, then the time taken to catch the thief is:",
+    "options": [
+      "30 minutes",
+      "18 minutes",
+      "12 minutes",
+      "24 minutes"
+    ],
+    "correct": 2,
+    "answer": "12 minutes",
+    "solution": "Relative speed = 16 − 15 = 1 km/h\nGap = 0.2 km\nTime = 0.2 h = 12 minutes",
+    "exam": "MTS - 22 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 523,
+    "question": "A person has to cover a distance of 8 km in 1 hour. If he covers one-fourth of the distance in one-third of the total time, then what should his speed (in km/h) be to cover the remaining distance in the remaining time so that the person reaches the destination exactly on time?",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Covered 2 km in 20 min\nRemaining 6 km in 40 min = 2/3 h\nSpeed = 6 ÷ 2/3 = 9 km/h",
+    "exam": "MTS - 22 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 524,
+    "question": "Walking at a speed of 5.4 km/h, Rohit takes 40 minutes to reach his school from his home. What time will he take if he walks 8 km/h?",
+    "options": [
+      "23 minutes",
+      "24 minutes",
+      "27 minutes",
+      "25 minutes"
+    ],
+    "correct": 2,
+    "answer": "27 minutes",
+    "solution": "Distance = 5.4 × 40/60 = 3.6 km\nTime at 8 km/h = 3.6 ÷ 8 = 0.45 h\n= 27 minutes",
+    "exam": "MTS - 22 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 525,
+    "question": "Ravi walks a circular track of 1680 m in circumference. If the speed of Ravi is 140 m/min, then the time to cover one round is equal to:",
+    "options": [
+      "8 min",
+      "14 min",
+      "12 min",
+      "10 min"
+    ],
+    "correct": 2,
+    "answer": "12 min",
+    "solution": "Time = distance ÷ speed\n= 1680 ÷ 140 = 12 min",
+    "exam": "MTS - 22 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 526,
+    "question": "A train 315 m long is running at a speed of 54 km/h. What time will it take to cross a pole on its route?",
+    "options": [
+      "18 s",
+      "20 s",
+      "21 s",
+      "19 s"
+    ],
+    "correct": 2,
+    "answer": "21 s",
+    "solution": "54 km/h = 54 × 5/18 = 15 m/s\nTime = 315 ÷ 15 = 21 s",
+    "exam": "MTS - 22 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 527,
+    "question": "A boat is rowed down along a river 21 km in 3 hours and against a river 14 km in 7 hours. Find the speed of the boat and the river.",
+    "options": [
+      "6.4 km/h and 4.6 km/h",
+      "3.2 km/h and 4.8 km/h",
+      "2.6 km/h and 4.8 km/h",
+      "4.5 km/h and 2.5 km/h"
+    ],
+    "correct": 3,
+    "answer": "4.5 km/h and 2.5 km/h",
+    "solution": "Downstream = 21 ÷ 3 = 7 km/h, upstream = 14 ÷ 7 = 2 km/h\nBoat = (7 + 2)/2 = 4.5 km/h\nRiver = (7 − 2)/2 = 2.5 km/h",
+    "exam": "MTS - 23 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 528,
+    "question": "A train moving at the same speed passes two bridges of length 900 m and 486 m in 110 seconds and 70 seconds, respectively. The length of the train (in m) is:",
+    "options": [
+      "283.5",
+      "253.8",
+      "225.7",
+      "238.5"
+    ],
+    "correct": 3,
+    "answer": "238.5",
+    "solution": "Speed = (900 − 486) ÷ (110 − 70) = 414 ÷ 40 = 10.35 m/s\nTrain + 486 = 10.35 × 70 = 724.5\nLength = 724.5 − 486 = 238.5 m",
+    "exam": "MTS - 23 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 529,
+    "question": "The speed of a car is 81 km/hr. The distance covered by the car in 24 seconds is:",
+    "options": [
+      "280 m",
+      "270 m",
+      "560 m",
+      "540 m"
+    ],
+    "correct": 3,
+    "answer": "540 m",
+    "solution": "81 km/h = 81 × 5/18 = 22.5 m/s\nDistance = 22.5 × 24 = 540 m",
+    "exam": "MTS - 23 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 530,
+    "question": "The speed of a boat in still water is 12 km/h and the stream flows at a speed of 3 km/h. The distance travelled in the boat downstream in 24 minutes is:",
+    "options": [
+      "7 km",
+      "4 km",
+      "5 km",
+      "6 km"
+    ],
+    "correct": 3,
+    "answer": "6 km",
+    "solution": "Downstream speed = 12 + 3 = 15 km/h\n24 minutes = 0.4 h\nDistance = 15 × 0.4 = 6 km",
+    "exam": "MTS - 23 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 531,
+    "question": "Suman travels the first 330 km by train at a speed of 110 km/hr and the next 165 km by bus at 55 km/hr. Ignoring the buffer time between different modes of travel, the average speed (in km/hr) for her tour was:",
+    "options": [
+      "90",
+      "85.5",
+      "79 1/3",
+      "82 1/2"
+    ],
+    "correct": 3,
+    "answer": "82 1/2",
+    "solution": "Train time = 330 ÷ 110 = 3 h, bus time = 165 ÷ 55 = 3 h\nTotal distance = 495 km, total time = 6 h\nAverage speed = 495 ÷ 6 = 82.5 km/h",
+    "exam": "MTS - 23 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 532,
+    "question": "If the speed of a boat going downstream is 40 km/h and its speed going upstream is 20 km/h, then find the speed of the stream (in km/h).",
+    "options": [
+      "15",
+      "10",
+      "40",
+      "20"
+    ],
+    "correct": 1,
+    "answer": "10",
+    "solution": "Stream speed = (downstream − upstream) ÷ 2\n= (40 − 20) ÷ 2 = 10 km/h",
+    "exam": "MTS - 23 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 533,
+    "question": "Tannish travels from A to B at a speed of 20 km/h, from B to C at 15 km/h and from C to D at 30 km/h. If AB = BC = CD, then find Tannish's average speed for the whole journey.",
+    "options": [
+      "22 km/h",
+      "19 km/h",
+      "20 km/h",
+      "21 km/h"
+    ],
+    "correct": 2,
+    "answer": "20 km/h",
+    "solution": "Let each part be 60 km\nTimes = 3 h + 4 h + 2 h = 9 h\nAverage speed = 180 ÷ 9 = 20 km/h",
+    "exam": "MTS - 28 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 534,
+    "question": "A man riding his bike covers 960 m in 64 sec. What is his speed in km/hr?",
+    "options": [
+      "64",
+      "15",
+      "54",
+      "50"
+    ],
+    "correct": 2,
+    "answer": "54",
+    "solution": "Speed = 960 ÷ 64 = 15 m/s\n15 × 18/5 = 54 km/h",
+    "exam": "MTS - 28 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 535,
+    "question": "A car covers the first 12 km distance at a speed of 30 km per hour, the next 15 km distance at a speed of 45 km/h and the next 20 km distance at a speed of 60 km/h. Find the average speed of the car.",
+    "options": [
+      "44 1/16 km/h",
+      "39 2/19 km/h",
+      "47 3/26 km/h",
+      "33 1/17 km/h"
+    ],
+    "correct": 0,
+    "answer": "44 1/16 km/h",
+    "solution": "Times: 12/30 = 2/5 h, 15/45 = 1/3 h, 20/60 = 1/3 h\nTotal time = 16/15 h, total distance = 47 km\nAverage speed = 47 × 15/16 = 705/16 = 44 1/16 km/h",
+    "exam": "MTS - 28 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 536,
+    "question": "A 735 m long train passes through a 225 m long tunnel in 48 sec. Find the speed of the train.",
+    "options": [
+      "72 km/h",
+      "82 km/h",
+      "54 km/h",
+      "66 km/h"
+    ],
+    "correct": 0,
+    "answer": "72 km/h",
+    "solution": "Distance = 735 + 225 = 960 m\nSpeed = 960 ÷ 48 = 20 m/s\n20 × 18/5 = 72 km/h",
+    "exam": "MTS - 28 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 537,
+    "question": "A motor car starts with a speed of 60 km/h and increases its speed after every two hours by 15 km/h. In how much time will it cover a distance of 450 km?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "2 hours",
+      "9 hours"
+    ],
+    "correct": 1,
+    "answer": "6 hours",
+    "solution": "First 2 h at 60 km/h = 120 km\nNext 2 h at 75 km/h = 150 km (total 270 km)\nNext 2 h at 90 km/h = 180 km (total 450 km)\nTime = 6 hours",
+    "exam": "MTS - 28 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 538,
+    "question": "In a circular race of 1100 m, P and Q start from the same point, at the same time and at speeds of 36 km/h and 63 km/h, respectively. When will they meet again for the first time on the track if they are running in the opposite direction?",
+    "options": [
+      "27 s",
+      "20 s",
+      "10 s",
+      "40 s"
+    ],
+    "correct": 3,
+    "answer": "40 s",
+    "solution": "Opposite directions: relative speed = 36 + 63 = 99 km/h\n99 × 5/18 = 27.5 m/s\nTime = 1100 ÷ 27.5 = 40 s",
+    "exam": "MTS - 28 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 539,
+    "question": "A car travels at a uniform speed of 45 km/h for 210 km and then travels for 420 km at a uniform speed of 70 km/h. What is the average speed of the car during the entire journey?",
+    "options": [
+      "63 1/16 km/h",
+      "59 5/16 km/h",
+      "63 5/16 km/h",
+      "59 1/16 km/h"
+    ],
+    "correct": 3,
+    "answer": "59 1/16 km/h",
+    "solution": "Time 1 = 210 ÷ 45 = 14/3 h; time 2 = 420 ÷ 70 = 6 h\nTotal time = 32/3 h, total distance = 630 km\nAverage speed = 630 × 3/32 = 945/16 = 59 1/16 km/h",
+    "exam": "MTS - 29 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 540,
+    "question": "P and Q walk along a circular track in opposite directions. P completes two rounds of the track in 1 minute and Q completes three rounds of the track in the same time. They start from the same point and walk for 2 minutes. How many times will they meet on the track between start time and end time?",
+    "options": [
+      "11",
+      "8",
+      "10",
+      "9"
+    ],
+    "correct": 3,
+    "answer": "9",
+    "solution": "Opposite directions: together they cover 2 + 3 = 5 rounds per minute.\nThey meet once per combined round: 10 meetings in 2 minutes.\nThe 10th meeting is at the end instant (both back at the start point), so it is not between start and end.\nMeetings in between = 9",
+    "exam": "MTS - 29 Oct 2024 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 541,
+    "question": "On a circular race track of 2500 m, Sahil and Reena are running in the same direction at speeds of 27 km/h and 45 km/h, respectively. After how much time will they meet each other for the first time?",
+    "options": [
+      "500 seconds",
+      "530 seconds",
+      "480 seconds",
+      "450 seconds"
+    ],
+    "correct": 0,
+    "answer": "500 seconds",
+    "solution": "Same direction: relative speed = 45 − 27 = 18 km/h = 5 m/s\nTime = 2500 ÷ 5 = 500 seconds",
+    "exam": "MTS - 29 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 542,
+    "question": "Two trains of lengths 108 metre and 112 metre are running at speeds of 45 km/h and 54 km/h, respectively, towards each other on parallel tracks. In how many seconds will they cross each other?",
+    "options": [
+      "8 seconds",
+      "9 seconds",
+      "12 seconds",
+      "10 seconds"
+    ],
+    "correct": 0,
+    "answer": "8 seconds",
+    "solution": "Relative speed = 45 + 54 = 99 km/h = 27.5 m/s\nDistance = 108 + 112 = 220 m\nTime = 220 ÷ 27.5 = 8 seconds",
+    "exam": "MTS - 29 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 543,
+    "question": "In a circular race of 1 km, two persons X and Y start with the speed of 9 km/h and 18 km/h, respectively, at the same time from the same point. When will they meet for the first time at the starting point when running in the same direction?",
+    "options": [
+      "240 sec",
+      "360 sec",
+      "180 sec",
+      "400 sec"
+    ],
+    "correct": 3,
+    "answer": "400 sec",
+    "solution": "X: 9 km/h = 2.5 m/s → one lap in 1000 ÷ 2.5 = 400 s\nY: 18 km/h = 5 m/s → one lap in 200 s\nMeet at start after LCM(400, 200) = 400 sec",
+    "exam": "MTS - 29 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 544,
+    "question": "Two athletes X and Y are jogging on a circular path whose circumference is 500 m. Athlete X jogs at a speed of 18 km/h and Y jogs at 9 km/h, jogging in opposite directions. The time at which they will meet for the first time is:",
+    "options": [
+      "50 s",
+      "200 s",
+      "66.66 s",
+      "27.77 s"
+    ],
+    "correct": 2,
+    "answer": "66.66 s",
+    "solution": "Opposite directions: relative speed = 18 + 9 = 27 km/h = 7.5 m/s\nTime = 500 ÷ 7.5 ≈ 66.66 s",
+    "exam": "MTS - 29 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 545,
+    "question": "If a man takes 36 minutes to cover a certain distance at a speed of 6 km/h, then the distance covered by him is:",
+    "options": [
+      "2.5 km",
+      "2 km",
+      "3.6 km",
+      "3 km"
+    ],
+    "correct": 2,
+    "answer": "3.6 km",
+    "solution": "36 minutes = 0.6 h\nDistance = 6 × 0.6 = 3.6 km",
+    "exam": "MTS - 30 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 546,
+    "question": "A speed of 16 km/h is the same as: (Up to 1 place of decimal)",
+    "options": [
+      "4.4 m/sec",
+      "8 m/sec",
+      "2 m/sec",
+      "8.4 m/sec"
+    ],
+    "correct": 0,
+    "answer": "4.4 m/sec",
+    "solution": "km/h to m/s: multiply by 5/18\n16 × 5/18 = 4.44 ≈ 4.4 m/sec",
+    "exam": "MTS - 30 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 547,
+    "question": "A man travelled from Tirupati to Tirumala at the speed of 20 km/h and walked back at the speed of 4 km/h. If the whole journey took 24 hours, then find the distance (in km) between Tirumala and Tirupati.",
+    "options": [
+      "25",
+      "80",
+      "30",
+      "20"
+    ],
+    "correct": 1,
+    "answer": "80",
+    "solution": "d/20 + d/4 = 24\n(d + 5d)/20 = 24 → 6d = 480\nd = 80 km",
+    "exam": "MTS - 30 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 548,
+    "question": "A policeman sees a thief at a distance of 50 m and starts chasing him at a speed of 7 m/s, while the thief runs at a speed of 5 m/s. What is the distance (in m) covered by the thief when he is caught?",
+    "options": [
+      "125",
+      "100",
+      "175",
+      "150"
+    ],
+    "correct": 0,
+    "answer": "125",
+    "solution": "Relative speed = 7 − 5 = 2 m/s\nTime to catch = 50 ÷ 2 = 25 s\nThief's distance = 5 × 25 = 125 m",
+    "exam": "MTS - 30 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 549,
+    "question": "A thief is noticed by a policeman from a distance of 400 m. The thief starts running at a speed of 8 km/h and the policeman chases him at a speed of 9 km/h. What is the distance between them after 18 minutes?",
+    "options": [
+      "100 m",
+      "150 m",
+      "200 m",
+      "300 m"
+    ],
+    "correct": 0,
+    "answer": "100 m",
+    "solution": "Relative speed = 9 − 8 = 1 km/h\nGap closed in 18 min = 1000 × 18/60 = 300 m\nRemaining gap = 400 − 300 = 100 m",
+    "exam": "MTS - 30 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 550,
+    "question": "A thief saw a policeman, and he started running at a speed of 18 m/s. After 12 seconds, the policeman starts running behind the thief at a certain speed. If the policeman covered 864 meters distance to reach the thief, then the speed (in m/s) of the policeman is:",
+    "options": [
+      "15",
+      "30",
+      "24",
+      "28"
+    ],
+    "correct": 2,
+    "answer": "24",
+    "solution": "Head start = 18 × 12 = 216 m\nThief runs 864 − 216 = 648 m while being chased, taking 648 ÷ 18 = 36 s\nPoliceman's speed = 864 ÷ 36 = 24 m/s",
+    "exam": "MTS - 30 Sep 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 551,
+    "question": "Two trains, 148 m and 152 m long, are running towards each other on parallel lines at 62 km/h and 46 km/h, respectively. In what time will they be clear of each other from the moment they meet?",
+    "options": [
+      "10 sec",
+      "5 sec",
+      "15 sec",
+      "20 sec"
+    ],
+    "correct": 0,
+    "answer": "10 sec",
+    "solution": "Relative speed = 62 + 46 = 108 km/h = 30 m/s\nTotal length = 148 + 152 = 300 m\nTime = 300 ÷ 30 = 10 s",
+    "exam": "MTS - 30 Sep 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 552,
+    "question": "A policeman chases a thief. The speed of the policeman and thief are 10 kmph and 8 kmph, respectively. If the policeman started 15 minutes late, find the time taken by the policeman to catch the thief.",
+    "options": [
+      "60 minutes",
+      "15 minutes",
+      "45 minutes",
+      "30 minutes"
+    ],
+    "correct": 0,
+    "answer": "60 minutes",
+    "solution": "Thief's lead = 8 × 15/60 = 2 km\nRelative speed = 10 − 8 = 2 km/h\nTime = 2 ÷ 2 = 1 hour = 60 minutes",
+    "exam": "MTS - 30 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 553,
+    "question": "A policeman follows a thief who is 150 metres ahead of him, and they run at the speed of 6 km/h and 5 km/h, respectively. What distance does the policeman cover to catch up with the thief?",
+    "options": [
+      "870 metres",
+      "880 metres",
+      "890 metres",
+      "900 metres"
+    ],
+    "correct": 3,
+    "answer": "900 metres",
+    "solution": "Relative speed = 1 km/h\nTime to close 0.15 km = 0.15 h\nPoliceman's distance = 6 × 0.15 = 0.9 km = 900 m",
+    "exam": "MTS - 30 Sep 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 554,
+    "question": "The speed of a boat in still water is 13 km/h and the speed of the stream is 4 km/h. How much more time will it take in going upstream than in going downstream a distance of 68 km? (Correct to the nearest minute)",
+    "options": [
+      "3 h 33 min",
+      "3 h 30 min",
+      "2 h 55 min",
+      "3 h 50 min"
+    ],
+    "correct": 0,
+    "answer": "3 h 33 min",
+    "solution": "Upstream speed = 9 km/h, time = 68/9 h ≈ 7 h 33 min\nDownstream speed = 17 km/h, time = 4 h\nDifference ≈ 3 h 33 min",
+    "exam": "MTS - 30 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 555,
+    "question": "In a circular race of 1500 m, P and Q start from the same point and at the same time, at speeds of 20 km/h and 35 km/h, respectively. After what time will they meet for the first time on the track if they are running in the same direction?",
+    "options": [
+      "840 sec",
+      "640 sec",
+      "360 sec",
+      "340 sec"
+    ],
+    "correct": 2,
+    "answer": "360 sec",
+    "solution": "Relative speed = 35 − 20 = 15 km/h = 25/6 m/s\nThey meet when Q gains one full lap of 1500 m.\nTime = 1500 ÷ (25/6) = 360 s",
+    "exam": "MTS - 30 Sep 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 556,
+    "question": "How many seconds does Tiwari take to cover a distance of 600 m if he runs at a speed of 10 km/h?",
+    "options": [
+      "216",
+      "200",
+      "205",
+      "212"
+    ],
+    "correct": 0,
+    "answer": "216",
+    "solution": "10 km/h = 10 × 5/18 = 25/9 m/s\nTime = 600 ÷ (25/9) = 216 s",
+    "exam": "MTS - 4 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 557,
+    "question": "A cyclist covers a distance of 2.5 km in 4 minutes 10 seconds. How long will he take to cover a distance of 12 km at the same speed?",
+    "options": [
+      "12 minutes",
+      "10 minutes",
+      "11 minutes",
+      "20 minutes"
+    ],
+    "correct": 3,
+    "answer": "20 minutes",
+    "solution": "2.5 km takes 250 s, so 1 km takes 100 s\n12 km takes 1200 s = 20 minutes",
+    "exam": "MTS - 4 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 558,
+    "question": "A man on a tour travels the first 120 km at 48 km/h and the next 120 km at 80 km/h. The average speed for the first 240 km of the tour is:",
+    "options": [
+      "66 km/h",
+      "64 km/h",
+      "60 km/h",
+      "72 km/h"
+    ],
+    "correct": 2,
+    "answer": "60 km/h",
+    "solution": "Time = 120/48 + 120/80 = 2.5 + 1.5 = 4 h\nAverage speed = 240 ÷ 4 = 60 km/h",
+    "exam": "MTS - 4 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 559,
+    "question": "Two trains are running in opposite directions at the same speed. If the length of each train is 150 m and they cross each other in 15 sec, find the speed of each train (in km/hr).",
+    "options": [
+      "18",
+      "36",
+      "42",
+      "24"
+    ],
+    "correct": 1,
+    "answer": "36",
+    "solution": "Total distance = 150 + 150 = 300 m\nRelative speed = 300/15 = 20 m/s = 2v\nv = 10 m/s = 10 × 18/5 = 36 km/hr",
+    "exam": "MTS - 4 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 560,
+    "question": "A train travelling at a speed of 36 km/h crosses a pole in 24 sec. What is the length of the train?",
+    "options": [
+      "300 m",
+      "240 m",
+      "30 m",
+      "1.5 m"
+    ],
+    "correct": 1,
+    "answer": "240 m",
+    "solution": "36 km/h = 10 m/s\nLength = 10 × 24 = 240 m",
+    "exam": "MTS - 4 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 561,
+    "question": "An athlete crosses 1950 m distance in 13 minutes. What is his speed in km/hr?",
+    "options": [
+      "9",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Speed = 1950/13 = 150 m per minute\n= 150 × 60 = 9000 m per hour = 9 km/hr",
+    "exam": "MTS - 5 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 562,
+    "question": "A policeman can catch a thief in fifteen minutes when the distance between them is 2 km. If the policeman starts chasing the thief at 9:00 a.m. and he catches the thief at 9:40 a.m., what was the initial distance between the thief and the policeman?",
+    "options": [
+      "8/3 km",
+      "11/3 km",
+      "16/3 km",
+      "22/3 km"
+    ],
+    "correct": 2,
+    "answer": "16/3 km",
+    "solution": "Relative speed = 2 km in 15 min = 8 km/h\nChase time = 40 min = 2/3 h\nDistance = 8 × 2/3 = 16/3 km",
+    "exam": "MTS - 5 Nov 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 563,
+    "question": "A policeman notices a thief from a distance of 220 m. He chases the thief when he started running the moment he saw the police. The thief and policeman run at the rate of 9 km/h and 11 km/h respectively. How much distance policeman has to cover for catching the thief?",
+    "options": [
+      "1.48 km",
+      "1.21 km",
+      "0.98 km",
+      "0.86 km"
+    ],
+    "correct": 1,
+    "answer": "1.21 km",
+    "solution": "Relative speed = 11 − 9 = 2 km/h\nTime to close 0.22 km = 0.22/2 = 0.11 h\nPoliceman's distance = 11 × 0.11 = 1.21 km",
+    "exam": "MTS - 5 Nov 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 564,
+    "question": "A and B start running on a circular race track whose length is 3240 m. A and B start from the same point and at the same time, but in opposite directions. If A runs at a speed of 10 m/s and they cross each other 3 minutes after they start running, then what is B's speed (in m/s)?",
+    "options": [
+      "9",
+      "8",
+      "7.5",
+      "8.5"
+    ],
+    "correct": 1,
+    "answer": "8",
+    "solution": "Together they cover 3240 m in 180 s\nSum of speeds = 3240/180 = 18 m/s\nB = 18 − 10 = 8 m/s",
+    "exam": "MTS - 5 Nov 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 565,
+    "question": "A thief is 150 metres away from a policeman. If the speed of the thief is 93 km/h and the speed of the policeman is 108 km/h, then the time taken by the policeman to catch the thief is:",
+    "options": [
+      "32 seconds",
+      "40 seconds",
+      "36 seconds",
+      "38 seconds"
+    ],
+    "correct": 2,
+    "answer": "36 seconds",
+    "solution": "Relative speed = 108 − 93 = 15 km/h = 25/6 m/s\nTime = 150 ÷ 25/6 = 36 seconds",
+    "exam": "MTS - 5 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 566,
+    "question": "A 296-m long train is running at a speed of 72 km/h. In how much time will it pass a 144-m long bridge?",
+    "options": [
+      "27.5 seconds",
+      "22 seconds",
+      "30 seconds",
+      "25 seconds"
+    ],
+    "correct": 1,
+    "answer": "22 seconds",
+    "solution": "Distance = 296 + 144 = 440 m\nSpeed = 72 km/h = 20 m/s\nTime = 440/20 = 22 seconds",
+    "exam": "MTS - 5 Nov 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 567,
+    "question": "The speed of a boat in still water is 15 km/h and the speed of the current is 3 km/h. How much distance (in km) can be covered going downstream in 12 minutes?",
+    "options": [
+      "3.6",
+      "3.7",
+      "3.5",
+      "3.4"
+    ],
+    "correct": 0,
+    "answer": "3.6",
+    "solution": "Downstream speed = 15 + 3 = 18 km/h\n12 min = 1/5 h\nDistance = 18 × 1/5 = 3.6 km",
+    "exam": "MTS - 7 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 568,
+    "question": "A person travels equal distances with speeds of 3 km/hr, 4 km/hr and 8 km/hr, respectively, and takes a total of 425 minutes. What is the total distance (in km) travelled?",
+    "options": [
+      "30",
+      "27",
+      "28",
+      "32"
+    ],
+    "correct": 0,
+    "answer": "30",
+    "solution": "Let each part be d km\nd/3 + d/4 + d/8 = 17d/24 = 425/60 = 85/12 h\nd = 10, total distance = 30 km",
+    "exam": "MTS - 7 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 569,
+    "question": "A car can cover 275 km in 5 hours. If its speed is reduced by 5 km/h, then how much time will the car take to cover a distance of 250 km?",
+    "options": [
+      "5 hr",
+      "6 hr",
+      "4 hr 30 min",
+      "5 hr 30 min"
+    ],
+    "correct": 0,
+    "answer": "5 hr",
+    "solution": "Speed = 275/5 = 55 km/h; reduced speed = 50 km/h\nTime = 250/50 = 5 hr",
+    "exam": "MTS - 7 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 570,
+    "question": "A 240 m long train crosses a man walking at a speed of 4.5 km/h in the opposite direction in 12 seconds. What is the speed (in km/h) of the train?",
+    "options": [
+      "61.5",
+      "60.5",
+      "58.5",
+      "67.5"
+    ],
+    "correct": 3,
+    "answer": "67.5",
+    "solution": "Relative speed = 240/12 = 20 m/s = 72 km/h\nOpposite directions, so train = 72 − 4.5 = 67.5 km/h",
+    "exam": "MTS - 7 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 571,
+    "question": "A man covers the first half of the journey at the speed of 60 km/h and the remaining at the speed of 84 km/h. What is his average speed (in km/h)?",
+    "options": [
+      "75",
+      "70",
+      "65",
+      "60"
+    ],
+    "correct": 1,
+    "answer": "70",
+    "solution": "Equal distances, so average speed = 2xy/(x + y)\n= 2 × 60 × 84 ÷ 144\n= 10080 ÷ 144 = 70 km/h",
+    "exam": "MTS - 7 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 572,
+    "question": "A thief saw a policeman and he started running at a speed of 12 m/s. After a certain time, the policeman starts running behind the thief at a speed of 18 m/s. If the policeman covered a 540 m distance to catch the thief, the time (in seconds) after which the policeman started running is:",
+    "options": [
+      "12",
+      "10",
+      "15",
+      "18"
+    ],
+    "correct": 2,
+    "answer": "15",
+    "solution": "Policeman's time = 540 ÷ 18 = 30 s\nThief ran 12 × 30 = 360 m in that time, so his head start was 540 − 360 = 180 m\nHead start time = 180 ÷ 12 = 15 s",
+    "exam": "MTS - 8 Oct 2024 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 573,
+    "question": "A man riding his bicycle covers 75 metres in 12.5 seconds. What is his speed (in km/hr)?",
+    "options": [
+      "15.5",
+      "11.1",
+      "21.6",
+      "6"
+    ],
+    "correct": 2,
+    "answer": "21.6",
+    "solution": "Speed = 75 ÷ 12.5 = 6 m/s\nIn km/h = 6 × 18/5 = 21.6",
+    "exam": "MTS - 8 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 574,
+    "question": "A car travels from Kanpur to Delhi at an average speed of 60 km/h and returns at an average speed of 90 km/h. Find the average speed of the car in the whole journey.",
+    "options": [
+      "65 km/h",
+      "72 km/h",
+      "78 km/h",
+      "60 km/h"
+    ],
+    "correct": 1,
+    "answer": "72 km/h",
+    "solution": "Equal distances, so average speed = 2xy/(x + y)\n= 2 × 60 × 90 ÷ 150 = 72 km/h",
+    "exam": "MTS - 8 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 575,
+    "question": "In a 5-km race, A beats B by 750 metres and C by 1260 metres. By how many metres does B beat C in the same race?",
+    "options": [
+      "700 metres",
+      "600 metres",
+      "400 metres",
+      "500 metres"
+    ],
+    "correct": 1,
+    "answer": "600 metres",
+    "solution": "When A runs 5000 m, B runs 4250 m and C runs 3740 m\nWhen B runs 5000 m, C runs 3740 × 5000/4250 = 4400 m\nB beats C by 600 m",
+    "exam": "MTS - 8 Oct 2024 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 576,
+    "question": "A fast train takes 1 hour less than a slow train for a journey of 96 km. If the speed of the slow train is 8 km/h less than that of the fast train, then find the speeds of the fast train and slow train respectively.",
+    "options": [
+      "12 km/h, 14 km/h",
+      "32 km/h, 24 km/h",
+      "26 km/h, 34 km/h",
+      "34 km/h, 28 km/h"
+    ],
+    "correct": 1,
+    "answer": "32 km/h, 24 km/h",
+    "solution": "96/s − 96/(s + 8) = 1, where s is the slow train's speed\nTry s = 24: 96/24 − 96/32 = 4 − 3 = 1 ✓\nFast = 32 km/h, slow = 24 km/h",
+    "exam": "MTS - 8 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 577,
+    "question": "A car travels 80 km at the speed of 20 km/h and the next 30 km at the speed of 30 km/h. What is its average speed?",
+    "options": [
+      "40 km/h",
+      "30 km/h",
+      "20 km/h",
+      "22 km/h"
+    ],
+    "correct": 3,
+    "answer": "22 km/h",
+    "solution": "Time = 80/20 + 30/30 = 4 + 1 = 5 h\nTotal distance = 110 km\nAverage speed = 110 ÷ 5 = 22 km/h",
+    "exam": "MTS - 8 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 578,
+    "question": "A cyclist covers a distance of 2.5 km in 4 minutes 10 seconds. How long will he take to cover a distance of 6 km at the same speed?",
+    "options": [
+      "9 minutes",
+      "11 minutes",
+      "12 minutes",
+      "10 minutes"
+    ],
+    "correct": 3,
+    "answer": "10 minutes",
+    "solution": "4 min 10 s = 250 s for 2.5 km, so 100 s per km\n6 km takes 600 s = 10 minutes",
+    "exam": "MTS - 9 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 579,
+    "question": "A car can cover 275 km in 5 hours. If its speed is reduced by 5 km/h, then how much time will the car take to cover a distance of 300 km?",
+    "options": [
+      "5 hr",
+      "4 hr 30 min",
+      "5 hr 30 min",
+      "6 hr"
+    ],
+    "correct": 3,
+    "answer": "6 hr",
+    "solution": "Speed = 275 ÷ 5 = 55 km/h\nReduced speed = 50 km/h\nTime = 300 ÷ 50 = 6 hours",
+    "exam": "MTS - 9 Oct 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 580,
+    "question": "Radha walks to her office 5 km away from home. In the morning, she covers the distance in 1 hour whereas, while returning home in the evening, she takes 15 more minutes to cover the same distance. Find her average speed (in km/h) during the two-way journey.",
+    "options": [
+      "3 1/8",
+      "4 4/9",
+      "3 3/5",
+      "4 2/3"
+    ],
+    "correct": 1,
+    "answer": "4 4/9",
+    "solution": "Total distance = 10 km\nTotal time = 1 + 1.25 = 2.25 h\nAverage speed = 10 ÷ 9/4 = 40/9 = 4 4/9 km/h",
+    "exam": "MTS - 9 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 581,
+    "question": "If a boatman can row upstream at 10 km/h and downstream at 12 km/h, then find the ratio of the speed of the boat in still water and the speed of the current.",
+    "options": [
+      "2 : 11",
+      "1 : 11",
+      "11 : 1",
+      "11 : 2"
+    ],
+    "correct": 2,
+    "answer": "11 : 1",
+    "solution": "Boat speed = (12 + 10) ÷ 2 = 11 km/h\nCurrent speed = (12 − 10) ÷ 2 = 1 km/h\nRatio = 11 : 1",
+    "exam": "MTS - 9 Oct 2024 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 582,
+    "question": "The speed of a boat in still water is 8 km/h, while it takes 2 hours for the boat to cover a distance of 20 km downstream. What is the speed (in km/h) of the stream?",
+    "options": [
+      "2",
+      "1.5",
+      "2.5",
+      "1.75"
+    ],
+    "correct": 0,
+    "answer": "2",
+    "solution": "Downstream speed = 20 ÷ 2 = 10 km/h\nStream speed = 10 − 8 = 2 km/h",
+    "exam": "MTS - 9 Oct 2024 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 583,
+    "question": "A train is moving in from north to south direction. It overtakes Raj and Madhur who are walking in the same direction at the rate of 2 km/h and 4 km/h in 9 sec and 10 sec, respectively. If the train is x metres long, find the value of x.",
+    "options": [
+      "70",
+      "90",
+      "30",
+      "50"
+    ],
+    "correct": 3,
+    "answer": "50",
+    "solution": "Let train speed be v km/h; length = relative speed × time\n(v − 2) × 9 = (v − 4) × 10 → v = 22 km/h\nx = 20 × 5/18 × 9 = 50 m",
+    "exam": "MTS - 9 Oct 2024 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 584,
+    "question": "S1 and S2 are two stations which are 195 km apart. A train starts from S1 at 4:00 pm and moves towards S2 at the speed of 65 km/h. Another train starts from S2 at 5:00 pm and moves towards S1 at the speed of 35 km/h. At what time will the two trains meet?",
+    "options": [
+      "6:06 p.m.",
+      "6:30 p.m.",
+      "6:15 p.m.",
+      "6:18 p.m."
+    ],
+    "correct": 3,
+    "answer": "6:18 p.m.",
+    "solution": "By 5:00 pm the first train covers 65 km, leaving 195 − 65 = 130 km\nRelative speed = 65 + 35 = 100 km/h\nTime = 130/100 = 1.3 h = 1 h 18 min\nThey meet at 6:18 pm",
+    "exam": "CGL - 21 Jul 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 585,
+    "question": "In a circular race of 1600 m, A and B start from the same point and at the same time with speeds of 27 km/h and 45 km/h, respectively. After how long will they meet again for the first time on the track when they are running in the same direction?",
+    "options": [
+      "90 seconds",
+      "320 seconds",
+      "240 seconds",
+      "180 seconds"
+    ],
+    "correct": 1,
+    "answer": "320 seconds",
+    "solution": "Relative speed = 45 − 27 = 18 km/h = 5 m/s\nB must gain one full lap of 1600 m\nTime = 1600/5 = 320 seconds",
+    "exam": "CGL - 21 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 586,
+    "question": "Anil and Tirath drove between two points A and B 192 km apart. Anil started the journey from point A at 8:20 a.m.; drove at a speed of 64 km/h; reached point B and immediately returned to A at the same speed. Tirath started the journey from point A at 9:50 a.m.; drove at a speed of 96 km/h; reached point B and immediately returned to A at the same speed. At what time did Anil and Tirath first meet each other?",
+    "options": [
+      "11:38 a.m.",
+      "11:28 a.m.",
+      "11:43 a.m.",
+      "11:33 a.m."
+    ],
+    "correct": 0,
+    "answer": "11:38 a.m.",
+    "solution": "Anil reaches B after 192/64 = 3 h, at 11:20 a.m.; Tirath has not caught him before that\nAt 11:20 Tirath has driven 1.5 h × 96 = 144 km, so he is 48 km from B\nThey now move towards each other at 64 + 96 = 160 km/h\nTime = 48/160 h = 18 min → 11:38 a.m.",
+    "exam": "CGL - 21 Jul 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 587,
+    "question": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/h. What is the average speed for the first 320 km of the tour?",
+    "options": [
+      "70 km/h",
+      "71.11 km/h",
+      "66 km/h",
+      "75.32 km/h"
+    ],
+    "correct": 1,
+    "answer": "71.11 km/h",
+    "solution": "Equal distances, so average speed = 2ab/(a + b)\n= 2 × 64 × 80 / 144 = 10240/144\n≈ 71.11 km/h",
+    "exam": "CGL - 21 Jul 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 588,
+    "question": "A boat can cover 120 km upstream and back in a total of 30 hours, and 25 km upstream and 40 km downstream in a total of 7 hours. How much distance will the boat cover in 16 hours in still water?",
+    "options": [
+      "200 km",
+      "180 km",
+      "175 km",
+      "225 km"
+    ],
+    "correct": 0,
+    "answer": "200 km",
+    "solution": "Let upstream speed = u, downstream = d\n120/u + 120/d = 30 and 25/u + 40/d = 7\nSolving: u = 5 km/h, d = 20 km/h\nStill-water speed = (5 + 20)/2 = 12.5 km/h\nDistance in 16 h = 200 km",
+    "exam": "CGL - 24 Jul 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 589,
+    "question": "A thief is noticed by a policeman from a distance of 500 m. The thief starts running and the policeman chases him. The thief and the policeman run at the rate of 17 km/h and 20 km/h, respectively. What is the distance between them after 8 minutes?",
+    "options": [
+      "100 m",
+      "180 m",
+      "200 m",
+      "150 m"
+    ],
+    "correct": 0,
+    "answer": "100 m",
+    "solution": "Relative speed = 3 km/h = 50 m/min\nGap closed in 8 min = 400 m\nDistance left = 500 − 400 = 100 m",
+    "exam": "CGL - 24 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 590,
+    "question": "A policeman chases a thief. The speeds of the policeman and the thief are 8 km/h and 6 km/h, respectively. If the policeman started 10 minutes late, at what distance he will catch the thief?",
+    "options": [
+      "6 km",
+      "8 km",
+      "4 km",
+      "2 km"
+    ],
+    "correct": 2,
+    "answer": "4 km",
+    "solution": "Thief's lead = 6 × 10/60 = 1 km\nRelative speed = 2 km/h → time = 1/2 h\nPoliceman runs 8 × 1/2 = 4 km",
+    "exam": "CGL - 24 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 591,
+    "question": "Two men walk from a place at speeds of 9 km/h and 12 km/h, respectively. The first man takes 20 minutes more than the second one to cover the journey. Find the distance of the journey.",
+    "options": [
+      "10 km",
+      "13 km",
+      "15 km",
+      "12 km"
+    ],
+    "correct": 3,
+    "answer": "12 km",
+    "solution": "d/9 − d/12 = 20/60 = 1/3\nd/36 = 1/3\nd = 12 km",
+    "exam": "CGL - 24 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 592,
+    "question": "In a circular race of 4225 m, X and Y start from the same point and at the same time at speeds of 54 km/h and 63 km/h. When will they meet again for the first time on the track when they are running in the opposite direction?",
+    "options": [
+      "140 seconds",
+      "150 seconds",
+      "130 seconds",
+      "120 seconds"
+    ],
+    "correct": 2,
+    "answer": "130 seconds",
+    "solution": "Opposite directions: relative speed = 54 + 63 = 117 km/h = 32.5 m/s\nTogether they must cover one lap of 4225 m\nTime = 4225/32.5 = 130 seconds",
+    "exam": "CGL - 24 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 593,
+    "question": "A car covers a distance of 350 km in 5 hours and covers another 450 km at a speed of 90 km/h. What is the average speed (in km/h) of the car?",
+    "options": [
+      "72",
+      "82",
+      "80",
+      "85"
+    ],
+    "correct": 2,
+    "answer": "80",
+    "solution": "Time for 450 km = 450/90 = 5 h\nTotal distance = 800 km, total time = 10 h\nAverage speed = 80 km/h",
+    "exam": "CGL - 24 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 594,
+    "question": "In a 200-m linear race, if A gives B a start of 25 m, then A wins the race by 10 seconds. Alternatively, if A gives B a start of 45 m, the race ends in a dead heat. How long does A take to run 200m?",
+    "options": [
+      "78 seconds",
+      "77 seconds",
+      "78.5 seconds",
+      "77.5 seconds"
+    ],
+    "correct": 3,
+    "answer": "77.5 seconds",
+    "solution": "Dead heat with 45 m start: B runs 155 m while A runs 200 m, so B's speed = 155/t (t = A's time)\nWith 25 m start B runs 175 m in 175t/155 = 35t/31\n35t/31 − t = 10 → 4t/31 = 10\nt = 77.5 seconds",
+    "exam": "CGL - 24 Jul 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 595,
+    "question": "An airplane travels five times as fast as a bus. If the bus covers 60 km in 80 minutes, then what distance (in km) will the airplane cover in 25 minutes?",
+    "options": [
+      "95.35",
+      "93.75",
+      "65.35",
+      "18.75"
+    ],
+    "correct": 1,
+    "answer": "93.75",
+    "solution": "Bus speed = 60 ÷ (80/60) = 45 km/h\nAirplane speed = 225 km/h\nDistance in 25 min = 225 × 25/60 = 93.75 km",
+    "exam": "CGL - 24 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 596,
+    "question": "A boat covers a distance of 80 km downstream in 8 h while it takes 10 h to cover the same distance upstream. What is the speed (in km/h) of the boat in still water?",
+    "options": [
+      "18",
+      "12",
+      "9",
+      "16"
+    ],
+    "correct": 2,
+    "answer": "9",
+    "solution": "Downstream speed = 80 ÷ 8 = 10 km/h\nUpstream speed = 80 ÷ 10 = 8 km/h\nSpeed in still water = (10 + 8)/2 = 9 km/h",
+    "exam": "CGL - 24 Jul 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 597,
+    "question": "Dharmendra can row 80 km upstream and 110 km downstream in 13 hours. Also, he can row 60 km upstream and 88 km downstream in 10 hours. What is the speed (in km/h) of the current?",
+    "options": [
+      "6",
+      "16",
+      "10",
+      "12"
+    ],
+    "correct": 0,
+    "answer": "6",
+    "solution": "Let a = 1/upstream speed, b = 1/downstream speed\n80a + 110b = 13 and 60a + 88b = 10\n×3 and ×4: 240a + 330b = 39, 240a + 352b = 40 → b = 1/22, a = 1/10\nUpstream = 10, downstream = 22 km/h\nCurrent = (22 − 10)/2 = 6 km/h",
+    "exam": "CGL - 24 Jul 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 598,
+    "question": "A policeman starts chasing a thief when he was already 600 m ahead. If the policeman is running at a speed of 9 km/h and the thief at 8 km/h, then the thief would be caught at a distance of:",
+    "options": [
+      "6.5 km",
+      "6 km",
+      "5 km",
+      "5.4 km"
+    ],
+    "correct": 3,
+    "answer": "5.4 km",
+    "solution": "Relative speed = 9 − 8 = 1 km/h\nTime to close 0.6 km = 0.6 h\nDistance run by policeman = 9 × 0.6 = 5.4 km",
+    "exam": "CGL - 25 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 599,
+    "question": "A thief seeing a policeman from a distance of 400 m started running at a speed of 16 km/h. The policeman chased him immediately with a speed of 18 km/h and the thief was caught. What is the distance run by the thief before he was caught by the policeman?",
+    "options": [
+      "3200 m",
+      "3230 m",
+      "3240 m",
+      "3220 m"
+    ],
+    "correct": 0,
+    "answer": "3200 m",
+    "solution": "Relative speed = 18 − 16 = 2 km/h\nTime to close 0.4 km = 0.2 h\nThief's distance = 16 × 0.2 = 3.2 km = 3200 m",
+    "exam": "CGL - 25 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 600,
+    "question": "Ramesh, on his way to his hometown, travelled the first 250 km at a speed of 75 km/h and the next 250 km at a speed of 85 km/h. Find the average speed for the whole journey (correct to 2 decimal places).",
+    "options": [
+      "80.55 km/h",
+      "79.69 km/h",
+      "79.20 km/h",
+      "80.69 km/h"
+    ],
+    "correct": 1,
+    "answer": "79.69 km/h",
+    "solution": "Equal distances, so average = 2ab/(a + b)\n= 2 × 75 × 85/160 = 12750/160\n= 79.6875 ≈ 79.69 km/h",
+    "exam": "CGL - 25 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 601,
+    "question": "A boat covers a distance of 12 km in 1 hour upstream and in 45 minutes downstream. Find the speed of the boat and the stream (in km/h).",
+    "options": [
+      "16; 4",
+      "16; 2",
+      "14; 2",
+      "12; 4"
+    ],
+    "correct": 2,
+    "answer": "14; 2",
+    "solution": "Upstream = 12 km/h; downstream = 12 ÷ 0.75 = 16 km/h\nBoat = (16 + 12)/2 = 14 km/h\nStream = (16 − 12)/2 = 2 km/h",
+    "exam": "CGL - 25 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 602,
+    "question": "A boat running upstream takes 10 hours to cover a certain distance, while it takes 7 hours to cover the same distance running downstream. What is the ratio between the speed of the boat and that of the water current, respectively?",
+    "options": [
+      "17 : 5",
+      "3 : 17",
+      "2 : 17",
+      "17 : 3"
+    ],
+    "correct": 3,
+    "answer": "17 : 3",
+    "solution": "Take distance = 70 km: upstream = 7 km/h, downstream = 10 km/h\nBoat = (10 + 7)/2 = 8.5, current = (10 − 7)/2 = 1.5\nRatio = 8.5 : 1.5 = 17 : 3",
+    "exam": "CGL - 25 Jul 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 603,
+    "question": "The effective speed of a boat is 15.2 km/h against the stream and 20.8 km/h along the stream. Find the speed of the stream.",
+    "options": [
+      "18 km/h",
+      "1.8 km/h",
+      "2.8 km/h",
+      "3 km/h"
+    ],
+    "correct": 2,
+    "answer": "2.8 km/h",
+    "solution": "Stream speed = (downstream − upstream)/2\n= (20.8 − 15.2)/2 = 2.8 km/h",
+    "exam": "CGL - 25 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 604,
+    "question": "Having started from the same point and at the same time, two runners – P and Q – are running around a circular track of length 500 m in opposite directions with the speeds of 6 m/s and 10 m/s, respectively. If they exchange their speeds after meeting for the first time, who will reach the starting point first?",
+    "options": [
+      "Q",
+      "P",
+      "Both P and Q will reach at the same time",
+      "No one of the P and Q"
+    ],
+    "correct": 2,
+    "answer": "Both P and Q will reach at the same time",
+    "solution": "They meet after 500 ÷ 16 = 31.25 s; P has run 187.5 m, Q has run 312.5 m\nAfter swapping, P needs 312.5 m at 10 m/s = 31.25 s\nQ needs 187.5 m at 6 m/s = 31.25 s\nBoth reach at the same time",
+    "exam": "CGL - 25 Jul 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 605,
+    "question": "A thief steals an item and escapes, running at a speed of 15 km/h. A policeman arrives at the spot of the crime after 4 minutes and immediately starts chasing the thief. 16 minutes after the policeman started to chase the thief, there is still a gap of 200 m between the two. At what distance from the spot of the crime will the policeman catch up the thief and what is the speed (in km/h) of the policeman?",
+    "options": [
+      "5.5 km; 16.5",
+      "6 km; 18",
+      "6.5 km; 19.5",
+      "5 km; 15"
+    ],
+    "correct": 1,
+    "answer": "6 km; 18",
+    "solution": "After 20 min the thief is 15 × 1/3 = 5 km away; policeman is at 4.8 km\nPoliceman's speed = 4.8 km in 16 min = 18 km/h\nGap 0.2 km at relative speed 3 km/h takes 4 min\nCatch point = 4.8 + 18 × 4/60 = 6 km",
+    "exam": "CGL - 25 Jul 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 606,
+    "question": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water.",
+    "options": [
+      "6 km/h",
+      "10 km/h",
+      "8 km/h",
+      "7 km/h"
+    ],
+    "correct": 2,
+    "answer": "8 km/h",
+    "solution": "Let upstream speed u, downstream speed d.\n20/u + 44/d = 8 and 30/u + 44/d = 10 (second equation × 2).\nSubtract: 10/u = 2, so u = 5; then 44/d = 4, so d = 11.\nStill-water speed = (5 + 11)/2 = 8 km/h.",
+    "exam": "CGL - 26 Jul 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 607,
+    "question": "A policeman saw a thief at a distance of 400 m. The thief started running at a speed of 10 km/h and the policeman chased him at a speed of 12 km/h in the same direction. At what distance from the starting point will the policeman catch the thief?",
+    "options": [
+      "2.4 km",
+      "3 km",
+      "2 km",
+      "2.8 km"
+    ],
+    "correct": 0,
+    "answer": "2.4 km",
+    "solution": "Relative speed = 12 − 10 = 2 km/h.\nTime to close 0.4 km = 0.4 ÷ 2 = 0.2 h.\nPoliceman covers 12 × 0.2 = 2.4 km.",
+    "exam": "CGL - 26 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 608,
+    "question": "A thief steals an item and escapes, running at 20 km/h. A policeman arrives at the spot of the crime after 6 minutes and immediately starts chasing the thief. 24 minutes after the policeman started to chase the thief, there is still a gap of 400 m between the two. At what distance from the spot of crime would the policeman catch up with the thief, and what is the speed at which the policeman ran?",
+    "options": [
+      "15 km; 25 km/h",
+      "14.4 km; 24 km/h",
+      "10 km; 25 km/h",
+      "12 km; 24 km/h"
+    ],
+    "correct": 3,
+    "answer": "12 km; 24 km/h",
+    "solution": "Head start = 20 × 6/60 = 2 km.\nAfter 30 min the thief is 10 km away; policeman is at 9.6 km after 24 min → speed = 9.6 ÷ 0.4 = 24 km/h.\nRelative speed 4 km/h closes 2 km in 0.5 h.\nCatch point = 24 × 0.5 = 12 km.",
+    "exam": "CGL - 26 Jul 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 609,
+    "question": "Ram and Shyam are racing along a circular track. The speed of Ram is thrice the speed of Shyam. The length of the circular track is 1440 m. After the start of the race from the same point simultaneously, Ram meets Shyam for the first time at the end of the 8th minute. If Ram and Shyam start the race again from the same starting point simultaneously, then the time taken by Shyam to finish the race is: (given that the length of the race is same as the length of the track)",
+    "options": [
+      "7.5 min",
+      "16 min",
+      "30 min",
+      "22.5 min"
+    ],
+    "correct": 1,
+    "answer": "16 min",
+    "solution": "Let Shyam's speed be v; Ram's is 3v.\nFirst meeting: Ram gains one lap, so 2v × 8 = 1440, giving v = 90 m/min.\nShyam's time for 1440 m = 1440 ÷ 90 = 16 min.",
+    "exam": "CGL - 26 Jul 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 610,
+    "question": "A policeman spots a thief at a distance of 360 m. Both the policeman and the thief simultaneously start running, with the former chasing the latter. While the thief runs at the speed of 8 km/h, the policeman runs at 9.2 km/h. How many metres will the policeman have to run before he catches up with the thief?",
+    "options": [
+      "2852",
+      "2714",
+      "2668",
+      "2760"
+    ],
+    "correct": 3,
+    "answer": "2760",
+    "solution": "Relative speed = 1.2 km/h.\nTime = 0.36 ÷ 1.2 = 0.3 h.\nPoliceman runs 9.2 × 0.3 = 2.76 km = 2760 m.",
+    "exam": "CGL - 26 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 611,
+    "question": "Rajdhani Express train of length 108 m is running at the speed of 128 km/h. Another train of length 148 m is standing at the station. In what time will the Rajdhani Express cross the other train?",
+    "options": [
+      "8 seconds",
+      "7.5 seconds",
+      "9 seconds",
+      "7.2 seconds"
+    ],
+    "correct": 3,
+    "answer": "7.2 seconds",
+    "solution": "Distance = 108 + 148 = 256 m.\nSpeed = 128 × 5/18 = 320/9 m/s.\nTime = 256 × 9/320 = 7.2 s.",
+    "exam": "CGL - 26 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 612,
+    "question": "A cyclist rides 20 km in 120 minutes and rides another 25 km in 150 minutes. What is the average speed of the cyclist, in km/h?",
+    "options": [
+      "15",
+      "11",
+      "10",
+      "12.5"
+    ],
+    "correct": 2,
+    "answer": "10",
+    "solution": "Total distance = 45 km; total time = 270 min = 4.5 h.\nAverage speed = 45 ÷ 4.5 = 10 km/h.",
+    "exam": "CGL - 26 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 613,
+    "question": "In 1 km linear race, P beats Q by 120 metres or 30 sec. What is the time taken by P to cover the race?",
+    "options": [
+      "220 sec",
+      "250 sec",
+      "235 sec",
+      "240 sec"
+    ],
+    "correct": 0,
+    "answer": "220 sec",
+    "solution": "Q runs 120 m in 30 s, so Q's speed = 4 m/s.\nQ takes 1000 ÷ 4 = 250 s.\nP takes 250 − 30 = 220 s.",
+    "exam": "CGL - 26 Jul 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 614,
+    "question": "A circular running path is 1452 m in circumference. Two men start from the same point and walk in opposite direction at the speed of 7.5 km/h and 9 km/h, respectively. When will they meet for the first time?",
+    "options": [
+      "5.17 min",
+      "5.28 min",
+      "5.71 min",
+      "5.82 min"
+    ],
+    "correct": 1,
+    "answer": "5.28 min",
+    "solution": "Opposite directions: relative speed = 16.5 km/h = 275 m/min.\nTime = 1452 ÷ 275 = 5.28 min.",
+    "exam": "CGL - 26 Jul 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 615,
+    "question": "Sohan and Amit started a car race from the same point in the same direction and at the same time on a circular track of length 1125 m with speeds of 36 km/h and 54 km/h, respectively. After how much time (in seconds) will they meet for the first time since the start of the race?",
+    "options": [
+      "220",
+      "215",
+      "210",
+      "225"
+    ],
+    "correct": 3,
+    "answer": "225",
+    "solution": "Relative speed = 54 − 36 = 18 km/h = 5 m/s.\nThey meet when Amit gains one lap: 1125 ÷ 5 = 225 s.",
+    "exam": "CGL - 27 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 616,
+    "question": "Two motorists start together to travel to a certain destination, one at the speed of 4 km/h and the other at the speed of 6 km/h. Find the distance travelled by them (in km) if the motorist travelling at 4 km/h arrives half an hour after the other motorist.",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct": 2,
+    "answer": "6",
+    "solution": "d/4 − d/6 = 1/2.\nd/12 = 1/2, so d = 6 km.",
+    "exam": "CGL - 27 Jul 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 617,
+    "question": "A certain distance is covered by a person at a certain speed. If another person covers 25% of the distance in triple the time, the ratio of the speed of the first person to that of the second person is:",
+    "options": [
+      "1 : 6",
+      "1 : 12",
+      "6 : 1",
+      "12 : 1"
+    ],
+    "correct": 3,
+    "answer": "12 : 1",
+    "solution": "First speed = d/t\nSecond speed = (d/4) ÷ 3t = d/12t\nRatio = 12 : 1",
+    "exam": "CGL - 27 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 618,
+    "question": "A thief robs precious metals from a store which is 1150 m away from the police. The thief starts running at 6 km/h and the police starts chasing at 11 km/h at the same time. How much distance (in m) will the thief run before being caught?",
+    "options": [
+      "1485",
+      "1380",
+      "1125",
+      "1280"
+    ],
+    "correct": 1,
+    "answer": "1380",
+    "solution": "Relative speed = 11 − 6 = 5 km/h\nTime to close 1.15 km = 1.15/5 = 0.23 h\nThief runs 6 × 0.23 = 1.38 km = 1380 m",
+    "exam": "CGL - 27 Jul 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 619,
+    "question": "A 252 m long train is running at a speed of 125 km/h. What is the time (in seconds) in which it will pass a man who starts from the engine running at the speed of 17 km/h in the same direction as that of the train?",
+    "options": [
+      "7.6",
+      "8",
+      "8.4",
+      "6.4"
+    ],
+    "correct": 2,
+    "answer": "8.4",
+    "solution": "Relative speed = 125 − 17 = 108 km/h = 30 m/s\nTime = 252 ÷ 30 = 8.4 s",
+    "exam": "CGL - 27 Jul 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 620,
+    "question": "In a circular path of 600 m, Pankaj and Rohit start walking in opposite directions from the same point at the speeds of 2.85 m/s and 5.4 km/h, respectively. After how many minutes will they meet for the first time? (Rounded off to one decimal point)",
+    "options": [
+      "3.2",
+      "2.3",
+      "2.7",
+      "4.7"
+    ],
+    "correct": 1,
+    "answer": "2.3",
+    "solution": "5.4 km/h = 1.5 m/s\nOpposite directions: combined speed = 2.85 + 1.5 = 4.35 m/s\nTime = 600 ÷ 4.35 ≈ 137.9 s ≈ 2.3 minutes",
+    "exam": "CGL - 27 Jul 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 621,
+    "question": "A motorboat, whose speed is 20 km/h in still water, takes 3 hours to cover a distance of 22.5 km upstream and then comes back to its starting point. The speed of the stream (in km/h) is:",
+    "options": [
+      "10",
+      "9",
+      "8",
+      "11"
+    ],
+    "correct": 0,
+    "answer": "10",
+    "solution": "22.5/(20 − s) + 22.5/(20 + s) = 3\n22.5 × 40 = 3(400 − s²) → 900 = 1200 − 3s²\ns² = 100 → s = 10 km/h",
+    "exam": "CHSL - 10 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 622,
+    "question": "Sanjana can row a boat at 9 km/h in the still water. It takes her twice as long to row up a certain distance as to row down the same distance in the river. What is the rate of the stream (in km/h)?",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "Twice the time upstream means downstream speed = 2 × upstream speed\n9 + s = 2(9 − s)\n3s = 9 → s = 3 km/h",
+    "exam": "CHSL - 10 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 623,
+    "question": "A rides his bicycle at 15 km/h, while B starts his ride after 6 hours to catch A with a speed of 25 km/h. Time taken by B to catch A (in hours) is:",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "6"
+    ],
+    "correct": 0,
+    "answer": "9",
+    "solution": "Head start = 15 × 6 = 90 km\nRelative speed = 25 − 15 = 10 km/h\nTime = 90 ÷ 10 = 9 hours",
+    "exam": "CHSL - 10 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 624,
+    "question": "In a 140 m race, Pankaj runs at a speed of 5/2 m/s. He gives a start of 20 m to Arun and still defeats him by 4 seconds. The speed of Arun is:",
+    "options": [
+      "1.75 m/s",
+      "1.25 m/s",
+      "2 m/s",
+      "1.5 m/s"
+    ],
+    "correct": 2,
+    "answer": "2 m/s",
+    "solution": "Pankaj's time = 140 ÷ 2.5 = 56 s\nArun runs 140 − 20 = 120 m in 56 + 4 = 60 s\nArun's speed = 120 ÷ 60 = 2 m/s",
+    "exam": "CHSL - 10 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 625,
+    "question": "A boat can row 36 km upstream in 9 hours and the same distance downstream in 3 hours. What is the speed of the boat in still water?",
+    "options": [
+      "14 km/hr",
+      "8 km/hr",
+      "10 km/hr",
+      "6 km/hr"
+    ],
+    "correct": 1,
+    "answer": "8 km/hr",
+    "solution": "Upstream speed = 36 ÷ 9 = 4 km/hr\nDownstream speed = 36 ÷ 3 = 12 km/hr\nBoat speed = (12 + 4) ÷ 2 = 8 km/hr",
+    "exam": "CHSL - 10 Mar 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 626,
+    "question": "Ram needs to reach the examination center in 6 hours, the journey itself is 250 km. If Ram has covered (3/5)th of the distance in 3.5 hours then what is the speed required to reach the destination 30 minutes early than the required time?",
+    "options": [
+      "50 km/h",
+      "90 km/h",
+      "40 km/h",
+      "60 km/h"
+    ],
+    "correct": 0,
+    "answer": "50 km/h",
+    "solution": "Covered = 3/5 × 250 = 150 km, remaining = 100 km\nTarget time = 6 − 0.5 = 5.5 h, so time left = 5.5 − 3.5 = 2 h\nSpeed = 100 ÷ 2 = 50 km/h",
+    "exam": "CHSL - 10 Mar 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 627,
+    "question": "Vivek starts moving at 8:00 AM at a speed of 70 km/hr. 4 hours later, Neeraj starts moving in the same direction at a speed of 120 km/hr. Which of the following statement(s) is/are correct?\nI. Neeraj and Vivek meet each other at 5:36 PM.\nII. The total distance covered by Neeraj and Vivek together till 4 PM is 1080 km.",
+    "options": [
+      "Neither I nor II",
+      "Both I and II",
+      "Only I",
+      "Only II"
+    ],
+    "correct": 2,
+    "answer": "Only I",
+    "solution": "Vivek's lead at 12:00 noon = 4 × 70 = 280 km\nRelative speed = 50 km/hr → time = 280 ÷ 50 = 5.6 h = 5 h 36 min → 5:36 PM, so I is true\nTill 4 PM: Vivek 8 × 70 = 560 km, Neeraj 4 × 120 = 480 km → 1040 km, so II is false",
+    "exam": "CHSL - 10 Mar 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 628,
+    "question": "Two places B1 and B2 are 500 km apart. Sonit and Robin start moving from B1 towards B2 at the same time. After reaching B2, they return to B1. Sonit's speed is 80 km/hr more than Robin's. If they meet after 6 hours, which of the following statement(s) is/are correct?\nI. The distance covered by Sonit is 600 km.\nII. Robin's speed is 120/3 km/hr.",
+    "options": [
+      "Only I",
+      "Only II",
+      "Neither I nor II",
+      "Both I and II"
+    ],
+    "correct": 2,
+    "answer": "Neither I nor II",
+    "solution": "At the meeting, together they cover 2 × 500 = 1000 km\n6(r + r + 80) = 1000 → r = 130/3 km/hr, so II is false\nSonit covers 6 × (130/3 + 80) = 740 km, so I is false\nNeither statement is correct",
+    "exam": "CHSL - 10 Mar 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 629,
+    "question": "Two cities P and Q are 181 km apart on a straight road. One man starts from P at 8:30 A.M. and travels toward Q at 30 km/h. If another man starts from Q at 8:54 A.M. and travels towards P at a speed of 35 km/h, then at what time will they meet?",
+    "options": [
+      "11:30 A.M.",
+      "10:00 A.M.",
+      "10:30 A.M.",
+      "11:00 A.M."
+    ],
+    "correct": 0,
+    "answer": "11:30 A.M.",
+    "solution": "In 24 min (0.4 h) the first man covers 30 × 0.4 = 12 km\nRemaining gap = 181 − 12 = 169 km\nRelative speed = 30 + 35 = 65 km/h, time = 169/65 = 2.6 h = 2 h 36 min\nMeeting time = 8:54 + 2:36 = 11:30 A.M.",
+    "exam": "CHSL - 11 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 630,
+    "question": "In one hour, a boat goes 12 km along the stream and 8 km against the stream. What is the speed of the boat in still water (in km/h)?",
+    "options": [
+      "8",
+      "12",
+      "10",
+      "9"
+    ],
+    "correct": 2,
+    "answer": "10",
+    "solution": "Downstream = 12 km/h, upstream = 8 km/h\nStill-water speed = (12 + 8)/2 = 10 km/h",
+    "exam": "CHSL - 11 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 631,
+    "question": "The total distance in a journey is 750 km. A bus travels the first 200 km at a speed of 40 kmph. Find the speed of the bus (in kmph) for the next 550 km such that the average speed of the bus is 50 kmph.",
+    "options": [
+      "55",
+      "60",
+      "45",
+      "40"
+    ],
+    "correct": 0,
+    "answer": "55",
+    "solution": "Total time = 750/50 = 15 h\nFirst part takes 200/40 = 5 h\nSpeed for the rest = 550/10 = 55 kmph",
+    "exam": "CHSL - 11 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 632,
+    "question": "How much time (in minutes) will Nikhil take to cover 600 m, if he runs at a speed of 24 km/h?",
+    "options": [
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5"
+    ],
+    "correct": 1,
+    "answer": "1.5",
+    "solution": "24 km/h = 24000/60 = 400 m per minute\nTime = 600/400 = 1.5 minutes",
+    "exam": "CHSL - 11 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 633,
+    "question": "Savitha and Parnika decided to run a 2250 m long race on a track as long as the length of the race. But Savitha gave Parnika a 396 m head start and also allowed her to start 9 seconds before Savitha started running. Parnika ran at 6 m per second and Savitha caught up with Parnika 250 seconds after Savitha started running. What was Savitha's speed (in m/s) during the race?",
+    "options": [
+      "7.2",
+      "7.8",
+      "8",
+      "7.5"
+    ],
+    "correct": 1,
+    "answer": "7.8",
+    "solution": "Parnika runs for 250 + 9 = 259 s, covering 259 × 6 = 1554 m\nHer position from the start line = 396 + 1554 = 1950 m\nSavitha covers 1950 m in 250 s: speed = 7.8 m/s",
+    "exam": "CHSL - 11 Aug 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 634,
+    "question": "Speed of stream is 4 km/hr and the speed of boat is 11 km/hr. In how much time will the boat cover a distance of 21 km upstream and 45 km downstream?",
+    "options": [
+      "6 hours",
+      "3 hours",
+      "4 hours",
+      "7 hours"
+    ],
+    "correct": 0,
+    "answer": "6 hours",
+    "solution": "Upstream speed = 7 km/hr, time = 21/7 = 3 h\nDownstream speed = 15 km/hr, time = 45/15 = 3 h\nTotal = 6 hours",
+    "exam": "CHSL - 13 Mar 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 635,
+    "question": "The ratio of the speed of a boat in still water to the speed of the stream is 8 : 3, and the boat can cover 22 km downstream in 24 minutes. How much time will the boat take to cover a distance of 50 km upstream?",
+    "options": [
+      "2.5 hours",
+      "2 hours",
+      "3 hours",
+      "4 hours"
+    ],
+    "correct": 1,
+    "answer": "2 hours",
+    "solution": "Downstream speed = 22 ÷ (24/60) = 55 km/h\nBoat 8k, stream 3k ⇒ 11k = 55 ⇒ k = 5\nUpstream speed = 5k = 25 km/h\nTime = 50/25 = 2 hours",
+    "exam": "CHSL - 13 Mar 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 636,
+    "question": "Including stoppages, the speed of a train is 75 kmph and excluding stoppages, the speed of the train is 90 kmph. For how many minutes per hour does the train stop?",
+    "options": [
+      "11 minutes",
+      "10 minutes",
+      "20 minutes",
+      "15 minutes"
+    ],
+    "correct": 1,
+    "answer": "10 minutes",
+    "solution": "Distance lost per hour = 90 − 75 = 15 km\nTime to cover 15 km at 90 kmph = 15/90 h\n= 1/6 h = 10 minutes",
+    "exam": "CHSL - 13 Mar 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 637,
+    "question": "If Manoj cycles at 12 kmph instead of 10 kmph, he would have cycled 15 km more. What is the actual distance cycled by him?",
+    "options": [
+      "105 km",
+      "150 km",
+      "75 km",
+      "120 km"
+    ],
+    "correct": 2,
+    "answer": "75 km",
+    "solution": "Let the time be t hours\n12t − 10t = 15 ⇒ t = 7.5 h\nActual distance = 10 × 7.5 = 75 km",
+    "exam": "CHSL - 13 Mar 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 638,
+    "question": "Raju and Sohan started a car race from the same point, in the same direction and on the same circular track of length 1725 m with speeds of 72 km/h and 90 km/h, respectively. After how much time (in seconds) will they meet again for the first time?",
+    "options": [
+      "345 seconds",
+      "335 seconds",
+      "340 seconds",
+      "350 seconds"
+    ],
+    "correct": 0,
+    "answer": "345 seconds",
+    "solution": "72 km/h = 20 m/s, 90 km/h = 25 m/s\nRelative speed = 5 m/s\nThey meet when the faster gains one lap: 1725/5 = 345 seconds",
+    "exam": "CHSL - 14 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 639,
+    "question": "The speed of a car going from A to B is 110 km/h, while coming back, its speed is 76 km/h. What is the average speed during the entire journey?",
+    "options": [
+      "87 81/99 km/h",
+      "83 89/93 km/h",
+      "89 83/93 km/h",
+      "82 91/97 km/h"
+    ],
+    "correct": 2,
+    "answer": "89 83/93 km/h",
+    "solution": "Average speed = 2xy/(x + y)\n= 2 × 110 × 76/186 = 16720/186\n= 8360/93 = 89 83/93 km/h",
+    "exam": "CHSL - 14 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 640,
+    "question": "Two persons A and B are running around a circular track of length 1200 m with respective speeds of 27 kmph and 36 kmph. They started at the same time from the same point and are running in the same direction. When will they meet for the first time on the track (in seconds)?",
+    "options": [
+      "420",
+      "240",
+      "480",
+      "360"
+    ],
+    "correct": 2,
+    "answer": "480",
+    "solution": "27 kmph = 7.5 m/s, 36 kmph = 10 m/s\nRelative speed = 2.5 m/s\nTime = 1200/2.5 = 480 seconds",
+    "exam": "CHSL - 14 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 641,
+    "question": "In a 120 metre race, P beats S by 6 metres. If S starts with a head start of 7.5 metres and it is a 100 metre race, then who wins the race and how many metres? (Correct to 2 decimal places)",
+    "options": [
+      "S, 2.63",
+      "P, 3.63",
+      "S, 3.63",
+      "P, 2.63"
+    ],
+    "correct": 0,
+    "answer": "S, 2.63",
+    "solution": "Speed ratio S : P = 114 : 120 = 0.95\nS needs to run only 92.5 m; when P runs 100 m, S runs 95 m, so S wins.\nWhen S finishes 92.5 m, P has run 92.5 ÷ 0.95 = 97.37 m\nS wins by 100 − 97.37 = 2.63 m",
+    "exam": "CHSL - 14 Aug 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 642,
+    "question": "Anil and Arun started for car race from the same point in the same direction and at the same time on a circular track of length 2575 m with speeds 72 km/h and 90 km/h, respectively. After how much time (in seconds) will they meet again for the first time?",
+    "options": [
+      "520",
+      "525",
+      "510",
+      "515"
+    ],
+    "correct": 3,
+    "answer": "515",
+    "solution": "Relative speed = 90 − 72 = 18 km/h = 5 m/s\nThey meet when the faster gains one lap: 2575 ÷ 5 = 515 seconds",
+    "exam": "CHSL - 14 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 643,
+    "question": "Speed of a train is 30 percent more than the speed of a car. Both start from point P at the same time and reach point Q at the same time. P and Q are 130 km apart from each other. On the way train stops for 30 minutes at a station. What is the speed of the train?",
+    "options": [
+      "78 km/hr",
+      "72 km/hr",
+      "60 km/hr",
+      "70 km/hr"
+    ],
+    "correct": 0,
+    "answer": "78 km/hr",
+    "solution": "Let car speed = v, train speed = 1.3v\n130/v = 130/(1.3v) + 1/2 → 130/v − 100/v = 1/2\n30/v = 1/2, so v = 60 km/hr\nTrain speed = 1.3 × 60 = 78 km/hr",
+    "exam": "CHSL - 14 Mar 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 644,
+    "question": "A car moves at the speed of 108 km/hr after repairing and moves at the speed of 72 km/hr before repairing. It covers a distance of x km in 3 hours after repairing. How much time will it take to cover a distance of 5x km before repairing?",
+    "options": [
+      "25 hours 20 minutes",
+      "24 hours",
+      "20 hours 40 minutes",
+      "22 hours 30 minutes"
+    ],
+    "correct": 3,
+    "answer": "22 hours 30 minutes",
+    "solution": "x = 108 × 3 = 324 km\n5x = 1620 km\nTime at 72 km/hr = 1620 ÷ 72 = 22.5 hours = 22 hours 30 minutes",
+    "exam": "CHSL - 14 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 645,
+    "question": "A man travelled a certain distance by train at the speed of 50 km/hr and walked back the same distance at the speed of 10 km/hr. If the whole journey took 12 hours, then what was the distance travelled by train?",
+    "options": [
+      "100 km",
+      "180 km",
+      "150 km",
+      "120 km"
+    ],
+    "correct": 0,
+    "answer": "100 km",
+    "solution": "d/50 + d/10 = 12\n(d + 5d)/50 = 12 → 6d = 600\nd = 100 km",
+    "exam": "CHSL - 14 Mar 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 646,
+    "question": "A man makes four trips of equal distances. His speed on first trip was 720 km/hr and in each subsequent trip his speed was half of the previous trip. What is the average speed of the man in these four trips?",
+    "options": [
+      "104 km/hr",
+      "156 km/hr",
+      "192 km/hr",
+      "288 km/hr"
+    ],
+    "correct": 2,
+    "answer": "192 km/hr",
+    "solution": "Speeds: 720, 360, 180, 90 km/hr over equal distances d\nTotal time = d(1 + 2 + 4 + 8)/720 = 15d/720\nAverage speed = 4d ÷ (15d/720) = 4 × 720/15 = 192 km/hr",
+    "exam": "CHSL - 14 Mar 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 647,
+    "question": "A truck covers three equal distances of 100 km at the speed of 200 km/hr, 300 km/hr and 600 km/hr. Find the average speed of the truck for the whole journey.",
+    "options": [
+      "300 km/h",
+      "327 km/h",
+      "366.66 km/h",
+      "250 km/h"
+    ],
+    "correct": 0,
+    "answer": "300 km/h",
+    "solution": "Total time = 100/200 + 100/300 + 100/600 = 0.5 + 1/3 + 1/6 = 1 hr\nTotal distance = 300 km\nAverage speed = 300 ÷ 1 = 300 km/h",
+    "exam": "CHSL - 15 Mar 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 648,
+    "question": "Ram covers a distance in 8 hours and Mohan covers the same distance in 4 hours. If speed of Mohan is 10 km/hr more than Ram, then which of the following statements is/are correct?\nI. Speed of Mohan is 20 km/hr.\nII. Sum of their speed is 30 km/hr.",
+    "options": [
+      "Neither I nor II",
+      "Both I and II",
+      "Only II",
+      "Only I"
+    ],
+    "correct": 1,
+    "answer": "Both I and II",
+    "solution": "d/4 − d/8 = 10, so d/8 = 10 and d = 80 km\nMohan = 80/4 = 20 km/hr, Ram = 80/8 = 10 km/hr\nSum = 30 km/hr, so both statements are correct",
+    "exam": "CHSL - 15 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 649,
+    "question": "Ankit went to Manali, for river rafting. He rows at the rate of 12 km/h in still water. To cover the same distance, it takes him twice as long to row up as to row down the river. Find the rate of flow of the river.",
+    "options": [
+      "6 km/h",
+      "4 km/h",
+      "8 km/h",
+      "2 km/h"
+    ],
+    "correct": 1,
+    "answer": "4 km/h",
+    "solution": "Twice the time upstream means downstream speed = 2 × upstream speed\n12 + r = 2(12 − r)\n3r = 12, so r = 4 km/h",
+    "exam": "CHSL - 15 Mar 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 650,
+    "question": "A bus starts from a bus stand after every 50 minutes in the same direction. Mohit is walking in opposite direction with a speed of 50 km/hr. If Mohit meets each bus in 10 minutes, then what is the speed of bus?",
+    "options": [
+      "14.5 km/hr",
+      "15 km/hr",
+      "12.5 km/hr",
+      "10.5 km/hr"
+    ],
+    "correct": 2,
+    "answer": "12.5 km/hr",
+    "solution": "Gap between buses = bus speed × 50 min\nThis gap is closed at relative speed (bus + Mohit) in 10 min\n50b = 10(b + 50), so 40b = 500\nb = 12.5 km/hr",
+    "exam": "CHSL - 15 Mar 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 651,
+    "question": "One third part of a certain journey is covered at the speed of 10 km/hr, one fourth part at the speed of 15 km/hr and the rest part at the speed of 20 km/hr. What will be the average speed for the whole journey?",
+    "options": [
+      "15 km/hr",
+      "200/17 km/hr",
+      "240/17 km/hr",
+      "280/17 km/hr"
+    ],
+    "correct": 2,
+    "answer": "240/17 km/hr",
+    "solution": "Take the journey as 60 km: 20 km, 15 km and 25 km.\nTimes = 2 h + 1 h + 1.25 h = 4.25 h.\nAverage speed = 60/4.25 = 240/17 km/hr.",
+    "exam": "CHSL - 16 Mar 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 652,
+    "question": "The speed of a boat downstream is 25 km/hr and the speed of the stream is 3 km/hr. How much total time will the boat take to cover 100 km downstream and 57 km upstream?",
+    "options": [
+      "8 hours",
+      "7 hours",
+      "10 hours",
+      "10.5 hours"
+    ],
+    "correct": 1,
+    "answer": "7 hours",
+    "solution": "Boat speed in still water = 25 − 3 = 22, so upstream speed = 19 km/hr.\nTime = 100/25 + 57/19 = 4 + 3 = 7 hours.",
+    "exam": "CHSL - 16 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 653,
+    "question": "A 360 m long train crosses an electric pole in 30 seconds and crosses another train of the same length travelling in the opposite direction in 15 seconds. What is the speed of the second train?",
+    "options": [
+      "60 m/s",
+      "24 m/s",
+      "36 m/s",
+      "12 m/s"
+    ],
+    "correct": 2,
+    "answer": "36 m/s",
+    "solution": "Speed of first train = 360/30 = 12 m/s.\nRelative speed = (360 + 360)/15 = 48 m/s.\nSecond train = 48 − 12 = 36 m/s.",
+    "exam": "CHSL - 16 Mar 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 654,
+    "question": "Kapila covers a distance of 1200 meters in 10 minutes. What is the speed of Kapila?",
+    "options": [
+      "1.2 kmph",
+      "72 kmph",
+      "120 kmph",
+      "7.2 kmph"
+    ],
+    "correct": 3,
+    "answer": "7.2 kmph",
+    "solution": "Speed = 1200/600 = 2 m/s.\nIn km/h: 2 × 18/5 = 7.2 kmph.",
+    "exam": "CHSL - 16 Mar 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 655,
+    "question": "Two trains that are 125 metres and 99 metres in length, respectively, are running in opposite directions at the speeds of 40 km/h and 32 km/h, respectively. In how much time will they be completely clear of each other from the moment they meet?",
+    "options": [
+      "10.2 sec",
+      "11.2 sec",
+      "9.2 sec",
+      "12.2 sec"
+    ],
+    "correct": 1,
+    "answer": "11.2 sec",
+    "solution": "Relative speed = 72 km/h = 20 m/s.\nTotal length = 224 m.\nTime = 224/20 = 11.2 sec.",
+    "exam": "CHSL - 17 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 656,
+    "question": "A and B are running on a circular track of length 1400 metres. The speed of A is 33 m/sec and the speed of B is 47 m/sec. They start from the same point at the same time in the opposite direction. After how much time will they meet for the second time?",
+    "options": [
+      "33 sec",
+      "38 sec",
+      "35 sec",
+      "32 sec"
+    ],
+    "correct": 2,
+    "answer": "35 sec",
+    "solution": "Opposite directions, so relative speed = 33 + 47 = 80 m/s\nThey meet each time they jointly cover 1400 m: 1400/80 = 17.5 s\nSecond meeting = 2 × 17.5 = 35 s",
+    "exam": "CHSL - 17 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 657,
+    "question": "By driving the car at an average speed of 40 km per hour, I reach my destination in 7 hours. With what speed I can reach the same destination in 5 hours?",
+    "options": [
+      "50 km per hour",
+      "56 km per hour",
+      "55 km per hour",
+      "65 km per hour"
+    ],
+    "correct": 1,
+    "answer": "56 km per hour",
+    "solution": "Distance = 40 × 7 = 280 km\nRequired speed = 280/5 = 56 km/h",
+    "exam": "CHSL - 17 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 658,
+    "question": "In a circular race of 1500 m, Anil and Bilal start from the same point and at the same time with speeds of 36 km/h and 54 km/h respectively. When will they meet again for the first time on the track when they are running in the same direction?",
+    "options": [
+      "300 sec",
+      "250 sec",
+      "240 sec",
+      "320 sec"
+    ],
+    "correct": 0,
+    "answer": "300 sec",
+    "solution": "36 km/h = 10 m/s, 54 km/h = 15 m/s\nSame direction, relative speed = 5 m/s\nTime to gain one lap = 1500/5 = 300 s",
+    "exam": "CHSL - 17 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 659,
+    "question": "Two trains 320 m and 205 m in length are running towards each other on parallel lines. One train runs at the rate of 70 kmph and the other train runs at the rate of 56 kmph. Find the time they will take to cross each other (in seconds).",
+    "options": [
+      "10",
+      "20",
+      "12",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "Relative speed = 70 + 56 = 126 km/h = 35 m/s\nTotal length = 320 + 205 = 525 m\nTime = 525/35 = 15 s",
+    "exam": "CHSL - 17 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 660,
+    "question": "Aman drove from home to a town at the speed of 60 km/hr and on his return journey, he drove at the speed of 30 km/hr and also took an hour longer to reach home. What distance did he cover each way?",
+    "options": [
+      "75 km",
+      "55 km",
+      "60 km",
+      "80 km"
+    ],
+    "correct": 2,
+    "answer": "60 km",
+    "solution": "d/30 − d/60 = 1\nd/60 = 1\nd = 60 km",
+    "exam": "CHSL - 17 Mar 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 661,
+    "question": "The distance between P and Q is 720 km. A train leaves P at 6 am and runs at a speed of 20 m/s. The train stops on the way for 1 hour 30 minutes. At what time train will reach at Q?",
+    "options": [
+      "5:00 pm",
+      "4:45 pm",
+      "5:15 pm",
+      "5:30 pm"
+    ],
+    "correct": 3,
+    "answer": "5:30 pm",
+    "solution": "20 m/s = 72 km/h\nRunning time = 720/72 = 10 hours\nTotal = 10 h + 1 h 30 min = 11 h 30 min\n6 am + 11 h 30 min = 5:30 pm",
+    "exam": "CHSL - 17 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 662,
+    "question": "Two people A and B are at a distance of 220 km from each other at 10:30 AM. After 30 minutes, A starts moving towards B at a speed of 40 km/hr while at 12 PM, B starts moving away from A at a speed of 30 km/hr. At what time will they meet on the next day?",
+    "options": [
+      "7:00 AM",
+      "4:00 AM",
+      "5:30 AM",
+      "6:00 AM"
+    ],
+    "correct": 3,
+    "answer": "6:00 AM",
+    "solution": "A starts at 11:00 AM and covers 40 km by 12 PM; gap = 180 km\nAfter 12 PM, A gains 40 − 30 = 10 km/hr\nTime = 180/10 = 18 hours → 6:00 AM next day",
+    "exam": "CHSL - 17 Mar 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 663,
+    "question": "The ratio between the speeds of two cars is 5 : 7. If the first car runs 200 km in 4 hours, then what is the speed of second car?",
+    "options": [
+      "65 kmph",
+      "60 kmph",
+      "50 kmph",
+      "70 kmph"
+    ],
+    "correct": 3,
+    "answer": "70 kmph",
+    "solution": "Speed of first car = 200/4 = 50 kmph\nSecond car = 50 × 7/5 = 70 kmph",
+    "exam": "CHSL - 20 Mar 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 664,
+    "question": "A train of length 300 metres crosses a tree in 20 seconds and crosses another train of the same length travelling in opposite direction in 25 seconds. What is the speed of the second train?",
+    "options": [
+      "10 m/s",
+      "12 m/s",
+      "15 m/s",
+      "9 m/s"
+    ],
+    "correct": 3,
+    "answer": "9 m/s",
+    "solution": "Speed of first train = 300/20 = 15 m/s\nRelative speed = (300 + 300)/25 = 24 m/s\nSpeed of second train = 24 − 15 = 9 m/s",
+    "exam": "CHSL - 20 Mar 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 665,
+    "question": "Excluding stoppages, the speed of a bus is 60 kmph and including stoppages, it is 54 kmph. For how many minutes does the bus stop per hour?",
+    "options": [
+      "4 mins",
+      "6 mins",
+      "7 mins",
+      "5 mins"
+    ],
+    "correct": 1,
+    "answer": "6 mins",
+    "solution": "Distance lost per hour = 60 − 54 = 6 km\nTime to cover 6 km at 60 kmph = 6/60 hour\n= 6 minutes",
+    "exam": "CHSL - 20 Mar 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 666,
+    "question": "What is the time taken by Mohan to cover one round of a circular park of diameter 420 m, if he walks at a speed of 9 km/h?",
+    "options": [
+      "8.8 minutes",
+      "4.4 minutes",
+      "6.6 minutes",
+      "3.3 minutes"
+    ],
+    "correct": 0,
+    "answer": "8.8 minutes",
+    "solution": "Circumference = π × 420 = 22/7 × 420 = 1320 m\n9 km/h = 9000 ÷ 60 = 150 m per minute\nTime = 1320 ÷ 150 = 8.8 minutes",
+    "exam": "CHSL - 20 Mar 2023 - Shift 4",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 667,
+    "question": "A man can cover a certain distance in 2 hours and 10 minutes if he walks at the rate of 12 km/hr. If he covers the same distance on cycle at the rate of 13 km/hr, then find the time taken by him.",
+    "options": [
+      "90 minutes",
+      "110 minutes",
+      "120 minutes",
+      "115 minutes"
+    ],
+    "correct": 2,
+    "answer": "120 minutes",
+    "solution": "2 h 10 min = 13/6 h\nDistance = 12 × 13/6 = 26 km\nTime at 13 km/hr = 26 ÷ 13 = 2 h = 120 minutes",
+    "exam": "CHSL - 20 Mar 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 668,
+    "question": "Farhan and Aman are going from Delhi to Haryana. The difference and sum of their speeds are 40 km/hour and 60 km/hour respectively. If in a race Farhan can finish 8 minutes earlier than Aman, then find the distance they both should cover.",
+    "options": [
+      "5/3 km",
+      "8/3 km",
+      "3/5 km",
+      "3/8 km"
+    ],
+    "correct": 0,
+    "answer": "5/3 km",
+    "solution": "Speeds: (60 + 40)/2 = 50 km/h and (60 − 40)/2 = 10 km/h\n8 minutes = 2/15 h\nd/10 − d/50 = 2/15, so 4d/50 = 2/15\nd = 5/3 km",
+    "exam": "CHSL - 21 Mar 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 669,
+    "question": "A person goes to his office by scooter at the speed of 80 km/hr and reaches 60 minutes earlier. If he goes at the speed 50 km/hr, then he reaches 48 minutes late. What will be the speed of the scooter to reach on the usual time?",
+    "options": [
+      "64 km/hr",
+      "66 km/hr",
+      "60 km/hr",
+      "62 km/hr"
+    ],
+    "correct": 2,
+    "answer": "60 km/hr",
+    "solution": "Time difference = 60 + 48 = 108 min = 1.8 h\nd/50 − d/80 = 1.8, so 3d/400 = 1.8, d = 240 km\nUsual time = 240/80 + 1 = 4 h\nSpeed = 240 ÷ 4 = 60 km/hr",
+    "exam": "CHSL - 21 Mar 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 670,
+    "question": "A 1800 metres long train crosses a man walking in opposite direction in 10 seconds. If the speed of train is 8 times to the speed of man, then what is the speed of train?",
+    "options": [
+      "576 km/hr",
+      "640 km/hr",
+      "596 km/hr",
+      "570 km/hr"
+    ],
+    "correct": 0,
+    "answer": "576 km/hr",
+    "solution": "Relative speed = 1800 ÷ 10 = 180 m/s\nTrain 8x + man x = 9x = 180, so x = 20 m/s\nTrain = 160 m/s = 160 × 18/5 = 576 km/hr",
+    "exam": "CHSL - 21 Mar 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 671,
+    "question": "A train starts from a place S at 10:00 a.m. and arrives at another place T at 2:30 p.m. on the same day. If the speed of the train is 40 m/s, then what will be the distance covered by the train?",
+    "options": [
+      "706 km",
+      "648 km",
+      "726 km",
+      "616 km"
+    ],
+    "correct": 1,
+    "answer": "648 km",
+    "solution": "Time = 4.5 hours\n40 m/s = 40 × 18/5 = 144 km/h\nDistance = 144 × 4.5 = 648 km",
+    "exam": "CHSL - 21 Mar 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 672,
+    "question": "On parallel tracks, two trains of equal length are moving at speeds of 46 and 36 kilometres per hour in the same direction. In 36 seconds, the quicker train overtakes the slower one. The length of each train is:",
+    "options": [
+      "60 metre",
+      "50 metre",
+      "56 metre",
+      "52 metre"
+    ],
+    "correct": 1,
+    "answer": "50 metre",
+    "solution": "Relative speed = 10 km/h = 25/9 m/s\nDistance covered = 25/9 × 36 = 100 m = sum of both lengths\nEach train = 50 m",
+    "exam": "CHSL - 7 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 673,
+    "question": "Aman decided to cover a distance of 12 km in 78 minutes. He decided to cover the initial two-thirds of the distance at 10 km/h and the remaining at some different speed. Find the speed for the last one-third of the distance.",
+    "options": [
+      "7.8 km/h",
+      "8 km/h",
+      "8.4 km/h",
+      "9 km/h"
+    ],
+    "correct": 1,
+    "answer": "8 km/h",
+    "solution": "First 8 km at 10 km/h takes 48 minutes\nRemaining 4 km in 30 minutes\nSpeed = 4 ÷ 0.5 = 8 km/h",
+    "exam": "CHSL - 7 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 674,
+    "question": "A train running at 26.5 km/h takes 18 s to pass a platform. Next, it takes 12 s to pass a man walking at 5 km/h in the opposite direction. Find the length of the platform.",
+    "options": [
+      "22.5 m",
+      "27.5 m",
+      "10.0 m",
+      "12.5 m"
+    ],
+    "correct": 1,
+    "answer": "27.5 m",
+    "solution": "Relative speed with man = 31.5 km/h = 8.75 m/s\nTrain length = 8.75 × 12 = 105 m\nTrain speed = 26.5 km/h = 53/7.2 m/s; in 18 s it covers 132.5 m\nPlatform = 132.5 − 105 = 27.5 m",
+    "exam": "CHSL - 7 Aug 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 675,
+    "question": "The speed of a boat in still water is 9 km/h. The speed of the stream is 1.5 km/h. A man rows a distance of 105 km from one place to another and comes back to the starting place. What will be the total time taken by him?",
+    "options": [
+      "24 hours",
+      "23 hours",
+      "21 hours",
+      "22 hours"
+    ],
+    "correct": 0,
+    "answer": "24 hours",
+    "solution": "Downstream speed = 10.5 km/h, time = 105/10.5 = 10 h\nUpstream speed = 7.5 km/h, time = 105/7.5 = 14 h\nTotal = 24 hours",
+    "exam": "CHSL - 7 Aug 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 676,
+    "question": "A ship goes at 18 km/h downstream and at 16 km/h upstream. What will be the speed of the ship in still water?",
+    "options": [
+      "14 km/h",
+      "17 km/h",
+      "16 km/h",
+      "15 km/h"
+    ],
+    "correct": 1,
+    "answer": "17 km/h",
+    "solution": "Speed in still water = (downstream + upstream)/2\n= (18 + 16)/2 = 17 km/h",
+    "exam": "CHSL - 7 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 677,
+    "question": "A boat can move upstream at 25 km/h and downstream at 35 km/h. What is the speed of the current?",
+    "options": [
+      "10 km/h",
+      "15 km/h",
+      "5 km/h",
+      "22.5 km/h"
+    ],
+    "correct": 2,
+    "answer": "5 km/h",
+    "solution": "Speed of current = (downstream − upstream)/2\n= (35 − 25)/2 = 5 km/h",
+    "exam": "CHSL - 8 Aug 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 678,
+    "question": "A bus travels for three hours at 60 km/h, four hours at 50 km/h and the next five hours at 50 km/h. Find its average speed.",
+    "options": [
+      "52.5 km/h",
+      "52 km/h",
+      "46 km/h",
+      "50 km/h"
+    ],
+    "correct": 0,
+    "answer": "52.5 km/h",
+    "solution": "Distance = 180 + 200 + 250 = 630 km\nTime = 3 + 4 + 5 = 12 h\nAverage speed = 630 ÷ 12 = 52.5 km/h",
+    "exam": "CHSL - 8 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 679,
+    "question": "The speed of a car is 63 km/h. What is the distance travelled by it in 10 seconds?",
+    "options": [
+      "175 m",
+      "1.75 km",
+      "185 m",
+      "17.5 m"
+    ],
+    "correct": 0,
+    "answer": "175 m",
+    "solution": "63 km/h = 63 × 5/18 = 17.5 m/s\nDistance = 17.5 × 10 = 175 m",
+    "exam": "CHSL - 8 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 680,
+    "question": "In a linear race of 1000 m, Prakash beats Ved by 280 m, while Ved beats Rahul by 100 m. By how many metres does Prakash beat Rahul, in the same race?",
+    "options": [
+      "346",
+      "350",
+      "352",
+      "348"
+    ],
+    "correct": 2,
+    "answer": "352",
+    "solution": "When Prakash runs 1000 m, Ved runs 720 m\nWhen Ved runs 1000 m, Rahul runs 900 m, so for 720 m Rahul runs 648 m\nPrakash beats Rahul by 1000 − 648 = 352 m",
+    "exam": "CHSL - 8 Aug 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 681,
+    "question": "A car covers the first 210 km at a speed of 70 km/h. It covered the next 170 km at a speed of 85 km/h. What is its average speed?",
+    "options": [
+      "72 km/h",
+      "76 km/h",
+      "74 km/h",
+      "68 km/h"
+    ],
+    "correct": 1,
+    "answer": "76 km/h",
+    "solution": "Time = 210/70 + 170/85 = 3 + 2 = 5 h\nAverage speed = 380 ÷ 5 = 76 km/h",
+    "exam": "CHSL - 8 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 682,
+    "question": "A train traveling at 80 km/h crosses another train traveling in the same direction at 26 km/h in 30 seconds. What is the combined length of both the trains?",
+    "options": [
+      "400 m",
+      "450 m",
+      "550 m",
+      "350 m"
+    ],
+    "correct": 1,
+    "answer": "450 m",
+    "solution": "Relative speed = 80 − 26 = 54 km/h = 15 m/s\nCombined length = 15 × 30 = 450 m",
+    "exam": "CHSL - 8 Aug 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 683,
+    "question": "Anil completed a certain journey by a car. If he covered 35% of the distance at 70 km/h, 40% of the distance at 80 km/h and the remaining distance at 50 km/h, his average speed (in km/h) for the entire journey is:",
+    "options": [
+      "66 3/3 km/h",
+      "66 2/3 km/h",
+      "66 1/3 km/h",
+      "66 4/3 km/h"
+    ],
+    "correct": 1,
+    "answer": "66 2/3 km/h",
+    "solution": "Take the distance as 100 km\nTime = 35/70 + 40/80 + 25/50 = 0.5 + 0.5 + 0.5 = 1.5 h\nAverage speed = 100 ÷ 1.5 = 66 2/3 km/h",
+    "exam": "CHSL - 9 Aug 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 684,
+    "question": "A train travelling from Mumbai to Goa covered the first 420 km at a speed of 60 km/h and then covered the remaining 195 km at a speed of 65 km/h. Find its average speed in km/h.",
+    "options": [
+      "63.5",
+      "61.5",
+      "62",
+      "62.3"
+    ],
+    "correct": 1,
+    "answer": "61.5",
+    "solution": "Time = 420/60 + 195/65 = 7 + 3 = 10 h\nAverage speed = 615 ÷ 10 = 61.5 km/h",
+    "exam": "CHSL - 9 Aug 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 685,
+    "question": "Two people A and B started running from the same point on a circular track of length 400 m in opposite directions with initial speeds of 10 m/s and 40 m/s, respectively. Whenever they meet, A's speed doubles and B's speed halves. After what time from the start will they meet for the third time?",
+    "options": [
+      "30 sec",
+      "24 sec",
+      "26 sec",
+      "28 sec"
+    ],
+    "correct": 2,
+    "answer": "26 sec",
+    "solution": "Each meeting needs a combined 400 m.\n1st: 400/(10 + 40) = 8 s. Speeds become 20 and 20.\n2nd: 400/40 = 10 s. Speeds become 40 and 10.\n3rd: 400/50 = 8 s. Total = 8 + 10 + 8 = 26 s.",
+    "exam": "CHSL - 9 Aug 2023 - Shift 4",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 686,
+    "question": "A car travels a distance of 60 km at uniform speed. If the speed of car is increased by 8 km/hr, then it takes 2 hours less to cover the same distance. What is the original speed of the car?",
+    "options": [
+      "12 km/hr",
+      "16 km/hr",
+      "10 km/hr",
+      "15 km/hr"
+    ],
+    "correct": 0,
+    "answer": "12 km/hr",
+    "solution": "60/s − 60/(s + 8) = 2.\nTry s = 12: 60/12 − 60/20 = 5 − 3 = 2. ✓\nOriginal speed = 12 km/hr.",
+    "exam": "CHSL - 9 Mar 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 687,
+    "question": "A car covers a distance of 40 km in 24 minutes. If its speed is decreased by 40 km/hr, then what will be the time taken by it to cover the same distance?",
+    "options": [
+      "48 minutes",
+      "36 minutes",
+      "45 minutes",
+      "40 minutes"
+    ],
+    "correct": 3,
+    "answer": "40 minutes",
+    "solution": "Speed = 40 ÷ (24/60) = 100 km/hr.\nNew speed = 60 km/hr.\nTime = 40/60 hr = 40 minutes.",
+    "exam": "CHSL - 9 Mar 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 688,
+    "question": "A car left 60 minutes early than the scheduled time but in order to reach its destination 280 km away in time, it has to slow its usual speed by 14 km/hr. What is the usual speed of the car?",
+    "options": [
+      "77 km/hr",
+      "70 km/hr",
+      "66 km/hr",
+      "63 km/hr"
+    ],
+    "correct": 1,
+    "answer": "70 km/hr",
+    "solution": "280/(s − 14) − 280/s = 1.\nTry s = 70: 280/56 − 280/70 = 5 − 4 = 1. ✓\nUsual speed = 70 km/hr.",
+    "exam": "CHSL - 9 Mar 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 689,
+    "question": "Two trains, one 125 metres and the other 375 metres long are running in opposite directions on parallel tracks, at the speed of 81 km/hr and 63 km/hr respectively. How much time will they take to cross each other?",
+    "options": [
+      "25 seconds",
+      "15 seconds",
+      "12.5 seconds",
+      "22.5 seconds"
+    ],
+    "correct": 2,
+    "answer": "12.5 seconds",
+    "solution": "Relative speed = 81 + 63 = 144 km/hr = 40 m/s\nTotal length = 125 + 375 = 500 m\nTime = 500 ÷ 40 = 12.5 seconds",
+    "exam": "CHSL - 9 Mar 2023 - Shift 4",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 690,
+    "question": "The speed of a boat in still water is 9 km/hr and the speed of the stream is 6 km/hr. If a man goes a distance of 45 km against the stream and comes back to the starting point, then what is the total time taken by him?",
+    "options": [
+      "20 hours",
+      "30 hours",
+      "24 hours",
+      "18 hours"
+    ],
+    "correct": 3,
+    "answer": "18 hours",
+    "solution": "Upstream speed = 3 km/hr: 45 ÷ 3 = 15 hours\nDownstream speed = 15 km/hr: 45 ÷ 15 = 3 hours\nTotal = 18 hours",
+    "exam": "MTS - 10 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 691,
+    "question": "A 1000 metres long train is running at the speed of 72 km/hr. If it crosses a bridge in 85 seconds, then what is the length of the bridge?",
+    "options": [
+      "800 metres",
+      "700 metres",
+      "950 metres",
+      "750 metres"
+    ],
+    "correct": 1,
+    "answer": "700 metres",
+    "solution": "72 km/hr = 20 m/s\nDistance in 85 s = 20 × 85 = 1700 m\nBridge = 1700 − 1000 = 700 metres",
+    "exam": "MTS - 10 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 692,
+    "question": "A car covers the first 140 km of a journey in 10 hours and the next 260 km in 15 hours. What is the average speed of the car for the whole journey?",
+    "options": [
+      "16 km/hr",
+      "14 km/hr",
+      "10 km/hr",
+      "15 km/hr"
+    ],
+    "correct": 0,
+    "answer": "16 km/hr",
+    "solution": "Total distance = 140 + 260 = 400 km\nTotal time = 10 + 15 = 25 h\nAverage speed = 400 ÷ 25 = 16 km/hr",
+    "exam": "MTS - 10 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 693,
+    "question": "Two stations A and B are 230 km apart on a straight line. One train starts from A at 4 a.m. and travels towards B at 40 km/hr. Another train starts from B at 5 a.m. and travels towards A at a speed of 55 km/hr. At what time will they meet?",
+    "options": [
+      "10 a.m.",
+      "7 a.m.",
+      "6 a.m.",
+      "8 a.m."
+    ],
+    "correct": 1,
+    "answer": "7 a.m.",
+    "solution": "By 5 a.m. the first train covers 40 km; gap = 190 km\nRelative speed = 40 + 55 = 95 km/hr\nTime = 190 ÷ 95 = 2 h, so they meet at 7 a.m.",
+    "exam": "MTS - 10 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 694,
+    "question": "Ram walks at the speed of 12 km/hr and reaches his school 12 minutes late. If he walks at 16 km/hr, then he reaches 8 minutes before the scheduled time. What is the distance of his school from his house?",
+    "options": [
+      "16 km",
+      "30 km",
+      "20 km",
+      "24 km"
+    ],
+    "correct": 0,
+    "answer": "16 km",
+    "solution": "Time difference = 12 + 8 = 20 min = 1/3 h\nd/12 − d/16 = 1/3\nd/48 = 1/3, d = 16 km",
+    "exam": "MTS - 11 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 695,
+    "question": "A car travels from A to B at 44 km/hr and returns from B to A at 66 km/hr. Find its average speed during the whole journey.",
+    "options": [
+      "63.3 km/hr",
+      "52.8 km/hr",
+      "68.2 km/hr",
+      "55.4 km/hr"
+    ],
+    "correct": 1,
+    "answer": "52.8 km/hr",
+    "solution": "Equal distances: average = 2xy/(x + y)\n= 2 × 44 × 66 / 110\n= 52.8 km/hr",
+    "exam": "MTS - 11 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 696,
+    "question": "A man covers half part of a certain distance at 60 km/hr. He covers 40 percent of remaining distance at the speed of 12 km/hr and covers rest of the distance at the speed of 18 km/hr. What is his average speed for the entire journey?",
+    "options": [
+      "24 km/hr",
+      "58/3 km/hr",
+      "36 km/hr",
+      "40 km/hr"
+    ],
+    "correct": 0,
+    "answer": "24 km/hr",
+    "solution": "Take distance 100 km: 50 km at 60, 20 km at 12, 30 km at 18\nTime = 5/6 + 5/3 + 5/3 = 25/6 h\nAverage = 100 ÷ 25/6 = 24 km/hr",
+    "exam": "MTS - 11 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 697,
+    "question": "A man can row 12 km/hr in still water. It takes him 4 times as long to row up as to row down the river. The speed of the stream is:",
+    "options": [
+      "7.2 km/hr",
+      "3.6 km/hr",
+      "9.8 km/hr",
+      "4.9 km/hr"
+    ],
+    "correct": 0,
+    "answer": "7.2 km/hr",
+    "solution": "Time ratio 4:1 means downstream speed = 4 × upstream speed\n12 + s = 4(12 − s)\n5s = 36, s = 7.2 km/hr",
+    "exam": "MTS - 11 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 698,
+    "question": "Sameer walks a certain distance and rides back taking a total time of 40 minutes. He could walk both ways in 70 minutes. How long would it take for him to ride both ways?",
+    "options": [
+      "7 minutes",
+      "5 minutes",
+      "10 minutes",
+      "15 minutes"
+    ],
+    "correct": 2,
+    "answer": "10 minutes",
+    "solution": "Walk one way = 70 ÷ 2 = 35 min\nRide one way = 40 − 35 = 5 min\nRide both ways = 10 min",
+    "exam": "MTS - 11 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 699,
+    "question": "Two cyclists start at the same time from opposite ends of a 200 km long straight road. One cyclist travels at a speed of 20 km/h and the other at a speed of 30 km/h. How long will it take them to meet?",
+    "options": [
+      "5 hours",
+      "4 hours",
+      "5.5 hours",
+      "4.5 hours"
+    ],
+    "correct": 1,
+    "answer": "4 hours",
+    "solution": "Relative speed = 20 + 30 = 50 km/h\nTime = 200 ÷ 50 = 4 hours",
+    "exam": "MTS - 11 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 700,
+    "question": "If the ratio among the time taken by three cars to travel a certain distance is 2 : 3 : 5, then the ratio of speeds of these cars will be:",
+    "options": [
+      "10 : 6 : 15",
+      "15 : 9 : 8",
+      "10 : 15 : 8",
+      "15 : 10 : 6"
+    ],
+    "correct": 3,
+    "answer": "15 : 10 : 6",
+    "solution": "Speed is inversely proportional to time\n1/2 : 1/3 : 1/5\nMultiply by 30: 15 : 10 : 6",
+    "exam": "MTS - 11 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 701,
+    "question": "Neha walks at the rate of 8 km/h and crosses a bridge in 27 minutes. What is the length of the bridge in metres?",
+    "options": [
+      "4850",
+      "3600",
+      "3000",
+      "2400"
+    ],
+    "correct": 1,
+    "answer": "3600",
+    "solution": "Distance = 8 × 27/60 km\n= 3.6 km = 3600 m",
+    "exam": "MTS - 11 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 702,
+    "question": "A man rows to a place at a distance of 72 km and comes back in 36 hours. He finds that he can row 12 km with the stream in the same time as 4 km against the stream. The speed (in km/h, rounded off to 2 decimal places) of the stream is:",
+    "options": [
+      "3.75",
+      "2.45",
+      "2.67",
+      "2.33"
+    ],
+    "correct": 2,
+    "answer": "2.67",
+    "solution": "Downstream speed = 3 × upstream speed u\n72/(3u) + 72/u = 36, so 96/u = 36, u = 8/3\nDownstream = 8\nStream = (8 − 8/3)/2 = 8/3 ≈ 2.67 km/h",
+    "exam": "MTS - 11 Sep 2023 - Shift 2",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 703,
+    "question": "A thief noticed a policeman at a distance of 500 m away from him. The thief starts running at a speed of 60 km/h and the policeman chased him running at a speed of 70 km/h. Find the time taken by the policeman to catch the thief (in minutes).",
+    "options": [
+      "15",
+      "10",
+      "3",
+      "6"
+    ],
+    "correct": 2,
+    "answer": "3",
+    "solution": "Relative speed = 70 − 60 = 10 km/h\nGap = 500 m = 0.5 km\nTime = 0.5 ÷ 10 = 0.05 h = 3 minutes",
+    "exam": "MTS - 11 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 704,
+    "question": "Two-fifth of a journey is covered at a speed of 45 km/h, and the remaining distance is covered at the rate of 63 km/h. The average speed for the whole journey (in km/h, rounded off to the nearest integer) is:",
+    "options": [
+      "60",
+      "58",
+      "54",
+      "55"
+    ],
+    "correct": 2,
+    "answer": "54",
+    "solution": "Take total distance = 1\nTime = (2/5)/45 + (3/5)/63 = 2/225 + 1/105 = 29/1575\nAverage speed = 1575/29 ≈ 54.3, about 54 km/h",
+    "exam": "MTS - 11 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 705,
+    "question": "Two trains A and B, 210 m and 150 m, respectively, in length, are running in the same direction on parallel lines. If the speed of A and B be 110 km/h and 128 km/h, respectively, then what will be the time (in seconds) taken by train B to cross train A?",
+    "options": [
+      "72",
+      "74",
+      "71",
+      "70"
+    ],
+    "correct": 0,
+    "answer": "72",
+    "solution": "Relative speed = 128 − 110 = 18 km/h = 5 m/s\nDistance = 210 + 150 = 360 m\nTime = 360 ÷ 5 = 72 seconds",
+    "exam": "MTS - 11 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 706,
+    "question": "A boy can swim in still water at a speed of 40 km/hr. If the speed of the current would have been 15 km/hr, then find the time in which the boy could swim 25 km upstream.",
+    "options": [
+      "2 hours",
+      "2.5 hours",
+      "1 hour",
+      "3 hours"
+    ],
+    "correct": 2,
+    "answer": "1 hour",
+    "solution": "Upstream speed = 40 − 15 = 25 km/hr\nTime = 25 ÷ 25 = 1 hour",
+    "exam": "MTS - 12 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 707,
+    "question": "A girl goes from A to B with speed 60 km/hr and return from B to A with speed 30 km/hr. If whole journey takes 5 hours, then what is the distance between A and B?",
+    "options": [
+      "200 km",
+      "100 km",
+      "50 km",
+      "90 km"
+    ],
+    "correct": 1,
+    "answer": "100 km",
+    "solution": "Let distance = d\nd/60 + d/30 = 5, so 3d/60 = 5\nd = 100 km",
+    "exam": "MTS - 12 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 708,
+    "question": "Dinesh makes four trips of equal distances. His speed on first trip was 140 km/hr and in each subsequent trip his speed was half of the previous trip. What is the average speed of Dinesh in these four trips?",
+    "options": [
+      "40 km/hr",
+      "44 km/hr",
+      "(112/3) km/hr",
+      "(124/3) km/hr"
+    ],
+    "correct": 2,
+    "answer": "(112/3) km/hr",
+    "solution": "Speeds: 140, 70, 35, 17.5 km/hr; take each trip = 140 km\nTimes = 1 + 2 + 4 + 8 = 15 hours\nAverage = 560 ÷ 15 = 112/3 km/hr",
+    "exam": "MTS - 12 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 709,
+    "question": "Krishna travels from point A to point B in 6 hours and returns back to point A from point B in 5 hours. Point A and point B are 220 miles apart along a straight highway. What is the average speed of Krishna for the whole journey?",
+    "options": [
+      "44 miles/hr",
+      "40 miles/hr",
+      "50 miles/hr",
+      "22 miles/hr"
+    ],
+    "correct": 1,
+    "answer": "40 miles/hr",
+    "solution": "Total distance = 2 × 220 = 440 miles\nTotal time = 6 + 5 = 11 hours\nAverage speed = 440 ÷ 11 = 40 miles/hr",
+    "exam": "MTS - 12 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 710,
+    "question": "Time taken by boat to cover a distance of x km in upstream is 3 hours more than the time taken by the boat to cover the same distance in downstream. Speed of the boat in upstream is 8 km/hr. Which of the following statement(s) is/are correct?\nI. If the value of x is 48 km, then speed of boat in downstream is 16 km/hr.\nII. If the speed of boat in downstream is 12 km/hr, then the value of x is 48 km.",
+    "options": [
+      "Neither I nor II",
+      "Only II",
+      "Only I",
+      "Both I and II"
+    ],
+    "correct": 2,
+    "answer": "Only I",
+    "solution": "I: upstream time = 48/8 = 6 h, so downstream time = 3 h; speed = 48/3 = 16 km/hr, correct\nII: x/8 − x/12 = 3 gives x/24 = 3, x = 72 km, not 48\nOnly I is correct",
+    "exam": "MTS - 12 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 711,
+    "question": "A bus travels first 100 km at a speed of 100 km/hr. It covers next 150 km at a speed of 90 km/hr. What is the average speed?",
+    "options": [
+      "120.50 km/hr",
+      "93.75 km/hr",
+      "100.25 km/hr",
+      "156.25 km/hr"
+    ],
+    "correct": 1,
+    "answer": "93.75 km/hr",
+    "solution": "Time = 100/100 + 150/90 = 1 + 5/3 = 8/3 hours\nAverage speed = 250 ÷ 8/3 = 93.75 km/hr",
+    "exam": "MTS - 12 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 712,
+    "question": "A boy can row upstream at 12 km/hr and downstream at 23 km/hr. What is the speed of the stream?",
+    "options": [
+      "3.5 km/hr",
+      "4.5 km/hr",
+      "6.5 km/hr",
+      "5.5 km/hr"
+    ],
+    "correct": 3,
+    "answer": "5.5 km/hr",
+    "solution": "Stream speed = (downstream − upstream)/2\n= (23 − 12)/2 = 5.5 km/hr",
+    "exam": "MTS - 12 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 713,
+    "question": "A thief is spotted by a policeman from a distance of 600 m. The thief starts running at a speed of 20 km/h and the policeman chases him running at a speed of 25 km/h. Find the distance between them after 6 minutes (in metres).",
+    "options": [
+      "300",
+      "200",
+      "50",
+      "100"
+    ],
+    "correct": 3,
+    "answer": "100",
+    "solution": "Relative speed = 5 km/h\nGap closed in 6 min = 5 × 6/60 = 0.5 km = 500 m\nDistance left = 600 − 500 = 100 m",
+    "exam": "MTS - 12 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 714,
+    "question": "Two trains having the same speed are running in opposite directions. If the length of each train is 120 metres and they cross each other in 8 seconds, then, what is the speed of each train (in km/h)?",
+    "options": [
+      "54",
+      "60",
+      "45",
+      "50"
+    ],
+    "correct": 0,
+    "answer": "54",
+    "solution": "Relative speed = (120 + 120)/8 = 30 m/s = 2 × speed\nEach train = 15 m/s = 15 × 18/5 = 54 km/h",
+    "exam": "MTS - 12 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 715,
+    "question": "Sandeep drives a distance of 500 metres to a store in 175 seconds. Then he drives 400 metres to another store in 125 seconds. What is his average speed (in m/s)?",
+    "options": [
+      "3.5",
+      "3",
+      "2",
+      "2.5"
+    ],
+    "correct": 1,
+    "answer": "3",
+    "solution": "Total distance = 900 m\nTotal time = 300 s\nAverage speed = 900 ÷ 300 = 3 m/s",
+    "exam": "MTS - 12 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 716,
+    "question": "A taxi goes from city P to city Q at an average speed of 60 km/h. On the return journey, due to traffic, the average speed of the taxi falls by 20 km/h. Find the average speed of a taxi (in km/h) for the entire journey.",
+    "options": [
+      "46",
+      "40",
+      "42",
+      "48"
+    ],
+    "correct": 3,
+    "answer": "48",
+    "solution": "Return speed = 40 km/h\nFor equal distances, average = 2ab/(a + b)\n= 2 × 60 × 40/100 = 48 km/h",
+    "exam": "MTS - 12 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 717,
+    "question": "Two places A and B are 60 km apart from each other on a highway. A car starts from A and another car from B at the same time. If they move in the same direction, they meet each other in 6 hours. If they move in the opposite direction towards each other, they meet in 1 hour 30 minutes. Find the speeds of the cars (in km/h).",
+    "options": [
+      "15, 18",
+      "15, 20",
+      "25, 15",
+      "25, 20"
+    ],
+    "correct": 2,
+    "answer": "25, 15",
+    "solution": "Same direction: a − b = 60/6 = 10\nTowards each other: a + b = 60/1.5 = 40\na = 25, b = 15 km/h",
+    "exam": "MTS - 12 Sep 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 718,
+    "question": "A thief is spotted by a policeman from a distance of 249 m. When the policeman starts the chase, the thief also starts running. Assuming the speed of the thief is 4 m/s and that of the policeman is 7 m/s, how far the thief would have run before he is overtaken by the policeman?",
+    "options": [
+      "521 m",
+      "332 m",
+      "747 m",
+      "249 m"
+    ],
+    "correct": 1,
+    "answer": "332 m",
+    "solution": "Relative speed = 7 − 4 = 3 m/s\nTime to catch = 249 ÷ 3 = 83 s\nThief runs 4 × 83 = 332 m",
+    "exam": "MTS - 12 Sep 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 719,
+    "question": "Lucknow Shatabdi Express leaves Varanasi at 3:30 p.m. and reaches Lucknow at 8:30 p.m. on the same day. The average speed of the train is 140 km/h. What is the distance (in km) from Varanasi to Lucknow?",
+    "options": [
+      "725",
+      "675",
+      "750",
+      "700"
+    ],
+    "correct": 3,
+    "answer": "700",
+    "solution": "Time taken = 8:30 − 3:30 = 5 hours.\nDistance = 140 × 5 = 700 km.",
+    "exam": "MTS - 12 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 720,
+    "question": "The time taken by a boat to cover a distance of x km upstream is double the time taken by the boat to cover the same distance downstream. The sum of the speeds of the boat and the stream is 90 km/h. The speed of the stream is ____ km/h.",
+    "options": [
+      "22.5",
+      "37.5",
+      "27.5",
+      "33.5"
+    ],
+    "correct": 0,
+    "answer": "22.5",
+    "solution": "Time is double, so downstream speed = 2 × upstream speed.\nb + s = 2(b − s) gives b = 3s.\nb + s = 4s = 90, so s = 22.5 km/h.",
+    "exam": "MTS - 12 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 721,
+    "question": "A boat can travel with a speed of 15 km/hr in still water. If the speed of the stream is 5 km/hr, find the time taken by the boat to go 80 km downstream.",
+    "options": [
+      "3 hr",
+      "4 hr",
+      "6 hr",
+      "5 hr"
+    ],
+    "correct": 1,
+    "answer": "4 hr",
+    "solution": "Downstream speed = 15 + 5 = 20 km/hr.\nTime = 80 ÷ 20 = 4 hr.",
+    "exam": "MTS - 13 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 722,
+    "question": "A train starts at 3:00 pm from Mumbai and moves towards Ahmedabad at the speed of 20 km/hr. Another train starts from Ahmedabad at 8 pm and moves towards Mumbai at the speed of 60 km/hr. If the distance between Mumbai and Ahmedabad is 600 km, then at what time both the trains will meet?",
+    "options": [
+      "1:30 am",
+      "12:30 am",
+      "2:00 am",
+      "2:15 am"
+    ],
+    "correct": 3,
+    "answer": "2:15 am",
+    "solution": "By 8 pm the first train covers 5 × 20 = 100 km.\nRemaining 500 km at relative speed 80 km/hr takes 6.25 hr.\n8 pm + 6 hr 15 min = 2:15 am.",
+    "exam": "MTS - 13 Jun 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 723,
+    "question": "A man covers half part of a certain distance at 15 km/hr. He covers 40 percent of remaining distance at the speed of 12 km/hr and covers rest of the distance at the speed of 21 km/hr. What is his average speed for the entire journey?",
+    "options": [
+      "140/9 km/hr",
+      "15 km/hr",
+      "164/9 km/hr",
+      "139/9 km/hr"
+    ],
+    "correct": 0,
+    "answer": "140/9 km/hr",
+    "solution": "Let total distance = 2 km: 1 km at 15, 0.4 km at 12, 0.6 km at 21.\nTime = 1/15 + 1/30 + 1/35 = (14 + 7 + 6)/210 = 27/210 hr.\nAverage speed = 2 ÷ 27/210 = 420/27 = 140/9 km/hr.",
+    "exam": "MTS - 13 Jun 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 724,
+    "question": "The speed of a boat in upstream is 8 km/hr and the speed of stream is 4 km/hr. The boat covers a distance of x km in upstream and x km in downstream. If the total time taken by the boat is 9 hours, then what is the value of x?",
+    "options": [
+      "60 km",
+      "72 km",
+      "48 km",
+      "36 km"
+    ],
+    "correct": 2,
+    "answer": "48 km",
+    "solution": "Boat speed = 8 + 4 = 12 km/hr, so downstream = 16 km/hr.\nx/8 + x/16 = 9, so 3x/16 = 9.\nx = 48 km.",
+    "exam": "MTS - 13 Jun 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 725,
+    "question": "A boat travels upstream from B to A and downstream from A to B in 3 hours. If the speed of the boat in still water is 9 km/h and the speed of the current is 3.5 km/h, the distance between A and B is: (correct up to two decimal places)",
+    "options": [
+      "14.46 km",
+      "13.46 km",
+      "12.46 km",
+      "11.46 km"
+    ],
+    "correct": 3,
+    "answer": "11.46 km",
+    "solution": "Upstream = 5.5 km/h, downstream = 12.5 km/h.\nd/5.5 + d/12.5 = 3, so d × 36/137.5 = 3.\nd = 412.5/36 ≈ 11.46 km.",
+    "exam": "MTS - 13 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 726,
+    "question": "Two trains are travelling in the same direction on parallel tracks. Train A is travelling at 30 km/h and Train B is travelling at 60 km/h. If Train A is 400 m long and it takes Train B two minutes to pass Train A, what is the length of Train B?",
+    "options": [
+      "700 m",
+      "500 m",
+      "400 m",
+      "600 m"
+    ],
+    "correct": 3,
+    "answer": "600 m",
+    "solution": "Relative speed = 30 km/h = 500 m per minute.\nIn 2 minutes: 1000 m = sum of lengths.\nTrain B = 1000 − 400 = 600 m.",
+    "exam": "MTS - 13 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 727,
+    "question": "A policeman sees a thief and starts chasing him. The distance between the thief and the policeman is 200 m and the speed of the thief is 8 km/h. If the policeman was able to catch the thief in 20 minutes, then the speed of the policeman is _____ km/h.",
+    "options": [
+      "8.4",
+      "9.2",
+      "8.6",
+      "8.2"
+    ],
+    "correct": 2,
+    "answer": "8.6",
+    "solution": "Relative speed = 0.2 km ÷ (1/3) h = 0.6 km/h.\nPoliceman's speed = 8 + 0.6 = 8.6 km/h.",
+    "exam": "MTS - 13 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 728,
+    "question": "A lady travels a distance of 150 metres in 30 minutes and the next 350 metres in 50 minutes. Her average speed during the whole journey is:",
+    "options": [
+      "21/24 km/h",
+      "11/24 km/h",
+      "9/24 km/h",
+      "7/24 km/h"
+    ],
+    "correct": 2,
+    "answer": "9/24 km/h",
+    "solution": "Total distance = 500 m = 0.5 km.\nTotal time = 80 min = 4/3 h.\nAverage speed = 0.5 ÷ 4/3 = 3/8 = 9/24 km/h.",
+    "exam": "MTS - 13 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 729,
+    "question": "A person crosses a 750 m long street in 5 minutes. Find his speed in km/h.",
+    "options": [
+      "8.40",
+      "9.00",
+      "7.20",
+      "10.80"
+    ],
+    "correct": 1,
+    "answer": "9.00",
+    "solution": "Speed = 750 ÷ 300 = 2.5 m/s.\n2.5 × 18/5 = 9 km/h.",
+    "exam": "MTS - 13 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 730,
+    "question": "A motorboat travelling at some speed can cover 28 km upstream and 40 km downstream in 11 hours. At the same speed it can travel 30 km downstream and 16 km upstream in 7 hours, then the speed of the stream is:",
+    "options": [
+      "2 km/h",
+      "4 km/h",
+      "3 km/h",
+      "1 km/h"
+    ],
+    "correct": 2,
+    "answer": "3 km/h",
+    "solution": "Let 1/u = a, 1/d = b: 28a + 40b = 11 and 16a + 30b = 7.\nMultiply first by 3 and second by 4: 84a + 120b = 33, 64a + 120b = 28 → a = 1/4, so u = 4.\n40b = 11 − 7 = 4 → b = 1/10, so d = 10.\nStream speed = (10 − 4)/2 = 3 km/h",
+    "exam": "MTS - 13 Sep 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 731,
+    "question": "A bike crosses a bridge with a speed of 75 km/h. What will be the length (in km) of the bridge, if the bike takes 20 minutes to cross the bridge?",
+    "options": [
+      "30",
+      "25",
+      "45",
+      "20"
+    ],
+    "correct": 1,
+    "answer": "25",
+    "solution": "20 minutes = 1/3 hour\nLength = 75 × 1/3 = 25 km",
+    "exam": "MTS - 13 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 732,
+    "question": "A car covers 60 km at a speed of 84 km/h. If the average speed for the whole journey is 72 km/h, then the speed of the car for the next 60 km of the journey is:",
+    "options": [
+      "63 km/h",
+      "68 km/h",
+      "78 km/h",
+      "75 km/h"
+    ],
+    "correct": 0,
+    "answer": "63 km/h",
+    "solution": "Total time = 120 ÷ 72 = 5/3 h\nFirst part time = 60 ÷ 84 = 5/7 h\nRemaining time = 5/3 − 5/7 = 20/21 h\nSpeed = 60 ÷ 20/21 = 63 km/h",
+    "exam": "MTS - 13 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 733,
+    "question": "A walks at a speed of 10 km/hr and 20 hours after his start, B starts on his cycle after him at the speed of 15 km/hr. How far from the starting point will B catch A?",
+    "options": [
+      "600 km",
+      "800 km",
+      "1000 km",
+      "700 km"
+    ],
+    "correct": 0,
+    "answer": "600 km",
+    "solution": "Head start = 10 × 20 = 200 km\nRelative speed = 15 − 10 = 5 km/hr → time = 40 hours\nDistance = 15 × 40 = 600 km",
+    "exam": "MTS - 14 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 734,
+    "question": "A man covers half part of a certain distance at 35 km/hr. He covers 40 percent of remaining distance at the speed of 8 km/hr and covers rest of the distance at the speed of 18 km/hr. What is his average speed for the entire journey?",
+    "options": [
+      "920/47 km/hr",
+      "680/47 km/hr",
+      "840/47 km/hr",
+      "760/47 km/hr"
+    ],
+    "correct": 2,
+    "answer": "840/47 km/hr",
+    "solution": "Take total 100 km: 50 km at 35, 20 km at 8, 30 km at 18.\nTime = 10/7 + 5/2 + 5/3 = 235/42 h\nAverage speed = 100 × 42/235 = 840/47 km/hr",
+    "exam": "MTS - 14 Jun 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 735,
+    "question": "Find the average speed of a boy if he walks 1/6th distance with a speed of 5 km/hr and rides a bike to cover the remaining distance at a speed of 25 km/hr. The total distance is 60 km.",
+    "options": [
+      "15 km/hr",
+      "20 km/hr",
+      "12 km/hr",
+      "13 km/hr"
+    ],
+    "correct": 0,
+    "answer": "15 km/hr",
+    "solution": "Walk: 10 km at 5 km/hr = 2 h\nBike: 50 km at 25 km/hr = 2 h\nAverage speed = 60 ÷ 4 = 15 km/hr",
+    "exam": "MTS - 14 Jun 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 736,
+    "question": "The time in which a train 1800 m long, travelling at the speed of 30 kmph, will pass a signal pole is:",
+    "options": [
+      "200 seconds",
+      "250 seconds",
+      "220 seconds",
+      "216 seconds"
+    ],
+    "correct": 3,
+    "answer": "216 seconds",
+    "solution": "30 kmph = 30 × 5/18 = 25/3 m/s\nTime = 1800 ÷ 25/3 = 216 seconds",
+    "exam": "MTS - 14 Jun 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 737,
+    "question": "A person covers first 35 km in 60 minutes and next 40 km in 30 minutes. What is his average speed for the whole journey?",
+    "options": [
+      "49 km/hr",
+      "42 km/hr",
+      "50 km/hr",
+      "63 km/hr"
+    ],
+    "correct": 2,
+    "answer": "50 km/hr",
+    "solution": "Total distance = 75 km, total time = 1.5 hours\nAverage speed = 75 ÷ 1.5 = 50 km/hr",
+    "exam": "MTS - 14 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 738,
+    "question": "A boat can row 24 km in 6 hours in still water. It can row 56 km downstream and 30 km upstream in 38 hours. What is the speed of the stream?",
+    "options": [
+      "3 km/hr",
+      "5 km/hr",
+      "3.5 km/hr",
+      "4 km/hr"
+    ],
+    "correct": 0,
+    "answer": "3 km/hr",
+    "solution": "Boat speed = 24 ÷ 6 = 4 km/hr\n56/(4 + s) + 30/(4 − s) = 38\ns = 3: 56/7 + 30/1 = 8 + 30 = 38 ✓, so stream = 3 km/hr",
+    "exam": "MTS - 14 Jun 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 739,
+    "question": "A thief is spotted by a policeman from a distance of 250 m. When the policeman starts chase, the thief also starts running. Assuming that the speed of the thief is 10 km/h and that of the policeman is 12.5 km/h. How far will have the thief run before he is caught?",
+    "options": [
+      "3 km",
+      "1 km",
+      "4 km",
+      "2 km"
+    ],
+    "correct": 1,
+    "answer": "1 km",
+    "solution": "Relative speed = 2.5 km/h, gap = 0.25 km\nTime = 0.25 ÷ 2.5 = 0.1 h\nThief runs 10 × 0.1 = 1 km",
+    "exam": "MTS - 14 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 740,
+    "question": "Amit drove for 6 hours at a speed of 60 miles per hour and for 6 hours at 40 miles per hour. What was his average speed (in miles per hour) for the whole journey?",
+    "options": [
+      "48",
+      "44",
+      "46",
+      "50"
+    ],
+    "correct": 3,
+    "answer": "50",
+    "solution": "Distance = 360 + 240 = 600 miles in 12 hours\nAverage = 600 ÷ 12 = 50 mph",
+    "exam": "MTS - 14 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 741,
+    "question": "The distance between two towns is covered in 9 hours at a speed of 60 kmph. By how much should the speed (in km/h) be increased so that 1 hour of the travelling time is saved?",
+    "options": [
+      "7.5",
+      "10",
+      "15",
+      "12.5"
+    ],
+    "correct": 0,
+    "answer": "7.5",
+    "solution": "Distance = 9 × 60 = 540 km\nNew speed = 540 ÷ 8 = 67.5 km/h\nIncrease = 7.5 km/h",
+    "exam": "MTS - 14 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 742,
+    "question": "A man decided to cover 7.5 km in 72 minutes. He decided to cover two thirds of the distance at 5 km/h and the remaining at some different speed. Find the speed after two third distance has been covered.",
+    "options": [
+      "14.3 km/h",
+      "15.5 km/h",
+      "12.5 km/h",
+      "10 km/h"
+    ],
+    "correct": 2,
+    "answer": "12.5 km/h",
+    "solution": "2/3 of 7.5 = 5 km at 5 km/h = 60 minutes\nRemaining 2.5 km in 12 minutes = 1/5 h\nSpeed = 2.5 ÷ 1/5 = 12.5 km/h",
+    "exam": "MTS - 14 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 743,
+    "question": "If a person walks at 18 km/hr instead of 12 km/hr, he would have walked 24 km more. What is the actual distance travelled by him?",
+    "options": [
+      "52 km",
+      "60 km",
+      "55 km",
+      "48 km"
+    ],
+    "correct": 3,
+    "answer": "48 km",
+    "solution": "Same time t: 18t − 12t = 24 → t = 4 h\nActual distance = 12 × 4 = 48 km",
+    "exam": "MTS - 14 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 744,
+    "question": "A car travels 200 km at a speed of 50 km/h and then travels another 200 km at a speed of 80 km/h. What is the average speed of the car for the entire journey? (round to two places of decimals)",
+    "options": [
+      "59.75 km/h",
+      "60.24 km/h",
+      "61.54 km/h",
+      "62.53 km/h"
+    ],
+    "correct": 2,
+    "answer": "61.54 km/h",
+    "solution": "Time = 200/50 + 200/80 = 4 + 2.5 = 6.5 h\nAverage = 400 ÷ 6.5 ≈ 61.54 km/h",
+    "exam": "MTS - 14 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 745,
+    "question": "A thief noticed a policeman from a distance of 300 m and started to run at a speed of 12 km/h. The policeman chased at a speed of 13 km/h and he caught the thief. What was the distance run by the thief?",
+    "options": [
+      "7200 m",
+      "4800 m",
+      "1800 m",
+      "3600 m"
+    ],
+    "correct": 3,
+    "answer": "3600 m",
+    "solution": "Relative speed = 1 km/h, gap = 0.3 km → time = 0.3 h\nThief runs 12 × 0.3 = 3.6 km = 3600 m",
+    "exam": "MTS - 14 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 746,
+    "question": "A 228 m long train is running at 125 km/h. In what time (in seconds), will it pass a man running at 17 km/h in the same direction in which the train is going?",
+    "options": [
+      "9.2",
+      "7.6",
+      "6.2",
+      "8.5"
+    ],
+    "correct": 1,
+    "answer": "7.6",
+    "solution": "Relative speed = 125 − 17 = 108 km/h = 30 m/s.\nTime = 228 ÷ 30 = 7.6 s",
+    "exam": "MTS - 14 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 747,
+    "question": "Smita is faster than Pihu. Smita and Pihu each walk 48 km. The sum of their speeds is 14 km/hr, and the sum of times taken by them is 28 hours. What is Smita's speed?",
+    "options": [
+      "12.5 km/hr",
+      "12 km/hr",
+      "8 km/hr",
+      "10 km/hr"
+    ],
+    "correct": 1,
+    "answer": "12 km/hr",
+    "solution": "Let speeds be s and p, s + p = 14.\n48/s + 48/p = 28 → 48(s + p)/(sp) = 28.\nsp = 48 × 14 ÷ 28 = 24.\ns and p are roots of x² − 14x + 24 = 0 → 12 and 2.\nSmita (faster) = 12 km/hr",
+    "exam": "MTS - 14 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 748,
+    "question": "A man goes from his house to a vegetable market at the speed of 15 km/h and walked back at the speed of 10 km/h. If the whole journey took 2 hours 30 minutes, find the distance from his house to the vegetable market (in km).",
+    "options": [
+      "15",
+      "20",
+      "12",
+      "18"
+    ],
+    "correct": 0,
+    "answer": "15",
+    "solution": "d/15 + d/10 = 2.5.\nd × (2 + 3)/30 = 2.5 → d/6 = 2.5.\nd = 15 km",
+    "exam": "MTS - 14 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 749,
+    "question": "Walking at the speed of 8 km/hr, a man covers certain distance in 2 hour 30 minutes. Running at a speed of 10 km/hr, the man will cover the same distance in:",
+    "options": [
+      "2 hours 10 minutes",
+      "1 hour",
+      "1 hour 45 minutes",
+      "2 hours"
+    ],
+    "correct": 3,
+    "answer": "2 hours",
+    "solution": "Distance = 8 × 2.5 = 20 km.\nTime = 20 ÷ 10 = 2 hours",
+    "exam": "MTS - 15 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 750,
+    "question": "A person covers first 26 km in 60 minutes and next 34 km in 30 minutes. What is his average speed for the whole journey?",
+    "options": [
+      "40 km/hr",
+      "46 km/hr",
+      "32 km/hr",
+      "38 km/hr"
+    ],
+    "correct": 0,
+    "answer": "40 km/hr",
+    "solution": "Total distance = 26 + 34 = 60 km.\nTotal time = 1.5 hours.\nAverage speed = 60 ÷ 1.5 = 40 km/hr",
+    "exam": "MTS - 15 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 751,
+    "question": "Two trains are moving in the same direction at the speed of 44 km/hr and 70 km/hr. The time taken by faster train to cross a man sitting in the slower train is 72 seconds. What will be the length of the faster train?",
+    "options": [
+      "520 metres",
+      "620 metres",
+      "450 metres",
+      "500 metres"
+    ],
+    "correct": 0,
+    "answer": "520 metres",
+    "solution": "Relative speed = 70 − 44 = 26 km/hr = 26 × 5/18 m/s.\nLength = 26 × 5/18 × 72 = 26 × 20 = 520 m",
+    "exam": "MTS - 15 Jun 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 752,
+    "question": "A runner starts running from a point at 5 : 00 am at the speed of 10 km/hr. Second runner starts from the same point at 8 : 00 am in the same direction with a speed of 15 km/hr. At what time of the day will the second runner overtake the first runner?",
+    "options": [
+      "2 : 00 pm",
+      "12 : 30 pm",
+      "12 : 00 pm",
+      "1 : 00 pm"
+    ],
+    "correct": 0,
+    "answer": "2 : 00 pm",
+    "solution": "Lead at 8:00 am = 10 × 3 = 30 km.\nRelative speed = 15 − 10 = 5 km/hr.\nTime to catch up = 30 ÷ 5 = 6 hours.\n8:00 am + 6 h = 2:00 pm",
+    "exam": "MTS - 15 Jun 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 753,
+    "question": "A bus travels 60 km in first hour, 40 km in second hour and 50 km in third hour. What is the average speed of the bus?",
+    "options": [
+      "60 km/hr",
+      "45 km/hr",
+      "50 km/hr",
+      "55 km/hr"
+    ],
+    "correct": 2,
+    "answer": "50 km/hr",
+    "solution": "Total distance = 150 km in 3 hours.\nAverage speed = 150 ÷ 3 = 50 km/hr",
+    "exam": "MTS - 15 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 754,
+    "question": "Ram travels at the speed of 15 km/hr, 10 km/hr and 12 km/hr for three equal distances. What is his average speed if the total distance travelled by him is 180 km?",
+    "options": [
+      "15 km/hr",
+      "18 km/hr",
+      "20 km/hr",
+      "12 km/hr"
+    ],
+    "correct": 3,
+    "answer": "12 km/hr",
+    "solution": "Each part = 60 km.\nTimes = 60/15 + 60/10 + 60/12 = 4 + 6 + 5 = 15 h.\nAverage speed = 180 ÷ 15 = 12 km/hr",
+    "exam": "MTS - 15 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 755,
+    "question": "Krish takes as much time in running 24 meters as a bus takes in covering 72 meters. What will be the distance covered by Krish during the time the bus covers 4.8 km?",
+    "options": [
+      "2.4 km",
+      "3.6 km",
+      "2.1 km",
+      "1.6 km"
+    ],
+    "correct": 3,
+    "answer": "1.6 km",
+    "solution": "Speed ratio Krish : bus = 24 : 72 = 1 : 3.\nIn the same time Krish covers 4.8 ÷ 3 = 1.6 km",
+    "exam": "MTS - 15 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 756,
+    "question": "A person covers first 15 km in 60 minutes and next 24 km in 30 minutes. What is his average speed for the whole journey?",
+    "options": [
+      "33 km/hr",
+      "26 km/hr",
+      "29 km/hr",
+      "23 km/hr"
+    ],
+    "correct": 1,
+    "answer": "26 km/hr",
+    "solution": "Total distance = 39 km; total time = 1.5 h.\nAverage speed = 39 ÷ 1.5 = 26 km/hr",
+    "exam": "MTS - 15 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 757,
+    "question": "A man goes from A to B at a speed of 200 kmph and comes back to A at a speed of 300 kmph. Find his average speed for the entire journey.",
+    "options": [
+      "264 kmph",
+      "345 kmph",
+      "340 kmph",
+      "240 kmph"
+    ],
+    "correct": 3,
+    "answer": "240 kmph",
+    "solution": "For equal distances, average speed = 2xy/(x + y).\n= 2 × 200 × 300 ÷ 500 = 240 kmph",
+    "exam": "MTS - 15 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 758,
+    "question": "Two boats go downstream in a river at a speed of 35 km/hr and 25 km/hr. The speed of the stream is 4 km/hr. The distance between both boats initially is 60 km. In how much time will they meet if the boats are going downstream?",
+    "options": [
+      "10 hours",
+      "13 hours",
+      "6 hours",
+      "8 hours"
+    ],
+    "correct": 2,
+    "answer": "6 hours",
+    "solution": "Downstream speeds = 35 + 4 = 39 and 25 + 4 = 29 km/hr\nRelative speed (same direction) = 39 − 29 = 10 km/hr\nTime = 60 ÷ 10 = 6 hours",
+    "exam": "MTS - 15 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 759,
+    "question": "A train is moving at a uniform speed of 360 km/h. How far it will travel in 18 minutes?",
+    "options": [
+      "108 km",
+      "160 km",
+      "180 km",
+      "200 km"
+    ],
+    "correct": 0,
+    "answer": "108 km",
+    "solution": "18 minutes = 18/60 = 0.3 hour\nDistance = 360 × 0.3 = 108 km",
+    "exam": "MTS - 15 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 760,
+    "question": "A man rows to a place situated 100 km away and comes back in 10 hours. He can row 12 km downstream or 8 km upstream in same time. What is the speed of the stream?",
+    "options": [
+      "(20/9) km/hr",
+      "(23/8) km/hr",
+      "(29/5) km/hr",
+      "(25/6) km/hr"
+    ],
+    "correct": 3,
+    "answer": "(25/6) km/hr",
+    "solution": "Downstream : upstream speed = 12 : 8 = 3 : 2; let them be 3k and 2k\n100/(3k) + 100/(2k) = 10 → 500/(6k) = 10 → k = 25/3\nDownstream = 25, upstream = 50/3 km/hr\nStream = (25 − 50/3) ÷ 2 = 25/6 km/hr",
+    "exam": "MTS - 16 Jun 2023 - Shift 1",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 761,
+    "question": "P and Q start from the same point and at the same time with speeds 20 km/hr and 16 km/hr respectively. What is the distance between P and Q after 4 hours if both move in same direction?",
+    "options": [
+      "12 km",
+      "20 km",
+      "15 km",
+      "16 km"
+    ],
+    "correct": 3,
+    "answer": "16 km",
+    "solution": "Relative speed (same direction) = 20 − 16 = 4 km/hr\nGap after 4 hours = 4 × 4 = 16 km",
+    "exam": "MTS - 16 Jun 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 762,
+    "question": "Sunil drove for 2 hours at a rate of 50 miles per hour and for 3 hours at 60 miles per hour. What was his average speed for the whole journey?",
+    "options": [
+      "55 miles per hour",
+      "50 miles per hour",
+      "56 miles per hour",
+      "52 miles per hour"
+    ],
+    "correct": 2,
+    "answer": "56 miles per hour",
+    "solution": "Distance = 2 × 50 + 3 × 60 = 280 miles\nTime = 5 hours\nAverage speed = 280 ÷ 5 = 56 miles per hour",
+    "exam": "MTS - 16 Jun 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 763,
+    "question": "A person covers first 30 km in 60 minutes and next 40 km in 30 minutes. What is his average speed for the whole journey?",
+    "options": [
+      "(140/3) km/hr",
+      "30 km/hr",
+      "(160/3) km/hr",
+      "60 km/hr"
+    ],
+    "correct": 0,
+    "answer": "(140/3) km/hr",
+    "solution": "Total distance = 70 km\nTotal time = 90 minutes = 3/2 hours\nAverage speed = 70 ÷ 3/2 = 140/3 km/hr",
+    "exam": "MTS - 16 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 764,
+    "question": "A man takes 20 hours to go to a place and come back by walking both the ways. He could have saved 4 hours by riding both the ways. The distance covered in the whole journey is 36 miles. Find the average speed for the whole journey if he goes by walking and comes back by riding.",
+    "options": [
+      "2 miles/hr",
+      "1 miles/hr",
+      "4 miles/hr",
+      "3 miles/hr"
+    ],
+    "correct": 0,
+    "answer": "2 miles/hr",
+    "solution": "Walking one way = 20/2 = 10 hours\nRiding both ways = 16 hours → one way = 8 hours\nWalk + ride = 18 hours for 36 miles\nAverage speed = 36 ÷ 18 = 2 miles/hr",
+    "exam": "MTS - 16 Jun 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 765,
+    "question": "A car left 4 hours later than the scheduled time but in order to reach its destination 480 km away in time, it had to increase its usual speed by 10 km/hr. What is the usual speed of the car?",
+    "options": [
+      "40 km/hr",
+      "60 km/hr",
+      "30 km/hr",
+      "50 km/hr"
+    ],
+    "correct": 2,
+    "answer": "30 km/hr",
+    "solution": "480/s − 480/(s + 10) = 4\n4800 = 4s(s + 10) → s² + 10s − 1200 = 0\n(s + 40)(s − 30) = 0 → s = 30 km/hr",
+    "exam": "MTS - 16 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 766,
+    "question": "A man drives his car at a speed of 50 km/hr for 2 hours and then decides to slow down to 40 km/hr till the end of the journey. If his average speed for the journey was 44 km/hr, then for how much time he drives his car at speed 40 km/hr?",
+    "options": [
+      "2 hours",
+      "1 hour",
+      "3 hours",
+      "4 hours"
+    ],
+    "correct": 2,
+    "answer": "3 hours",
+    "solution": "Let time at 40 km/hr = t\n100 + 40t = 44(2 + t)\n100 + 40t = 88 + 44t → t = 3 hours",
+    "exam": "MTS - 16 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 767,
+    "question": "The ratio of time taken by A and B to cover a certain distance is 17:19. Find the ratio of their respective speed.",
+    "options": [
+      "11:15",
+      "15:19",
+      "17:15",
+      "19:17"
+    ],
+    "correct": 3,
+    "answer": "19:17",
+    "solution": "For a fixed distance, speed is inversely proportional to time\nSpeed ratio = 19 : 17",
+    "exam": "MTS - 16 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 768,
+    "question": "A boatman rows 15 km in 15 minutes along the stream and 10 km in 1 hour against the stream. Find the speed of the boat in still water.",
+    "options": [
+      "33 km/hr",
+      "35 km/hr",
+      "26 km/hr",
+      "40 km/hr"
+    ],
+    "correct": 1,
+    "answer": "35 km/hr",
+    "solution": "Downstream speed = 15 ÷ (1/4) = 60 km/hr\nUpstream speed = 10 km/hr\nSpeed in still water = (60 + 10) ÷ 2 = 35 km/hr",
+    "exam": "MTS - 16 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 769,
+    "question": "A man goes to a place on the car at a speed of 144 km/hr and comes back at a lower speed. If the average speed is 60 km/hr in total, then find his returning speed (in km/hr).",
+    "options": [
+      "40.05 km/hr",
+      "37.89 km/hr",
+      "33.33 km/hr",
+      "22.25 km/hr"
+    ],
+    "correct": 1,
+    "answer": "37.89 km/hr",
+    "solution": "Average speed = 2 × 144 × v ÷ (144 + v) = 60\n288v = 8640 + 60v\n228v = 8640, so v ≈ 37.89 km/hr",
+    "exam": "MTS - 16 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 770,
+    "question": "A man starts from a place A and reaches the place B in 50 hours. He travels 1/4 distance at the speed of 5 km/hr and the remaining distance at the speed of 15 km/hr. What is the distance between A and B?",
+    "options": [
+      "525 km",
+      "500 km",
+      "375 km",
+      "425 km"
+    ],
+    "correct": 1,
+    "answer": "500 km",
+    "solution": "Let distance = d\n(d/4) ÷ 5 + (3d/4) ÷ 15 = d/20 + d/20 = d/10\nd/10 = 50, so d = 500 km",
+    "exam": "MTS - 17 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 771,
+    "question": "Kartik takes 4 hours to travel from place X to place Y at the speed of 80 km/hr. He takes 1 hour to travel from place Y to place Z with 80% increased speed. What is the average speed from Place X to Z for the complete journey?",
+    "options": [
+      "82.6 km/hr",
+      "90.8 km/hr",
+      "92.8 km/hr",
+      "88.6 km/hr"
+    ],
+    "correct": 2,
+    "answer": "92.8 km/hr",
+    "solution": "XY = 4 × 80 = 320 km\nSpeed on YZ = 1.8 × 80 = 144 km/hr, so YZ = 144 km\nAverage = 464 ÷ 5 = 92.8 km/hr",
+    "exam": "MTS - 17 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 772,
+    "question": "Walking at the speed of 5 kmph, a man covers a certain distance in 3 hours. Running at a speed of 15 kmph the man will cover the same distance in:",
+    "options": [
+      "2 hours",
+      "1 hour",
+      "30 minutes",
+      "1 hour 30 minutes"
+    ],
+    "correct": 1,
+    "answer": "1 hour",
+    "solution": "Distance = 5 × 3 = 15 km\nTime = 15 ÷ 15 = 1 hour",
+    "exam": "MTS - 17 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 773,
+    "question": "A speeding car traveling at 40 km/hr decides to slow down to 30 km/hr after covering half the distance. What is the average speed?",
+    "options": [
+      "30 km/hr",
+      "120/7 km/hr",
+      "240/7 km/hr",
+      "35 km/hr"
+    ],
+    "correct": 2,
+    "answer": "240/7 km/hr",
+    "solution": "Equal distances, so average = 2 × 40 × 30 ÷ (40 + 30)\n= 2400 ÷ 70 = 240/7 km/hr",
+    "exam": "MTS - 17 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 774,
+    "question": "An object travels 20 m in 5 seconds and then another 25 m in 10 seconds. What is the average speed?",
+    "options": [
+      "4 m/sec",
+      "2 m/sec",
+      "3 m/sec",
+      "5 m/sec"
+    ],
+    "correct": 2,
+    "answer": "3 m/sec",
+    "solution": "Total distance = 45 m; total time = 15 s\nAverage speed = 45 ÷ 15 = 3 m/s",
+    "exam": "MTS - 17 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 775,
+    "question": "In covering a distance of 50 km, Somya takes 1 hour more than Sunny. If Somya doubles his speed, then he would take 1 hour less than Sunny. Somya's speed is:",
+    "options": [
+      "18.4 km/hr",
+      "12.5 km/hr",
+      "14.8 km/hr",
+      "15.6 km/hr"
+    ],
+    "correct": 1,
+    "answer": "12.5 km/hr",
+    "solution": "Let Somya's speed be s\n50/s − 50/(2s) = 2 hours (difference of the two cases)\n25/s = 2, so s = 12.5 km/hr",
+    "exam": "MTS - 17 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 776,
+    "question": "An auto rickshaw travels 20 km from point P to Q then 25 km from Q to R. The total time took was 1 hour 30 minutes. What was the average speed of the auto rickshaw?",
+    "options": [
+      "15 km/hr",
+      "30 km/hr",
+      "45 km/hr",
+      "60 km/hr"
+    ],
+    "correct": 1,
+    "answer": "30 km/hr",
+    "solution": "Total distance = 45 km; time = 1.5 h\nAverage speed = 45 ÷ 1.5 = 30 km/hr",
+    "exam": "MTS - 18 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 777,
+    "question": "The speed of a bus is 108 km/hr. Find the distance covered by the bus in 2 seconds.",
+    "options": [
+      "16 m",
+      "30 m",
+      "20 m",
+      "60 m"
+    ],
+    "correct": 3,
+    "answer": "60 m",
+    "solution": "108 km/hr = 108 × 5/18 = 30 m/s\nDistance in 2 s = 60 m",
+    "exam": "MTS - 18 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 778,
+    "question": "A train travelling at 180 km/hr overtakes a car travelling at 108 km/hr in 5 seconds. What is the length of the train?",
+    "options": [
+      "200 meters",
+      "100 meters",
+      "120 meters",
+      "150 meters"
+    ],
+    "correct": 1,
+    "answer": "100 meters",
+    "solution": "Relative speed = 72 km/hr = 20 m/s\nLength = 20 × 5 = 100 m",
+    "exam": "MTS - 18 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 779,
+    "question": "A truck travels 40 km in first hour and 50 km in second hour. What is the average speed of truck?",
+    "options": [
+      "45 km/hr",
+      "40 km/hr",
+      "48 km/hr",
+      "50 km/hr"
+    ],
+    "correct": 0,
+    "answer": "45 km/hr",
+    "solution": "Total distance = 40 + 50 = 90 km in 2 hours\nAverage speed = 90 ÷ 2 = 45 km/hr",
+    "exam": "MTS - 18 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 780,
+    "question": "Meena completes a journey in 33 hours. She travels one-fourth distance of the journey at the speed of 60 km/hr and remaining distance at 40 km/hr. What is the total journey in km?",
+    "options": [
+      "1220 km",
+      "480 km",
+      "1440 km",
+      "680 km"
+    ],
+    "correct": 2,
+    "answer": "1440 km",
+    "solution": "Let total distance be D\n(D/4)/60 + (3D/4)/40 = 33\nD/240 + 3D/160 = 11D/480 = 33\nD = 33 × 480 ÷ 11 = 1440 km",
+    "exam": "MTS - 18 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 781,
+    "question": "Two boats are travelling at the speed of 36 km/hr and 54 km/hr respectively towards each other. What will be the distance between the two boats one second before they collide?",
+    "options": [
+      "40 metres",
+      "35 metres",
+      "25 metres",
+      "15 metres"
+    ],
+    "correct": 2,
+    "answer": "25 metres",
+    "solution": "Relative speed = 36 + 54 = 90 km/hr = 90 × 5/18 = 25 m/s\nIn the last second they close 25 m, so the gap is 25 metres",
+    "exam": "MTS - 19 Jun 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 782,
+    "question": "A train starts moving from a place A at 10:00 a.m. and arrives at another place B at 5:30 p.m. on the same day. If the speed of the train is 80 km/hr, then what will be the distance covered by the train?",
+    "options": [
+      "600 km",
+      "550 km",
+      "650 km",
+      "450 km"
+    ],
+    "correct": 0,
+    "answer": "600 km",
+    "solution": "Time from 10:00 a.m. to 5:30 p.m. = 7.5 hours\nDistance = 80 × 7.5 = 600 km",
+    "exam": "MTS - 19 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 783,
+    "question": "Ramesh runs at the speed of 234 kmph. How many metres does he run in ten minutes?",
+    "options": [
+      "35468 m",
+      "39000 m",
+      "37560 m",
+      "36000 m"
+    ],
+    "correct": 1,
+    "answer": "39000 m",
+    "solution": "10 minutes = 1/6 hour\nDistance = 234 ÷ 6 = 39 km = 39000 m",
+    "exam": "MTS - 19 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 784,
+    "question": "Ravi drives 200 km from Dungarpur to Udaipur. His average speed is 50 kmph. He leaves Dungarpur at 8:20 a.m. By what time he will reach Udaipur?",
+    "options": [
+      "1:00 p.m.",
+      "12:20 p.m.",
+      "10 a.m.",
+      "11:30 a.m."
+    ],
+    "correct": 1,
+    "answer": "12:20 p.m.",
+    "solution": "Time = 200 ÷ 50 = 4 hours\n8:20 a.m. + 4 hours = 12:20 p.m.",
+    "exam": "MTS - 19 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 785,
+    "question": "Two stations L and M are 720 km apart from each other. A train leaves from L to M and simultaneously another train leaves from M to L. Both trains meet after 24 hours. If the speed of the first train is 10 km/hr more than the second train, then what is the speed of the slower train?",
+    "options": [
+      "20 km/hr",
+      "16 km/hr",
+      "14 km/hr",
+      "10 km/hr"
+    ],
+    "correct": 3,
+    "answer": "10 km/hr",
+    "solution": "Sum of speeds = 720 ÷ 24 = 30 km/hr\ns + (s + 10) = 30, so s = 10 km/hr",
+    "exam": "MTS - 19 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 786,
+    "question": "A train runs at an average speed of 85 km/hr. Find the time taken by the train to cover a distance of 1275 km.",
+    "options": [
+      "15 hours",
+      "14 hours",
+      "17 hours",
+      "12 hours"
+    ],
+    "correct": 0,
+    "answer": "15 hours",
+    "solution": "Time = distance ÷ speed\n= 1275 ÷ 85 = 15 hours",
+    "exam": "MTS - 19 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 787,
+    "question": "If a train travels 1000 km from Bangalore to Mumbai and the journey takes 10 hours, then what is the train's average speed in km per hour?",
+    "options": [
+      "100 km/hr",
+      "90 km/hr",
+      "120 km/hr",
+      "80 km/hr"
+    ],
+    "correct": 0,
+    "answer": "100 km/hr",
+    "solution": "Average speed = distance ÷ time\n= 1000 ÷ 10 = 100 km/hr",
+    "exam": "MTS - 19 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 788,
+    "question": "A woman drives a car. During her journey, she travels 20 minutes at a speed of 60 km/hr, another 30 minutes at a speed of 40 km/hr and 1 hour at a speed of 50 km/hr. The average speed of the car is:",
+    "options": [
+      "540/11 kmph",
+      "630/11 kmph",
+      "100/11 kmph",
+      "90/11 kmph"
+    ],
+    "correct": 0,
+    "answer": "540/11 kmph",
+    "solution": "Distances: 20 + 20 + 50 = 90 km\nTime = 1/3 + 1/2 + 1 = 11/6 hours\nAverage speed = 90 × 6/11 = 540/11 kmph",
+    "exam": "MTS - 19 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 789,
+    "question": "The average speed of a car is 1500 metres/minute. A sprinter covers 200 metres in 30 seconds. What is the difference in the speed of car and the speed of sprinter?",
+    "options": [
+      "(54/11) m/s",
+      "(55/3) m/s",
+      "(65/3) m/s",
+      "(64/3) m/s"
+    ],
+    "correct": 1,
+    "answer": "(55/3) m/s",
+    "solution": "Car: 1500 ÷ 60 = 25 m/s\nSprinter: 200 ÷ 30 = 20/3 m/s\nDifference = 25 − 20/3 = 55/3 m/s",
+    "exam": "MTS - 19 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 790,
+    "question": "A man walking at the speed of 8 km/hr covers a certain distance in 5 hours and 30 minutes. If he covers the same distance by cycle in 4 hours, then what is the speed of cycle?",
+    "options": [
+      "11 km/hr",
+      "15 km/hr",
+      "8 km/hr",
+      "9 km/hr"
+    ],
+    "correct": 0,
+    "answer": "11 km/hr",
+    "solution": "Distance = 8 × 5.5 = 44 km\nCycle speed = 44 ÷ 4 = 11 km/hr",
+    "exam": "MTS - 19 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 791,
+    "question": "A truck driver drove 60 km/h for three hours. Then he stopped for one hour and did not go anywhere. Then, he drove four more hours at 60 km/h. What was the driver's average speed (in km/h)?",
+    "options": [
+      "52.5",
+      "62.4",
+      "50.5",
+      "42.8"
+    ],
+    "correct": 0,
+    "answer": "52.5",
+    "solution": "Distance = 60 × 3 + 60 × 4 = 420 km\nTotal time = 3 + 1 + 4 = 8 hours\nAverage speed = 420 ÷ 8 = 52.5 km/h",
+    "exam": "MTS - 1 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 792,
+    "question": "A boat takes 20 hours for travelling downstream from point A to point B and comes back to a midpoint C between A and B. The speed of the stream is 5 km/h and the speed of the boat in still water is 10 km/h. Find the distance between A and B (in km).",
+    "options": [
+      "100",
+      "120",
+      "150",
+      "75"
+    ],
+    "correct": 1,
+    "answer": "120",
+    "solution": "Downstream speed = 15 km/h, upstream = 5 km/h\nD/15 + (D/2)/5 = 20\nD/15 + D/10 = 20, so D/6 = 20\nD = 120 km",
+    "exam": "MTS - 1 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 793,
+    "question": "Two trains of length 110 m and 85 m are moving in the same direction at 12 m/s and 7 m/s, respectively. Find the time (in seconds) taken by the faster train to cross the slower train.",
+    "options": [
+      "39",
+      "35",
+      "19",
+      "29"
+    ],
+    "correct": 0,
+    "answer": "39",
+    "solution": "Relative speed = 12 − 7 = 5 m/s\nTotal length = 110 + 85 = 195 m\nTime = 195 ÷ 5 = 39 seconds",
+    "exam": "MTS - 1 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 794,
+    "question": "A 360 m long train running at the speed of 108 km/h crosses another train running in the opposite direction at the speed of 90 km/h in 12 seconds. What is the length (in m) of the other train?",
+    "options": [
+      "330",
+      "270",
+      "300",
+      "345"
+    ],
+    "correct": 2,
+    "answer": "300",
+    "solution": "Relative speed = 108 + 90 = 198 km/h = 55 m/s\nDistance in 12 s = 55 × 12 = 660 m\nOther train = 660 − 360 = 300 m",
+    "exam": "MTS - 1 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 795,
+    "question": "A policeman chases a thief who is 630 metres ahead of him. If they run at a speed of 9.5 km per hour and 6.5 km per hour, respectively, then what distance (in km, rounded off to 1 decimal place) does the thief run before he is nabbed by the policeman?",
+    "options": [
+      "1.8",
+      "2.0",
+      "1.4",
+      "1.2"
+    ],
+    "correct": 2,
+    "answer": "1.4",
+    "solution": "Relative speed = 9.5 − 6.5 = 3 km/h\nTime to close 0.63 km = 0.63 ÷ 3 = 0.21 h\nThief's distance = 6.5 × 0.21 = 1.365 ≈ 1.4 km",
+    "exam": "MTS - 1 Sep 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 796,
+    "question": "A sailor rows a boat 36 km downstream and 24 km upstream in 6 hours. When it rows 24 km downstream and 36 km upstream the sailor takes 6 and half hours. Then the speed of the current is:",
+    "options": [
+      "1.5 km/h",
+      "4 km/h",
+      "3 km/h",
+      "2 km/h"
+    ],
+    "correct": 3,
+    "answer": "2 km/h",
+    "solution": "Let a = 1/downstream speed, b = 1/upstream speed\n36a + 24b = 6 and 24a + 36b = 6.5\nAdding: a + b = 12.5/60 = 5/24; subtracting: a − b = −1/24\na = 1/12, b = 1/8, so downstream = 12 km/h, upstream = 8 km/h\nCurrent = (12 − 8) ÷ 2 = 2 km/h",
+    "exam": "MTS - 1 Sep 2023 - Shift 3",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 797,
+    "question": "A man travels from point A to point B at a speed of 40 km/h and returns to point A at a speed of 60 km/h. If the total time taken for the journey is 5 hours, what is the distance between point A and point B?",
+    "options": [
+      "135 km",
+      "120 km",
+      "125 km",
+      "130 km"
+    ],
+    "correct": 1,
+    "answer": "120 km",
+    "solution": "D/40 + D/60 = 5\n(3D + 2D)/120 = 5, so 5D = 600\nD = 120 km",
+    "exam": "MTS - 1 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 798,
+    "question": "Suraj starts his journey from point Q at 2 p.m. He drives the car at the speed of 40 km/hr for first three hours and complete the remaining journey at the speed of 30 km/hr. If Rahul starts moving towards Suraj at 6 p.m. from point Q at the speed of 80 km/hr, then at what time he will catch Suraj?",
+    "options": [
+      "9 : 00 pm",
+      "9 : 15 pm",
+      "9 : 36 pm",
+      "10 : 06 pm"
+    ],
+    "correct": 0,
+    "answer": "9 : 00 pm",
+    "solution": "By 5 p.m. Suraj covers 40 × 3 = 120 km\nBy 6 p.m. he is at 120 + 30 = 150 km\nRelative speed = 80 − 30 = 50 km/hr\nTime to catch = 150 ÷ 50 = 3 hours, so 9:00 pm",
+    "exam": "MTS - 20 Jun 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 799,
+    "question": "If Mohan travels with 60 percent speed of his usual speed, then he will reach 10 minutes late. What is the usual time taken by him?",
+    "options": [
+      "12.5 minutes",
+      "15 minutes",
+      "10 minutes",
+      "20 minutes"
+    ],
+    "correct": 1,
+    "answer": "15 minutes",
+    "solution": "Speed becomes 3/5, so time becomes 5/3 of usual time T.\n5T/3 − T = 2T/3 = 10\nT = 15 minutes",
+    "exam": "MTS - 20 Jun 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 800,
+    "question": "Convert 1.3 kilometres per hour into metre per seconds.",
+    "options": [
+      "13/36 m/s",
+      "11/54 m/s",
+      "14/48 m/s",
+      "13/65 m/s"
+    ],
+    "correct": 0,
+    "answer": "13/36 m/s",
+    "solution": "1 km/h = 5/18 m/s\n1.3 × 5/18 = 6.5/18 = 13/36 m/s",
+    "exam": "MTS - 20 Jun 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 801,
+    "question": "A car covers 3 successive 2 km stretches at speed of 20 km/hr, 40 km/hr and 60 km/hr respectively. Its average speed is:",
+    "options": [
+      "38.56 km/hr",
+      "42.12 km/hr",
+      "32.72 km/hr",
+      "40.50 km/hr"
+    ],
+    "correct": 2,
+    "answer": "32.72 km/hr",
+    "solution": "Time = 2/20 + 2/40 + 2/60 = 1/10 + 1/20 + 1/30 = 11/60 hr\nAverage speed = 6 ÷ 11/60 = 360/11 ≈ 32.72 km/hr",
+    "exam": "MTS - 20 Jun 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 802,
+    "question": "The ratio of the speed of Aman, Kamal and Manan is 2 : 3 : 4 respectively. What is the ratio of the time taken by Aman, Kamal and Manan respectively to cover the same distance?",
+    "options": [
+      "4 : 3 : 2",
+      "2 : 3 : 4",
+      "6 : 4 : 3",
+      "8 : 9 : 16"
+    ],
+    "correct": 2,
+    "answer": "6 : 4 : 3",
+    "solution": "For a fixed distance, time ∝ 1/speed\nTime ratio = 1/2 : 1/3 : 1/4\nMultiply by 12: 6 : 4 : 3",
+    "exam": "MTS - 2 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 803,
+    "question": "A bus covers a distance of 45 km in 45 minutes. If its speed is decreased by 20 km/hr, then what will be the time taken by it to cover the same distance?",
+    "options": [
+      "62.5 minutes",
+      "67.5 minutes",
+      "78.5 minutes",
+      "72.5 minutes"
+    ],
+    "correct": 1,
+    "answer": "67.5 minutes",
+    "solution": "Speed = 45 km in 3/4 h = 60 km/h\nNew speed = 40 km/h\nTime = 45/40 h = 1.125 h = 67.5 minutes",
+    "exam": "MTS - 2 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 804,
+    "question": "A man takes 6 hours to go to a place and come back by walking both the ways. He could have saved 2 hours by riding both the ways. The distance covered in the whole journey is 20 miles. What is the average speed for the whole journey if he goes by walking and comes back by riding?",
+    "options": [
+      "8 miles/hr",
+      "5 miles/hr",
+      "6 miles/hr",
+      "4 miles/hr"
+    ],
+    "correct": 3,
+    "answer": "4 miles/hr",
+    "solution": "Walking one way = 6/2 = 3 h\nRiding both ways = 4 h, so one way = 2 h\nWalk + ride = 5 h for 20 miles\nAverage speed = 20/5 = 4 miles/hr",
+    "exam": "MTS - 2 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 805,
+    "question": "A thief is noticed by a policeman from a distance of 150 m. The thief starts running and the policeman chases him. The thief and the policeman run at the rate of 8 kmph and 10 kmph respectively. At what distance will the policeman catch the thief?",
+    "options": [
+      "1000 meter",
+      "850 meter",
+      "500 meter",
+      "750 meter"
+    ],
+    "correct": 3,
+    "answer": "750 meter",
+    "solution": "Relative speed = 10 − 8 = 2 km/h\nTime to close 0.15 km = 0.15 ÷ 2 = 0.075 h\nDistance run by policeman = 10 × 0.075 = 0.75 km = 750 m",
+    "exam": "MTS - 2 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 806,
+    "question": "Sajid drove for 6 hours at a rate of 60 km/hr and for 4 hours at 50 km/hr. What was his average speed for the whole journey?",
+    "options": [
+      "52 kmph",
+      "56 kmph",
+      "54 kmph",
+      "58 kmph"
+    ],
+    "correct": 1,
+    "answer": "56 kmph",
+    "solution": "Distance = 6 × 60 + 4 × 50 = 360 + 200 = 560 km\nTime = 10 hours\nAverage speed = 560 ÷ 10 = 56 km/h",
+    "exam": "MTS - 3 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 807,
+    "question": "The speed of a boat in still water is 17 km/hr and the speed of a stream is 11 km/hr. Find the difference between the upstream speed and the downstream speed of the boat.",
+    "options": [
+      "18 km/hr",
+      "22 km/hr",
+      "21 km/hr",
+      "28 km/hr"
+    ],
+    "correct": 1,
+    "answer": "22 km/hr",
+    "solution": "Downstream = 17 + 11 = 28 km/h\nUpstream = 17 − 11 = 6 km/h\nDifference = 22 km/h",
+    "exam": "MTS - 3 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 808,
+    "question": "The ratio of speed of three racers is 3 : 2 : 4. What is the respective ratio of time taken by the three racers to cover the same distance?",
+    "options": [
+      "6 : 8 : 9",
+      "4 : 8 : 5",
+      "10 : 8 : 3",
+      "4 : 6 : 3"
+    ],
+    "correct": 3,
+    "answer": "4 : 6 : 3",
+    "solution": "For the same distance, time ∝ 1/speed\n1/3 : 1/2 : 1/4\nMultiply by 12: 4 : 6 : 3",
+    "exam": "MTS - 4 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 809,
+    "question": "A train having length 330 metres takes 11 seconds to cross a 550 metres long bridge. How much time will the train take to cross a 570 metres long bridge?",
+    "options": [
+      "(45/4) seconds",
+      "(47/4) seconds",
+      "20 seconds",
+      "16 seconds"
+    ],
+    "correct": 0,
+    "answer": "(45/4) seconds",
+    "solution": "Speed = (330 + 550) ÷ 11 = 80 m/s\nTime = (330 + 570) ÷ 80 = 900/80 = 45/4 s",
+    "exam": "MTS - 4 May 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 810,
+    "question": "If Aman travels with 12.5 percent less speed of his usual speed, then he will reach 9 minutes late. What is the usual time taken by him?",
+    "options": [
+      "63 minutes",
+      "70 minutes",
+      "56 minutes",
+      "49 minutes"
+    ],
+    "correct": 0,
+    "answer": "63 minutes",
+    "solution": "New speed = 7/8 of usual, so new time = 8/7 of usual\nExtra time = 1/7 of usual time = 9 min\nUsual time = 63 minutes",
+    "exam": "MTS - 4 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 811,
+    "question": "A person covers first 25 km in 60 minutes and next 38 km in 30 minutes. What is his average speed for the whole journey?",
+    "options": [
+      "46 km/hr",
+      "49 km/hr",
+      "42 km/hr",
+      "36 km/hr"
+    ],
+    "correct": 2,
+    "answer": "42 km/hr",
+    "solution": "Total distance = 25 + 38 = 63 km\nTotal time = 90 min = 1.5 h\nAverage speed = 63 ÷ 1.5 = 42 km/h",
+    "exam": "MTS - 4 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 812,
+    "question": "An aeroplane covers a certain distance at a speed of 400 km/hr in 8 hours. To cover the same distance in 5 hours, the speed of the aeroplane will be:",
+    "options": [
+      "640 km/hr",
+      "680 km/hr",
+      "580 km/hr",
+      "600 km/hr"
+    ],
+    "correct": 0,
+    "answer": "640 km/hr",
+    "solution": "Distance = 400 × 8 = 3200 km\nSpeed = 3200 ÷ 5 = 640 km/h",
+    "exam": "MTS - 4 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 813,
+    "question": "A car travels 80 km in first hour and 70 km in second hour. What is the average speed of the car?",
+    "options": [
+      "150 km/hr",
+      "80 km/hr",
+      "75 km/hr",
+      "100 km/hr"
+    ],
+    "correct": 2,
+    "answer": "75 km/hr",
+    "solution": "Total distance = 150 km in 2 hours\nAverage speed = 150 ÷ 2 = 75 km/h",
+    "exam": "MTS - 4 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 814,
+    "question": "P and Q start from point A to point B, at the same time at speeds of 32 km/h and 40 km/h, respectively. If in covering the journey P takes 15 minutes longer than Q, the total distance AB of the journey is:",
+    "options": [
+      "36 km",
+      "32 km",
+      "40 km",
+      "44 km"
+    ],
+    "correct": 2,
+    "answer": "40 km",
+    "solution": "d/32 − d/40 = 15/60 = 1/4\nd × (5 − 4)/160 = 1/4\nd = 40 km",
+    "exam": "MTS - 4 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 815,
+    "question": "Two trains of length 200 m and 325 m long are running on parallel rail tracks at speeds of 78 km/h and 60 km/h, respectively. In how much time (in seconds) the faster train cross the slower one if they are running in the same direction?",
+    "options": [
+      "105",
+      "100",
+      "115",
+      "110"
+    ],
+    "correct": 0,
+    "answer": "105",
+    "solution": "Relative speed = 78 − 60 = 18 km/h = 5 m/s\nTotal length = 200 + 325 = 525 m\nTime = 525 ÷ 5 = 105 s",
+    "exam": "MTS - 4 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 816,
+    "question": "Yug covers a certain distance with a speed of 56 km/h in 3/2 hours. If he wants to cover the same distance in 7 hours, what would be his speed (in km/h)?",
+    "options": [
+      "16",
+      "20",
+      "14",
+      "12"
+    ],
+    "correct": 3,
+    "answer": "12",
+    "solution": "Distance = 56 × 3/2 = 84 km\nSpeed = 84 ÷ 7 = 12 km/h",
+    "exam": "MTS - 4 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 817,
+    "question": "Two trains started from a station, at the same time in the same direction, at speeds of 90 km/h and 80 km/h. What will be the distance between the two trains after 5 hours?",
+    "options": [
+      "55 km",
+      "50 km",
+      "45 km",
+      "40 km"
+    ],
+    "correct": 1,
+    "answer": "50 km",
+    "solution": "Relative speed = 90 − 80 = 10 km/h\nDistance after 5 h = 10 × 5 = 50 km",
+    "exam": "MTS - 4 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 818,
+    "question": "A boatman goes 6 km against the current of the stream in 2 hours and goes 1.5 km along the current in 7.5 minutes. How long will (in hours) it take to go 30 km in still water?",
+    "options": [
+      "2.5",
+      "3.5",
+      "3.0",
+      "4.0"
+    ],
+    "correct": 3,
+    "answer": "4.0",
+    "solution": "Upstream speed = 6/2 = 3 km/h\nDownstream speed = 1.5 ÷ (7.5/60) = 12 km/h\nStill-water speed = (12 + 3)/2 = 7.5 km/h\nTime = 30/7.5 = 4 hours",
+    "exam": "MTS - 4 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 819,
+    "question": "Two trains 120 metres and 150 metres long, respectively, are running in the same direction with speeds of 70 km/h and 52 km/h, respectively. In how much time will the first train cross the second? (in seconds)",
+    "options": [
+      "52",
+      "60",
+      "48",
+      "54"
+    ],
+    "correct": 3,
+    "answer": "54",
+    "solution": "Relative speed = 70 − 52 = 18 km/h = 5 m/s\nDistance = 120 + 150 = 270 m\nTime = 270/5 = 54 s",
+    "exam": "MTS - 4 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 820,
+    "question": "A cyclist travels 15 km at a speed of 10 km/h and then travels another 15 km at a speed of 20 km/h. What is the average speed of the cyclist for the entire journey? (round to two places of decimals)",
+    "options": [
+      "12.32 km/h",
+      "13.74 km/h",
+      "12.72 km/h",
+      "13.33 km/h"
+    ],
+    "correct": 3,
+    "answer": "13.33 km/h",
+    "solution": "Time = 15/10 + 15/20 = 1.5 + 0.75 = 2.25 h\nAverage speed = 30/2.25 = 13.33 km/h",
+    "exam": "MTS - 4 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 821,
+    "question": "The speed of a boat in still water is 30 km/h and the speed of the stream is 7.5 km/h. What is the time in hours taken by the boat in the stream to go from point A to B and then back to A covering a total distance of 90 km?",
+    "options": [
+      "3.2",
+      "2.8",
+      "3.4",
+      "3.0"
+    ],
+    "correct": 0,
+    "answer": "3.2",
+    "solution": "One way = 45 km\nDownstream speed = 37.5 km/h, upstream = 22.5 km/h\nTime = 45/37.5 + 45/22.5 = 1.2 + 2 = 3.2 h",
+    "exam": "MTS - 5 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 822,
+    "question": "The speed of a car is 90 km/h. The distance covered by the car in 7 seconds will be:",
+    "options": [
+      "172 metres",
+      "175 metres",
+      "170 metres",
+      "180 metres"
+    ],
+    "correct": 1,
+    "answer": "175 metres",
+    "solution": "90 km/h = 90 × 5/18 = 25 m/s\nDistance = 25 × 7 = 175 m",
+    "exam": "MTS - 5 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 823,
+    "question": "The total journey is of 800 km. A car travels the first 320 km of the journey at the speed of 64 km/hr. What should be the speed of the next 480 km so that average speed will become 80 km/hr?",
+    "options": [
+      "96 km/hr",
+      "69 km/hr",
+      "86 km/hr",
+      "89 km/hr"
+    ],
+    "correct": 0,
+    "answer": "96 km/hr",
+    "solution": "Total time needed = 800/80 = 10 h\nFirst part takes 320/64 = 5 h\nRemaining 480 km in 5 h = 96 km/hr",
+    "exam": "MTS - 5 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 824,
+    "question": "A man takes 8 hours 30 minutes to go to a place by bicycle and come back by scooter. If he travels both ways by bicycle, it takes him 10 hours. How much time (in hours) will he take to travel both ways by scooter?",
+    "options": [
+      "4 1/2",
+      "7",
+      "3 1/2",
+      "4"
+    ],
+    "correct": 1,
+    "answer": "7",
+    "solution": "Bicycle one way = 10/2 = 5 h\nScooter one way = 8.5 − 5 = 3.5 h\nBoth ways by scooter = 7 h",
+    "exam": "MTS - 5 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 825,
+    "question": "A policeman sees a thief at a distance of 185 m. The thief starts running and the policeman chases him. The thief and the policeman run at speeds of 8 m/s and 9 m/s respectively. What is the distance between them after 2 minutes?",
+    "options": [
+      "65 m",
+      "92 m",
+      "120 m",
+      "130 m"
+    ],
+    "correct": 0,
+    "answer": "65 m",
+    "solution": "Relative speed = 9 − 8 = 1 m/s\nIn 2 minutes (120 s) the gap closes by 120 m\nDistance left = 185 − 120 = 65 m",
+    "exam": "MTS - 5 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 826,
+    "question": "A swimmer swims downstream from point A to point B in 4 hours. It covers the same distance upstream in 5 hours. If the speed of the stream is 2 km/h, what is the distance between A and B?",
+    "options": [
+      "80 km",
+      "72 km",
+      "60 km",
+      "100 km"
+    ],
+    "correct": 0,
+    "answer": "80 km",
+    "solution": "Let swimmer's speed = s\n4(s + 2) = 5(s − 2), so s = 18 km/h\nDistance = 4 × 20 = 80 km",
+    "exam": "MTS - 5 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 827,
+    "question": "A train covers a certain distance with a speed of 72 km/h in the first two hours of its journey and 120 km in the next 1.5 hours. What is its average speed (in km/h, rounded off to the nearest integer) for the entire journey?",
+    "options": [
+      "75",
+      "78",
+      "73",
+      "79"
+    ],
+    "correct": 0,
+    "answer": "75",
+    "solution": "Distance = 72 × 2 + 120 = 264 km\nTime = 3.5 h\nAverage = 264/3.5 ≈ 75.4 ≈ 75 km/h",
+    "exam": "MTS - 5 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 828,
+    "question": "An athlete crosses a 3000-m distance in 10 minutes. What is his speed (in km/h)?",
+    "options": [
+      "16",
+      "12",
+      "14",
+      "18"
+    ],
+    "correct": 3,
+    "answer": "18",
+    "solution": "3 km in 10 min = 3 km in 1/6 h\nSpeed = 3 × 6 = 18 km/h",
+    "exam": "MTS - 5 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 829,
+    "question": "Two trains of equal length are running on parallel lines in the same direction at 36 km/h and 54 km/h. The faster train passes the slower train in 48 seconds. The length of each train (in m) is:",
+    "options": [
+      "80",
+      "160",
+      "240",
+      "120"
+    ],
+    "correct": 3,
+    "answer": "120",
+    "solution": "Relative speed = 18 km/h = 5 m/s\nDistance = 5 × 48 = 240 m = sum of both lengths\nEach train = 120 m",
+    "exam": "MTS - 6 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 830,
+    "question": "A thief is spotted by a policeman from a distance of 108 m. The thief starts running and the policeman chases him. If the speed of the thief and policeman are 21 km/h and 23 km/h, respectively, then how far will the thief have to run (in m) before he is overtaken by the policeman?",
+    "options": [
+      "2534",
+      "3121",
+      "1216",
+      "1134"
+    ],
+    "correct": 3,
+    "answer": "1134",
+    "solution": "Relative speed = 2 km/h\nTime to close 0.108 km = 0.108/2 = 0.054 h\nThief runs 21 × 0.054 = 1.134 km = 1134 m",
+    "exam": "MTS - 6 Sep 2023 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 831,
+    "question": "A man takes 30 minutes to cover a certain distance at the speed of 8 km/h. If he walks at a speed of 16 km/h, he covers the same distance in:",
+    "options": [
+      "15 minutes",
+      "30 minutes",
+      "25 minutes",
+      "20 minutes"
+    ],
+    "correct": 0,
+    "answer": "15 minutes",
+    "solution": "Distance = 8 × 1/2 = 4 km\nTime at 16 km/h = 4/16 h = 15 minutes",
+    "exam": "MTS - 6 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 832,
+    "question": "Trains A and B start at the same time. Train A travels at the speed of 50 km/h from station P to station Q and train B travels at the speed of 70 km/h from station Q to station P. They cross each other after 1 hour 20 minutes. What is the distance (in km) between station P and station Q?",
+    "options": [
+      "180",
+      "150",
+      "140",
+      "160"
+    ],
+    "correct": 3,
+    "answer": "160",
+    "solution": "Relative speed = 50 + 70 = 120 km/h\nTime = 4/3 h\nDistance = 120 × 4/3 = 160 km",
+    "exam": "MTS - 6 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 833,
+    "question": "A thief is noticed by a policeman from a distance of 98 m. The thief starts running and the policeman chases him. The thief and policeman run at the speed of 90 km/h and 118.8 km/h, respectively. What is the time taken to catch the thief by a policeman?",
+    "options": [
+      "14 1/4 sec",
+      "10 1/2 sec",
+      "13 1/4 sec",
+      "12 1/4 sec"
+    ],
+    "correct": 3,
+    "answer": "12 1/4 sec",
+    "solution": "Relative speed = 118.8 − 90 = 28.8 km/h = 28.8 × 5/18 = 8 m/s\nTime = 98 ÷ 8 = 12.25 s = 12 1/4 sec",
+    "exam": "MTS - 6 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 834,
+    "question": "Sonam covers 230 km in 5 hours. What distance (in km) will she cover in 9 hours?",
+    "options": [
+      "484",
+      "454",
+      "424",
+      "414"
+    ],
+    "correct": 3,
+    "answer": "414",
+    "solution": "Speed = 230 ÷ 5 = 46 km/h\nDistance in 9 hours = 46 × 9 = 414 km",
+    "exam": "MTS - 6 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 835,
+    "question": "A person walks 10 km at a speed of 2.5 km per hour, then runs 10 km at a speed of 5 km per hour and then goes 30 km by bus at the speed of 30 km per hour. What is the average speed of the man?",
+    "options": [
+      "9 kmph",
+      "8.25 kmph",
+      "7.14 kmph",
+      "7 kmph"
+    ],
+    "correct": 2,
+    "answer": "7.14 kmph",
+    "solution": "Times = 10/2.5 + 10/5 + 30/30 = 4 + 2 + 1 = 7 h\nTotal distance = 50 km\nAverage speed = 50 ÷ 7 ≈ 7.14 kmph",
+    "exam": "MTS - 8 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 836,
+    "question": "A person can walk at a speed of 0.5 meters/second. How far will he walk in 8 minutes?",
+    "options": [
+      "250 m",
+      "240 m",
+      "200 m",
+      "120 m"
+    ],
+    "correct": 1,
+    "answer": "240 m",
+    "solution": "8 minutes = 480 seconds\nDistance = 0.5 × 480 = 240 m",
+    "exam": "MTS - 8 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 837,
+    "question": "A car travels with the speed of 40 km/hr for first hour and 60 km/hr for next hour. What will be the average speed of the car?",
+    "options": [
+      "60 km/hr",
+      "40 km/hr",
+      "50 km/hr",
+      "45 km/hr"
+    ],
+    "correct": 2,
+    "answer": "50 km/hr",
+    "solution": "Total distance = 40 + 60 = 100 km in 2 hours\nAverage speed = 100 ÷ 2 = 50 km/hr",
+    "exam": "MTS - 8 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 838,
+    "question": "Sohan makes four journeys of equal distance. His speed in the first journey was 240 km/hr and in each subsequent journey his speed was half the speed of the previous journey. What is Sohan's average speed over these four journeys?",
+    "options": [
+      "50 km/hr",
+      "64 km/hr",
+      "60 km/hr",
+      "52 km/hr"
+    ],
+    "correct": 1,
+    "answer": "64 km/hr",
+    "solution": "Speeds: 240, 120, 60, 30 km/hr over equal distances d\nTotal time = d(1/240 + 1/120 + 1/60 + 1/30) = d × 15/240 = d/16\nAverage speed = 4d ÷ (d/16) = 64 km/hr",
+    "exam": "MTS - 8 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 839,
+    "question": "Kabir climb up a hill at a speed of 3 miles per hour and comes down at 5 miles per hour. If total time taken for the total journey is 10 hours, then what was the distance between hill top and foothills?",
+    "options": [
+      "3.75 miles",
+      "18.75 miles",
+      "37.5 miles",
+      "20.5 miles"
+    ],
+    "correct": 1,
+    "answer": "18.75 miles",
+    "solution": "Let distance = d\nd/3 + d/5 = 10, so 8d/15 = 10\nd = 150/8 = 18.75 miles",
+    "exam": "MTS - 8 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 840,
+    "question": "A truck covers a distance of 540 km at a certain speed in 9 hours. How much time would a car take at an average speed which is 16 km/hr more than that of the speed of the truck to cover a distance which is 68 km more than that travelled by the truck?",
+    "options": [
+      "10 hours",
+      "8 hours",
+      "6 hours",
+      "12 hours"
+    ],
+    "correct": 1,
+    "answer": "8 hours",
+    "solution": "Truck speed = 540 ÷ 9 = 60 km/hr\nCar speed = 76 km/hr, distance = 608 km\nTime = 608 ÷ 76 = 8 hours",
+    "exam": "MTS - 8 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 841,
+    "question": "A man covers half part of a certain distance at 25 km/hr. He covers 40 percent of remaining distance at the speed of 8 km/hr and covers rest of the distance at the speed of 18 km/hr. What is his average speed for the entire journey?",
+    "options": [
+      "(650/37) km/hr",
+      "(540/37) km/hr",
+      "(600/37) km/hr",
+      "(480/37) km/hr"
+    ],
+    "correct": 2,
+    "answer": "(600/37) km/hr",
+    "solution": "Let distance = 100 km: 50 km at 25, 20 km at 8, 30 km at 18\nTime = 2 + 2.5 + 5/3 = 37/6 hours\nAverage speed = 100 ÷ 37/6 = 600/37 km/hr",
+    "exam": "MTS - 8 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 842,
+    "question": "A boat covers a distance of 65 km downstream in 5 hours while it takes 13 hours to cover the same distance upstream. What is the speed of the boat in still water?",
+    "options": [
+      "8 km/h",
+      "11 km/h",
+      "6 km/h",
+      "9 km/h"
+    ],
+    "correct": 3,
+    "answer": "9 km/h",
+    "solution": "Downstream speed = 65 ÷ 5 = 13 km/h\nUpstream speed = 65 ÷ 13 = 5 km/h\nBoat speed = (13 + 5) ÷ 2 = 9 km/h",
+    "exam": "MTS - 8 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 843,
+    "question": "The distance covered (in km) by a bus in 55 minutes at a speed of 69 km/h is:",
+    "options": [
+      "67.75",
+      "63.25",
+      "65.25",
+      "60.75"
+    ],
+    "correct": 1,
+    "answer": "63.25",
+    "solution": "Distance = 69 × 55/60\n= 3795/60 = 63.25 km",
+    "exam": "MTS - 8 Sep 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 844,
+    "question": "A boat covers a certain distance downstream in 5 hours but takes 8 hours to return upstream to the starting point. If the speed of the stream is 6 km/h, find the speed of the boat in still water.",
+    "options": [
+      "26 km/h",
+      "13 km/h",
+      "78 km/h",
+      "39 km/h"
+    ],
+    "correct": 0,
+    "answer": "26 km/h",
+    "solution": "Let boat speed = b\n5(b + 6) = 8(b − 6)\n5b + 30 = 8b − 48, so 3b = 78\nb = 26 km/h",
+    "exam": "MTS - 8 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 845,
+    "question": "A man runs across an 1800 m long street in 6 min. Calculate his speed in m/sec.",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct": 0,
+    "answer": "5",
+    "solution": "6 min = 360 s\nSpeed = 1800 ÷ 360 = 5 m/s",
+    "exam": "MTS - 8 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 846,
+    "question": "The speed of a bus from station A to B is 55 km/h, and while coming back from station B to A, the speed of the bus is 95 km/h. The average speed (in km/h) of the bus during the whole journey is:",
+    "options": [
+      "72 1/3",
+      "67 1/3",
+      "62 2/3",
+      "69 2/3"
+    ],
+    "correct": 3,
+    "answer": "69 2/3",
+    "solution": "Average speed = 2xy/(x + y)\n= (2 × 55 × 95)/150 = 10450/150\n= 69 2/3 km/h",
+    "exam": "MTS - 8 Sep 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 847,
+    "question": "Rima covers a certain distance by car driving at a speed of 59 km/h and she returns to the starting point riding on a bike with a speed of 43 km/h. Find the average speed (in km/h) for the whole journey. (Rounded off to 2 decimal places)",
+    "options": [
+      "52.25",
+      "49.75",
+      "42.00",
+      "45.37"
+    ],
+    "correct": 1,
+    "answer": "49.75",
+    "solution": "Same distance both ways, so average speed = 2xy/(x + y)\n= 2 × 59 × 43 / (59 + 43) = 5074/102\n≈ 49.75 km/h",
+    "exam": "MTS - 8 Sep 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 848,
+    "question": "A boy covers a certain distance between his house and school on a cycle. Having an average speed of 10 km/h, he is late by 10 min. However, with an average speed of 15 km/h, he reaches the school in 5 min. earlier. Find the distance (in km) between his house and school.",
+    "options": [
+      "8.5",
+      "8",
+      "7",
+      "7.5"
+    ],
+    "correct": 3,
+    "answer": "7.5",
+    "solution": "Time difference = 10 + 5 = 15 min = 1/4 h\nd/10 − d/15 = 1/4\nd/30 = 1/4, so d = 7.5 km",
+    "exam": "MTS - 8 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 849,
+    "question": "A motorboat can row 12 km/h in still water. If the speed of the current is 2 km/h, it takes 1.5 hours more in covering some distance upstream than it does downstream for covering the same distance. The one-side distance is:",
+    "options": [
+      "52.5 km",
+      "50 km",
+      "51.5 km",
+      "53 km"
+    ],
+    "correct": 0,
+    "answer": "52.5 km",
+    "solution": "Upstream speed = 10 km/h, downstream = 14 km/h\nd/10 − d/14 = 1.5\nd × 4/140 = 1.5, so d = 52.5 km",
+    "exam": "MTS - 8 Sep 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 850,
+    "question": "A train moves at a speed of 30 m/s and crosses a bridge of length 650 metres in 50 seconds. What is the length of the train?",
+    "options": [
+      "1000 metres",
+      "900 metres",
+      "850 metres",
+      "750 metres"
+    ],
+    "correct": 2,
+    "answer": "850 metres",
+    "solution": "Distance covered = 30 × 50 = 1500 m\nTrain length = 1500 − 650 = 850 metres",
+    "exam": "MTS - 9 May 2023 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 851,
+    "question": "A person goes from J to K at a speed of 55 km/hr. He comes back from K to J at a certain speed. If his average speed is 660/17 km/hr, then what was his speed while moving from K towards J?",
+    "options": [
+      "24 km/hr",
+      "38 km/hr",
+      "30 km/hr",
+      "42 km/hr"
+    ],
+    "correct": 2,
+    "answer": "30 km/hr",
+    "solution": "Average speed = 2 × 55 × v/(55 + v) = 660/17\n17 × 110v = 660(55 + v)\n1870v − 660v = 36300, so 1210v = 36300\nv = 30 km/hr",
+    "exam": "MTS - 9 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 852,
+    "question": "A bus travels 166 km in 3 hours and then travels the next 2 hours at 134 km/hr. Find the average speed of the bus.",
+    "options": [
+      "50.4 km/hr",
+      "86.8 km/hr",
+      "43.8 km/hr",
+      "59.4 km/hr"
+    ],
+    "correct": 1,
+    "answer": "86.8 km/hr",
+    "solution": "Second part = 134 × 2 = 268 km\nTotal = 166 + 268 = 434 km in 5 hours\nAverage speed = 434 ÷ 5 = 86.8 km/hr",
+    "exam": "MTS - 9 May 2023 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 853,
+    "question": "A man travelled a distance of 110 km in 11 hours. He travelled some distance on foot at 6 km/hr and remaining distance on a bicycle at 14 km/hr. What is the distance travelled on bicycle?",
+    "options": [
+      "66 km",
+      "99 km",
+      "77 km",
+      "88 km"
+    ],
+    "correct": 2,
+    "answer": "77 km",
+    "solution": "Let foot distance = x, bicycle = 110 − x\nx/6 + (110 − x)/14 = 11\n14x + 660 − 6x = 924, so x = 33\nBicycle distance = 77 km",
+    "exam": "MTS - 9 May 2023 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 854,
+    "question": "A man can swim at a speed of 14 km/hr in still water. If he takes twice the time as long to swim opposite the flow of the river than with the flow of the river, find the rate of the stream.",
+    "options": [
+      "14/5 km/hr",
+      "11/5 km/hr",
+      "11/4 km/hr",
+      "14/3 km/hr"
+    ],
+    "correct": 3,
+    "answer": "14/3 km/hr",
+    "solution": "Twice the time means downstream speed = 2 × upstream speed\n14 + s = 2(14 − s)\n3s = 14, so s = 14/3 km/hr",
+    "exam": "MTS - 9 May 2023 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 855,
+    "question": "Monika took a non-stop flight to visit her grandparents. The 650 km trip took 1 hour and 30 minutes. Because of the bad weather, the return trip took 2 hour 30 minutes. What was her average speed for the round trip?",
+    "options": [
+      "1300 kmph",
+      "550 kmph",
+      "325 kmph",
+      "690 kmph"
+    ],
+    "correct": 2,
+    "answer": "325 kmph",
+    "solution": "Total distance = 2 × 650 = 1300 km\nTotal time = 1.5 + 2.5 = 4 hours\nAverage speed = 1300 ÷ 4 = 325 kmph",
+    "exam": "MTS - 9 May 2023 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 856,
+    "question": "If Chandu covers 285 km in a boat in 45 hours against the stream while he takes 18 hours to cover the same distance downstream, then find the speed of the stream.",
+    "options": [
+      "4.75 km/h",
+      "5.78 km/h",
+      "5.16 km/h",
+      "1.39 km/h"
+    ],
+    "correct": 0,
+    "answer": "4.75 km/h",
+    "solution": "Upstream = 285/45 = 19/3 km/h; downstream = 285/18 = 95/6 km/h\nStream = (95/6 − 38/6)/2 = (57/6)/2 = 4.75 km/h",
+    "exam": "CGL - 10 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 857,
+    "question": "Two 80-m and 120-m long trains are running in opposite directions at the speeds of 50 km/hr and 30 km/hr, respectively. Calculate the time taken by the trains to cross each other.",
+    "options": [
+      "9 seconds",
+      "12 seconds",
+      "10 seconds",
+      "8 seconds"
+    ],
+    "correct": 0,
+    "answer": "9 seconds",
+    "solution": "Relative speed = 80 km/h = 200/9 m/s\nDistance = 80 + 120 = 200 m\nTime = 200 ÷ 200/9 = 9 seconds",
+    "exam": "CGL - 10 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 858,
+    "question": "A person covers a distance of 180 km in two ways: by bus at 40 km/h and by taxi at 60 km/h. If the whole journey takes 4 hours in total, find the distance covered by bus.",
+    "options": [
+      "110 km",
+      "115 km",
+      "120 km",
+      "125 km"
+    ],
+    "correct": 2,
+    "answer": "120 km",
+    "solution": "Let bus distance = x km\nx/40 + (180 − x)/60 = 4\nMultiply by 120: 3x + 360 − 2x = 480\nx = 120 km",
+    "exam": "CGL - 10 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 859,
+    "question": "An express train covers a total distance of 900 km in a 12-hour journey. It covers the first 1/4 of this distance at a uniform speed of v km/h, the next 150 km at a speed of 75 km/h, and the remaining distance at a speed 25% more than its initial speed v. Find the uniform speed v.",
+    "options": [
+      "60 km/h",
+      "64.5 km/h",
+      "65.5 km/h",
+      "70.0 km/h"
+    ],
+    "correct": 1,
+    "answer": "64.5 km/h",
+    "solution": "First part = 225 km at v; next 150 km takes 2 h; rest = 525 km at 1.25v\n225/v + 2 + 525/(1.25v) = 12\n225/v + 420/v = 10 → 645/v = 10\nv = 64.5 km/h",
+    "exam": "CGL - 10 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 860,
+    "question": "The distance between two cities A and B is 120 km. A motorcycle rider starts from A towards B at 8 am at a speed of 21 km/h. Another motorcyclist starts from B towards A at 9 am at a speed of 34 km/h. At what time (in 12-hour clock format) will they cross each other?",
+    "options": [
+      "10:48 am",
+      "10:15 am",
+      "11:10 am",
+      "11:20 am"
+    ],
+    "correct": 0,
+    "answer": "10:48 am",
+    "solution": "By 9 am the first rider covers 21 km; 99 km remain\nRelative speed = 55 km/h → 99/55 = 1.8 h = 1 h 48 min\nThey meet at 10:48 am",
+    "exam": "CGL - 12 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 861,
+    "question": "A bullet train covers a fixed distance in 30 minutes at an average speed of 240 km/h. Due to track maintenance, it is diverted, increasing the distance by 20%. If the train must still arrive in 30 minutes, what should its new average speed be in km/h?",
+    "options": [
+      "280 km/h",
+      "300 km/h",
+      "288 km/h",
+      "320 km/h"
+    ],
+    "correct": 2,
+    "answer": "288 km/h",
+    "solution": "Same time, so speed must rise in the same ratio as distance\nNew speed = 240 × 1.2 = 288 km/h",
+    "exam": "CGL - 12 Sep 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 862,
+    "question": "Two cars X and Y start from points 360 km apart and travel at constant speeds. If they move towards each other, they meet in 4 hours. If they move in the same direction, they meet in 12 hours. What is the speed of car X? (Assume X is the faster car.)",
+    "options": [
+      "60 km/h",
+      "75 km/h",
+      "45 km/h",
+      "90 km/h"
+    ],
+    "correct": 0,
+    "answer": "60 km/h",
+    "solution": "Sum of speeds = 360/4 = 90 km/h\nDifference of speeds = 360/12 = 30 km/h\nX = (90 + 30)/2 = 60 km/h",
+    "exam": "CGL - 12 Sep 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 863,
+    "question": "A car starts from point P on a circular track and an SUV starts from point Q, which is 600 metres ahead of P in the direction of motion. The car's speed is 15 m/s and the SUV's speed is 10 m/s. The circumference of the track is 1.5 km. How much distance will the car have travelled when it first overtakes the SUV?",
+    "options": [
+      "900 m",
+      "1200 m",
+      "1500 m",
+      "1800 m"
+    ],
+    "correct": 3,
+    "answer": "1800 m",
+    "solution": "The car must close a 600 m gap at a relative speed of 15 − 10 = 5 m/s\nTime = 600 ÷ 5 = 120 s\nCar's distance = 15 × 120 = 1800 m",
+    "exam": "CGL - 12 Sep 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 864,
+    "question": "A car travels 0.875 km in 1 minute. How far does it travel in 1 hour 45 minutes?",
+    "options": [
+      "91.875 km",
+      "94.576 km",
+      "95.444 km",
+      "92.582 km"
+    ],
+    "correct": 0,
+    "answer": "91.875 km",
+    "solution": "1 hour 45 minutes = 105 minutes\nDistance = 105 × 0.875 = 91.875 km",
+    "exam": "CGL - 12 Sep 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 865,
+    "question": "Two trains, P and Q, start from stations S and T towards each other. They take 4 hours 48 minutes and 3 hours 20 minutes to reach T and S, respectively. If train P is running at 45 km/hr, then the speed of train Q is:",
+    "options": [
+      "60 km/hr",
+      "54 km/hr",
+      "45 km/hr",
+      "50 km/hr"
+    ],
+    "correct": 1,
+    "answer": "54 km/hr",
+    "solution": "Speed P : speed Q = √(time of Q) : √(time of P).\nTimes after meeting: 288 min and 200 min.\nP : Q = √200 : √288 = 5 : 6.\nQ = 45 × 6/5 = 54 km/hr.",
+    "exam": "CGL - 13 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 866,
+    "question": "Rohit completes four journeys, each covering the same distance. His speed during the first journey is 400 km/h, and for each subsequent journey, his speed becomes half of the previous one. Find the approximate average speed over all four journeys.",
+    "options": [
+      "95.70 km/h",
+      "110.75 km/h",
+      "98.90 km/h",
+      "106.67 km/h"
+    ],
+    "correct": 3,
+    "answer": "106.67 km/h",
+    "solution": "Speeds are 400, 200, 100, 50 km/h over equal distances.\nAverage speed = 4 ÷ (1/400 + 1/200 + 1/100 + 1/50)\n= 4 ÷ (15/400) = 1600/15 ≈ 106.67 km/h",
+    "exam": "CGL - 13 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 867,
+    "question": "Two cyclists start from the same point on a circular track of length 900 m at 7:00 a.m. and ride in opposite directions. Their speeds are 6 km/h and 9 km/h respectively. At what time will they meet for the fourth time?",
+    "options": [
+      "7:15:18 a.m.",
+      "7:14:24 a.m.",
+      "7:30:24 a.m.",
+      "7:36:18 a.m."
+    ],
+    "correct": 1,
+    "answer": "7:14:24 a.m.",
+    "solution": "Relative speed = 15 km/h = 250 m/min.\nThey meet every 900/250 = 3.6 min\n4th meeting after 14.4 min = 14 min 24 s\nTime = 7:14:24 a.m.",
+    "exam": "CGL - 13 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 868,
+    "question": "A bus covers 30% of a journey at a speed of 24 km/h and the remaining distance at a speed of 36 km/h. What is the average speed of the bus for the entire journey?",
+    "options": [
+      "28.8 km/h",
+      "29.4 km/h",
+      "30 km/h",
+      "31.3 km/h"
+    ],
+    "correct": 3,
+    "answer": "31.3 km/h",
+    "solution": "Take distance = 100 km.\nTime = 30/24 + 70/36 = 1.25 + 1.944 = 3.194 h\nAverage speed = 100 ÷ 3.194 ≈ 31.3 km/h",
+    "exam": "CGL - 13 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 869,
+    "question": "A helicopter covers a distance in 4 hours at 280 km/h. To complete the same journey in 50 minutes, what speed is needed?",
+    "options": [
+      "1344 km/h",
+      "1400 km/h",
+      "1500 km/h",
+      "1600 km/h"
+    ],
+    "correct": 0,
+    "answer": "1344 km/h",
+    "solution": "Distance = 280 × 4 = 1120 km.\n50 minutes = 5/6 hour.\nSpeed = 1120 ÷ 5/6 = 1344 km/h.",
+    "exam": "CGL - 13 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 870,
+    "question": "A person travels between two towns. At 60 km/h, he arrives 1.5 hours early. At 40 km/h, he arrives 1 hour late. What is the distance between the towns?",
+    "options": [
+      "300 km",
+      "200 km",
+      "220 km",
+      "240 km"
+    ],
+    "correct": 0,
+    "answer": "300 km",
+    "solution": "Time difference = 1.5 + 1 = 2.5 hours.\nD/40 − D/60 = 2.5, so D/120 = 2.5.\nD = 300 km.",
+    "exam": "CGL - 13 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 871,
+    "question": "Pratik starts walking from E towards F. Raju starts walking from F towards E at the same time. The speeds of Pratik and Raju are 20 km/hr and 15 km/hr respectively. After meeting each other, time taken by Raju to reach E is 16 hours. What will be the time taken by Pratik to reach F after meeting Raju?",
+    "options": [
+      "6 hours",
+      "12 hours",
+      "9 hours",
+      "15 hours"
+    ],
+    "correct": 2,
+    "answer": "9 hours",
+    "solution": "After meeting, speed ratio = √(time ratio, reversed): S_P/S_R = √(t_R/t_P).\n20/15 = √(16/t_P) ⇒ 16/9 = 16/t_P\nt_P = 9 hours",
+    "exam": "CGL - 14 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 872,
+    "question": "One-third of a journey is covered at a speed of 62 km/hr, the next one-third of the journey is covered at a speed of 99 km/hr, and the remaining journey is covered at a speed of 51 km/hr. The average speed (in km/hr, rounded off to 1 decimal place) for the entire journey is:",
+    "options": [
+      "62.1",
+      "61.4",
+      "65.5",
+      "60.8"
+    ],
+    "correct": 2,
+    "answer": "65.5",
+    "solution": "Equal distances ⇒ average speed = 3 ÷ (1/62 + 1/99 + 1/51)\n1/62 + 1/99 + 1/51 ≈ 0.016129 + 0.010101 + 0.019608 = 0.045838\nAverage ≈ 3 ÷ 0.045838 ≈ 65.5 km/hr",
+    "exam": "CGL - 14 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 873,
+    "question": "One third of a certain journey is covered at a speed of 24 km/hr, one fourth at a speed of 36 km/hr and the remaining at a speed of 60 km/hr. What will be the average speed for the entire journey?",
+    "options": [
+      "22 km/h",
+      "30 km/h",
+      "28 km/h",
+      "36 km/h"
+    ],
+    "correct": 3,
+    "answer": "36 km/h",
+    "solution": "Take the journey as 144 km: 48 km, 36 km and 60 km.\nTimes = 48/24 + 36/36 + 60/60 = 2 + 1 + 1 = 4 h\nAverage speed = 144 ÷ 4 = 36 km/h",
+    "exam": "CGL - 14 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 874,
+    "question": "Two persons, A and B, begin traveling simultaneously from points X and Y toward each other. The speed of A is 20% greater than the speed of B. After they meet at a point on the way, A takes 2.5 hours to reach Y and B takes a hours to reach X. Find the value of a.",
+    "options": [
+      "2.8 hours",
+      "3 hours",
+      "3.6 hours",
+      "4 hours"
+    ],
+    "correct": 2,
+    "answer": "3.6 hours",
+    "solution": "After meeting: S_A/S_B = √(t_B/t_A).\n1.2 = √(a/2.5) ⇒ a/2.5 = 1.44\na = 3.6 hours",
+    "exam": "CGL - 14 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 875,
+    "question": "Train A leaves Station X at 5:00 AM at 50 km/h. Train B leaves Station Y at 7:30 AM at 80 km/h. Both trains move towards each other. Distance = 500 km. When do they meet?",
+    "options": [
+      "10:30 AM",
+      "11:00 AM",
+      "10:23 AM",
+      "12:00 PM"
+    ],
+    "correct": 2,
+    "answer": "10:23 AM",
+    "solution": "By 7:30 AM, A covers 50 × 2.5 = 125 km; 375 km remain\nRelative speed = 50 + 80 = 130 km/h\nTime = 375 ÷ 130 ≈ 2.885 h ≈ 2 h 53 min\nMeeting time ≈ 7:30 + 2:53 = 10:23 AM",
+    "exam": "CGL - 14 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 876,
+    "question": "A traveller goes from City P to Q at 24 km/h in 5 hours. To complete it in 3 hours, by how much should speed increase?",
+    "options": [
+      "16 km/h",
+      "20 km/h",
+      "24 km/h",
+      "28 km/h"
+    ],
+    "correct": 0,
+    "answer": "16 km/h",
+    "solution": "Distance = 24 × 5 = 120 km\nRequired speed = 120 ÷ 3 = 40 km/h\nIncrease = 40 − 24 = 16 km/h",
+    "exam": "CGL - 14 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 877,
+    "question": "Two trains of lengths 200 m and 250 m run in the same direction at speeds of 60 km/h and 90 km/h. How long will the faster train take to cross the slower one?",
+    "options": [
+      "54 sec",
+      "36 sec",
+      "40 sec",
+      "45 sec"
+    ],
+    "correct": 0,
+    "answer": "54 sec",
+    "solution": "Relative speed = 30 km/h = 25/3 m/s\nDistance = 200 + 250 = 450 m\nTime = 450 ÷ 25/3 = 54 s",
+    "exam": "CGL - 15 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 878,
+    "question": "A car's speed is decreased by 20%, and it reaches its destination 15 minutes later than the scheduled time. What is the usual time (in minutes) taken by the car to cover the journey?",
+    "options": [
+      "40 minutes",
+      "60 minutes",
+      "80 minutes",
+      "100 minutes"
+    ],
+    "correct": 1,
+    "answer": "60 minutes",
+    "solution": "Speed becomes 4/5, so time becomes 5/4 of usual\nExtra time = 1/4 of usual time = 15 min\nUsual time = 60 minutes",
+    "exam": "CGL - 15 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 879,
+    "question": "A man traveling at 24 km/h reaches his destination 5 minutes late. If he increases his speed to 30 km/h, he arrives 4 minutes before the scheduled time. Find the time taken (in minutes) by him to cover the same distance at a speed of 27 km/h.",
+    "options": [
+      "20 minutes",
+      "55 minutes",
+      "35 minutes",
+      "40 minutes"
+    ],
+    "correct": 3,
+    "answer": "40 minutes",
+    "solution": "Time difference = 9 min = 3/20 h\nD/24 − D/30 = D/120 = 3/20 → D = 18 km\nAt 27 km/h: 18/27 h = 40 minutes",
+    "exam": "CGL - 15 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 880,
+    "question": "An airplane flies along the four sides of a square field at speeds of 200 km/h, 400 km/h, 600 km/h, and 800 km/h respectively. What is the average speed of the plane around the entire perimeter?",
+    "options": [
+      "384 km/h",
+      "400 km/h",
+      "450 km/h",
+      "500 km/h"
+    ],
+    "correct": 0,
+    "answer": "384 km/h",
+    "solution": "Equal distances, so average = 4 ÷ (1/200 + 1/400 + 1/600 + 1/800)\nSum = (12 + 6 + 4 + 3)/2400 = 25/2400\nAverage = 4 × 2400/25 = 384 km/h",
+    "exam": "CGL - 15 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 881,
+    "question": "A runner has to cover a distance of 100 km. After running for 5 hours and 20 minutes, he finds that he has completed 2/3rd of the total distance. What is his speed in km/h?",
+    "options": [
+      "12.5 km/h",
+      "17.5 km/h",
+      "16.25 km/h",
+      "15.5 km/h"
+    ],
+    "correct": 0,
+    "answer": "12.5 km/h",
+    "solution": "Distance covered = 2/3 × 100 = 200/3 km\nTime = 5 h 20 min = 16/3 h\nSpeed = (200/3) ÷ (16/3) = 12.5 km/h",
+    "exam": "CGL - 15 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 882,
+    "question": "A taxi travels at a constant speed of 75 km/h to cover a certain distance in 3 hours and 12 minutes. If road construction increases the time taken by 24 minutes, by what percentage must the taxi's average speed decrease to complete the journey?",
+    "options": [
+      "10%",
+      "11.11%",
+      "12.5%",
+      "13.33%"
+    ],
+    "correct": 1,
+    "answer": "11.11%",
+    "solution": "Time goes from 3.2 h to 3.6 h\nSpeed is inversely proportional: new/old = 3.2/3.6 = 8/9\nDecrease = 1/9 = 11.11%",
+    "exam": "CGL - 15 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 883,
+    "question": "A person cycles from home to work at a speed of 8 km/h and reaches 18 minutes late. If he increases his speed to 12 km/h, he reaches 6 minutes early. What is the distance (in km) from home to work?",
+    "options": [
+      "8 km",
+      "9.6 km",
+      "10 km",
+      "12 km"
+    ],
+    "correct": 1,
+    "answer": "9.6 km",
+    "solution": "Time difference = 18 + 6 = 24 min = 0.4 h\nd/8 − d/12 = 0.4, so d/24 = 0.4\nd = 9.6 km",
+    "exam": "CGL - 15 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 884,
+    "question": "A person reaches his destination 30 minutes late if his speed is 3 km/h, and reaches 30 minutes before time if his speed is 4 km/h. Find the distance of his destination from his starting point.",
+    "options": [
+      "13 km",
+      "12 km",
+      "14 km",
+      "11 km"
+    ],
+    "correct": 1,
+    "answer": "12 km",
+    "solution": "Time difference = 1 hour\nd/3 − d/4 = 1, so d/12 = 1\nd = 12 km",
+    "exam": "CGL - 16 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 885,
+    "question": "Ramesh travels from his home to college at 40 km/h and arrives 25 minutes late. On the following day, he increases his speed to 50 km/h but is still 10 minutes late. Find the distance between his home and college.",
+    "options": [
+      "30 km",
+      "40 km",
+      "50 km",
+      "60 km"
+    ],
+    "correct": 2,
+    "answer": "50 km",
+    "solution": "Time difference = 25 − 10 = 15 min = 1/4 h\nd/40 − d/50 = 1/4\nd/200 = 1/4, so d = 50 km",
+    "exam": "CGL - 16 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 886,
+    "question": "A 240 m long train passes a man walking at 6 km/h in the opposite direction in 12 seconds. Find the train's speed.",
+    "options": [
+      "60 km/h",
+      "62 km/h",
+      "66 km/h",
+      "72 km/h"
+    ],
+    "correct": 2,
+    "answer": "66 km/h",
+    "solution": "Relative speed = 240 ÷ 12 = 20 m/s = 72 km/h\nOpposite directions add: train + 6 = 72\nTrain speed = 66 km/h",
+    "exam": "CGL - 16 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 887,
+    "question": "The ratio of the speeds of a train and a truck is 5 : 6. If the truck covers a distance of 450 km in 5 hours, what is the speed of the train in km/h?",
+    "options": [
+      "75 km/h",
+      "80 km/h",
+      "85 km/h",
+      "90 km/h"
+    ],
+    "correct": 0,
+    "answer": "75 km/h",
+    "solution": "Truck speed = 450 ÷ 5 = 90 km/h\nTrain speed = 90 × 5/6 = 75 km/h",
+    "exam": "CGL - 16 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 888,
+    "question": "Kaushal travelled for 16 hours 20 minutes at the speed of 90 km/h. At what speed (in km/h) should he travel to cover the same distance in 14 hours?",
+    "options": [
+      "104",
+      "102",
+      "103",
+      "105"
+    ],
+    "correct": 3,
+    "answer": "105",
+    "solution": "Time = 49/3 hours\nDistance = 49/3 × 90 = 1470 km\nSpeed = 1470 ÷ 14 = 105 km/h",
+    "exam": "CGL - 1 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 889,
+    "question": "Rita travels a certain fixed distance at her usual speed. If she reduces her speed by 10 km/h, she takes 40 hours more than the original time to complete the journey. On the other hand, if she increases her speed by 15 km/h, she takes 10 hours less than the original time. Find the distance travelled by Rita.",
+    "options": [
+      "150 km",
+      "250 km",
+      "300 km",
+      "380 km"
+    ],
+    "correct": 2,
+    "answer": "300 km",
+    "solution": "D/(v − 10) − D/v = 40 gives D = 4v(v − 10)\nD/v − D/(v + 15) = 10 gives D = 2v(v + 15)/3\n4(v − 10) = 2(v + 15)/3, so 12v − 120 = 2v + 30, v = 15\nD = 4 × 15 × 5 = 300 km",
+    "exam": "CGL - 1 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 890,
+    "question": "Ram covered the same distance at the speed of 40 km/hr, 45 km/hr and 60 km/hr. What was the average speed of Ram during the whole journey? (Correct to two decimal places.)",
+    "options": [
+      "34.87 km/h",
+      "42.80 km/h",
+      "38.96 km/h",
+      "46.96 km/h"
+    ],
+    "correct": 3,
+    "answer": "46.96 km/h",
+    "solution": "Equal distances: average speed = 3 ÷ (1/40 + 1/45 + 1/60)\n1/40 + 1/45 + 1/60 = (9 + 8 + 6)/360 = 23/360\nAverage = 1080/23 ≈ 46.96 km/h",
+    "exam": "CGL - 1 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 891,
+    "question": "The speeds of two cyclists are in the ratio 4:3. If the slower cyclist has a 15 km head start, and his speed is 18 km/h, how far (in km) will the faster cyclist travel to overtake him?",
+    "options": [
+      "50 km",
+      "60 km",
+      "75 km",
+      "90 km"
+    ],
+    "correct": 1,
+    "answer": "60 km",
+    "solution": "Faster speed = 18 × 4/3 = 24 km/h; relative speed = 6 km/h.\nTime to cover the 15 km gap = 15/6 = 2.5 h.\nDistance by the faster cyclist = 24 × 2.5 = 60 km.",
+    "exam": "CGL - 20 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 892,
+    "question": "Rohit covers half of his journey at 15 km/h and the remaining half at 10 km/h. His average speed is:",
+    "options": [
+      "12 km/h",
+      "12.5 km/h",
+      "13 km/h",
+      "14 km/h"
+    ],
+    "correct": 0,
+    "answer": "12 km/h",
+    "solution": "For equal distances, average speed = 2ab/(a + b).\n= 2 × 15 × 10 / 25 = 12 km/h.",
+    "exam": "CGL - 20 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 893,
+    "question": "A man covered a certain distance in 3 parts with average speeds of 20 km/h, 30 km/h, and 60 km/h. What is his average speed over the entire journey, assuming equal distances?",
+    "options": [
+      "30 km/h",
+      "35 km/h",
+      "40 km/h",
+      "45 km/h"
+    ],
+    "correct": 0,
+    "answer": "30 km/h",
+    "solution": "Let each part be 60 km; times = 3 h, 2 h and 1 h.\nTotal distance 180 km in 6 h.\nAverage speed = 30 km/h.",
+    "exam": "CGL - 20 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 894,
+    "question": "The speed of a train is 90 kmph. Find the distance covered by the train in 120 seconds.",
+    "options": [
+      "2500 m",
+      "2800 m",
+      "3000 m",
+      "3200 m"
+    ],
+    "correct": 2,
+    "answer": "3000 m",
+    "solution": "90 km/h = 90 × 5/18 = 25 m/s\nDistance = 25 × 120 = 3000 m",
+    "exam": "CGL - 21 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 895,
+    "question": "A runner completes 10.8 km in 54 minutes. What is his speed in km/h?",
+    "options": [
+      "10 km/h",
+      "12 km/h",
+      "14 km/h",
+      "15 km/h"
+    ],
+    "correct": 1,
+    "answer": "12 km/h",
+    "solution": "54 minutes = 0.9 hour\nSpeed = 10.8 ÷ 0.9 = 12 km/h",
+    "exam": "CGL - 21 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 896,
+    "question": "An athlete runs a 200-meter race in 20 seconds. How much is his speed in km/h?",
+    "options": [
+      "36 km/h",
+      "40 km/h",
+      "45 km/h",
+      "30 km/h"
+    ],
+    "correct": 0,
+    "answer": "36 km/h",
+    "solution": "Speed = 200 ÷ 20 = 10 m/s\n10 × 18/5 = 36 km/h",
+    "exam": "CGL - 21 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 897,
+    "question": "A cyclist covers a distance of 1500 m in 6 minutes. What is his speed in km per hour?",
+    "options": [
+      "12 km/h",
+      "15 km/h",
+      "18 km/h",
+      "20 km/h"
+    ],
+    "correct": 1,
+    "answer": "15 km/h",
+    "solution": "1500 m = 1.5 km, 6 min = 0.1 h\nSpeed = 1.5 ÷ 0.1 = 15 km/h",
+    "exam": "CGL - 21 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 898,
+    "question": "A boat travels 24 km upstream and 28 km downstream in 9 hours. It also travels 30 km upstream and 21 km downstream in 10 hours. Find the speed of the boat in still water.",
+    "options": [
+      "6.50 km/h",
+      "7.45 km/h",
+      "10.45 km/h",
+      "12 km/h"
+    ],
+    "correct": 1,
+    "answer": "7.45 km/h",
+    "solution": "Let 1/u = p (upstream), 1/d = q (downstream)\n24p + 28q = 9 and 30p + 21q = 10\nSolving: p = 13/48, so u = 48/13 ≈ 3.69 km/h; q = 5/56, so d = 11.2 km/h\nBoat speed = (3.69 + 11.2) ÷ 2 ≈ 7.45 km/h",
+    "exam": "CGL - 21 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 899,
+    "question": "A thief, seeing a policeman at a distance of 540 metres, starts running at a speed of 9 km/h. The policeman immediately starts chasing him at a speed of 10 km/h. Find the distance covered by the thief before he is caught.",
+    "options": [
+      "5120 metres",
+      "4920 metres",
+      "4860 metres",
+      "4750 metres"
+    ],
+    "correct": 2,
+    "answer": "4860 metres",
+    "solution": "Relative speed = 1 km/h; gap = 0.54 km.\nTime = 0.54 h.\nThief's distance = 9 × 0.54 = 4.86 km = 4860 metres.",
+    "exam": "CGL - 22 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 900,
+    "question": "A bus runs at 40 km/h and reaches its destination 18 minutes late. When its speed is increased to 50 km/h, it reaches 6 minutes early. Find the distance covered by the bus.",
+    "options": [
+      "60 km",
+      "80 km",
+      "100 km",
+      "120 km"
+    ],
+    "correct": 1,
+    "answer": "80 km",
+    "solution": "Time difference = 18 + 6 = 24 min = 0.4 h\nd/40 − d/50 = 0.4\nd/200 = 0.4, so d = 80 km",
+    "exam": "CGL - 22 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 901,
+    "question": "Prakash and Rahul start from the same point and walk at 6 km/h and 8 km/h respectively, in the same direction. What will be the distance between them after 3 hours?",
+    "options": [
+      "4 km",
+      "5 km",
+      "6 km",
+      "8 km"
+    ],
+    "correct": 2,
+    "answer": "6 km",
+    "solution": "Same direction, so relative speed = 8 − 6 = 2 km/h.\nGap after 3 hours = 2 × 3 = 6 km.",
+    "exam": "CGL - 22 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 902,
+    "question": "An athlete runs a 400-meter race in 32 seconds. His speed in km/h is:",
+    "options": [
+      "45 km/h",
+      "40 km/h",
+      "48 km/h",
+      "50 km/h"
+    ],
+    "correct": 0,
+    "answer": "45 km/h",
+    "solution": "Speed = 400/32 = 12.5 m/s.\nIn km/h: 12.5 × 18/5 = 45 km/h.",
+    "exam": "CGL - 22 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 903,
+    "question": "A man walks at 4 km/h for 10 km and then at 5 km/h for 15 km. What is his average speed for the whole journey?",
+    "options": [
+      "4.8 km/h",
+      "4.54 km/h",
+      "5.1 km/h",
+      "4.2 km/h"
+    ],
+    "correct": 1,
+    "answer": "4.54 km/h",
+    "solution": "Time = 10/4 + 15/5 = 2.5 + 3 = 5.5 h.\nTotal distance = 25 km.\nAverage speed = 25 ÷ 5.5 ≈ 4.54 km/h.",
+    "exam": "CGL - 22 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 904,
+    "question": "Giri covers a distance of 56 km in 7 hours. He covers the distance partly on foot at a speed of 6 km/h and partly on a bicycle at a speed of 11 km/h. What is the distance covered by him on the bicycle?",
+    "options": [
+      "30.8 km",
+      "30.5 km",
+      "30.7 km",
+      "30.2 km"
+    ],
+    "correct": 0,
+    "answer": "30.8 km",
+    "solution": "Let bicycle distance = x km\nx/11 + (56 − x)/6 = 7\n6x + 616 − 11x = 462, so 5x = 154\nx = 30.8 km",
+    "exam": "CGL - 23 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 905,
+    "question": "A plane travels from point A to point B in 21 hours. If the plane's speed decreases by 220 km/h, the travel time for the same distance increases to 26 hours. What is the total distance between A and B in kilometers?",
+    "options": [
+      "23624 km",
+      "20540 km",
+      "24024 km",
+      "20800 km"
+    ],
+    "correct": 2,
+    "answer": "24024 km",
+    "solution": "Distance is the same: 21v = 26(v − 220).\n5v = 5720 → v = 1144 km/h.\nDistance = 21 × 1144 = 24024 km.",
+    "exam": "CGL - 23 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 906,
+    "question": "A crane operator moves along two base edges of a cubical container (volume = 1000 m³), then ascends vertically to the top. If speeds along the base are in the ratio 2:1 and it takes 6 seconds to move along the slower side, and the crane ascends vertically at 0.5 m/s, what is the total distance and time?",
+    "options": [
+      "30 m; 28 s",
+      "30 m; 29 s",
+      "32 m; 30 s",
+      "34 m; 31 s"
+    ],
+    "correct": 1,
+    "answer": "30 m; 29 s",
+    "solution": "Edge = ∛1000 = 10 m, so distance = 10 + 10 + 10 = 30 m\nSlower edge takes 6 s, faster edge (double speed) takes 3 s\nAscent = 10 ÷ 0.5 = 20 s\nTotal time = 6 + 3 + 20 = 29 s",
+    "exam": "CGL - 23 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 907,
+    "question": "A man crosses a 150-metre wide street in 30 seconds. His speed in km/hr is:",
+    "options": [
+      "18 km/h",
+      "15 km/h",
+      "20 km/h",
+      "12 km/h"
+    ],
+    "correct": 0,
+    "answer": "18 km/h",
+    "solution": "Speed = 150 ÷ 30 = 5 m/s\n5 × 18/5 = 18 km/h",
+    "exam": "CGL - 23 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 908,
+    "question": "A man reduces his speed from 20 kmph to 18 kmph. So, he takes 8 minutes more than the normal time. What is the distance traveled by him?",
+    "options": [
+      "20 km",
+      "21 km",
+      "22 km",
+      "24 km"
+    ],
+    "correct": 3,
+    "answer": "24 km",
+    "solution": "d/18 − d/20 = 8/60 hour.\nd × (20 − 18)/360 = 2/15, so d/180 = 2/15.\nd = 24 km.",
+    "exam": "CGL - 23 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 909,
+    "question": "A train starts from a place Mumbai at 6 a.m. and arrives at Kolhapur at 2.30 p.m. on the same day. If the speed of the train is 60 km per hour, find the distance traveled by the train.",
+    "options": [
+      "450 km",
+      "490 km",
+      "510 km",
+      "500 km"
+    ],
+    "correct": 2,
+    "answer": "510 km",
+    "solution": "Time from 6 a.m. to 2:30 p.m. = 8.5 hours.\nDistance = 60 × 8.5 = 510 km.",
+    "exam": "CGL - 23 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 910,
+    "question": "If a train runs at 40 km/hr, it reaches its destination late by 10 min, but if it runs at 45 km/hr, it is late by 4 min. The correct time for the train to complete the journey is:",
+    "options": [
+      "34 min",
+      "45 min",
+      "44 min",
+      "24 min"
+    ],
+    "correct": 2,
+    "answer": "44 min",
+    "solution": "Time difference = 6 min = 1/10 hr\nd/40 − d/45 = 1/10 → d/360 = 1/10 → d = 36 km\nAt 40 km/h time = 54 min\nCorrect time = 54 − 10 = 44 min",
+    "exam": "CGL - 24 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 911,
+    "question": "A train travels 1/3 of the total distance at 40 km/hr, 1/4 of the total distance at 45 km/hr, and the remaining distance at 60 km/hr. Find the average speed of the train.",
+    "options": [
+      "48 km/hr",
+      "42 km/hr",
+      "50 km/hr",
+      "45 km/hr"
+    ],
+    "correct": 0,
+    "answer": "48 km/hr",
+    "solution": "Take distance 720 km: parts 240, 180, 300 km\nTimes = 6 + 4 + 5 = 15 hours\nAverage speed = 720 ÷ 15 = 48 km/h",
+    "exam": "CGL - 24 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 912,
+    "question": "A person travels to a city at 12 km/hr and returns at 9 km/hr. If the total time taken is 7 hours, find the distance between the two places.",
+    "options": [
+      "24 km",
+      "36 km",
+      "48 km",
+      "54 km"
+    ],
+    "correct": 1,
+    "answer": "36 km",
+    "solution": "d/12 + d/9 = 7\n(3d + 4d)/36 = 7 → d = 36 km",
+    "exam": "CGL - 24 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 913,
+    "question": "Ravi starts from his home towards school at 8:20 a.m. on a bicycle. If he travels at 10 km/h, he reaches the school 8 minutes late, whereas if he travels at 16 km/h, he arrives 10 minutes early. Determine the starting time of the school.",
+    "options": [
+      "8:50 am",
+      "9:00 am",
+      "9:20 am",
+      "10:05 am"
+    ],
+    "correct": 1,
+    "answer": "9:00 am",
+    "solution": "Time difference = 18 min = 0.3 h\nd/10 − d/16 = 0.3 → 3d/80 = 0.3 → d = 8 km\nAt 10 km/h he takes 48 min, arriving 9:08 a.m.\nThat is 8 min late, so school starts at 9:00 a.m.",
+    "exam": "CGL - 24 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 914,
+    "question": "Jayesh covers one-fourth of his journey at 20 km/h, another one-fourth at 10 km/h, and the rest at 70 km/h. What is his average speed?",
+    "options": [
+      "18.25 km/h",
+      "22.4 km/h",
+      "16.35 km/h",
+      "15.55 km/h"
+    ],
+    "correct": 1,
+    "answer": "22.4 km/h",
+    "solution": "Let total distance = 280 km\nTimes: 70/20 = 3.5 h, 70/10 = 7 h, 140/70 = 2 h\nTotal time = 12.5 h\nAverage speed = 280 ÷ 12.5 = 22.4 km/h",
+    "exam": "CGL - 24 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 915,
+    "question": "Dhiraj goes to his school from his house at a speed of 3.8 km/hr and returns at 2.6 km/hr. If he takes 5 hours going and coming, the distance between his house and school is:",
+    "options": [
+      "6.79 km",
+      "6.5 km",
+      "7 km",
+      "7.72 km"
+    ],
+    "correct": 3,
+    "answer": "7.72 km",
+    "solution": "Let distance = d\nd/3.8 + d/2.6 = 5 ⇒ d × 6.4/9.88 = 5\nd = 49.4 ÷ 6.4 ≈ 7.72 km",
+    "exam": "CGL - 24 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 916,
+    "question": "A train covers 216 km in 3 hours. What is its average speed in meters per second?",
+    "options": [
+      "29 m/s",
+      "30 m/s",
+      "20 m/s",
+      "25 m/s"
+    ],
+    "correct": 2,
+    "answer": "20 m/s",
+    "solution": "Speed = 216 ÷ 3 = 72 km/h\n72 × 5/18 = 20 m/s",
+    "exam": "CGL - 24 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 917,
+    "question": "The time taken to cover 132 km by car is 1 hour. Find the time taken to cover 88 km by car.",
+    "options": [
+      "45 min",
+      "38 min",
+      "42 min",
+      "40 min"
+    ],
+    "correct": 3,
+    "answer": "40 min",
+    "solution": "Speed = 132 km/h\nTime = 88/132 h = 2/3 h = 40 min",
+    "exam": "CGL - 25 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 918,
+    "question": "Suman and Sujata travel the same distance at speeds of 10 km/hr and 12 km/hr respectively. If Suman takes 36 minutes more than Sujata, the distance traveled by each is:",
+    "options": [
+      "42 km",
+      "45 km",
+      "40 km",
+      "36 km"
+    ],
+    "correct": 3,
+    "answer": "36 km",
+    "solution": "36 min = 0.6 h\nd/10 − d/12 = 0.6\nd/60 = 0.6, so d = 36 km",
+    "exam": "CGL - 25 Sep 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 919,
+    "question": "A car traveling at a speed of 50 km/hour can complete a journey in 8 hours. How long will it take to travel the same distance at 40 km/hour?",
+    "options": [
+      "15 h",
+      "9 h",
+      "10 h",
+      "12 h"
+    ],
+    "correct": 2,
+    "answer": "10 h",
+    "solution": "Distance = 50 × 8 = 400 km\nTime at 40 km/h = 400 ÷ 40 = 10 h",
+    "exam": "CGL - 25 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 920,
+    "question": "A person crosses a 700 m long street in 5 minutes. What is his speed in km per hour?",
+    "options": [
+      "8.3 km/h",
+      "8.4 km/h",
+      "8 km/h",
+      "5.4 km/h"
+    ],
+    "correct": 1,
+    "answer": "8.4 km/h",
+    "solution": "Speed = 700 m ÷ 5 min = 140 m/min\n140 × 60 = 8400 m/h = 8.4 km/h",
+    "exam": "CGL - 26 Sep 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 921,
+    "question": "Suraj travels at a speed of 30 kmph. Find the distance covered by him in 72 seconds.",
+    "options": [
+      "650 m",
+      "600 m",
+      "450 m",
+      "700 m"
+    ],
+    "correct": 1,
+    "answer": "600 m",
+    "solution": "30 km/h = 30 × 5/18 = 25/3 m/s\nDistance = 25/3 × 72 = 600 m",
+    "exam": "CGL - 26 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 922,
+    "question": "A car covers three equal distances at speeds of 30 km/h, 45 km/h, and 90 km/h, respectively. What is the average speed of the car for the entire journey?",
+    "options": [
+      "50 km/h",
+      "48 km/h",
+      "60 km/h",
+      "45 km/h"
+    ],
+    "correct": 3,
+    "answer": "45 km/h",
+    "solution": "Take each distance as 90 km: times are 3 h, 2 h, 1 h.\nAverage speed = 270 ÷ 6 = 45 km/h",
+    "exam": "CGL - 26 Sep 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 923,
+    "question": "A boy goes to school at 3 km/hr and returns at a speed of 2 km/hr. If he takes 5 hours in all, find the distance from his village to school.",
+    "options": [
+      "4 km",
+      "6 km",
+      "8 km",
+      "10 km"
+    ],
+    "correct": 1,
+    "answer": "6 km",
+    "solution": "Let distance = d\nd/3 + d/2 = 5 → 5d/6 = 5\nd = 6 km",
+    "exam": "CGL - 27 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 924,
+    "question": "A person travels a fixed distance at a certain usual speed. If he reduces his speed by 6 km/h, he reaches his destination 20 minutes late. If he reduces his speed by 2 km/h, he reaches 5 minutes late. Find his usual speed.",
+    "options": [
+      "12 km/h",
+      "18 km/h",
+      "24 km/h",
+      "30 km/h"
+    ],
+    "correct": 1,
+    "answer": "18 km/h",
+    "solution": "d/(s−6) − d/s = 1/3 → d = s(s−6)/18\nd/(s−2) − d/s = 1/12 → d = s(s−2)/24\n(s−6)/18 = (s−2)/24 → 24s − 144 = 18s − 36\ns = 18 km/h",
+    "exam": "CGL - 27 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 925,
+    "question": "A commuter locomotive travels the initial one-third of its route at a uniform rate of 60 km/h, completing the remaining two-thirds at 90 km/h. Determine the average speed sustained over the entire trip.",
+    "options": [
+      "75 km/h",
+      "72 km/h",
+      "70 km/h",
+      "540/7 km/h"
+    ],
+    "correct": 3,
+    "answer": "540/7 km/h",
+    "solution": "Take route = 3 units\nTime = 1/60 + 2/90 = 7/180\nAverage speed = 3 ÷ (7/180) = 540/7 km/h",
+    "exam": "CGL - 27 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 926,
+    "question": "A vehicle has a running speed of 88 km/h, but due to frequent halts, its average speed reduces to 66 km/h. Find the time it stops in one hour.",
+    "options": [
+      "8 minutes",
+      "10 minutes",
+      "12 minutes",
+      "15 minutes"
+    ],
+    "correct": 3,
+    "answer": "15 minutes",
+    "solution": "Stoppage time per hour = (88 − 66)/88 h\n= 1/4 h = 15 minutes",
+    "exam": "CGL - 27 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 927,
+    "question": "Due to headwind, a drone took 2 hours to fly from City A to City B and 3 hours to return. If 72 km/h was the average speed for the entire journey, what was the distance (one way) between the two cities?",
+    "options": [
+      "160 km",
+      "170 km",
+      "180 km",
+      "200 km"
+    ],
+    "correct": 2,
+    "answer": "180 km",
+    "solution": "Total distance = 72 × (2 + 3) = 360 km\nOne way = 360 ÷ 2 = 180 km",
+    "exam": "CGL - 27 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 928,
+    "question": "A man travels to his destination at 60% of his normal walking speed and arrives 1 hour 40 minutes later than usual. Find his normal time (in hours) taken to reach the destination.",
+    "options": [
+      "2.5 hours",
+      "3.5 hours",
+      "4.5 hours",
+      "5.5 hours"
+    ],
+    "correct": 0,
+    "answer": "2.5 hours",
+    "solution": "Speed becomes 3/5 of normal, so time becomes 5/3 of normal time t\nExtra time = 5t/3 − t = 2t/3\n2t/3 = 5/3 hours → t = 2.5 hours",
+    "exam": "CGL - 28 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 929,
+    "question": "A student goes to coaching at 6 km/hr and returns at 4 km/hr. If the total journey takes 4 hours, find the distance between home and coaching center.",
+    "options": [
+      "6.5 km",
+      "9.6 km",
+      "10.50 km",
+      "12.45 km"
+    ],
+    "correct": 1,
+    "answer": "9.6 km",
+    "solution": "d/6 + d/4 = 4\n5d/12 = 4\nd = 9.6 km",
+    "exam": "CGL - 28 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 930,
+    "question": "A train travels a certain distance at a uniform speed. If the speed of the train is increased by 10 km/h, it takes 2 hours less than the scheduled time. If the speed of the train is further increased by another 10 km/h, it takes a further 45 minutes less than the reduced time. Find the distance (in km) covered by the train.",
+    "options": [
+      "48.5 km",
+      "52.8 km",
+      "58.6 km",
+      "60.5 km"
+    ],
+    "correct": 1,
+    "answer": "52.8 km",
+    "solution": "D/v − D/(v+10) = 2 → D = v(v+10)/5\nD/(v+10) − D/(v+20) = 3/4 → D = 0.075(v+10)(v+20)\nEquate: v/5 = 0.075(v + 20) → v = 12 km/h\nD = 12 × 22/5 = 52.8 km",
+    "exam": "CGL - 28 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 931,
+    "question": "If a train takes 20 seconds to cross a platform of 180 m and the train's length is 120 m, what is its speed?",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "60 km/h",
+      "54 km/h"
+    ],
+    "correct": 3,
+    "answer": "54 km/h",
+    "solution": "Distance = 120 + 180 = 300 m\nSpeed = 300/20 = 15 m/s\n15 × 18/5 = 54 km/h",
+    "exam": "CGL - 5 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 932,
+    "question": "A person travels a certain distance at a speed of 5 km/h and completes the journey in 6 hours. If the speed is increased to 10 km/h, how much time will be taken to cover the same distance?",
+    "options": [
+      "2 hours",
+      "5 hours",
+      "3 hours",
+      "6 hours"
+    ],
+    "correct": 2,
+    "answer": "3 hours",
+    "solution": "Distance = 5 × 6 = 30 km\nTime at 10 km/h = 30 ÷ 10 = 3 hours",
+    "exam": "CGL - 6 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 933,
+    "question": "Ram and Shyam start moving simultaneously from points A and B toward each other at 9:00 a.m. After they cross paths, Ram takes 80 minutes to reach point B and Shyam takes 45 minutes to reach point A. At what specific time did they meet?",
+    "options": [
+      "9 : 30 am",
+      "10 : 00 am",
+      "10 : 30 am",
+      "11 : 00 am"
+    ],
+    "correct": 1,
+    "answer": "10 : 00 am",
+    "solution": "Time to meet = √(80 × 45) = √3600 = 60 minutes\nThey meet at 9:00 + 1 hour = 10:00 am",
+    "exam": "CGL - 6 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 934,
+    "question": "A person covers half of his journey at 40 km/h and the remaining half at 60 km/h. Determine his average speed for the entire journey.",
+    "options": [
+      "54 km/h",
+      "65 km/h",
+      "48 km/h",
+      "87 km/h"
+    ],
+    "correct": 2,
+    "answer": "48 km/h",
+    "solution": "For equal distances, average speed = 2xy/(x + y)\n= 2 × 40 × 60 / 100 = 48 km/h",
+    "exam": "CGL - 7 Oct 2026 - Shift 2 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 935,
+    "question": "Two trains leave the same station and travel in the same direction. If the faster train moves at 54 km/h and the distance between them becomes 42 km after 6 hours, what is the speed of the slower train?",
+    "options": [
+      "47 km/h",
+      "48 km/h",
+      "45 km/h",
+      "50 km/h"
+    ],
+    "correct": 0,
+    "answer": "47 km/h",
+    "solution": "Relative speed = 42 ÷ 6 = 7 km/h\nSlower train = 54 − 7 = 47 km/h",
+    "exam": "CGL - 8 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 936,
+    "question": "A car takes 4 hours to reach Ahmedabad from Surat at a speed of 60 km/h. How much time will it take to return at a speed of 80 km/h?",
+    "options": [
+      "2 hours",
+      "5 hours",
+      "3 hours",
+      "4 hours"
+    ],
+    "correct": 2,
+    "answer": "3 hours",
+    "solution": "Distance = 60 × 4 = 240 km\nReturn time = 240 ÷ 80 = 3 hours",
+    "exam": "CGL - 8 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 937,
+    "question": "A boatman can travel 22 km downstream and 15 km upstream in 3 hours 20 minutes. He can also travel 14 km downstream and 12 km upstream in 2 hours 24 minutes. What is the speed of the boat in still water? (Round off to two decimal places.)",
+    "options": [
+      "13.15 km/h",
+      "11.15 km/h",
+      "11.75 km/h",
+      "13.50 km/h"
+    ],
+    "correct": 1,
+    "answer": "11.15 km/h",
+    "solution": "Let p = 1/downstream speed, q = 1/upstream speed\n22p + 15q = 10/3 and 14p + 12q = 12/5\nSolving: p = 2/27 → downstream = 13.5 km/h; q = 46/405 → upstream ≈ 8.804 km/h\nStill water = (13.5 + 8.804)/2 ≈ 11.15 km/h",
+    "exam": "CGL - 9 Oct 2026 - Day paper (Memory-based)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 938,
+    "question": "A person travels from Delhi to Jaipur (240 km) using two modes, bus and train. The average speed of the bus is 30 km/h and that of the train is 55 km/h. The whole journey takes 6 hours. Find the distance covered by train.",
+    "options": [
+      "125 km",
+      "132 km",
+      "138 km",
+      "145 km"
+    ],
+    "correct": 1,
+    "answer": "132 km",
+    "solution": "Let the train distance be t km; bus distance = 240 − t\n(240 − t)/30 + t/55 = 6\n8 − t/30 + t/55 = 6 → t × 25/1650 = 2\nt = 132 km",
+    "exam": "CGL - 9 Oct 2026 - Shift 1 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 939,
+    "question": "A cyclist leaves a village at 6:00 AM at a speed of 12 km/h. A motorbike starts chasing him at 7:00 AM at a speed of 24 km/h. At what time will the motorbike catch the cyclist?",
+    "options": [
+      "7:30 AM",
+      "8:00 AM",
+      "8:30 AM",
+      "9:00 AM"
+    ],
+    "correct": 1,
+    "answer": "8:00 AM",
+    "solution": "Lead by 7:00 AM = 12 km\nRelative speed = 24 − 12 = 12 km/h\nTime to catch = 12/12 = 1 hour → 8:00 AM",
+    "exam": "CHSL - 13 Nov 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 940,
+    "question": "A man walks up a moving-down escalator in 40 seconds and walks down the same escalator in 24 seconds. How long will he take to walk up the escalator when it is stationary?",
+    "options": [
+      "30 seconds",
+      "24 seconds",
+      "40 seconds",
+      "20 seconds"
+    ],
+    "correct": 0,
+    "answer": "30 seconds",
+    "solution": "Let length = d, man's speed = m, escalator speed = e\nm − e = d/40 and m + e = d/24\nAdding: 2m = d(1/40 + 1/24) = d/15 → m = d/30\nTime on a stationary escalator = 30 seconds",
+    "exam": "CHSL - 14 Nov 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 941,
+    "question": "A man walks to a village at 6 km/h and returns at 3 km/h. If the total time taken is 2 hours, find the distance between his house and the village.",
+    "options": [
+      "3 km",
+      "4 km",
+      "5 km",
+      "6 km"
+    ],
+    "correct": 1,
+    "answer": "4 km",
+    "solution": "d/6 + d/3 = 2\nd/2 = 2\nd = 4 km",
+    "exam": "CHSL - 14 Nov 2025 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 942,
+    "question": "A person travels from City A to City B, a distance of 300 km. He travels the first 100 km at 50 km/h, the next 100 km at 40 km/h, and the remaining distance at x km/h. If the overall average speed is 50 km/h, find the value of x.",
+    "options": [
+      "60 km/h",
+      "65 2/3 km/h",
+      "66 2/3 km/h",
+      "67 2/3 km/h"
+    ],
+    "correct": 2,
+    "answer": "66 2/3 km/h",
+    "solution": "Total time = 300/50 = 6 h.\nFirst two legs: 2 + 2.5 = 4.5 h, leaving 1.5 h.\nx = 100/1.5 = 200/3 = 66 2/3 km/h.",
+    "exam": "CHSL - 17 Nov 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 943,
+    "question": "A man travels a total distance of 600 km. He covers 60% of the distance by train at 75 km/h and the remaining distance by bus at 50 km/h. Find the approximate average speed of the whole journey.",
+    "options": [
+      "60 km/h",
+      "62.5 km/h",
+      "65 km/h",
+      "58 km/h"
+    ],
+    "correct": 1,
+    "answer": "62.5 km/h",
+    "solution": "Train: 360 km ÷ 75 = 4.8 h.\nBus: 240 km ÷ 50 = 4.8 h.\nAverage = 600 ÷ 9.6 = 62.5 km/h.",
+    "exam": "CHSL - 17 Nov 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 944,
+    "question": "A train covers 900 km in 1.5 hours. By what percent should its speed be increased to cover the same distance in 1 hour?",
+    "options": [
+      "33.33%",
+      "50%",
+      "66.67%",
+      "75%"
+    ],
+    "correct": 1,
+    "answer": "50%",
+    "solution": "Speed now = 900/1.5 = 600 km/h; needed = 900 km/h.\nIncrease = 300/600 × 100 = 50%.",
+    "exam": "CHSL - 18 Nov 2025 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 945,
+    "question": "Two cyclists, M and N started cycling along a circular path in the same direction at the same time at 28 m/s and 14 m/s, respectively. If the length of the circular path is 2,800 metres, then find the time after the start at which they will meet each other for the first time.",
+    "options": [
+      "200 seconds",
+      "250 seconds",
+      "300 seconds",
+      "350 seconds"
+    ],
+    "correct": 0,
+    "answer": "200 seconds",
+    "solution": "Same direction: relative speed = 28 − 14 = 14 m/s\nFirst meeting when M gains one lap\nTime = 2800/14 = 200 seconds",
+    "exam": "CHSL - 19 Nov 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 946,
+    "question": "A truck travels from City P to City Q. If it travels at 70 km/h, it reaches 2 hours early. If it travels at 50 km/h, it reaches 2 hours late. What is the distance between the two cities?",
+    "options": [
+      "700 km",
+      "500 km",
+      "560 km",
+      "600 km"
+    ],
+    "correct": 0,
+    "answer": "700 km",
+    "solution": "Time difference = 4 hours\nd/50 − d/70 = 4 → d × 20/3500 = 4\nd = 700 km",
+    "exam": "CHSL - 19 Nov 2025 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 947,
+    "question": "A train 120 m long crosses another train 180 m long moving in the opposite direction in 6 seconds. If the speed of the first train is 54 km/h, what is the speed of the second train?",
+    "options": [
+      "126 km/h",
+      "124 km/h",
+      "122 km/h",
+      "120 km/h"
+    ],
+    "correct": 0,
+    "answer": "126 km/h",
+    "solution": "Relative speed = (120 + 180)/6 = 50 m/s = 180 km/h\nSecond train = 180 − 54 = 126 km/h",
+    "exam": "CHSL Tier II - 10 Apr 2026 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 948,
+    "question": "The speeds of A and B are in the ratio 4 : 7. A takes 30 minutes more than B to reach a destination. In what time does A reach the destination?",
+    "options": [
+      "72 min",
+      "55 min",
+      "65 min",
+      "70 min"
+    ],
+    "correct": 3,
+    "answer": "70 min",
+    "solution": "For the same distance, time ratio A : B = 7 : 4.\nDifference = 3 parts = 30 min, so 1 part = 10 min.\nA's time = 7 × 10 = 70 min.",
+    "exam": "CPO - 10 Dec 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 949,
+    "question": "A man walking at 6 km/h reaches the market in 40 minutes. If he walks at 4 km/h, how long will he take to reach the market?",
+    "options": [
+      "50 minutes",
+      "60 minutes",
+      "80 minutes",
+      "70 minutes"
+    ],
+    "correct": 1,
+    "answer": "60 minutes",
+    "solution": "Distance = 6 × 40/60 = 4 km\nTime at 4 km/h = 4/4 = 1 hour = 60 minutes",
+    "exam": "CPO - 11 Dec 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 950,
+    "question": "A train takes 45 seconds to pass a platform and 30 seconds to pass a man standing on the platform. If the train is 180 m long, what is the length of the platform?",
+    "options": [
+      "100 m",
+      "90 m",
+      "180 m",
+      "150 m"
+    ],
+    "correct": 1,
+    "answer": "90 m",
+    "solution": "Speed = 180/30 = 6 m/s\nTrain + platform = 6 × 45 = 270 m\nPlatform = 270 − 180 = 90 m",
+    "exam": "CPO - 12 Dec 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 951,
+    "question": "A jeep covers a distance of 180 km at a certain speed. If the speed is increased by 15 km/h, it takes 1 hour less. Find the original speed.",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "75 km/h",
+      "60 km/h"
+    ],
+    "correct": 0,
+    "answer": "45 km/h",
+    "solution": "180/s − 180/(s + 15) = 1\nTry s = 45: 180/45 = 4 h and 180/60 = 3 h\nDifference = 1 h, so speed = 45 km/h",
+    "exam": "CPO - 12 Dec 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 952,
+    "question": "A man walks at a speed of √x km/hr. After 2 hours, he has covered the same number of kilometers as the value of x. What is the value of x?",
+    "options": [
+      "4",
+      "9",
+      "16",
+      "25"
+    ],
+    "correct": 0,
+    "answer": "4",
+    "solution": "Distance = 2√x = x\n√x = 2\nx = 4",
+    "exam": "CPO - 12 Dec 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 953,
+    "question": "Amir goes to his college from his house at a speed of 4 km/hr and returns at a speed of 2 km/hr. If he takes 4 hours to go and come, find the distance between his house and school.",
+    "options": [
+      "4.33 km",
+      "5.33 km",
+      "6 km",
+      "5.1 km"
+    ],
+    "correct": 1,
+    "answer": "5.33 km",
+    "solution": "Let distance = d.\nd/4 + d/2 = 4 → 3d/4 = 4\nd = 16/3 ≈ 5.33 km",
+    "exam": "CPO - 9 Dec 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 954,
+    "question": "P can complete a round of circular track in 1 minute and 30 seconds while Q can complete a round in 45 seconds. If they start moving from the same point and move in opposite directions, then they meet after _____ seconds.",
+    "options": [
+      "35",
+      "40",
+      "30",
+      "25"
+    ],
+    "correct": 2,
+    "answer": "30",
+    "solution": "P = 1/90 round per s, Q = 1/45 round per s\nOpposite directions: 1/90 + 1/45 = 1/30 round per s\nThey meet after 30 seconds",
+    "exam": "GD Con - 10 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 955,
+    "question": "Manoj travels from City A to City B. If Manoj drives his car at 3/5 of his normal speed, then he reaches City B 10 minutes late. Find the time (in minutes) that Manoj would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "17",
+      "11",
+      "24",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "At 3/5 speed, time becomes 5/3 of normal time T\n5T/3 − T = 2T/3 = 10\nT = 15 minutes",
+    "exam": "GD Con - 10 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 956,
+    "question": "A car covers a distance of 30 km and 250 metres in 25 minutes. The speed of the car in km per hour is _____.",
+    "options": [
+      "76.2",
+      "67.2",
+      "72.6",
+      "62.7"
+    ],
+    "correct": 2,
+    "answer": "72.6",
+    "solution": "Distance = 30.25 km, time = 25/60 h\nSpeed = 30.25 × 60 ÷ 25 = 72.6 km/h",
+    "exam": "GD Con - 10 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 957,
+    "question": "The speed of a stream is 4 km/h. A boat can go 20 km downstream and 14 km upstream in 3 hours. What is the speed (in km/h) of the boat in still water?",
+    "options": [
+      "12",
+      "9",
+      "6",
+      "5"
+    ],
+    "correct": 0,
+    "answer": "12",
+    "solution": "20/(b + 4) + 14/(b − 4) = 3\nTry b = 12: 20/16 + 14/8 = 1.25 + 1.75 = 3\nSpeed = 12 km/h",
+    "exam": "GD Con - 10 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 958,
+    "question": "Prakhar goes from his home to school at a speed of 24 km/hr and returns at the speed of 36 km/hr. Find the average speed for the whole journey.",
+    "options": [
+      "31.6 km/hr",
+      "28.8 km/hr",
+      "27.9 km/hr",
+      "26.3 km/hr"
+    ],
+    "correct": 1,
+    "answer": "28.8 km/hr",
+    "solution": "Average speed = 2 × 24 × 36 ÷ (24 + 36)\n= 1728 ÷ 60 = 28.8 km/hr",
+    "exam": "GD Con - 10 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 959,
+    "question": "A man goes to Jaipur from Surat at a speed of 3 km/hr and returns to Surat at speed of 15 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "1"
+    ],
+    "correct": 0,
+    "answer": "5",
+    "solution": "Average speed = 2 × 3 × 15 ÷ (3 + 15)\n= 90 ÷ 18 = 5 km/hr",
+    "exam": "GD Con - 10 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 960,
+    "question": "A cyclist rides for 2 hours at 15 km/hr and then for 3 hours at 20 km/hr. What is the average speed (in km/hr) of the cyclist for the entire trip?",
+    "options": [
+      "18",
+      "16",
+      "20",
+      "19"
+    ],
+    "correct": 0,
+    "answer": "18",
+    "solution": "Distance = 30 + 60 = 90 km\nTime = 5 h\nAverage speed = 90 ÷ 5 = 18 km/hr",
+    "exam": "GD Con - 10 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 961,
+    "question": "The speed of a stream is 6 km/h. A boat can go 56 km downstream and 39 km upstream in 7 hours. What is the speed (in km/h) of the boat in still water?",
+    "options": [
+      "22",
+      "15",
+      "7",
+      "13"
+    ],
+    "correct": 1,
+    "answer": "15",
+    "solution": "56/(b + 6) + 39/(b − 6) = 7\nTry b = 15: 56/21 + 39/9 = 8/3 + 13/3 = 7\nSpeed = 15 km/h",
+    "exam": "GD Con - 10 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 962,
+    "question": "A man goes to Chennai from Hyderabad at a speed of 56 km/hr and returns to Hyderabad at speed of 72 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "60",
+      "62",
+      "61",
+      "63"
+    ],
+    "correct": 3,
+    "answer": "63",
+    "solution": "Equal distances, so average speed = 2ab ÷ (a + b).\n= 2 × 56 × 72 ÷ 128 = 8064 ÷ 128 = 63 km/hr.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 963,
+    "question": "A person travels by a motorcycle to a place at an average speed of 60 km/h and returns at an average speed of 30 km/h. Find his average speed (in km/h) for the whole journey.",
+    "options": [
+      "40",
+      "55",
+      "45",
+      "50"
+    ],
+    "correct": 0,
+    "answer": "40",
+    "solution": "Average speed = 2ab ÷ (a + b).\n= 2 × 60 × 30 ÷ 90 = 40 km/h.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 964,
+    "question": "Two trains are moving in opposite directions at speeds of 110 km/h and 140 km/h. The length of one train is 140 m. The time taken by them to cross each other is 5 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "208.21",
+      "209.67",
+      "205.65",
+      "207.22"
+    ],
+    "correct": 3,
+    "answer": "207.22",
+    "solution": "Relative speed = 250 km/h = 250 × 5/18 = 69.444 m/s.\nTotal length = 69.444 × 5 = 347.22 m.\nOther train = 347.22 − 140 = 207.22 m.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 965,
+    "question": "A bus goes from city P to Q in 45 minutes, covering a distance of 60 km, and comes back to city P with a speed of 40 km/hr. The average speed of the bus in the journey is _____ km/hr (correct to two decimal places).",
+    "options": [
+      "56.67",
+      "53.67",
+      "56.33",
+      "53.33"
+    ],
+    "correct": 3,
+    "answer": "53.33",
+    "solution": "Time back = 60 ÷ 40 = 1.5 h; time out = 0.75 h.\nTotal = 120 km in 2.25 h.\nAverage = 120 ÷ 2.25 = 53.33 km/hr.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 966,
+    "question": "Three-fifth of a journey is covered at a speed of 84 km/hr, and the remaining distance is covered at the rate of 56 km/hr. The average speed for the whole journey (in km/hr) is:",
+    "options": [
+      "70",
+      "55",
+      "65",
+      "60"
+    ],
+    "correct": 0,
+    "answer": "70",
+    "solution": "Take the journey as 5 km: 3 km at 84, 2 km at 56.\nTime = 3/84 + 2/56 = 1/28 + 1/28 = 1/14 h.\nAverage speed = 5 ÷ (1/14) = 70 km/hr.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 967,
+    "question": "Zakir travels from City A to City B. If Zakir drives his car at 1/4 of his normal speed, then he reaches City B 45 minutes late. Find the time (in minutes) that Zakir would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "12",
+      "6",
+      "15",
+      "16"
+    ],
+    "correct": 2,
+    "answer": "15",
+    "solution": "At 1/4 speed, time becomes 4T.\nExtra time = 4T − T = 3T = 45 min.\nT = 15 minutes.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 968,
+    "question": "On a circular path of 432 m, Soham and Rohan start running from the same point and in same direction at the speed of 12 m/sec and 9 m/sec, respectively. Find the time in which they will meet for the first time.",
+    "options": [
+      "98 seconds",
+      "144 seconds",
+      "156 seconds",
+      "112 seconds"
+    ],
+    "correct": 1,
+    "answer": "144 seconds",
+    "solution": "Same direction, so relative speed = 12 − 9 = 3 m/s.\nThey meet when the faster gains one lap.\nTime = 432 ÷ 3 = 144 seconds.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 969,
+    "question": "Two trains having lengths of 300 m and 200 m are running at speeds of 70 km/h and 120 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "3",
+      "2",
+      "3.9",
+      "0.6"
+    ],
+    "correct": 3,
+    "answer": "0.6",
+    "solution": "Relative speed = 120 − 70 = 50 km/h = 125/9 m/s.\nDistance = 300 + 200 = 500 m.\nTime = 500 × 9/125 = 36 s = 0.6 min.",
+    "exam": "GD Con - 11 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 970,
+    "question": "Zakir travels from City A to City B. If Zakir drives his car at 2/3 of his normal speed, then he reaches City B 45 minutes late. Find the time (in minutes) that Zakir would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "86",
+      "83",
+      "90",
+      "85"
+    ],
+    "correct": 2,
+    "answer": "90",
+    "solution": "At 2/3 speed, time becomes 3/2 of normal time T.\nExtra time = 3T/2 − T = T/2 = 45 min\nT = 90 minutes",
+    "exam": "GD Con - 12 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 971,
+    "question": "A scooterist is travelling at the speed of 42 km/h. How much distance (in km) will they travel in 90 minutes?",
+    "options": [
+      "55",
+      "63",
+      "60",
+      "49"
+    ],
+    "correct": 1,
+    "answer": "63",
+    "solution": "90 minutes = 1.5 hours\nDistance = 42 × 1.5 = 63 km",
+    "exam": "GD Con - 12 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 972,
+    "question": "Two trains of lengths 250 metres and 350 metres will cross each other in _____ seconds when moving in opposite directions with speeds 35 km per hour and 25 km per hour.",
+    "options": [
+      "30",
+      "36",
+      "34",
+      "32"
+    ],
+    "correct": 1,
+    "answer": "36",
+    "solution": "Relative speed = 60 km/h = 50/3 m/s\nTotal length = 600 m\nTime = 600 ÷ (50/3) = 36 s",
+    "exam": "GD Con - 12 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 973,
+    "question": "Zakir travels from City A to City B. If Zakir drives his car at 3/8 of his normal speed, then he reaches City B 45 minutes late. Find the time (in minutes) that Zakir would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "25",
+      "18",
+      "34",
+      "27"
+    ],
+    "correct": 3,
+    "answer": "27",
+    "solution": "At 3/8 speed, time = 8T/3\nExtra = 8T/3 − T = 5T/3 = 45\nT = 27 minutes",
+    "exam": "GD Con - 12 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 974,
+    "question": "An aeroplane travels distances 1320 km, 1760 km and 2095 km at the rate of 528 km/h, 352 km/h and 419 km/h, respectively. Find the average speed (in km/h) of the aeroplane.",
+    "options": [
+      "398",
+      "497",
+      "452",
+      "414"
+    ],
+    "correct": 3,
+    "answer": "414",
+    "solution": "Times = 1320/528 + 1760/352 + 2095/419 = 2.5 + 5 + 5 = 12.5 h\nTotal distance = 5175 km\nAverage speed = 5175 ÷ 12.5 = 414 km/h",
+    "exam": "GD Con - 12 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 975,
+    "question": "Ayush starts his journey from Chandigarh to Ludhiana with his car at a speed of 77 km/hr and returns at a speed of 63 km/hr. If the distance between Chandigarh and Ludhiana is 97 km, then what is the average speed (in km/hr) of Ayush during his whole journey?",
+    "options": [
+      "69",
+      "68.2",
+      "68",
+      "69.3"
+    ],
+    "correct": 3,
+    "answer": "69.3",
+    "solution": "Equal distances: average = 2xy/(x + y)\n= 2 × 77 × 63 ÷ 140 = 69.3 km/h",
+    "exam": "GD Con - 12 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 976,
+    "question": "Two trains are moving in opposite directions at speeds of 80 km/h and 70 km/h. The length of one train is 180 m. The time taken by them to cross each other is 19 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "614.03",
+      "611.66",
+      "610.21",
+      "613.04"
+    ],
+    "correct": 1,
+    "answer": "611.66",
+    "solution": "Relative speed = 150 km/h = 125/3 m/s\nTotal length = 125/3 × 19 = 791.67 m (approx.)\nOther train = 791.67 − 180 ≈ 611.66 m (nearest option)",
+    "exam": "GD Con - 12 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 977,
+    "question": "The speed of a train is 65 km per hour. In 35 minutes and 15 seconds, the train will cover _____ km and ____ metres.",
+    "options": [
+      "36; 187.5",
+      "38; 187.5",
+      "36; 178.5",
+      "38; 178.5"
+    ],
+    "correct": 1,
+    "answer": "38; 187.5",
+    "solution": "35 min 15 s = 35.25 min = 35.25/60 h\nDistance = 65 × 35.25 ÷ 60 = 38.1875 km\n= 38 km and 187.5 m",
+    "exam": "GD Con - 13 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 978,
+    "question": "Two trains are moving in opposite directions at speeds of 50 km/h and 80 km/h. The length of one train is 480 m. The time taken by them to cross each other is 28 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "533.51",
+      "530.12",
+      "529.39",
+      "531.11"
+    ],
+    "correct": 3,
+    "answer": "531.11",
+    "solution": "Relative speed = 130 km/h = 130 × 5/18 = 36.11 m/s\nTotal length = 36.111 × 28 = 1011.11 m\nOther train = 1011.11 − 480 = 531.11 m",
+    "exam": "GD Con - 13 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 979,
+    "question": "A train 240 m long is running at a speed of 88 km/h. In what time will it pass a man who is running at a speed of 16 km/h in the same direction?",
+    "options": [
+      "27 seconds",
+      "12 seconds",
+      "23 seconds",
+      "9 seconds"
+    ],
+    "correct": 1,
+    "answer": "12 seconds",
+    "solution": "Relative speed = 88 − 16 = 72 km/h = 20 m/s\nTime = 240 ÷ 20 = 12 seconds",
+    "exam": "GD Con - 13 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 980,
+    "question": "The speed of a stream is 9 km/h. A boat can go 28 km downstream and 20 km upstream in 8 hours. What is the speed (in km/h) of the boat in still water?",
+    "options": [
+      "14",
+      "9",
+      "12",
+      "6"
+    ],
+    "correct": 2,
+    "answer": "12",
+    "solution": "28/(b + 9) + 20/(b − 9) = 8\nTry b = 12: 28/21 + 20/3 = 4/3 + 20/3 = 8 ✓\nSpeed in still water = 12 km/h",
+    "exam": "GD Con - 13 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 981,
+    "question": "Two trains having lengths of 410 m and 390 m are running at speeds of 80 km/h and 100 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "2.6",
+      "1.2",
+      "2.4",
+      "3.4"
+    ],
+    "correct": 2,
+    "answer": "2.4",
+    "solution": "Relative speed = 100 − 80 = 20 km/h = 20000/60 m per min\nTotal length = 410 + 390 = 800 m\nTime = 800 × 60 ÷ 20000 = 2.4 minutes",
+    "exam": "GD Con - 13 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 982,
+    "question": "A man goes to Chennai from Hyderabad at a speed of 24km/hr and returns to Hyderabad at speed of 40km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "27",
+      "35",
+      "31",
+      "30"
+    ],
+    "correct": 3,
+    "answer": "30",
+    "solution": "Average speed for equal distances = 2xy/(x + y)\n= 2 × 24 × 40 ÷ 64 = 30 km/h",
+    "exam": "GD Con - 13 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 983,
+    "question": "What time (in seconds) is required for a 238 m long train to cross a 702 m long tunnel, if the train travels at a speed of 36 km/h?",
+    "options": [
+      "94",
+      "90",
+      "100",
+      "104"
+    ],
+    "correct": 0,
+    "answer": "94",
+    "solution": "Distance = 238 + 702 = 940 m\nSpeed = 36 × 5/18 = 10 m/s\nTime = 940 ÷ 10 = 94 s",
+    "exam": "GD Con - 17 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 984,
+    "question": "There are three persons M, N and P. They are running in the same direction around a circular track of length 150 m. Their speeds are 20 m/sec, 15 m/sec and 12 m/sec, respectively. If they start at same time and same point, then after what time do they meet for the first time?",
+    "options": [
+      "15 sec",
+      "16 sec",
+      "150 sec",
+      "240 sec"
+    ],
+    "correct": 2,
+    "answer": "150 sec",
+    "solution": "M and N meet every 150 ÷ (20 − 15) = 30 s\nN and P meet every 150 ÷ (15 − 12) = 50 s\nAll three meet first at LCM(30, 50) = 150 s",
+    "exam": "GD Con - 17 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 985,
+    "question": "A train 268 m long is moving at a speed of 58 km/h. How much time will it take to cross a man coming from the opposite direction at a speed of 14 km/h?",
+    "options": [
+      "12.8 seconds",
+      "17.2 seconds",
+      "15.5 seconds",
+      "13.4 seconds"
+    ],
+    "correct": 3,
+    "answer": "13.4 seconds",
+    "solution": "Relative speed = 58 + 14 = 72 km/h = 20 m/s\nTime = 268 ÷ 20 = 13.4 s",
+    "exam": "GD Con - 17 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 986,
+    "question": "Bhanu travels from City A to City B. If Bhanu drives his car at 3/7 of his normal speed, then he reaches City B 28 minutes late. Find the time (in minutes) that Bhanu would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "18",
+      "11",
+      "21",
+      "19"
+    ],
+    "correct": 2,
+    "answer": "21",
+    "solution": "At 3/7 speed, time becomes 7/3 of normal\nExtra time = 4/3 × T = 28\nT = 21 minutes",
+    "exam": "GD Con - 17 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 987,
+    "question": "A car runs for one hour with a speed 60 km per hour, for 2 hours with a speed 70 km per hour and for 5 hours with a speed 50 km per hour. What is the average speed of the car in km per hour?",
+    "options": [
+      "56.25",
+      "53.33",
+      "55.62",
+      "52.65"
+    ],
+    "correct": 0,
+    "answer": "56.25",
+    "solution": "Total distance = 60 + 140 + 250 = 450 km\nTotal time = 1 + 2 + 5 = 8 h\nAverage speed = 450 ÷ 8 = 56.25 km/h",
+    "exam": "GD Con - 17 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 988,
+    "question": "Two cyclists, M and N, start from the same point on a 1500 m circular track, cycling in opposite directions. M cycles at 18 km/hr and N at 22 km/hr. How long (in seconds) will it take for them to meet?",
+    "options": [
+      "132",
+      "127",
+      "130",
+      "135"
+    ],
+    "correct": 3,
+    "answer": "135",
+    "solution": "Relative speed = 18 + 22 = 40 km/h = 100/9 m/s\nTime = 1500 × 9/100 = 135 s",
+    "exam": "GD Con - 17 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 989,
+    "question": "Two trains having lengths of 450 m and 350 m are running at speeds of 80 km/h and 110 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "2.4",
+      "3.4",
+      "1.6",
+      "3"
+    ],
+    "correct": 2,
+    "answer": "1.6",
+    "solution": "Relative speed = 110 − 80 = 30 km/h = 0.5 km/min\nDistance = 450 + 350 = 800 m = 0.8 km\nTime = 0.8 ÷ 0.5 = 1.6 min",
+    "exam": "GD Con - 17 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 990,
+    "question": "Two trains having lengths of 240 m and 410 m are running at speeds of 80 km/h and 110 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "4",
+      "1.5",
+      "2",
+      "1.3"
+    ],
+    "correct": 3,
+    "answer": "1.3",
+    "solution": "Relative speed = 110 − 80 = 30 km/h = 25/3 m/s\nDistance = 240 + 410 = 650 m\nTime = 650 ÷ (25/3) = 78 s = 1.3 min",
+    "exam": "GD Con - 18 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 991,
+    "question": "What time (in seconds) is required for a 398 m long train to cross a 802 m long tunnel, if the train travels at a speed of 45 km/h?",
+    "options": [
+      "103",
+      "94",
+      "93",
+      "96"
+    ],
+    "correct": 3,
+    "answer": "96",
+    "solution": "Distance = 398 + 802 = 1200 m\nSpeed = 45 × 5/18 = 12.5 m/s\nTime = 1200 ÷ 12.5 = 96 s",
+    "exam": "GD Con - 18 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 992,
+    "question": "Two trains, 200 m and 250 m long, are moving in the same direction at speeds of 80 km/hr and 60 km/hr, respectively. How long (in seconds) will it take for the faster train to completely pass the slower one?",
+    "options": [
+      "81",
+      "77",
+      "79",
+      "75"
+    ],
+    "correct": 0,
+    "answer": "81",
+    "solution": "Relative speed = 20 km/h = 50/9 m/s\nDistance = 450 m\nTime = 450 × 9/50 = 81 s",
+    "exam": "GD Con - 18 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 993,
+    "question": "Hari travels from City A to City B. If Hari drives his car at 1/8 of his normal speed, then he reaches City B 21 minutes late. Find the time (in minutes) that Hari would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "1",
+      "3",
+      "7",
+      "11"
+    ],
+    "correct": 1,
+    "answer": "3",
+    "solution": "At 1/8 speed, time becomes 8t\n8t − t = 21 → t = 3 minutes",
+    "exam": "GD Con - 18 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 994,
+    "question": "A car travels four consecutive distances of 2 km each at speeds of 10 km/hr, 20 km/hr, 30 km/hr, and 40 km/hr, respectively. What is the average speed of the car (in km/hr) over this total distance?",
+    "options": [
+      "21.2",
+      "18.3",
+      "19.2",
+      "17.36"
+    ],
+    "correct": 2,
+    "answer": "19.2",
+    "solution": "Time = 2/10 + 2/20 + 2/30 + 2/40 = 25/60 h\nTotal distance = 8 km\nAverage speed = 8 ÷ (25/60) = 19.2 km/h",
+    "exam": "GD Con - 18 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 995,
+    "question": "The speeds of A and B are 50 km/h and 30 m/s respectively. What is the ratio of the distances covered by them in one hour?",
+    "options": [
+      "25 : 54",
+      "27 : 61",
+      "25 : 49",
+      "27 : 49"
+    ],
+    "correct": 0,
+    "answer": "25 : 54",
+    "solution": "30 m/s = 30 × 18/5 = 108 km/h\nDistance ratio = speed ratio = 50 : 108 = 25 : 54",
+    "exam": "GD Con - 18 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 996,
+    "question": "A train crosses a pole in 12 seconds and a 550 m long platform in 22 seconds. What are the length of the train (in metres) and its speed (in m/s)?",
+    "options": [
+      "660, 55",
+      "650, 50",
+      "610, 45",
+      "670, 45"
+    ],
+    "correct": 0,
+    "answer": "660, 55",
+    "solution": "Extra 10 s covers the 550 m platform, so speed = 55 m/s\nLength = 55 × 12 = 660 m",
+    "exam": "GD Con - 18 May 2026 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 997,
+    "question": "Lokesh travels from City A to City B. If Lokesh drives his car at 3/4 of his normal speed, then he reaches City B 24 minutes late. Find the time (in minutes) that Lokesh would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "62",
+      "65",
+      "72",
+      "70"
+    ],
+    "correct": 2,
+    "answer": "72",
+    "solution": "At 3/4 speed, time becomes 4/3 of normal\nExtra time = T/3 = 24\nT = 72 minutes",
+    "exam": "GD Con - 19 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 998,
+    "question": "A man goes to Ahmedabad from Kolkata at a speed of 4 km/hr and returns to Kolkata at speed of 12 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "10",
+      "6",
+      "9",
+      "7"
+    ],
+    "correct": 1,
+    "answer": "6",
+    "solution": "Average speed for equal distances = 2xy/(x + y)\n= 2 × 4 × 12 ÷ 16 = 6 km/h",
+    "exam": "GD Con - 19 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 999,
+    "question": "A motor car goes to a place at a speed of 23 km/h and returns at a speed of 33 km/h. The average speed (in km/h) of the motor car in the entire journey is:",
+    "options": [
+      "27 3/28",
+      "29 3/31",
+      "28 2/13",
+      "30 1/12"
+    ],
+    "correct": 0,
+    "answer": "27 3/28",
+    "solution": "Average speed = 2xy/(x + y)\n= 2 × 23 × 33 ÷ 56 = 1518/56 = 27 3/28 km/h",
+    "exam": "GD Con - 19 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1000,
+    "question": "Three-eighth of a journey is covered at a speed of 60 km/hr, and the remaining distance is covered at the rate of 40 km/hr. The average speed for the whole journey (in km/hr, rounded off to the nearest integer) is:",
+    "options": [
+      "38",
+      "46",
+      "33",
+      "50"
+    ],
+    "correct": 1,
+    "answer": "46",
+    "solution": "Take distance = 960 km: 360 km at 60 = 6 h, 600 km at 40 = 15 h\nAverage = 960 ÷ 21 ≈ 45.7 ≈ 46 km/h",
+    "exam": "GD Con - 19 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1001,
+    "question": "Kamal travels from City A to City B. If Kamal drives his car at 1/4 of his normal speed, then he reaches City B 54 minutes late. Find the time (in minutes) that Kamal would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "13",
+      "23",
+      "10",
+      "18"
+    ],
+    "correct": 3,
+    "answer": "18",
+    "solution": "At 1/4 speed, time becomes 4 times normal\nExtra time = 3T = 54\nT = 18 minutes",
+    "exam": "GD Con - 19 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1002,
+    "question": "Two trains having lengths of 370 m and 330 m are running at speeds of 90 km/h and 150 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "2",
+      "1.2",
+      "2.5",
+      "0.7"
+    ],
+    "correct": 3,
+    "answer": "0.7",
+    "solution": "Relative speed = 150 − 90 = 60 km/h = 50/3 m/s\nDistance = 370 + 330 = 700 m\nTime = 700 ÷ (50/3) = 42 s = 0.7 min",
+    "exam": "GD Con - 19 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1003,
+    "question": "A man goes to Jaipur from Surat at a speed of 20 km/hr and returns to Surat at speed of 30 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "26",
+      "24",
+      "30",
+      "19"
+    ],
+    "correct": 1,
+    "answer": "24",
+    "solution": "For equal distances, average speed = 2ab/(a + b)\n= 2 × 20 × 30 / 50 = 24 km/h",
+    "exam": "GD Con - 19 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1004,
+    "question": "B covers a distance of 42 km in 7 hours. C covers a distance of 108 km in 9 hours. What is the ratio of the speed of B to the speed of C?",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "2 : 3",
+      "3 : 2"
+    ],
+    "correct": 1,
+    "answer": "1 : 2",
+    "solution": "Speed of B = 42/7 = 6 km/h\nSpeed of C = 108/9 = 12 km/h\nRatio = 6 : 12 = 1 : 2",
+    "exam": "GD Con - 19 May 2026 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1005,
+    "question": "S travels at 90 percent of his usual speed and reaches his home 10 minutes late. What is the usual time (in minutes) taken by him to reach home?",
+    "options": [
+      "85",
+      "100",
+      "90",
+      "80"
+    ],
+    "correct": 2,
+    "answer": "90",
+    "solution": "At 9/10 of the speed, time becomes 10/9 of usual time T.\n10T/9 − T = T/9 = 10\nT = 90 minutes",
+    "exam": "GD Con - 19 May 2026 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1006,
+    "question": "A train covers a certain distance in 4 hours. If its speed is reduced by 20 km/h, it will take 5 hours to cover the same distance. Find the original speed of the train.",
+    "options": [
+      "70 km/h",
+      "100 km/h",
+      "170 km/h",
+      "80 km/h"
+    ],
+    "correct": 1,
+    "answer": "100 km/h",
+    "solution": "4v = 5(v − 20)\n4v = 5v − 100\nv = 100 km/h",
+    "exam": "GD Con - 19 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1007,
+    "question": "A bus covers a distance of 30 km in 45 minutes and further it covers double the distance covered earlier in 60 minutes. The average speed of the bus is ______ km/hr (rounded off to two decimal places).",
+    "options": [
+      "51.43",
+      "55.41",
+      "54.31",
+      "53.14"
+    ],
+    "correct": 0,
+    "answer": "51.43",
+    "solution": "Total distance = 30 + 60 = 90 km\nTotal time = 45 + 60 = 105 min = 1.75 h\nAverage speed = 90 ÷ 1.75 = 51.43 km/h",
+    "exam": "GD Con - 20 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1008,
+    "question": "Ravi travels from City A to City B. If Ravi drives his car at 2/3 of his normal speed, then he reaches City B 47 minutes late. Find the time (in minutes) that Ravi would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "100",
+      "94",
+      "84",
+      "102"
+    ],
+    "correct": 1,
+    "answer": "94",
+    "solution": "At 2/3 speed, time becomes 3/2 of normal time T\nExtra time = 3T/2 − T = T/2 = 47\nT = 94 minutes",
+    "exam": "GD Con - 20 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1009,
+    "question": "Two trains are moving in opposite directions at speeds of 60 km/h and 70 km/h. The length of one train is 170 m. The time taken by them to cross each other is 26 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "768.88",
+      "770.75",
+      "771.56",
+      "769.34"
+    ],
+    "correct": 0,
+    "answer": "768.88",
+    "solution": "Relative speed = 130 km/h = 130 × 5/18 m/s\nDistance in 26 s = 130 × 5/18 × 26 ≈ 938.88 m\nOther train = 938.88 − 170 = 768.88 m",
+    "exam": "GD Con - 20 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1010,
+    "question": "A man travels at 50 km/hr for 2 hours, the next at 40 km/hr for 2.5 hours and the next at 60 km/hr for 3 hours. What is his average speed (in km/hr, rounded off to two decimal places) for the whole journey?",
+    "options": [
+      "50.67",
+      "48.33",
+      "46.67",
+      "53.33"
+    ],
+    "correct": 0,
+    "answer": "50.67",
+    "solution": "Distance = 100 + 100 + 180 = 380 km\nTime = 2 + 2.5 + 3 = 7.5 h\nAverage speed = 380 ÷ 7.5 = 50.67 km/h",
+    "exam": "GD Con - 20 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1011,
+    "question": "A train travels the first 200 km of a journey at a speed of 100 km/h and the remaining 150 km at a speed of 75 km/h. What is the average speed (in km/h) of the train for the entire journey?",
+    "options": [
+      "92.5",
+      "87.5",
+      "85",
+      "90"
+    ],
+    "correct": 1,
+    "answer": "87.5",
+    "solution": "Time = 200/100 + 150/75 = 2 + 2 = 4 h\nAverage speed = 350 ÷ 4 = 87.5 km/h",
+    "exam": "GD Con - 20 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1012,
+    "question": "Suman covers a certain distance by car, driving at 22 km/hr, and he returns to the starting point, riding on a scooter at a speed of 17 km/hr. Find the average speed for the whole journey.",
+    "options": [
+      "19 7/39 km/hr",
+      "20 7/39 km/hr",
+      "17 7/39 km/hr",
+      "18 7/39 km/hr"
+    ],
+    "correct": 0,
+    "answer": "19 7/39 km/hr",
+    "solution": "For equal distances, average speed = 2ab/(a + b)\n= 2 × 22 × 17 ÷ 39 = 748/39\n= 19 7/39 km/h",
+    "exam": "GD Con - 20 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1013,
+    "question": "Hari travels from City A to City B. If Hari drives his car at 2/3 of his normal speed, then he reaches City B 30 minutes late. Find the time (in minutes) that Hari would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "59",
+      "61",
+      "60",
+      "62"
+    ],
+    "correct": 2,
+    "answer": "60",
+    "solution": "At 2/3 speed, time = 3/2 of normal time T\nExtra time = T/2 = 30\nT = 60 minutes",
+    "exam": "GD Con - 20 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1014,
+    "question": "In a circular race of 500 m, A and B start from the same point and at the same time at speeds of 36 km/hr and 45 km/hr in the same direction. After how long will they meet again for the first time on the track?",
+    "options": [
+      "320 sec",
+      "240 sec",
+      "200 sec",
+      "250 sec"
+    ],
+    "correct": 2,
+    "answer": "200 sec",
+    "solution": "Relative speed = 45 − 36 = 9 km/h = 2.5 m/s\nB must gain one full lap of 500 m\nTime = 500 ÷ 2.5 = 200 s",
+    "exam": "GD Con - 20 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1015,
+    "question": "Tirupati travels 120 km at the speed of 48 km/hr and another 180 km at the speed 45 km/hr. What is Tirupati's average speed (in km/hr) during the entire journey? (correct up to two decimal places)",
+    "options": [
+      "46.15",
+      "46.51",
+      "45.51",
+      "47.15"
+    ],
+    "correct": 0,
+    "answer": "46.15",
+    "solution": "Time = 120/48 + 180/45 = 2.5 + 4 = 6.5 hr\nTotal distance = 300 km\nAverage speed = 300 ÷ 6.5 = 46.15 km/hr",
+    "exam": "GD Con - 21 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1016,
+    "question": "Bhanu travels from City A to City B. If Bhanu drives his car at 1/4 of his normal speed, then he reaches City B 51 minutes late. Find the time (in minutes) that Bhanu would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "12",
+      "17",
+      "20",
+      "15"
+    ],
+    "correct": 1,
+    "answer": "17",
+    "solution": "At 1/4 speed, time becomes 4T\n4T − T = 51, so T = 17 minutes",
+    "exam": "GD Con - 21 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1017,
+    "question": "A person drives 60 km at a speed of 30 km/hr, then 30 km at 60 km/hr, and finally 45 km at 90 km/hr. What is the average speed (in km/hr) for the entire trip?",
+    "options": [
+      "50",
+      "42.5",
+      "45",
+      "47.5"
+    ],
+    "correct": 2,
+    "answer": "45",
+    "solution": "Time = 60/30 + 30/60 + 45/90 = 2 + 0.5 + 0.5 = 3 hr\nDistance = 135 km\nAverage speed = 135 ÷ 3 = 45 km/hr",
+    "exam": "GD Con - 21 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1018,
+    "question": "Two trains having lengths of 110 m and 390 m are running at speeds of 120 km/h and 130 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "3",
+      "2",
+      "1.8",
+      "5"
+    ],
+    "correct": 0,
+    "answer": "3",
+    "solution": "Relative speed = 10 km/h = 10000/60 m per minute\nDistance = 110 + 390 = 500 m\nTime = 500 × 60 ÷ 10000 = 3 minutes",
+    "exam": "GD Con - 21 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1019,
+    "question": "In a circular race of 1500 m, A and B start running simultaneously at a speed of 27 km/hr and 45 km/hr from the same point and the same time. After how much time will they meet at the starting point for the first time if they are running in the opposite direction?",
+    "options": [
+      "10 min",
+      "45 min",
+      "35 min",
+      "50 min"
+    ],
+    "correct": 0,
+    "answer": "10 min",
+    "solution": "27 km/hr = 7.5 m/s, 45 km/hr = 12.5 m/s\nTime per lap: A = 1500 ÷ 7.5 = 200 s, B = 1500 ÷ 12.5 = 120 s\nThey are both at the start after LCM(200, 120) = 600 s = 10 min",
+    "exam": "GD Con - 21 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1020,
+    "question": "Two trains having lengths of 410 m and 440 m are running at speeds of 60 km/h and 70 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "3.4",
+      "5",
+      "5.1",
+      "4"
+    ],
+    "correct": 2,
+    "answer": "5.1",
+    "solution": "Relative speed = 10 km/h = 10000/60 m per minute\nDistance = 410 + 440 = 850 m\nTime = 850 × 60 ÷ 10000 = 5.1 minutes",
+    "exam": "GD Con - 21 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1021,
+    "question": "Ravi decided to cover a distance of 24 km in 2 hours 24 minutes. Further he decided to cover the initial one-third of the total distance at 8 km/hr and the remaining at some different speed. What is the speed (in km/hr) of Ravi after one-third distance is covered?",
+    "options": [
+      "11 3/7",
+      "12",
+      "12 3/7",
+      "11"
+    ],
+    "correct": 0,
+    "answer": "11 3/7",
+    "solution": "Total time = 2.4 hr\nFirst 8 km at 8 km/hr takes 1 hr\nRemaining 16 km in 1.4 hr\nSpeed = 16 ÷ 1.4 = 80/7 = 11 3/7 km/hr",
+    "exam": "GD Con - 25 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1022,
+    "question": "Two trains having lengths of 210 m and 440 m are running at speeds of 60 km/h and 90 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "1.3",
+      "2.2",
+      "3",
+      "1.9"
+    ],
+    "correct": 0,
+    "answer": "1.3",
+    "solution": "Relative speed = 30 km/h = 500 m per minute\nDistance = 210 + 440 = 650 m\nTime = 650 ÷ 500 = 1.3 minutes",
+    "exam": "GD Con - 25 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1023,
+    "question": "Two trains are moving in opposite directions at speeds of 140 km/h and 80 km/h. The length of one train is 340 m. The time taken by them to cross each other is 11 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "330.83",
+      "331.39",
+      "332.22",
+      "330.66"
+    ],
+    "correct": 2,
+    "answer": "332.22",
+    "solution": "Relative speed = 220 km/h = 220 × 5/18 m/s\nDistance in 11 s = 220 × 5/18 × 11 ≈ 672.22 m\nOther train = 672.22 − 340 = 332.22 m",
+    "exam": "GD Con - 25 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1024,
+    "question": "A man plans to travel a total distance of 60 km in 6 hours, covering part of the journey on foot and the rest by bicycle. His walking speed is 6 km/hr, and his cycling speed is 12 km/hr. How much distance (in km) does he cover on foot?",
+    "options": [
+      "14",
+      "16",
+      "15",
+      "12"
+    ],
+    "correct": 3,
+    "answer": "12",
+    "solution": "Let distance on foot = d\nd/6 + (60 − d)/12 = 6\n2d + 60 − d = 72\nd = 12 km",
+    "exam": "GD Con - 25 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1025,
+    "question": "A man goes to Mumbai from Pune at a speed of 78 km/hr and returns to Pune at speed of 91 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "84",
+      "89",
+      "79",
+      "82"
+    ],
+    "correct": 0,
+    "answer": "84",
+    "solution": "Average speed = 2ab/(a + b)\n= 2 × 78 × 91 ÷ 169\n= 14196 ÷ 169 = 84 km/h",
+    "exam": "GD Con - 25 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1026,
+    "question": "Manish travels from City A to City B. If Manish drives his car at 1/3 of his normal speed, then he reaches City B 36 minutes late. Find the time (in minutes) that Manish would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "26",
+      "15",
+      "20",
+      "18"
+    ],
+    "correct": 3,
+    "answer": "18",
+    "solution": "At 1/3 speed, time = 3T\nExtra time = 3T − T = 2T = 36\nT = 18 minutes",
+    "exam": "GD Con - 25 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1027,
+    "question": "The speeds of A and B are 40 km/h and 18 m/s respectively. What is the ratio of the distances covered by them in one hour respectively?",
+    "options": [
+      "48 : 83",
+      "50 : 81",
+      "61 : 92",
+      "54 : 83"
+    ],
+    "correct": 1,
+    "answer": "50 : 81",
+    "solution": "18 m/s = 18 × 18/5 = 64.8 km/h\nIn equal time, distance ratio = speed ratio\n40 : 64.8 = 400 : 648 = 50 : 81",
+    "exam": "GD Con - 26 May 2026 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1028,
+    "question": "A train crosses a standing pole in 8 seconds and a 490 m long platform in 15 seconds. What are the length (in m) and speed (in m/s) of the train?",
+    "options": [
+      "560, 70",
+      "550, 70",
+      "520, 60",
+      "540, 80"
+    ],
+    "correct": 0,
+    "answer": "560, 70",
+    "solution": "Extra 7 seconds is spent covering the 490 m platform\nSpeed = 490 ÷ 7 = 70 m/s\nLength = 70 × 8 = 560 m",
+    "exam": "GD Con - 26 May 2026 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1029,
+    "question": "A man travelled for first 6 hours at the speed of 40 km/hr. He travelled for next 4 hours at the speed of 15 km/hr. What is his average speed (in km/hr) for the whole journey?",
+    "options": [
+      "18",
+      "30",
+      "35",
+      "40"
+    ],
+    "correct": 1,
+    "answer": "30",
+    "solution": "Distance = 6 × 40 + 4 × 15 = 240 + 60 = 300 km\nTime = 6 + 4 = 10 hours\nAverage speed = 300 ÷ 10 = 30 km/hr",
+    "exam": "GD Con - 28 Apr 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1030,
+    "question": "A train crosses a standing pole in 20 seconds and a platform of length 400 metre in 40 seconds. What is the speed (in m/s) of train?",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "The extra 20 seconds are spent covering the 400 m platform\nSpeed = 400 ÷ (40 − 20) = 20 m/s",
+    "exam": "GD Con - 28 Apr 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1031,
+    "question": "The length of a train is 210 metres. Speed of the train is 25 m/s. How much time (in seconds) will it take to cross a bridge of length 590 metres?",
+    "options": [
+      "30",
+      "32",
+      "35",
+      "40"
+    ],
+    "correct": 1,
+    "answer": "32",
+    "solution": "Distance = 210 + 590 = 800 m\nTime = 800 ÷ 25 = 32 seconds",
+    "exam": "GD Con - 28 Apr 2026 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1032,
+    "question": "A train having length 250 metres takes 12 seconds to cross a 350 metres long bridge. How much time (in seconds) will this train take to cross a 900 metres long bridge?",
+    "options": [
+      "12",
+      "23",
+      "18",
+      "15"
+    ],
+    "correct": 1,
+    "answer": "23",
+    "solution": "Speed = (250 + 350) ÷ 12 = 50 m/s\nNew distance = 250 + 900 = 1150 m\nTime = 1150 ÷ 50 = 23 seconds",
+    "exam": "GD Con - 28 Apr 2026 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1033,
+    "question": "Two trains are moving in the same direction at the speed of 25 km/hr and 75 km/hr. Their lengths are 120 metres and 130 metres respectively. What will be the time (in seconds) taken by faster train to cross the slower train?",
+    "options": [
+      "10",
+      "18",
+      "15",
+      "20"
+    ],
+    "correct": 1,
+    "answer": "18",
+    "solution": "Relative speed = 75 − 25 = 50 km/hr = 125/9 m/s\nDistance = 120 + 130 = 250 m\nTime = 250 × 9/125 = 18 seconds",
+    "exam": "GD Con - 28 Apr 2026 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1034,
+    "question": "Upstream speed and downstream speed of a boat is 15 km/hr and 25 km/hr respectively. What is the difference (in km/hr) between the speed of boat in still water and the speed of stream?",
+    "options": [
+      "10",
+      "15",
+      "12",
+      "16"
+    ],
+    "correct": 1,
+    "answer": "15",
+    "solution": "Boat speed = (25 + 15)/2 = 20 km/hr\nStream speed = (25 − 15)/2 = 5 km/hr\nDifference = 15 km/hr",
+    "exam": "GD Con - 28 Apr 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1035,
+    "question": "A train is moving at a speed of 75 m/s. What will be the speed of this train in km/hr?",
+    "options": [
+      "270",
+      "200",
+      "275",
+      "250"
+    ],
+    "correct": 0,
+    "answer": "270",
+    "solution": "km/hr = m/s × 18/5\n75 × 18/5 = 270",
+    "exam": "GD Con - 29 Apr 2026 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1036,
+    "question": "A 500 metres long train crosses a man walking in opposite direction in 5 seconds. Speed of train is 9 times of the speed of man. What is the speed (in km/hr) of train?",
+    "options": [
+      "360",
+      "324",
+      "384",
+      "348"
+    ],
+    "correct": 1,
+    "answer": "324",
+    "solution": "Relative speed = 500/5 = 100 m/s\nLet man = x; train = 9x; 10x = 100 → x = 10 m/s\nTrain = 90 m/s = 90 × 18/5 = 324 km/hr",
+    "exam": "GD Con - 29 Apr 2026 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1037,
+    "question": "A boy runs at the speed of 54 km/hr. He crosses a bridge in 6 minutes. What is the length (in metres) of the bridge?",
+    "options": [
+      "5800",
+      "5400",
+      "5200",
+      "5000"
+    ],
+    "correct": 1,
+    "answer": "5400",
+    "solution": "54 km/hr = 15 m/s\n6 minutes = 360 s\nLength = 15 × 360 = 5400 m",
+    "exam": "GD Con - 29 Apr 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1038,
+    "question": "Speed of a train is 90 km/hr. This train crosses a platform in 54 seconds. Length of the platform is double of the length of the train. What is the length (in metres) of the train?",
+    "options": [
+      "450",
+      "410",
+      "420",
+      "440"
+    ],
+    "correct": 0,
+    "answer": "450",
+    "solution": "90 km/hr = 25 m/s\nDistance = 25 × 54 = 1350 m = train + platform = 3L\nL = 450 m",
+    "exam": "GD Con - 29 Apr 2026 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1039,
+    "question": "A car covers a distance of 12 km in 36 minutes. If its speed is decreased by 8 km/hr, then what will be the time (in minutes) taken by it to cover the same distance?",
+    "options": [
+      "65",
+      "70",
+      "60",
+      "54"
+    ],
+    "correct": 2,
+    "answer": "60",
+    "solution": "Speed = 12 ÷ (36/60) = 20 km/hr\nNew speed = 12 km/hr\nTime = 12/12 = 1 hour = 60 minutes",
+    "exam": "GD Con - 29 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1040,
+    "question": "A man walking at the speed of 10 km/hr covers a certain distance in 6 hours and 30 minutes. If he covers the same distance by cycle in 5 hours, then what is the speed (in km/hr) of cycle?",
+    "options": [
+      "18",
+      "12",
+      "13",
+      "15"
+    ],
+    "correct": 2,
+    "answer": "13",
+    "solution": "Distance = 10 × 6.5 = 65 km\nCycle speed = 65 ÷ 5 = 13 km/hr",
+    "exam": "GD Con - 29 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1041,
+    "question": "The downstream speed of a boat is 28 km/hr. Speed of stream is 6 km/hr. What will be the total time (in hours) taken by the boat to cover 280 km downstream and 80 km upstream?",
+    "options": [
+      "12",
+      "18",
+      "20",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "Boat speed = 28 − 6 = 22; upstream = 22 − 6 = 16 km/hr\nDownstream time = 280/28 = 10 h; upstream time = 80/16 = 5 h\nTotal = 15 hours",
+    "exam": "GD Con - 29 May 2026 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1042,
+    "question": "A train is moving at a speed of 50 m/s. What will be the speed of this train in km/hr?",
+    "options": [
+      "190",
+      "180",
+      "200",
+      "150"
+    ],
+    "correct": 1,
+    "answer": "180",
+    "solution": "m/s to km/hr: multiply by 18/5\n50 × 18/5 = 180 km/hr",
+    "exam": "GD Con - 30 Apr 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1043,
+    "question": "A car travels three equal distances at the speed of 10 km/hr, 30 km/hr and 60 km/hr respectively. What is the average speed (in km/hr) for this journey?",
+    "options": [
+      "25",
+      "15",
+      "20",
+      "32"
+    ],
+    "correct": 2,
+    "answer": "20",
+    "solution": "Average speed = 3 ÷ (1/10 + 1/30 + 1/60)\n1/10 + 1/30 + 1/60 = (6 + 2 + 1)/60 = 9/60\n3 × 60/9 = 20 km/hr",
+    "exam": "GD Con - 30 Apr 2026 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1044,
+    "question": "Two trains having lengths of 210 m and 140 m are running at speeds of 80 km/h and 150 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "2",
+      "0.3",
+      "0.5",
+      "1"
+    ],
+    "correct": 1,
+    "answer": "0.3",
+    "solution": "Relative speed = 150 − 80 = 70 km/h\nDistance = 210 + 140 = 350 m = 0.35 km\nTime = 0.35/70 h = 0.005 h = 0.3 min",
+    "exam": "GD Con - 4 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1045,
+    "question": "A man goes to Ahmedabad from Kolkata at a speed of 9 km/hr and returns to Kolkata at speed of 18 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "8",
+      "12",
+      "17",
+      "15"
+    ],
+    "correct": 1,
+    "answer": "12",
+    "solution": "Average speed = 2xy/(x + y)\n= 2 × 9 × 18/27 = 12 km/hr",
+    "exam": "GD Con - 4 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1046,
+    "question": "Rachin travels a distance at 60 km/hr for 2 hours and 80 km at 40 km/hr. Find the average speed of Rachin (in km/hr).",
+    "options": [
+      "55",
+      "59",
+      "47",
+      "50"
+    ],
+    "correct": 3,
+    "answer": "50",
+    "solution": "First part: 120 km in 2 h; second: 80 km in 2 h\nAverage = 200/4 = 50 km/hr",
+    "exam": "GD Con - 4 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1047,
+    "question": "Two trains are moving in opposite directions at speeds of 60 km/h and 110 km/h. The length of one train is 360 m. The time taken by them to cross each other is 21 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "632.93",
+      "631.66",
+      "630.92",
+      "630.08"
+    ],
+    "correct": 1,
+    "answer": "631.66",
+    "solution": "Relative speed = 170 km/h = 170 × 5/18 ≈ 47.22 m/s\nTotal length = 47.22 × 21 ≈ 991.67 m\nOther train ≈ 991.67 − 360 ≈ 631.66 m (nearest option)",
+    "exam": "GD Con - 4 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1048,
+    "question": "Two trains, each 180 m long, are moving towards each other on parallel tracks at speeds of 50 km/hr and 70 km/hr. In how many seconds will they completely cross each other?",
+    "options": [
+      "10.4",
+      "10.8",
+      "10.2",
+      "10.6"
+    ],
+    "correct": 1,
+    "answer": "10.8",
+    "solution": "Relative speed = 120 km/hr = 100/3 m/s\nDistance = 360 m\nTime = 360 × 3/100 = 10.8 s",
+    "exam": "GD Con - 4 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1049,
+    "question": "A gun is fired at a distance of 1.35 km from Mukul. She hears the sound after three seconds. The speed (in m/s) at which sound travels is:",
+    "options": [
+      "500",
+      "450",
+      "675",
+      "525"
+    ],
+    "correct": 1,
+    "answer": "450",
+    "solution": "1.35 km = 1350 m\nSpeed = 1350/3 = 450 m/s",
+    "exam": "GD Con - 4 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1050,
+    "question": "The speed of a stream is 9 km/h. A boat can go 56 km downstream and 28 km upstream in 7 hours. What is the speed (in km/h) of the boat in still water?",
+    "options": [
+      "16",
+      "20",
+      "9",
+      "15"
+    ],
+    "correct": 3,
+    "answer": "15",
+    "solution": "56/(x + 9) + 28/(x − 9) = 7\nTry x = 15: 56/24 + 28/6 = 7/3 + 14/3 = 7 ✓\nSpeed in still water = 15 km/h",
+    "exam": "GD Con - 4 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1051,
+    "question": "A train moves at a speed of 15 m/s and crosses a bridge of length 500 metres in 65 seconds. What is the length (in metres) of the train?",
+    "options": [
+      "400",
+      "475",
+      "440",
+      "410"
+    ],
+    "correct": 1,
+    "answer": "475",
+    "solution": "Distance = 15 × 65 = 975 m = train + bridge\nTrain = 975 − 500 = 475 m",
+    "exam": "GD Con - 4 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1052,
+    "question": "A boat can row 80 km upstream in 8 hours and the same distance downstream in 4 hours. What is the speed (in km/hr) of the boat in still water?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "10"
+    ],
+    "correct": 1,
+    "answer": "15",
+    "solution": "Upstream = 80/8 = 10; downstream = 80/4 = 20\nStill water = (10 + 20)/2 = 15 km/hr",
+    "exam": "GD Con - 4 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1053,
+    "question": "Manoj travels from City A to City B. If Manoj drives his car at 1/5 of his normal speed, then he reaches City B 36 minutes late. Find the time (in minutes) that Manoj would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "18",
+      "14",
+      "7",
+      "9"
+    ],
+    "correct": 3,
+    "answer": "9",
+    "solution": "At 1/5 of the speed, time becomes 5 times the normal time t\nExtra time = 5t − t = 4t = 36\nt = 9 minutes",
+    "exam": "GD Con - 5 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1054,
+    "question": "A man goes to Ahmedabad from Kolkata at a speed of 78 km/hr and returns to Kolkata at speed of 91 km/hr, through same route. What is his average speed (in km/hr) of the entire journey?",
+    "options": [
+      "78",
+      "81",
+      "84",
+      "85"
+    ],
+    "correct": 2,
+    "answer": "84",
+    "solution": "Average speed for equal distances = 2xy/(x + y)\n= 2 × 78 × 91 / 169 = 14196/169\n= 84 km/hr",
+    "exam": "GD Con - 5 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1055,
+    "question": "A and B are two stations 370 km apart. A train starts from station A at 9:00 A.M. and travels towards station B at a speed of 20 km/hr. Another train starts from station B at 10:00 A.M. and travels towards station A at a speed of 50 km per hr. At what time do they meet?",
+    "options": [
+      "3:00 P.M.",
+      "2:30 P.M.",
+      "2:00 P.M.",
+      "1:00 P.M."
+    ],
+    "correct": 0,
+    "answer": "3:00 P.M.",
+    "solution": "By 10:00 A.M. the first train covers 20 km, leaving 350 km\nRelative speed = 20 + 50 = 70 km/hr\nTime = 350 ÷ 70 = 5 hours, so they meet at 3:00 P.M.",
+    "exam": "GD Con - 5 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1056,
+    "question": "Two trains having lengths of 170 m and 480 m are running at speeds of 70 km/h and 80 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "4",
+      "4.2",
+      "5",
+      "3.9"
+    ],
+    "correct": 3,
+    "answer": "3.9",
+    "solution": "Distance = 170 + 480 = 650 m = 0.65 km\nRelative speed = 80 − 70 = 10 km/h\nTime = 0.65/10 h = 0.065 × 60 = 3.9 minutes",
+    "exam": "GD Con - 5 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1057,
+    "question": "A car covers four successive 8 km distances at speeds of 12 km/hr, 18 km/hr, 24 km/hr and 36 km/hr, respectively. Its average speed (in km/hr) over this distance is:",
+    "options": [
+      "19.2",
+      "20",
+      "18",
+      "22.5"
+    ],
+    "correct": 0,
+    "answer": "19.2",
+    "solution": "Total time = 8/12 + 8/18 + 8/24 + 8/36 = 8 × (3 + 2 + 1.5 + 1)/36 = 5/3 hr\nTotal distance = 32 km\nAverage speed = 32 ÷ 5/3 = 19.2 km/hr",
+    "exam": "GD Con - 5 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1058,
+    "question": "The ratio of the walking speeds of A and B is 3 : 5. If B takes 18 minutes to cover a certain distance, how much time will A take to cover the same distance?",
+    "options": [
+      "25 min",
+      "20 min",
+      "33 min",
+      "30 min"
+    ],
+    "correct": 3,
+    "answer": "30 min",
+    "solution": "For the same distance, time is inversely proportional to speed\nTime ratio A : B = 5 : 3\nA's time = 18 × 5/3 = 30 min",
+    "exam": "GD Con - 5 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1059,
+    "question": "Chetan travels from City A to City B. If Chetan drives his car at 3/4 of his normal speed, then he reaches City B 33 minutes late. Find the time (in minutes) that Chetan would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "97",
+      "100",
+      "99",
+      "93"
+    ],
+    "correct": 2,
+    "answer": "99",
+    "solution": "At 3/4 of the speed, time becomes 4/3 of the normal time t\nExtra time = 4t/3 − t = t/3 = 33\nt = 99 minutes",
+    "exam": "GD Con - 5 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1060,
+    "question": "The speed of a train is 20 km/hr. Length of the train is 450 metres. How much time (in minutes) will the train take to cross a man standing on the platform?",
+    "options": [
+      "27/19",
+      "26/15",
+      "27/20",
+      "27/13"
+    ],
+    "correct": 2,
+    "answer": "27/20",
+    "solution": "20 km/hr = 20 × 5/18 = 50/9 m/s\nTime = 450 ÷ (50/9) = 81 seconds\n81 ÷ 60 = 27/20 minutes",
+    "exam": "GD Con - 5 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1061,
+    "question": "The speed of a train is 40 km/hr. Length of the train is 500 metres. How much time (in minutes) will the train take to cross a man standing on the platform?",
+    "options": [
+      "2/3",
+      "3/4",
+      "5/7",
+      "3/8"
+    ],
+    "correct": 1,
+    "answer": "3/4",
+    "solution": "40 km/hr = 40 × 5/18 = 100/9 m/s\nTime = 500 ÷ (100/9) = 45 seconds\n45 ÷ 60 = 3/4 minute",
+    "exam": "GD Con - 5 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1062,
+    "question": "Zakir travels from City A to City B. If Zakir drives his car at 2/3 of his normal speed, then he reaches City B 10 minutes late. Find the time (in minutes) that Zakir would have taken to travel from City A to City B if he drove at his normal speed.",
+    "options": [
+      "20",
+      "30",
+      "26",
+      "24"
+    ],
+    "correct": 0,
+    "answer": "20",
+    "solution": "At 2/3 of the speed, time becomes 3/2 of the normal time t\nExtra time = 3t/2 − t = t/2 = 10\nt = 20 minutes",
+    "exam": "GD Con - 6 Feb 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1063,
+    "question": "If a train runs at 40 km/hr, it reaches its destination late by 10 min, but if it runs by 45 km/hr, it is late by 4 min. The correct time for the train to complete the journey is:",
+    "options": [
+      "34 min",
+      "45 min",
+      "44 min",
+      "24 min"
+    ],
+    "correct": 2,
+    "answer": "44 min",
+    "solution": "Difference in time = 10 − 4 = 6 min = 1/10 hr\nd/40 − d/45 = 1/10, so d/360 = 1/10 and d = 36 km\nTime at 40 km/hr = 36/40 hr = 54 min\nCorrect time = 54 − 10 = 44 min",
+    "exam": "GD Con - 6 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1064,
+    "question": "A train running at 75 km/hr crosses another train running at 30 km/hr in the same direction in 108 seconds. If the length of the fast-moving train is 950 m, then what is the length (in m) of the slow-moving train?",
+    "options": [
+      "400",
+      "450",
+      "350",
+      "300"
+    ],
+    "correct": 0,
+    "answer": "400",
+    "solution": "Relative speed (same direction) = 75 − 30 = 45 km/h = 12.5 m/s\nTotal length = 12.5 × 108 = 1350 m\nSlow train = 1350 − 950 = 400 m",
+    "exam": "GD Con - 6 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1065,
+    "question": "Two trains are moving in opposite directions at speeds of 50 km/h and 110 km/h. The length of one train is 500 m. The time taken by them to cross each other is 12 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "33.33",
+      "34.58",
+      "31.44",
+      "32.68"
+    ],
+    "correct": 0,
+    "answer": "33.33",
+    "solution": "Relative speed = 160 km/h = 400/9 m/s\nTotal length = 400/9 × 12 = 533.33 m\nOther train = 533.33 − 500 = 33.33 m",
+    "exam": "GD Con - 6 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1066,
+    "question": "Find the average speed of Sanjay, who covers the first 150 km in 4 hours and the next 250 km in another 4 hours.",
+    "options": [
+      "74 km/hr",
+      "45 km/hr",
+      "50 km/hr",
+      "100 km/hr"
+    ],
+    "correct": 2,
+    "answer": "50 km/hr",
+    "solution": "Total distance = 400 km, total time = 8 h\nAverage speed = 400 ÷ 8 = 50 km/hr",
+    "exam": "GD Con - 6 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1067,
+    "question": "Two trains are moving in opposite directions at speeds of 60 km/h and 50 km/h. The length of one train is 430 m. The time taken by them to cross each other is 44 seconds. The length (in m) of the other train, correct to 2 decimal places, is:",
+    "options": [
+      "916.15",
+      "914.44",
+      "913.17",
+      "912.67"
+    ],
+    "correct": 1,
+    "answer": "914.44",
+    "solution": "Relative speed = 110 km/h = 275/9 m/s\nTotal length = 275/9 × 44 = 1344.44 m\nOther train = 1344.44 − 430 = 914.44 m",
+    "exam": "GD Con - 6 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1068,
+    "question": "A car is moving at a speed of 90 km/hr. What will be the speed of the car in m/s?",
+    "options": [
+      "25",
+      "30",
+      "20",
+      "24"
+    ],
+    "correct": 0,
+    "answer": "25",
+    "solution": "Multiply by 5/18\n90 × 5/18 = 25 m/s",
+    "exam": "GD Con - 6 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1069,
+    "question": "G travels from P to Q. H travels from Q to P. They start travelling at the same time. Distance between P and Q is 390 km. They meet at point S after 3 hours. Speed of G is 80 km/hr. What is the speed (in km/hr) of H?",
+    "options": [
+      "60",
+      "50",
+      "40",
+      "70"
+    ],
+    "correct": 1,
+    "answer": "50",
+    "solution": "Sum of speeds = 390 ÷ 3 = 130 km/hr\nSpeed of H = 130 − 80 = 50 km/hr",
+    "exam": "GD Con - 6 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1070,
+    "question": "Two trains having lengths of 150 m and 350 m are running at speeds of 60 km/h and 120 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "2",
+      "1.2",
+      "3.5",
+      "0.5"
+    ],
+    "correct": 3,
+    "answer": "0.5",
+    "solution": "Relative speed = 120 − 60 = 60 km/h = 1 km per minute\nDistance = 150 + 350 = 500 m = 0.5 km\nTime = 0.5 minute",
+    "exam": "GD Con - 7 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1071,
+    "question": "In a circular race of 800 m length, Ram and Mohan start at speeds of 25 m/sec and 40 m/sec, respectively, at the same time from the same point. After how much time will they meet for the first time at the starting point, when running in the same direction?",
+    "options": [
+      "136 seconds",
+      "120 seconds",
+      "152 seconds",
+      "160 seconds"
+    ],
+    "correct": 3,
+    "answer": "160 seconds",
+    "solution": "Ram's lap time = 800 ÷ 25 = 32 s\nMohan's lap time = 800 ÷ 40 = 20 s\nFirst meeting at start = LCM(32, 20) = 160 s",
+    "exam": "GD Con - 7 Feb 2025 - Shift 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1072,
+    "question": "The distance from Chandigarh to Amritsar is covered in 4.5 hours at a speed of 50 km/hr. By how much should the speed (in km/hr) be increased to save 30 minutes of travel time?",
+    "options": [
+      "6.75",
+      "6",
+      "6.5",
+      "6.25"
+    ],
+    "correct": 3,
+    "answer": "6.25",
+    "solution": "Distance = 50 × 4.5 = 225 km\nNew time = 4 hours, new speed = 225 ÷ 4 = 56.25 km/hr\nIncrease = 6.25 km/hr",
+    "exam": "GD Con - 7 Feb 2025 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1073,
+    "question": "Two trains having lengths of 340 m and 360 m are running at speeds of 80 km/h and 90 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is:",
+    "options": [
+      "7",
+      "4.2",
+      "3.7",
+      "6"
+    ],
+    "correct": 1,
+    "answer": "4.2",
+    "solution": "Relative speed = 10 km/h = 25/9 m/s\nDistance = 340 + 360 = 700 m\nTime = 700 ÷ (25/9) = 252 s = 4.2 minutes",
+    "exam": "GD Con - 7 Feb 2025 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1074,
+    "question": "Two trains travelling in opposite directions cross each other in 25 seconds. If the length of both the trains is 250 m each and the speed of one of them is 45 km/hr, what would be the speed of the other train?",
+    "options": [
+      "24 km/hr",
+      "15 km/hr",
+      "27 km/hr",
+      "17 km/hr"
+    ],
+    "correct": 2,
+    "answer": "27 km/hr",
+    "solution": "Relative speed = 500 ÷ 25 = 20 m/s = 72 km/hr\nOther train = 72 − 45 = 27 km/hr",
+    "exam": "GD Con - 7 Feb 2025 - Shift 3",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1075,
+    "question": "What time (in seconds) is required for a 496 m long train to cross a 664 m long tunnel, if the train travels at a speed of 18 km/h?",
+    "options": [
+      "232",
+      "230",
+      "236",
+      "224"
+    ],
+    "correct": 0,
+    "answer": "232",
+    "solution": "18 km/h = 5 m/s\nDistance = 496 + 664 = 1160 m\nTime = 1160 ÷ 5 = 232 s",
+    "exam": "GD Con - 7 Feb 2025 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1076,
+    "question": "Length of train A is 500 metres. Length of train B is 200 metres. Both the trains cross each other in 35 seconds. These trains are running in opposite direction. What is the total speed (in m/s) of A and B?",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30"
+    ],
+    "correct": 1,
+    "answer": "20",
+    "solution": "Distance covered while crossing = 500 + 200 = 700 m\nRelative speed (sum of speeds) = 700 ÷ 35 = 20 m/s",
+    "exam": "GD Con - 8 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1077,
+    "question": "The speed of a train is 10 km/hr. Length of the train is 250 metres. How much time (in minutes) the train will take to cross a man standing on the platform?",
+    "options": [
+      "3/2",
+      "5/3",
+      "6/5",
+      "7/5"
+    ],
+    "correct": 0,
+    "answer": "3/2",
+    "solution": "10 km/hr = 10 × 5/18 = 25/9 m/s\nTime = 250 ÷ (25/9) = 90 seconds\n90 seconds = 3/2 minutes",
+    "exam": "GD Con - 8 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1078,
+    "question": "A train is moving at a speed of 100 m/s. What will be the speed of this train in km/hr?",
+    "options": [
+      "360",
+      "320",
+      "300",
+      "370"
+    ],
+    "correct": 0,
+    "answer": "360",
+    "solution": "m/s to km/hr: multiply by 18/5\n100 × 18/5 = 360 km/hr",
+    "exam": "GD Con - 8 May 2026 - Shift 2",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1079,
+    "question": "A 800 metres long train crosses a man walking in opposite direction in 8 seconds. Speed of train is 4 times of the speed of man. What is the speed (in km/hr) of train?",
+    "options": [
+      "280",
+      "288",
+      "320",
+      "340"
+    ],
+    "correct": 1,
+    "answer": "288",
+    "solution": "Relative speed = 800 ÷ 8 = 100 m/s\nMan's speed m, train 4m: 5m = 100, so m = 20 m/s\nTrain = 80 m/s = 80 × 18/5 = 288 km/hr",
+    "exam": "GD Con - 8 May 2026 - Shift 2",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1080,
+    "question": "Total length of train A and train B is 600 metres. These trains are running in opposite direction. Total speed of train A and train B is 40 m/s. In how much time (in seconds) these trains will cross each other?",
+    "options": [
+      "18",
+      "12",
+      "15",
+      "20"
+    ],
+    "correct": 2,
+    "answer": "15",
+    "solution": "Time = total length ÷ relative speed\n= 600 ÷ 40 = 15 seconds",
+    "exam": "GD Con - 8 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1081,
+    "question": "A started from point P to reach point Q at the speed of 50 km/hr. At the same time, B started from point Q to reach point P at the speed of 30 km/hr. They met in between at point S. What is the ratio of distances covered by A and B to reach point S?",
+    "options": [
+      "5 : 3",
+      "9 : 4",
+      "7 : 2",
+      "11 : 10"
+    ],
+    "correct": 0,
+    "answer": "5 : 3",
+    "solution": "Same time taken, so distance ∝ speed\nRatio = 50 : 30 = 5 : 3",
+    "exam": "GD Con - 8 May 2026 - Shift 3",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1082,
+    "question": "Speed of A and B is 14 km/hr and 38 km/hr respectively. What will be the ratio of time taken by them to complete the same distance?",
+    "options": [
+      "11 : 3",
+      "19 : 7",
+      "11 : 5",
+      "17 : 7"
+    ],
+    "correct": 1,
+    "answer": "19 : 7",
+    "solution": "For equal distance, time is inversely proportional to speed\nRatio = 38 : 14 = 19 : 7",
+    "exam": "GD Con - 9 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1083,
+    "question": "G travels from P to Q. H travels from Q to P. They start travelling at the same time. Distance between P and Q is 500 km. They meet at point S after 5 hours. Speed of G is 60 km/hr. What is the speed (in km/hr) of H?",
+    "options": [
+      "30",
+      "40",
+      "50",
+      "70"
+    ],
+    "correct": 1,
+    "answer": "40",
+    "solution": "Sum of speeds = 500 ÷ 5 = 100 km/hr\nH = 100 − 60 = 40 km/hr",
+    "exam": "GD Con - 9 May 2026 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1084,
+    "question": "A delivery van travels 120 km at 40 km/h, 150 km at 50 km/h, and 80 km at 80 km/h. Find the average speed of the whole journey.",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "55 km/h",
+      "60 km/h"
+    ],
+    "correct": 1,
+    "answer": "50 km/h",
+    "solution": "Total distance = 120 + 150 + 80 = 350 km.\nTotal time = 3 + 3 + 1 = 7 h.\nAverage speed = 350 ÷ 7 = 50 km/h.",
+    "exam": "MTS - 4 Feb 2026 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1085,
+    "question": "A 250 m train passes a signal post in 12.5 seconds. It passes another train of the same length coming from the opposite direction in 10 seconds. Speed of the second train is:",
+    "options": [
+      "90 km/h",
+      "108 km/h",
+      "126 km/h",
+      "72 km/h"
+    ],
+    "correct": 1,
+    "answer": "108 km/h",
+    "solution": "Speed of first train = 250 ÷ 12.5 = 20 m/s.\nRelative speed = (250 + 250) ÷ 10 = 50 m/s.\nSecond train = 50 − 20 = 30 m/s = 30 × 18/5 = 108 km/h.",
+    "exam": "MTS - 4 Feb 2026 - Shift 3 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1086,
+    "question": "A 240 m long train crosses a platform in 45 seconds and a signal pole in 15 seconds. Find the length of the platform.",
+    "options": [
+      "420 m",
+      "450 m",
+      "480 m",
+      "500 m"
+    ],
+    "correct": 2,
+    "answer": "480 m",
+    "solution": "Speed = 240 ÷ 15 = 16 m/s\nDistance to cross platform = 16 × 45 = 720 m\nPlatform = 720 − 240 = 480 m",
+    "exam": "MTS - 5 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1087,
+    "question": "A man walks from his home to a park at 5 km/h and returns along the same route at 7 km/h. If the total time taken for the entire trip is 2.4 hours, find the distance between his home and the park.",
+    "options": [
+      "5 km",
+      "6 km",
+      "7 km",
+      "8 km"
+    ],
+    "correct": 2,
+    "answer": "7 km",
+    "solution": "Let distance = D km\nD/5 + D/7 = 2.4, so 12D/35 = 2.4\nD = 2.4 × 35 ÷ 12 = 7 km",
+    "exam": "MTS - 5 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1088,
+    "question": "Two cyclists start toward each other from towns P and Q, which are 210 km apart. Cyclist A leaves P at 7:00 a.m. with a speed of 25 km/h. Cyclist B leaves Q at 8:00 a.m. and they meet at 11:00 a.m. Find the speed of cyclist B (in km/h), rounded to two decimals.",
+    "options": [
+      "35.00 km/h",
+      "36.67 km/h",
+      "38.33 km/h",
+      "40.00 km/h"
+    ],
+    "correct": 1,
+    "answer": "36.67 km/h",
+    "solution": "A travels 4 hours: 25 × 4 = 100 km\nB covers 210 − 100 = 110 km in 3 hours\nSpeed of B = 110 ÷ 3 ≈ 36.67 km/h",
+    "exam": "MTS - 5 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1089,
+    "question": "A motorcycle travels 80 km at x km/h, 100 km at y km/h, and 150 km at z km/h. If the average speed for the whole journey is 55 km/h, x = 40 km/h, and y = 50 km/h, find the value of z.",
+    "options": [
+      "60 km/h",
+      "70 km/h",
+      "75 km/h",
+      "80 km/h"
+    ],
+    "correct": 2,
+    "answer": "75 km/h",
+    "solution": "Total distance = 330 km, so total time = 330 ÷ 55 = 6 h\nFirst two parts: 80/40 + 100/50 = 4 h\nThird part takes 2 h, so z = 150 ÷ 2 = 75 km/h",
+    "exam": "MTS - 5 Feb 2026 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1090,
+    "question": "A person travels 50 km at 25 km/h, 120 km at 40 km/h, and 90 km at v km/h. If the overall average speed of the journey is 40 km/h, find v.",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "55 km/h",
+      "60 km/h"
+    ],
+    "correct": 3,
+    "answer": "60 km/h",
+    "solution": "Total distance = 260 km, total time = 260 ÷ 40 = 6.5 h\nFirst two parts: 2 + 3 = 5 h\nThird part: 1.5 h, so v = 90 ÷ 1.5 = 60 km/h",
+    "exam": "MTS - 5 Feb 2026 - Shift 2 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1091,
+    "question": "Two cars start from the same point at the same time, moving in the same direction. The first car travels at 50 km/h, and the second car at 75 km/h. After how much time will they be 50 km apart?",
+    "options": [
+      "1 hour 30 minutes",
+      "2 hours",
+      "2 hours 30 minutes",
+      "3 hours"
+    ],
+    "correct": 1,
+    "answer": "2 hours",
+    "solution": "Relative speed = 75 − 50 = 25 km/h\nTime = 50 ÷ 25 = 2 hours",
+    "exam": "MTS - 5 Feb 2026 - Shift 3 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1092,
+    "question": "Two cyclists start at the same time from towns X and Y, which are 240 km apart, and travel towards each other. The cyclist from X rides at 30 km/h, and the cyclist from Y rides at 40 km/h. Find the time (in hours, rounded to two decimals) taken by the cyclist from Y to reach town X after meeting.",
+    "options": [
+      "2.15 hours",
+      "2.57 hours",
+      "3.12 hours",
+      "3.45 hours"
+    ],
+    "correct": 1,
+    "answer": "2.57 hours",
+    "solution": "Time to meet = 240 ÷ 70 = 24/7 h\nX's cyclist covers 30 × 24/7 = 720/7 km before meeting\nY's cyclist must cover this: (720/7) ÷ 40 = 18/7 h\n≈ 2.57 hours",
+    "exam": "MTS - 5 Feb 2026 - Shift 3 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1093,
+    "question": "Two cyclists start from two towns, P and Q, which are 200 km apart, and move towards each other. The cyclist from P rides at 45 km/h, while the cyclist from Q rides at 55 km/h. However, the cyclist from P starts 40 minutes earlier. Find the time (in hours, rounded to two decimals) after P's start when they meet.",
+    "options": [
+      "2.15 h",
+      "2.24 h",
+      "2.37 h",
+      "2.45 h"
+    ],
+    "correct": 2,
+    "answer": "2.37 h",
+    "solution": "In 40 min (2/3 h), P covers 45 × 2/3 = 30 km\nRemaining 170 km at 45 + 55 = 100 km/h takes 1.7 h\nTotal from P's start = 1.7 + 0.667 ≈ 2.37 h",
+    "exam": "MTS - 5 Feb 2026 - Shift 3 (Memory-based)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 1094,
+    "question": "The ratio of the speeds of two cars is 3:5. If the faster car travels 300 km in 4 hours, find the time taken by the slower car to cover 180 km.",
+    "options": [
+      "3 hours",
+      "4 hours",
+      "5 hours",
+      "6 hours"
+    ],
+    "correct": 1,
+    "answer": "4 hours",
+    "solution": "Faster car speed = 300 ÷ 4 = 75 km/h\nSlower car speed = 75 × 3/5 = 45 km/h\nTime = 180 ÷ 45 = 4 hours",
+    "exam": "MTS - 6 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1095,
+    "question": "A bus travels at a speed of 60 km/hr and covers a particular distance in 3 hours 15 minutes. How much time (in hours) will another bus travelling at the speed of 45 km/hr take to cover the same distance?",
+    "options": [
+      "11/3",
+      "13/3",
+      "14/3",
+      "15/3"
+    ],
+    "correct": 1,
+    "answer": "13/3",
+    "solution": "Distance = 60 × 13/4 = 195 km\nTime at 45 km/h = 195 ÷ 45 = 13/3 hours",
+    "exam": "MTS - 6 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 1096,
+    "question": "Speeds of train A and B are 80 m/s and 55 m/s. Train A and B are running in the same direction. They cross each other in 36 seconds. What is the total length (in metres) of trains A and B?",
+    "options": [
+      "850",
+      "900",
+      "950",
+      "1000"
+    ],
+    "correct": 1,
+    "answer": "900",
+    "solution": "Same direction: relative speed = 80 − 55 = 25 m/s\nTotal length = 25 × 36 = 900 m",
+    "exam": "MTS - 6 Feb 2026 - Shift 1 (Memory-based)",
+    "difficulty": "Easy"
   }
 ];
 

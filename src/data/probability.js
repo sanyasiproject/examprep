@@ -1078,6 +1078,66 @@ export const practiceQuestions = [
     "solution": "A = mean, B = median, C = mode; take A = 9x, B = 8x.\nMode = 3 Median − 2 Mean: C = 3(8x) − 2(9x) = 24x − 18x = 6x.\nB : C = 8x : 6x = 4 : 3.",
     "exam": "ALP - 17 Aug 2018 - Shift 2",
     "difficulty": "Medium"
+  },
+  {
+    "id": 51,
+    "question": "Let A and B be two players who are playing the game to hit the target. The probabilities of hitting the target by A and B is 2/3 and 3/4, respectively. What is the probability that exactly one of them hit the target?",
+    "options": [
+      "7/12",
+      "1/4",
+      "5/12",
+      "1/12"
+    ],
+    "correct": 2,
+    "answer": "5/12",
+    "solution": "P(only A) = 2/3 × 1/4 = 2/12\nP(only B) = 1/3 × 3/4 = 3/12\nP(exactly one) = 2/12 + 3/12 = 5/12",
+    "exam": "CGL Tier II - 18 Jan 2025 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 52,
+    "question": "A die is cast twice and a coin is tossed thrice. Find the probability that the die will turn up a 5 each time and the coin will turn up a head every time.",
+    "options": [
+      "1/100",
+      "1/288",
+      "1/200",
+      "1/50"
+    ],
+    "correct": 1,
+    "answer": "1/288",
+    "solution": "P(5 both times) = 1/6 × 1/6 = 1/36\nP(head all three times) = 1/8\nProbability = 1/36 × 1/8 = 1/288",
+    "exam": "CHSL Tier II - 18 Nov 2024 - Shift 1",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 53,
+    "question": "A jacket, originally priced at ₹5,000, is sold with a 20% discount. The shopkeeper then faces two possibilities with the money he receives:\nPossibility 1 (75% chance): He invests the money for 2 years at a 10% annual compound interest rate.\nPossibility 2 (25% chance): He uses the money for other purposes, and it doesn't earn any interest.\nConsidering these possibilities and their likelihood, what is the average amount of money the shopkeeper can expect to have after 2 years as a result of this jacket sale?",
+    "options": [
+      "₹4,430",
+      "₹4,730",
+      "₹4,530",
+      "₹4,630"
+    ],
+    "correct": 3,
+    "answer": "₹4,630",
+    "solution": "Sale money = 5000 × 0.8 = ₹4000\nIf invested: 4000 × 1.1² = ₹4840\nExpected amount = 0.75 × 4840 + 0.25 × 4000\n= 3630 + 1000 = ₹4630",
+    "exam": "CGL - 16 Oct 2026 - Shift 3 (Unverified)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 54,
+    "question": "A Mars exploration team deploys four independent sensors to detect underground water. Each sensor detects water correctly with probability 0.75. The mission is considered successful if at least three sensors detect water. What is the probability that the mission is successful?",
+    "options": [
+      "0.738",
+      "0.684",
+      "0.421",
+      "0.812"
+    ],
+    "correct": 0,
+    "answer": "0.738",
+    "solution": "P(exactly 3) = 4 × 0.75³ × 0.25 = 0.421875\nP(all 4) = 0.75⁴ = 0.316406\nP(at least 3) = 0.738 (approx.)",
+    "exam": "CHSL Tier II - 10 Apr 2026 - Shift 1",
+    "difficulty": "Hard"
   }
 ];
 
